@@ -39905,6 +39905,42 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005005429700441",
   "sourceColor": "Green"
+},
+{
+  "slug": "floral-ruffle-strap-maxi-dress-butter-yellow",
+  "name": "Floral Ruffle-Strap Maxi Dress — Butter Yellow",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#EADB9B"
+  ],
+  "colorNames": [
+    "Butter Yellow"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length floral slip dress with a soft V-neckline, ruffled straps and a small front tie. The slim skirt falls straight from the hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/floral-ruffle-strap-maxi-dress-butter-yellow/front.webp",
+    "/products/floral-ruffle-strap-maxi-dress-butter-yellow/back.webp",
+    "/products/floral-ruffle-strap-maxi-dress-butter-yellow/left.webp",
+    "/products/floral-ruffle-strap-maxi-dress-butter-yellow/right.webp"
+  ],
+  "stock": 11,
+  "unitCostUsd": 25.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011823737882",
+  "sourceColor": "Yellow"
 }
 ];
 
@@ -39914,6 +39950,8 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "floral-ruffle-strap-maxi-dress-butter-yellow",
+
   "mozision-draped-one-shoulder-maxi-dress-red",
   "mozision-draped-one-shoulder-maxi-dress-orange",
   "mozision-draped-one-shoulder-maxi-dress-emerald-green",

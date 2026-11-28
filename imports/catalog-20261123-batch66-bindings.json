@@ -1,0 +1,32 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-butter-yellow",
+      "sourceProductId": "1005011823737882",
+      "sourceColor": "Yellow",
+      "supplierId": "cmx0ewnq1006s1rqnqhphrh4z",
+      "sourceSkuIdsBySize": {
+        "L": "12000056699043378",
+        "XL": "12000056699043379",
+        "S": "12000056699043376",
+        "M": "12000056699043377"
+      },
+      "landedCostUsdBySize": {
+        "L": 25.89,
+        "XL": 25.89,
+        "S": 25.89,
+        "M": 25.89
+      },
+      "stockBySize": {
+        "L": 3,
+        "XL": 3,
+        "S": 2,
+        "M": 3
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-28T12:54:28.572Z"
+    }
+  ]
+}
