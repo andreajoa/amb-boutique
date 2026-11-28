@@ -6242,5 +6242,91 @@
    "S": 3,
    "M": 3
   }
+ },
+ "marielle-blue-floral-square-neck-maxi-dress": {
+  "stockBySize": {
+   "XS": 27,
+   "S": 32,
+   "M": 33,
+   "XXL": 12,
+   "L": 1,
+   "XL": 39
+  }
+ },
+ "averelle-stand-collar-herringbone-jacket-warm-charcoal": {
+  "stockBySize": {
+   "M": 837,
+   "L": 986,
+   "S": 989
+  }
+ },
+ "alvienne-sleeveless-shell-wide-leg-set-marigold": {
+  "stockBySize": {
+   "XL": 885,
+   "L": 887,
+   "XXL": 887,
+   "XS": 886,
+   "M": 885,
+   "S": 887
+  }
+ },
+ "serelle-tie-neck-satin-blouse-deep-fuchsia": {
+  "stockBySize": {
+   "L": 978,
+   "M": 975,
+   "XXL": 980,
+   "XL": 979,
+   "S": 976
+  }
+ },
+ "virelle-button-vest-wide-leg-set-black": {
+  "stockBySize": {
+   "S": 10,
+   "L": 5,
+   "M": 10,
+   "XXL": 7,
+   "XL": 8
+  }
+ },
+ "brivelle-pleated-bermuda-shorts-chocolate": {
+  "stockBySize": {
+   "S": 999,
+   "M": 997,
+   "L": 999,
+   "XL": 999
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-smoke-silver": {
+  "stockBySize": {
+   "S": 660,
+   "M": 658,
+   "L": 663,
+   "XL": 665
+  }
+ },
+ "serelle-tie-neck-satin-blouse-black": {
+  "stockBySize": {
+   "S": 978,
+   "L": 975,
+   "M": 978,
+   "XXL": 977,
+   "XL": 975
+  }
+ },
+ "brivelle-pleated-bermuda-shorts-black": {
+  "stockBySize": {
+   "S": 999,
+   "M": 998,
+   "L": 999,
+   "XL": 999
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-black": {
+  "stockBySize": {
+   "S": 663,
+   "M": 664,
+   "L": 664,
+   "XL": 664
+  }
  }
 }

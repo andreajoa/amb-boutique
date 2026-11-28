@@ -40308,6 +40308,372 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005011823737882",
   "sourceColor": "green pattern"
+},
+{
+  "slug": "marielle-blue-floral-square-neck-maxi-dress",
+  "name": "Marielle Square-Neck Floral Maxi Dress — Delft Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#8BA6BD"
+  ],
+  "colorNames": [
+    "Delft Blue"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A white maxi dress with an allover blue floral print, a softly squared neckline and short puff sleeves. The fitted bodice opens into a flowing skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marielle-blue-floral-square-neck-maxi-dress/front.webp",
+    "/products/marielle-blue-floral-square-neck-maxi-dress/back.webp",
+    "/products/marielle-blue-floral-square-neck-maxi-dress/left.webp",
+    "/products/marielle-blue-floral-square-neck-maxi-dress/right.webp"
+  ],
+  "stock": 144,
+  "unitCostUsd": 22.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011945621989",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "averelle-stand-collar-herringbone-jacket-warm-charcoal",
+  "name": "Averelle Stand-Collar Herringbone Jacket — Warm Charcoal",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 143.9,
+  "colors": [
+    "#55524D"
+  ],
+  "colorNames": [
+    "Warm Charcoal"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A cropped herringbone jacket with a contrasting black stand collar, an offset closure and long button-cuff sleeves.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/averelle-stand-collar-herringbone-jacket-warm-charcoal/front.webp",
+    "/products/averelle-stand-collar-herringbone-jacket-warm-charcoal/back.webp",
+    "/products/averelle-stand-collar-herringbone-jacket-warm-charcoal/left.webp",
+    "/products/averelle-stand-collar-herringbone-jacket-warm-charcoal/right.webp"
+  ],
+  "stock": 2812,
+  "unitCostUsd": 47.79,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012996408415",
+  "sourceColor": "Grey"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-marigold",
+  "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Marigold",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#DDA713"
+  ],
+  "colorNames": [
+    "Marigold"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A marigold two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-marigold/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-marigold/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-marigold/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-marigold/right.webp"
+  ],
+  "stock": 5317,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "9"
+},
+{
+  "slug": "serelle-tie-neck-satin-blouse-deep-fuchsia",
+  "name": "Serelle Tie-Neck Satin Blouse — Deep Fuchsia",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#7D215C"
+  ],
+  "colorNames": [
+    "Deep Fuchsia"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A deep fuchsia satin blouse with a softly draped neck tie, a V-shaped opening and long sleeves ending in slim cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/serelle-tie-neck-satin-blouse-deep-fuchsia/front.webp",
+    "/products/serelle-tie-neck-satin-blouse-deep-fuchsia/back.webp",
+    "/products/serelle-tie-neck-satin-blouse-deep-fuchsia/left.webp",
+    "/products/serelle-tie-neck-satin-blouse-deep-fuchsia/right.webp"
+  ],
+  "stock": 4888,
+  "unitCostUsd": 19.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012411680732",
+  "sourceColor": "Fuchsia"
+},
+{
+  "slug": "virelle-button-vest-wide-leg-set-black",
+  "name": "Virelle Button-Vest and Wide-Leg Trouser Set — Black",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 63.9,
+  "colors": [
+    "#222222"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A matching set with a sleeveless V-neck waistcoat and full-length wide-leg trousers. Small buttons close the vest above its pointed front hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-button-vest-wide-leg-set-black/front.webp",
+    "/products/virelle-button-vest-wide-leg-set-black/back.webp",
+    "/products/virelle-button-vest-wide-leg-set-black/left.webp",
+    "/products/virelle-button-vest-wide-leg-set-black/right.webp"
+  ],
+  "stock": 40,
+  "unitCostUsd": 21.22,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012481697791",
+  "sourceColor": "Black"
+},
+{
+  "slug": "brivelle-pleated-bermuda-shorts-chocolate",
+  "name": "Brivelle Pleated Bermuda Shorts — Chocolate",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 54.9,
+  "colors": [
+    "#513A2C"
+  ],
+  "colorNames": [
+    "Chocolate"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise Bermuda shorts with front pleats, slanted side pockets and a loose, straight leg that falls near the knee.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/brivelle-pleated-bermuda-shorts-chocolate/front.webp",
+    "/products/brivelle-pleated-bermuda-shorts-chocolate/back.webp",
+    "/products/brivelle-pleated-bermuda-shorts-chocolate/left.webp",
+    "/products/brivelle-pleated-bermuda-shorts-chocolate/right.webp"
+  ],
+  "stock": 3994,
+  "unitCostUsd": 18.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012583454842",
+  "sourceColor": "B"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-smoke-silver",
+  "name": "Meliane Satin A-Line Midi Skirt — Smoke Silver",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#AAA5A8"
+  ],
+  "colorNames": [
+    "Smoke Silver"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted silver satin midi skirt that follows the hips before falling to a soft A-line hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-smoke-silver/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-smoke-silver/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-smoke-silver/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-smoke-silver/right.webp"
+  ],
+  "stock": 2646,
+  "unitCostUsd": 19.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "Silver"
+},
+{
+  "slug": "serelle-tie-neck-satin-blouse-black",
+  "name": "Serelle Tie-Neck Satin Blouse — Black",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 60.9,
+  "colors": [
+    "#222124"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A black satin blouse with a softly draped neck tie, a V-shaped opening and long sleeves ending in slim cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/serelle-tie-neck-satin-blouse-black/front.webp",
+    "/products/serelle-tie-neck-satin-blouse-black/back.webp",
+    "/products/serelle-tie-neck-satin-blouse-black/left.webp",
+    "/products/serelle-tie-neck-satin-blouse-black/right.webp"
+  ],
+  "stock": 4883,
+  "unitCostUsd": 20.08,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012411680732",
+  "sourceColor": "black"
+},
+{
+  "slug": "brivelle-pleated-bermuda-shorts-black",
+  "name": "Brivelle Pleated Bermuda Shorts — Black",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 54.9,
+  "colors": [
+    "#232227"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise Bermuda shorts with front pleats, slanted side pockets and a loose, straight leg that falls near the knee.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/brivelle-pleated-bermuda-shorts-black/front.webp",
+    "/products/brivelle-pleated-bermuda-shorts-black/back.webp",
+    "/products/brivelle-pleated-bermuda-shorts-black/left.webp",
+    "/products/brivelle-pleated-bermuda-shorts-black/right.webp"
+  ],
+  "stock": 3995,
+  "unitCostUsd": 18.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012583454842",
+  "sourceColor": "A"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-black",
+  "name": "Meliane Satin A-Line Midi Skirt — Black",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#242327"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted black satin midi skirt that follows the hips before falling to a soft A-line hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-black/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-black/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-black/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-black/right.webp"
+  ],
+  "stock": 2655,
+  "unitCostUsd": 19.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "black"
 }
 ];
 
@@ -40317,6 +40683,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "marielle-blue-floral-square-neck-maxi-dress",
+  "averelle-stand-collar-herringbone-jacket-warm-charcoal",
+  "alvienne-sleeveless-shell-wide-leg-set-marigold",
+  "serelle-tie-neck-satin-blouse-deep-fuchsia",
+  "virelle-button-vest-wide-leg-set-black",
+  "brivelle-pleated-bermuda-shorts-chocolate",
+  "meliane-satin-a-line-midi-skirt-smoke-silver",
+  "serelle-tie-neck-satin-blouse-black",
+  "brivelle-pleated-bermuda-shorts-black",
+  "meliane-satin-a-line-midi-skirt-black",
+
   "roselle-square-neck-puff-sleeve-midi-dress-ivory",
   "virelle-button-vest-wide-leg-set-petrol-blue",
   "floral-ruffle-strap-maxi-dress-apricot-floral",
