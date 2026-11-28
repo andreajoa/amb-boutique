@@ -1,0 +1,293 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "sorelle-scalloped-rib-knit-cardigan-midnight-navy",
+      "sourceProductId": "1005010764964942",
+      "sourceColor": "zangqing",
+      "supplierId": "cmx0jm2ff01ei1rqng1vofx1e",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000053431941950",
+        "L": "12000053431941948",
+        "XL": "12000053431941949",
+        "S": "12000053431941946",
+        "M": "12000053431941947"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 35.82,
+        "L": 35.82,
+        "XL": 35.82,
+        "S": 35.82,
+        "M": 35.82
+      },
+      "stockBySize": {
+        "XXL": 100,
+        "L": 100,
+        "XL": 100,
+        "S": 100,
+        "M": 100
+      },
+      "retailPriceUsd": 107.9,
+      "verifiedAtUtc": "2026-11-28T15:06:17.137Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-oat",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Beige",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000057722183055",
+        "L": "12000057722183054",
+        "XL": "12000057722183059",
+        "S": "12000057722183058",
+        "M": "12000057722183057",
+        "XXXL": "12000057722183056"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 25.34,
+        "L": 25.34,
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34
+      },
+      "stockBySize": {
+        "XXL": 99,
+        "L": 99,
+        "XL": 99,
+        "S": 97,
+        "M": 96,
+        "XXXL": 98
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-28T15:05:53.554Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-black",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Black",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "M": "12000057722183063",
+        "XXXL": "12000057722183062",
+        "XXL": "12000057722183061",
+        "L": "12000057722183060",
+        "XL": "12000057722183065",
+        "S": "12000057722183064"
+      },
+      "landedCostUsdBySize": {
+        "M": 25.34,
+        "XXXL": 25.34,
+        "XXL": 25.34,
+        "L": 25.34,
+        "XL": 25.34,
+        "S": 25.34
+      },
+      "stockBySize": {
+        "M": 99,
+        "XXXL": 99,
+        "XXL": 100,
+        "L": 100,
+        "XL": 99,
+        "S": 100
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-28T15:05:53.554Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-cocoa",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "Brown",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810555",
+        "M": "12000058032810554",
+        "S": "12000058032810553",
+        "XL": "12000058032810556"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.32,
+        "M": 22.44,
+        "S": 22.44,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 998,
+        "M": 999,
+        "S": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-28T15:07:10.641Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-olive",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "mustard",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810551",
+        "M": "12000058032810550",
+        "S": "12000058032810549",
+        "XL": "12000058032810552"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.44,
+        "S": 21.94,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 998,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-28T15:07:10.641Z"
+    },
+    {
+      "slug": "avelie-pointed-buckle-slingback-flat-raspberry",
+      "sourceProductId": "1005010483971218",
+      "sourceColor": "Red",
+      "supplierId": "cmx0jo1z901kz1rqncu4cto2q",
+      "sourceSkuIdsBySize": {
+        "37": "12000052558332343",
+        "38": "12000052558332344",
+        "39": "12000052558332345",
+        "40": "12000052558332346",
+        "41": "12000052558332347"
+      },
+      "landedCostUsdBySize": {
+        "37": 31.85,
+        "38": 31.85,
+        "39": 31.85,
+        "40": 31.85,
+        "41": 31.85
+      },
+      "stockBySize": {
+        "37": 104,
+        "38": 104,
+        "39": 102,
+        "40": 103,
+        "41": 103
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-11-28T15:07:50.179Z"
+    },
+    {
+      "slug": "avelie-pointed-buckle-slingback-flat-black",
+      "sourceProductId": "1005010483971218",
+      "sourceColor": "Black",
+      "supplierId": "cmx0jo1z901kz1rqncu4cto2q",
+      "sourceSkuIdsBySize": {
+        "37": "12000052558332328",
+        "38": "12000052558332329",
+        "39": "12000052558332330",
+        "40": "12000052558332331",
+        "41": "12000052558332332"
+      },
+      "landedCostUsdBySize": {
+        "37": 31.85,
+        "38": 31.85,
+        "39": 31.85,
+        "40": 31.85,
+        "41": 31.85
+      },
+      "stockBySize": {
+        "37": 102,
+        "38": 103,
+        "39": 103,
+        "40": 103,
+        "41": 103
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-11-28T15:07:50.179Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-black",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Black",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058559748138",
+        "M": "12000058559748137",
+        "L": "12000058559748136",
+        "S": "12000058559748135"
+      },
+      "landedCostUsdBySize": {
+        "XL": 15.88,
+        "M": 15.38,
+        "L": 15.48,
+        "S": 15.18
+      },
+      "stockBySize": {
+        "XL": 16,
+        "M": 11,
+        "L": 6,
+        "S": 6
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-28T15:08:23.315Z"
+    },
+    {
+      "slug": "lorenne-four-pocket-cropped-tweed-jacket-olive",
+      "sourceProductId": "1005007409078335",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0jpai201pn1rqnhgoqumbw",
+      "sourceSkuIdsBySize": {
+        "M": "12000040632839044",
+        "L": "12000040632839045",
+        "XS": "12000040632839042",
+        "S": "12000040632839043"
+      },
+      "landedCostUsdBySize": {
+        "M": 41.58,
+        "L": 41.58,
+        "XS": 40.38,
+        "S": 39.88
+      },
+      "stockBySize": {
+        "M": 7,
+        "L": 5,
+        "XS": 6,
+        "S": 21
+      },
+      "retailPriceUsd": 124.9,
+      "verifiedAtUtc": "2026-11-28T15:08:45.965Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-emerald",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "Green flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004140",
+        "XXL": "12000059521004139",
+        "XL": "12000059521004138",
+        "L": "12000059521004137",
+        "M": "12000059521004136",
+        "S": "12000059521004135"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 300,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T15:10:01.714Z"
+    }
+  ]
+}
