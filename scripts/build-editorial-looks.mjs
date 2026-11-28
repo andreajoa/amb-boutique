@@ -7,7 +7,7 @@ const root = process.cwd();
 const overridesPath = path.join(root, "imports", "editorial-model-overrides.json");
 const outputPath = path.join(root, "imports", "editorial-four-looks.json");
 
-const ELIGIBLE_CATEGORIES = new Set(["Dresses", "Sets", "Playsuits", "Tops", "Skirts", "Pants", "Knitwear"]);
+const ELIGIBLE_CATEGORIES = new Set(["Dresses", "Sets", "Playsuits", "Tops", "Skirts", "Pants", "Shorts", "Knitwear"]);
 const FACE_EDGE_THRESHOLD = 40;
 
 const moduleCache = new Map();
@@ -180,7 +180,7 @@ export async function buildEditorialLooks() {
   }
 
   const payload = {
-    rule: "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
+    rule: "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
     looks: selected,
   };
   fs.writeFileSync(outputPath, `${JSON.stringify(payload, null, 2)}\n`);
