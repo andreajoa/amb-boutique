@@ -43137,6 +43137,342 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256812534225475",
   "sourceColor": "Gold"
+},
+{
+  "slug": "merielle-star-eyelet-denim-belt-black",
+  "name": "Merielle Star-Eyelet Denim Belt — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 49.9,
+  "colors": [
+    "#242328"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "105CM"
+  ],
+  "description": "A black denim belt with silver-tone star accents, eyelets and a rectangular pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merielle-star-eyelet-denim-belt-black/front.webp",
+    "/products/merielle-star-eyelet-denim-belt-black/back.webp",
+    "/products/merielle-star-eyelet-denim-belt-black/left.webp",
+    "/products/merielle-star-eyelet-denim-belt-black/right.webp"
+  ],
+  "stock": 11,
+  "unitCostUsd": 16.49,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256809987314799",
+  "sourceColor": "1pc-black"
+},
+{
+  "slug": "virelle-graduated-stone-necklace-black",
+  "name": "Virelle Graduated Stone Necklace — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 185.9,
+  "colors": [
+    "#27282B"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine silver-tone necklace with a graduated row of round black stones at the front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-graduated-stone-necklace-black/front.webp",
+    "/products/virelle-graduated-stone-necklace-black/back.webp",
+    "/products/virelle-graduated-stone-necklace-black/left.webp",
+    "/products/virelle-graduated-stone-necklace-black/right.webp"
+  ],
+  "stock": 14,
+  "unitCostUsd": 61.69,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811986436938",
+  "sourceColor": "black"
+},
+{
+  "slug": "virelle-graduated-stone-necklace-clear",
+  "name": "Virelle Graduated Stone Necklace — Clear",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 185.9,
+  "colors": [
+    "#DDE0E2"
+  ],
+  "colorNames": [
+    "Clear"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine silver-tone necklace with a graduated row of round clear stones at the front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-graduated-stone-necklace-clear/front.webp",
+    "/products/virelle-graduated-stone-necklace-clear/back.webp",
+    "/products/virelle-graduated-stone-necklace-clear/left.webp",
+    "/products/virelle-graduated-stone-necklace-clear/right.webp"
+  ],
+  "stock": 2,
+  "unitCostUsd": 61.69,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811986436938",
+  "sourceColor": "white"
+},
+{
+  "slug": "naelle-halo-stud-earrings-clear",
+  "name": "Naelle Halo Stud Earrings — Clear",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 141.9,
+  "colors": [
+    "#E5E8EE"
+  ],
+  "colorNames": [
+    "Clear"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "Clear round stud earrings with a fine clear halo, silver-tone settings and butterfly backs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/naelle-halo-stud-earrings-clear/front.webp",
+    "/products/naelle-halo-stud-earrings-clear/back.webp",
+    "/products/naelle-halo-stud-earrings-clear/left.webp",
+    "/products/naelle-halo-stud-earrings-clear/right.webp"
+  ],
+  "stock": 2,
+  "unitCostUsd": 46.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811990712167",
+  "sourceColor": "white"
+},
+{
+  "slug": "naelle-halo-stud-earrings-golden-yellow",
+  "name": "Naelle Halo Stud Earrings — Golden Yellow",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 141.9,
+  "colors": [
+    "#D9B952"
+  ],
+  "colorNames": [
+    "Golden Yellow"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "Golden-yellow round stud earrings with a fine clear halo, silver-tone settings and butterfly backs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/naelle-halo-stud-earrings-golden-yellow/front.webp",
+    "/products/naelle-halo-stud-earrings-golden-yellow/back.webp",
+    "/products/naelle-halo-stud-earrings-golden-yellow/left.webp",
+    "/products/naelle-halo-stud-earrings-golden-yellow/right.webp"
+  ],
+  "stock": 34,
+  "unitCostUsd": 46.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811990712167",
+  "sourceColor": "yellow"
+},
+{
+  "slug": "lunelle-moon-star-lariat-silver",
+  "name": "Lunelle Moon and Star Lariat — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 9.9,
+  "colors": [
+    "#C2C5CB"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A delicate silver-tone lariat with a crescent at the junction and a small open star at the end of the drop.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lunelle-moon-star-lariat-silver/front.webp",
+    "/products/lunelle-moon-star-lariat-silver/back.webp",
+    "/products/lunelle-moon-star-lariat-silver/left.webp",
+    "/products/lunelle-moon-star-lariat-silver/right.webp"
+  ],
+  "stock": 270,
+  "unitCostUsd": 3.03,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256803691648246",
+  "sourceColor": "N319-02"
+},
+{
+  "slug": "talienne-paperclip-layered-necklace-silver",
+  "name": "Talienne Paperclip Layered Necklace — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C6C8CE"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A layered silver-tone necklace with a smooth, gently flattened upper strand and longer open paperclip links.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/talienne-paperclip-layered-necklace-silver/front.webp",
+    "/products/talienne-paperclip-layered-necklace-silver/back.webp",
+    "/products/talienne-paperclip-layered-necklace-silver/left.webp",
+    "/products/talienne-paperclip-layered-necklace-silver/right.webp"
+  ],
+  "stock": 2972,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C45 Silver"
+},
+{
+  "slug": "adeline-flex-mesh-necklace-gold",
+  "name": "Adeline Flex Mesh Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#BC984E"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A single gold-tone necklace with a flexible woven mesh band and a small clasp.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/adeline-flex-mesh-necklace-gold/front.webp",
+    "/products/adeline-flex-mesh-necklace-gold/back.webp",
+    "/products/adeline-flex-mesh-necklace-gold/left.webp",
+    "/products/adeline-flex-mesh-necklace-gold/right.webp"
+  ],
+  "stock": 8834,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C7 Gold"
+},
+{
+  "slug": "odrina-round-stud-belt-black",
+  "name": "Odrina Round-Stud Belt — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#202023"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A black belt with two rows of round silver-tone studs and a rectangular pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odrina-round-stud-belt-black/front.webp",
+    "/products/odrina-round-stud-belt-black/back.webp",
+    "/products/odrina-round-stud-belt-black/left.webp",
+    "/products/odrina-round-stud-belt-black/right.webp"
+  ],
+  "stock": 50,
+  "unitCostUsd": 12.98,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "black"
+},
+{
+  "slug": "cordelie-floral-texture-belt-pink",
+  "name": "Cordelie Floral-Texture Belt — Pink",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#D98299"
+  ],
+  "colorNames": [
+    "Pink"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A pink belt with a textured floral surface, a pale inner face and a silver-tone rectangular pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/cordelie-floral-texture-belt-pink/front.webp",
+    "/products/cordelie-floral-texture-belt-pink/back.webp",
+    "/products/cordelie-floral-texture-belt-pink/left.webp",
+    "/products/cordelie-floral-texture-belt-pink/right.webp"
+  ],
+  "stock": 54,
+  "unitCostUsd": 12.98,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Pink"
 }
 ];
 
@@ -43146,6 +43482,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "merielle-star-eyelet-denim-belt-black",
+  "virelle-graduated-stone-necklace-black",
+  "virelle-graduated-stone-necklace-clear",
+  "naelle-halo-stud-earrings-clear",
+  "naelle-halo-stud-earrings-golden-yellow",
+  "lunelle-moon-star-lariat-silver",
+  "talienne-paperclip-layered-necklace-silver",
+  "adeline-flex-mesh-necklace-gold",
+  "odrina-round-stud-belt-black",
+  "cordelie-floral-texture-belt-pink",
+
   "valerine-bow-cuff-satin-blouse-champagne",
   "valerine-bow-cuff-satin-blouse-pearl-white",
   "valerine-bow-cuff-satin-blouse-black",

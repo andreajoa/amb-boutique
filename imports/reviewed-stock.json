@@ -6852,5 +6852,61 @@
    "9": 10,
    "10": 10
   }
+ },
+ "merielle-star-eyelet-denim-belt-black": {
+  "stockBySize": {
+   "105CM": 11
+  }
+ },
+ "virelle-graduated-stone-necklace-black": {
+  "stockBySize": {
+   "One Size": 14
+  }
+ },
+ "virelle-graduated-stone-necklace-clear": {
+  "stockBySize": {
+   "One Size": 2
+  }
+ },
+ "naelle-halo-stud-earrings-clear": {
+  "stockBySize": {
+   "One Size": 2
+  }
+ },
+ "naelle-halo-stud-earrings-golden-yellow": {
+  "stockBySize": {
+   "One Size": 34
+  }
+ },
+ "lunelle-moon-star-lariat-silver": {
+  "stockBySize": {
+   "One Size": 270
+  }
+ },
+ "talienne-paperclip-layered-necklace-silver": {
+  "stockBySize": {
+   "One Size": 2972
+  }
+ },
+ "adeline-flex-mesh-necklace-gold": {
+  "stockBySize": {
+   "One Size": 8834
+  }
+ },
+ "odrina-round-stud-belt-black": {
+  "stockBySize": {
+   "80": 20,
+   "90": 20,
+   "100": 7,
+   "110": 3
+  }
+ },
+ "cordelie-floral-texture-belt-pink": {
+  "stockBySize": {
+   "80": 20,
+   "90": 7,
+   "100": 20,
+   "110": 7
+  }
  }
 }
