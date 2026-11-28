@@ -837,6 +837,10 @@
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
   },
+  "dalienne-wide-pleat-bermuda-black": {
+   "landedCostUsd": 18.8,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
   "dalienne-wide-pleat-bermuda-white": {
    "landedCostUsd": 18.8,
    "source": "catalog-20261123-batch74-bindings.json"
@@ -2649,9 +2653,29 @@
    "landedCostUsd": 39.78,
    "source": "catalog-20261123-batch10-bindings.json"
   },
+  "odelle-contrast-rib-polo-dress-black": {
+   "landedCostUsd": 13.28,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
+  "odelle-contrast-rib-polo-dress-rose-pink": {
+   "landedCostUsd": 13.74,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
   "odelle-contrast-rib-polo-dress-royal-blue": {
    "landedCostUsd": 13.28,
    "source": "catalog-20261123-batch73-bindings.json"
+  },
+  "odelle-contrast-rib-polo-dress-taupe": {
+   "landedCostUsd": 13.64,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
+  "odelle-contrast-rib-polo-dress-warm-cream": {
+   "landedCostUsd": 13.18,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
+  "odelle-contrast-rib-polo-dress-white": {
+   "landedCostUsd": 13.18,
+   "source": "catalog-20261123-batch75-bindings.json"
   },
   "odessa-polka-dot-halter-swing-dress-black": {
    "landedCostUsd": 29.95,
@@ -2716,6 +2740,10 @@
   "oriana-green-satin-midi-dress": {
    "landedCostUsd": 21.94,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
+  },
+  "orielle-oval-stack-ring-set-gold": {
+   "landedCostUsd": 11.94,
+   "source": "catalog-20261123-batch75-bindings.json"
   },
   "orielle-oval-stack-ring-set-silver": {
    "landedCostUsd": 11.94,
@@ -3560,6 +3588,18 @@
   "valeria-pink-tiered-mermaid-gown": {
    "landedCostUsd": 149.38,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-08-48.193261+00-00/analysis-2026-10-25T03-06-30.755854+00-00)"
+  },
+  "valerine-bow-cuff-satin-blouse-black": {
+   "landedCostUsd": 23.74,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
+  "valerine-bow-cuff-satin-blouse-champagne": {
+   "landedCostUsd": 23.74,
+   "source": "catalog-20261123-batch75-bindings.json"
+  },
+  "valerine-bow-cuff-satin-blouse-pearl-white": {
+   "landedCostUsd": 23.74,
+   "source": "catalog-20261123-batch75-bindings.json"
   },
   "valerine-bow-cuff-satin-blouse-rose": {
    "landedCostUsd": 23.88,
