@@ -37,6 +37,10 @@
    "landedCostUsd": 35.43,
    "source": "catalog-20261123-batch21-bindings.json"
   },
+  "alvienne-sleeveless-shell-wide-leg-set-marigold": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
   "amalfi-dumpling-bag-large-black-alligator": {
    "landedCostUsd": 53.58,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
@@ -273,6 +277,10 @@
    "landedCostUsd": 29.58,
    "source": "catalog-20261123-batch13-bindings.json"
   },
+  "averelle-stand-collar-herringbone-jacket-warm-charcoal": {
+   "landedCostUsd": 47.79,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
   "avessa-ruched-mesh-ankle-boot-black": {
    "landedCostUsd": 96.55,
    "source": "catalog-20261123-batch36-bindings.json"
@@ -368,6 +376,14 @@
   "briseis-green-tiered-mermaid-gown": {
    "landedCostUsd": 149.38,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-08-48.193261+00-00/analysis-2026-10-25T03-06-30.755854+00-00)"
+  },
+  "brivelle-pleated-bermuda-shorts-black": {
+   "landedCostUsd": 18.18,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
+  "brivelle-pleated-bermuda-shorts-chocolate": {
+   "landedCostUsd": 18.18,
+   "source": "catalog-20261123-batch68-bindings.json"
   },
   "bronze-brown-halter-gown": {
    "landedCostUsd": 112.75,
@@ -1845,6 +1861,10 @@
    "landedCostUsd": 22.58,
    "source": "catalog-20261123-batch11-bindings.json"
   },
+  "marielle-blue-floral-square-neck-maxi-dress": {
+   "landedCostUsd": 22.24,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
   "marielle-button-front-knit-cardigan-espresso": {
    "landedCostUsd": 30.82,
    "source": "catalog-20261123-batch11-bindings.json"
@@ -1965,9 +1985,17 @@
    "landedCostUsd": 31.53,
    "source": "catalog-20261123-batch22-bindings.json"
   },
+  "meliane-satin-a-line-midi-skirt-black": {
+   "landedCostUsd": 19.24,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
   "meliane-satin-a-line-midi-skirt-champagne": {
    "landedCostUsd": 19.24,
    "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-smoke-silver": {
+   "landedCostUsd": 19.24,
+   "source": "catalog-20261123-batch68-bindings.json"
   },
   "melisse-lapel-knit-midi-dress-light-grey": {
    "landedCostUsd": 46.06,
@@ -3021,6 +3049,14 @@
    "landedCostUsd": 207.83,
    "source": "catalog-20261123-batch35-bindings.json"
   },
+  "serelle-tie-neck-satin-blouse-black": {
+   "landedCostUsd": 20.08,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
+  "serelle-tie-neck-satin-blouse-deep-fuchsia": {
+   "landedCostUsd": 19.84,
+   "source": "catalog-20261123-batch68-bindings.json"
+  },
   "serelle-tie-neck-satin-blouse-pearl-white": {
    "landedCostUsd": 19.94,
    "source": "catalog-20261123-batch67-bindings.json"
@@ -3440,6 +3476,10 @@
   "viorelle-beaded-mermaid-gown-ruby-red": {
    "landedCostUsd": 161.53,
    "source": "catalog-20261123-batch35-bindings.json"
+  },
+  "virelle-button-vest-wide-leg-set-black": {
+   "landedCostUsd": 21.22,
+   "source": "catalog-20261123-batch68-bindings.json"
   },
   "virelle-button-vest-wide-leg-set-petrol-blue": {
    "landedCostUsd": 21.22,

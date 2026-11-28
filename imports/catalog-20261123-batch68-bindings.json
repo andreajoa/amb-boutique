@@ -1,0 +1,284 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "marielle-blue-floral-square-neck-maxi-dress",
+      "sourceProductId": "1005011945621989",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0i39lx00uz1rqn0s8xtubq",
+      "sourceSkuIdsBySize": {
+        "XS": "12000057111300256",
+        "S": "12000057111300257",
+        "M": "12000057111300258",
+        "XXL": "12000058497720975",
+        "L": "12000057111300259",
+        "XL": "12000057111300260"
+      },
+      "landedCostUsdBySize": {
+        "XS": 21.08,
+        "S": 21.28,
+        "M": 21.74,
+        "XXL": 22.24,
+        "L": 21.84,
+        "XL": 22.14
+      },
+      "stockBySize": {
+        "XS": 27,
+        "S": 32,
+        "M": 33,
+        "XXL": 12,
+        "L": 1,
+        "XL": 39
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-28T14:23:37.780Z"
+    },
+    {
+      "slug": "averelle-stand-collar-herringbone-jacket-warm-charcoal",
+      "sourceProductId": "1005012996408415",
+      "sourceColor": "Grey",
+      "supplierId": "cmx0glfkp00sc1rqnqawgcgk3",
+      "sourceSkuIdsBySize": {
+        "M": "12000059945763222",
+        "L": "12000059945763223",
+        "S": "12000059945763221"
+      },
+      "landedCostUsdBySize": {
+        "M": 47.79,
+        "L": 47.79,
+        "S": 46.69
+      },
+      "stockBySize": {
+        "M": 837,
+        "L": 986,
+        "S": 989
+      },
+      "retailPriceUsd": 143.9,
+      "verifiedAtUtc": "2026-11-28T14:22:46.578Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-marigold",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "9",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058012211977",
+        "L": "12000058012211976",
+        "XXL": "12000058012211978",
+        "XS": "12000058012211973",
+        "M": "12000058012211975",
+        "S": "12000058012211974"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 885,
+        "L": 887,
+        "XXL": 887,
+        "XS": 886,
+        "M": 885,
+        "S": 887
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T14:24:27.118Z"
+    },
+    {
+      "slug": "serelle-tie-neck-satin-blouse-deep-fuchsia",
+      "sourceProductId": "1005012411680732",
+      "sourceColor": "Fuchsia",
+      "supplierId": "cmx0gl0wy00qx1rqnje9o3q7o",
+      "sourceSkuIdsBySize": {
+        "L": "12000058294297417",
+        "M": "12000058294297416",
+        "XXL": "12000058294297419",
+        "XL": "12000058294297418",
+        "S": "12000058294297415"
+      },
+      "landedCostUsdBySize": {
+        "L": 19.68,
+        "M": 19.81,
+        "XXL": 19.81,
+        "XL": 19.84,
+        "S": 19.44
+      },
+      "stockBySize": {
+        "L": 978,
+        "M": 975,
+        "XXL": 980,
+        "XL": 979,
+        "S": 976
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T13:41:29.794Z"
+    },
+    {
+      "slug": "virelle-button-vest-wide-leg-set-black",
+      "sourceProductId": "1005012481697791",
+      "sourceColor": "Black",
+      "supplierId": "cmx0ghb7j00a81rqnewactxcd",
+      "sourceSkuIdsBySize": {
+        "S": "12000058535244261",
+        "L": "12000058535244263",
+        "M": "12000058535244262",
+        "XXL": "12000058535244265",
+        "XL": "12000058535244264"
+      },
+      "landedCostUsdBySize": {
+        "S": 21.22,
+        "L": 21.22,
+        "M": 21.22,
+        "XXL": 21.22,
+        "XL": 21.22
+      },
+      "stockBySize": {
+        "S": 10,
+        "L": 5,
+        "M": 10,
+        "XXL": 7,
+        "XL": 8
+      },
+      "retailPriceUsd": 63.9,
+      "verifiedAtUtc": "2026-11-28T13:38:35.838Z"
+    },
+    {
+      "slug": "brivelle-pleated-bermuda-shorts-chocolate",
+      "sourceProductId": "1005012583454842",
+      "sourceColor": "B",
+      "supplierId": "cmx0i2md900t61rqnr11we6qs",
+      "sourceSkuIdsBySize": {
+        "S": "12000058742911006",
+        "M": "12000058742911007",
+        "L": "12000058742911008",
+        "XL": "12000058742911009"
+      },
+      "landedCostUsdBySize": {
+        "S": 18.18,
+        "M": 18.18,
+        "L": 18.18,
+        "XL": 18.18
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 997,
+        "L": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 54.9,
+      "verifiedAtUtc": "2026-11-28T14:23:08.671Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-smoke-silver",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "Silver",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892632",
+        "M": "12000057430892633",
+        "L": "12000057430892634",
+        "XL": "12000057430892635"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 660,
+        "M": 658,
+        "L": 663,
+        "XL": 665
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-28T13:40:14.474Z"
+    },
+    {
+      "slug": "serelle-tie-neck-satin-blouse-black",
+      "sourceProductId": "1005012411680732",
+      "sourceColor": "black",
+      "supplierId": "cmx0gl0wy00qx1rqnje9o3q7o",
+      "sourceSkuIdsBySize": {
+        "S": "12000058294297405",
+        "L": "12000058294297407",
+        "M": "12000058294297406",
+        "XXL": "12000058294297409",
+        "XL": "12000058294297408"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.38,
+        "L": 19.81,
+        "M": 19.48,
+        "XXL": 20.08,
+        "XL": 19.94
+      },
+      "stockBySize": {
+        "S": 978,
+        "L": 975,
+        "M": 978,
+        "XXL": 977,
+        "XL": 975
+      },
+      "retailPriceUsd": 60.9,
+      "verifiedAtUtc": "2026-11-28T13:41:29.794Z"
+    },
+    {
+      "slug": "brivelle-pleated-bermuda-shorts-black",
+      "sourceProductId": "1005012583454842",
+      "sourceColor": "A",
+      "supplierId": "cmx0i2md900t61rqnr11we6qs",
+      "sourceSkuIdsBySize": {
+        "S": "12000058742911002",
+        "M": "12000058742911003",
+        "L": "12000058742911004",
+        "XL": "12000058742911005"
+      },
+      "landedCostUsdBySize": {
+        "S": 18.18,
+        "M": 18.18,
+        "L": 18.18,
+        "XL": 18.18
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 998,
+        "L": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 54.9,
+      "verifiedAtUtc": "2026-11-28T14:23:08.671Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-black",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "black",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892612",
+        "M": "12000057430892613",
+        "L": "12000057430892614",
+        "XL": "12000057430892615"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 663,
+        "M": 664,
+        "L": 664,
+        "XL": 664
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-28T13:40:14.474Z"
+    }
+  ]
+}

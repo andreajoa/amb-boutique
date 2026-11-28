@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
-      "slug": "roselle-square-neck-puff-sleeve-midi-dress-ivory",
-      "name": "Roselle Square-Neck Puff-Sleeve Midi Dress — Ivory Rose",
-      "image": "/products/roselle-square-neck-puff-sleeve-midi-dress-ivory/front.webp",
-      "eyebrow": "NEW ARRIVAL",
-      "copy": "An ivory midi dress dotted with small burgundy roses.",
-      "category": "Dresses",
-      "arrivalRank": 1355,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "virelle-button-vest-wide-leg-set-petrol-blue",
-      "name": "Virelle Button-Vest and Wide-Leg Trouser Set — Petrol Blue",
-      "image": "/products/virelle-button-vest-wide-leg-set-petrol-blue/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A two-piece set with a sleeveless V-neck waistcoat and full-length wide-leg trousers.",
-      "category": "Sets",
-      "arrivalRank": 1354,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "floral-ruffle-strap-maxi-dress-apricot-floral",
-      "name": "Floral Ruffle-Strap Maxi Dress — Apricot Floral",
-      "image": "/products/floral-ruffle-strap-maxi-dress-apricot-floral/front.webp",
+      "slug": "marielle-blue-floral-square-neck-maxi-dress",
+      "name": "Marielle Square-Neck Floral Maxi Dress — Delft Blue",
+      "image": "/products/marielle-blue-floral-square-neck-maxi-dress/front.webp",
       "eyebrow": "THE PRINT EDIT",
-      "copy": "An ankle-length slip dress with a scattered apricot floral print.",
+      "copy": "A white maxi dress with an allover blue floral print, a softly squared neckline and short puff sleeves.",
       "category": "Dresses",
-      "arrivalRank": 1353,
+      "arrivalRank": 1365,
       "classification": "detected-model"
     },
     {
-      "slug": "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue",
-      "name": "Danelle Embroidered-Pocket Denim Midi Skirt — Vintage Blue",
-      "image": "/products/danelle-embroidered-pocket-denim-midi-skirt-vintage-blue/front.webp",
+      "slug": "averelle-stand-collar-herringbone-jacket-warm-charcoal",
+      "name": "Averelle Stand-Collar Herringbone Jacket — Warm Charcoal",
+      "image": "/products/averelle-stand-collar-herringbone-jacket-warm-charcoal/front.webp",
       "eyebrow": "AFTER DARK",
-      "copy": "A high-rise washed denim midi skirt with a front slit and contrast embroidery at the pockets.",
-      "category": "Skirts",
-      "arrivalRank": 1352,
+      "copy": "A cropped herringbone jacket with a contrasting black stand collar, an offset closure and long button-cuff sleeves.",
+      "category": "Tops",
+      "arrivalRank": 1364,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-marigold",
+      "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Marigold",
+      "image": "/products/alvienne-sleeveless-shell-wide-leg-set-marigold/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A marigold two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
+      "category": "Sets",
+      "arrivalRank": 1363,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "serelle-tie-neck-satin-blouse-deep-fuchsia",
+      "name": "Serelle Tie-Neck Satin Blouse — Deep Fuchsia",
+      "image": "/products/serelle-tie-neck-satin-blouse-deep-fuchsia/front.webp",
+      "eyebrow": "SAN DIEGO EDIT",
+      "copy": "A deep fuchsia satin blouse with a softly draped neck tie, a V-shaped opening and long sleeves ending in slim cuffs.",
+      "category": "Tops",
+      "arrivalRank": 1362,
       "classification": "detected-model"
     }
   ]
