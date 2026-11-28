@@ -6689,5 +6689,99 @@
    "M": 20,
    "S": 20
   }
+ },
+ "valerine-bow-cuff-satin-blouse-rose": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 999
+  }
+ },
+ "dalienne-wide-pleat-bermuda-white": {
+  "stockBySize": {
+   "S": 977,
+   "M": 987,
+   "L": 989
+  }
+ },
+ "merielle-star-eyelet-denim-belt-blue": {
+  "stockBySize": {
+   "105CM": 5
+  }
+ },
+ "calvera-cone-stud-belt-black": {
+  "stockBySize": {
+   "120cm": 98
+  }
+ },
+ "sable-pyramid-stud-belt-black": {
+  "stockBySize": {
+   "One Size": 5
+  }
+ },
+ "odrina-round-stud-belt-coffee": {
+  "stockBySize": {
+   "80": 20,
+   "90": 20,
+   "100": 20,
+   "110": 5
+  }
+ },
+ "virelle-graduated-stone-necklace-forest": {
+  "stockBySize": {
+   "One Size": 14
+  }
+ },
+ "naelle-halo-stud-earrings-sky": {
+  "stockBySize": {
+   "One Size": 31
+  }
+ },
+ "avilene-hummingbird-open-ring-green": {
+  "stockBySize": {
+   "One Size": 23
+  }
+ },
+ "orielle-oval-stack-ring-set-silver": {
+  "stockBySize": {
+   "5": 8,
+   "6": 14,
+   "7": 10,
+   "8": 10,
+   "9": 10,
+   "10": 10
+  }
+ },
+ "lucette-six-prong-solitaire-studs-silver": {
+  "stockBySize": {
+   "One Size": 7
+  }
+ },
+ "talienne-paperclip-layered-necklace-gold": {
+  "stockBySize": {
+   "One Size": 1550
+  }
+ },
+ "lunelle-moon-star-lariat-gold": {
+  "stockBySize": {
+   "One Size": 637
+  }
+ },
+ "marcielle-equestrian-square-scarf-gold-sky": {
+  "stockBySize": {
+   "70x70cm": 7
+  }
+ },
+ "fiorelle-daisy-ribbon-scarf-multi": {
+  "stockBySize": {
+   "One Size": 78
+  }
+ },
+ "aurelle-sheer-wrap-scarf-white": {
+  "stockBySize": {
+   "One Size": 20
+  }
  }
 }
