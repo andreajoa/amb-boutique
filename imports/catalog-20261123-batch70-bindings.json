@@ -1,0 +1,284 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "ardenne-belted-denim-midi-shirt-dress-indigo",
+      "sourceProductId": "1005012017625247",
+      "sourceColor": "blue",
+      "supplierId": "cmx0ix6b2018s1rqn0sqjcxuj",
+      "sourceSkuIdsBySize": {
+        "M": "12000057311006889",
+        "S": "12000057311006888",
+        "XL": "12000057311006891",
+        "L": "12000057311006890"
+      },
+      "landedCostUsdBySize": {
+        "M": 36.04,
+        "S": 36.04,
+        "XL": 36.04,
+        "L": 36.04
+      },
+      "stockBySize": {
+        "M": 99999,
+        "S": 99999,
+        "XL": 99998,
+        "L": 99999
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-11-28T14:46:50.728Z"
+    },
+    {
+      "slug": "sorelle-scalloped-rib-knit-cardigan-wine",
+      "sourceProductId": "1005010764964942",
+      "sourceColor": "Red wine",
+      "supplierId": "cmx0jm2ff01ei1rqng1vofx1e",
+      "sourceSkuIdsBySize": {
+        "XL": "12000053431941944",
+        "XXL": "12000053431941945",
+        "M": "12000053431941942",
+        "L": "12000053431941943",
+        "S": "12000053431941941"
+      },
+      "landedCostUsdBySize": {
+        "XL": 35.82,
+        "XXL": 35.82,
+        "M": 35.82,
+        "L": 35.82,
+        "S": 35.82
+      },
+      "stockBySize": {
+        "XL": 1000,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "S": 100
+      },
+      "retailPriceUsd": 107.9,
+      "verifiedAtUtc": "2026-11-28T15:06:17.137Z"
+    },
+    {
+      "slug": "dorella-tiered-denim-shirt-dress-charcoal-wash",
+      "sourceProductId": "1005008336377560",
+      "sourceColor": "Grey",
+      "supplierId": "cmx0iuco600yy1rqnppxbvjlx",
+      "sourceSkuIdsBySize": {
+        "M": "12000044643619809",
+        "S": "12000044643619808",
+        "XL": "12000044643619811",
+        "L": "12000044643619810"
+      },
+      "landedCostUsdBySize": {
+        "M": 33.16,
+        "S": 33.16,
+        "XL": 33.16,
+        "L": 33.16
+      },
+      "stockBySize": {
+        "M": 500,
+        "S": 500,
+        "XL": 500,
+        "L": 500
+      },
+      "retailPriceUsd": 99.9,
+      "verifiedAtUtc": "2026-11-28T14:44:42.178Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-natural",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "Beige",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000059020965309",
+        "XL": "12000059020965308",
+        "XXXL": "12000059020965310",
+        "S": "12000059020965305",
+        "L": "12000059020965307",
+        "M": "12000059020965306"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 22.01,
+        "XL": 21.68,
+        "XXXL": 22.04,
+        "S": 21.32,
+        "L": 21.58,
+        "M": 21.44
+      },
+      "stockBySize": {
+        "XXL": 98,
+        "XL": 100,
+        "XXXL": 99,
+        "S": 100,
+        "L": 100,
+        "M": 100
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-28T14:45:33.833Z"
+    },
+    {
+      "slug": "marvella-embroidered-belted-denim-midi-dress-blue",
+      "sourceProductId": "1005004060881565",
+      "sourceColor": "Blue",
+      "supplierId": "cmx0jmh3601fy1rqndxn8gi5q",
+      "sourceSkuIdsBySize": {
+        "M": "12000027901721727",
+        "L": "12000027901721728"
+      },
+      "landedCostUsdBySize": {
+        "M": 38.63,
+        "L": 38.63
+      },
+      "stockBySize": {
+        "M": 5,
+        "L": 5
+      },
+      "retailPriceUsd": 115.9,
+      "verifiedAtUtc": "2026-11-28T15:06:31.514Z"
+    },
+    {
+      "slug": "lorette-floral-openwork-button-cardigan-ivory",
+      "sourceProductId": "1005008052881117",
+      "sourceColor": "Floral White",
+      "supplierId": "cmx0iwvhx01881rqnc055k3xh",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057616949721"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 21.84
+      },
+      "stockBySize": {
+        "One Size": 193
+      },
+      "retailPriceUsd": 65.9,
+      "verifiedAtUtc": "2026-11-28T14:46:37.051Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-dusty-blush",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "6",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058012211960",
+        "M": "12000058012211957",
+        "S": "12000058012211956",
+        "XL": "12000058012211959",
+        "L": "12000058012211958",
+        "XS": "12000058012211955"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 19.67
+      },
+      "stockBySize": {
+        "XXL": 888,
+        "M": 886,
+        "S": 888,
+        "XL": 888,
+        "L": 887,
+        "XS": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T14:24:27.118Z"
+    },
+    {
+      "slug": "brivelle-pleated-bermuda-shorts-ivory",
+      "sourceProductId": "1005012583454842",
+      "sourceColor": "D",
+      "supplierId": "cmx0i2md900t61rqnr11we6qs",
+      "sourceSkuIdsBySize": {
+        "S": "12000058742911014",
+        "M": "12000058742911015",
+        "L": "12000058742911016",
+        "XL": "12000058742911017"
+      },
+      "landedCostUsdBySize": {
+        "S": 18.18,
+        "M": 18.18,
+        "L": 18.18,
+        "XL": 18.18
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 998,
+        "L": 997,
+        "XL": 999
+      },
+      "retailPriceUsd": 54.9,
+      "verifiedAtUtc": "2026-11-28T14:23:08.671Z"
+    },
+    {
+      "slug": "noelle-mesh-pointed-slingback-stiletto-warm-brown",
+      "sourceProductId": "1005012266203654",
+      "sourceColor": "Brown",
+      "supplierId": "cmx0iwiza016k1rqnubn5roha",
+      "sourceSkuIdsBySize": {
+        "35": "12000057940164786",
+        "36": "12000057940164787",
+        "37": "12000057940164788",
+        "38": "12000057940164789",
+        "39": "12000057940164790",
+        "40": "12000057940164791",
+        "41": "12000057940164792",
+        "42": "12000057940164793"
+      },
+      "landedCostUsdBySize": {
+        "35": 37.26,
+        "36": 37.26,
+        "37": 37.26,
+        "38": 37.26,
+        "39": 37.26,
+        "40": 37.26,
+        "41": 37.26,
+        "42": 37.26
+      },
+      "stockBySize": {
+        "35": 200,
+        "36": 196,
+        "37": 200,
+        "38": 200,
+        "39": 200,
+        "40": 200,
+        "41": 200,
+        "42": 200
+      },
+      "retailPriceUsd": 111.9,
+      "verifiedAtUtc": "2026-11-28T14:46:24.378Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-forest-green",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "Dark Green",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000059020965333",
+        "XL": "12000059020965332",
+        "XXXL": "12000059020965334",
+        "S": "12000059020965329",
+        "L": "12000059020965331",
+        "M": "12000059020965330"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 21.84,
+        "XL": 21.68,
+        "XXXL": 21.78,
+        "S": 21.32,
+        "L": 21.54,
+        "M": 21.44
+      },
+      "stockBySize": {
+        "XXL": 100,
+        "XL": 100,
+        "XXXL": 99,
+        "S": 100,
+        "L": 98,
+        "M": 100
+      },
+      "retailPriceUsd": 65.9,
+      "verifiedAtUtc": "2026-11-28T14:45:33.833Z"
+    }
+  ]
+}

@@ -37,6 +37,10 @@
    "landedCostUsd": 35.43,
    "source": "catalog-20261123-batch21-bindings.json"
   },
+  "alvienne-sleeveless-shell-wide-leg-set-dusty-blush": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch70-bindings.json"
+  },
   "alvienne-sleeveless-shell-wide-leg-set-marigold": {
    "landedCostUsd": 19.67,
    "source": "catalog-20261123-batch68-bindings.json"
@@ -172,6 +176,10 @@
   "arden-utility-romper": {
    "landedCostUsd": 48.8,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
+  },
+  "ardenne-belted-denim-midi-shirt-dress-indigo": {
+   "landedCostUsd": 36.04,
+   "source": "catalog-20261123-batch70-bindings.json"
   },
   "arielle-pearl-kitten-heel-sand": {
    "landedCostUsd": 41.65,
@@ -392,6 +400,10 @@
   "brivelle-pleated-bermuda-shorts-chocolate": {
    "landedCostUsd": 18.18,
    "source": "catalog-20261123-batch68-bindings.json"
+  },
+  "brivelle-pleated-bermuda-shorts-ivory": {
+   "landedCostUsd": 18.18,
+   "source": "catalog-20261123-batch70-bindings.json"
   },
   "brivelle-pleated-bermuda-shorts-sand": {
    "landedCostUsd": 18.18,
@@ -860,6 +872,10 @@
   "domino-stripe-maxi-kaftan": {
    "landedCostUsd": 27.68,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
+  },
+  "dorella-tiered-denim-shirt-dress-charcoal-wash": {
+   "landedCostUsd": 33.16,
+   "source": "catalog-20261123-batch70-bindings.json"
   },
   "dorella-tiered-denim-shirt-dress-dark-wash": {
    "landedCostUsd": 33.16,
@@ -1665,6 +1681,10 @@
    "landedCostUsd": 21.04,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
   },
+  "lorette-floral-openwork-button-cardigan-ivory": {
+   "landedCostUsd": 21.84,
+   "source": "catalog-20261123-batch70-bindings.json"
+  },
   "lorielle-ruffled-corset-three-piece-set-espresso": {
    "landedCostUsd": 85.21,
    "source": "catalog-20261123-batch30-bindings.json"
@@ -2008,6 +2028,10 @@
   "marivelle-short-sleeve-lace-gown-yellow": {
    "landedCostUsd": 108.03,
    "source": "catalog-20261123-batch45-bindings.json"
+  },
+  "marvella-embroidered-belted-denim-midi-dress-blue": {
+   "landedCostUsd": 38.63,
+   "source": "catalog-20261123-batch70-bindings.json"
   },
   "mavella-leopard-maxi-kaftan-leopard": {
    "landedCostUsd": 31.53,
@@ -2377,6 +2401,10 @@
    "landedCostUsd": 37.26,
    "source": "catalog-20261123-batch69-bindings.json"
   },
+  "noelle-mesh-pointed-slingback-stiletto-warm-brown": {
+   "landedCostUsd": 37.26,
+   "source": "catalog-20261123-batch70-bindings.json"
+  },
   "noemi-maxi-dress": {
    "landedCostUsd": 33.79,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -2396,6 +2424,14 @@
   "norelle-pleated-wide-leg-trousers-caramel-taupe": {
    "landedCostUsd": 22.24,
    "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "norelle-pleated-wide-leg-trousers-forest-green": {
+   "landedCostUsd": 21.84,
+   "source": "catalog-20261123-batch70-bindings.json"
+  },
+  "norelle-pleated-wide-leg-trousers-natural": {
+   "landedCostUsd": 22.04,
+   "source": "catalog-20261123-batch70-bindings.json"
   },
   "norelle-ribbed-v-neck-long-dress-black": {
    "landedCostUsd": 22.32,
@@ -3248,6 +3284,10 @@
   "sorelle-draped-halter-maxi-dress-taupe": {
    "landedCostUsd": 25.75,
    "source": "catalog-20261123-batch02-bindings.json"
+  },
+  "sorelle-scalloped-rib-knit-cardigan-wine": {
+   "landedCostUsd": 35.82,
+   "source": "catalog-20261123-batch70-bindings.json"
   },
   "stella-galaxy-swing-dress": {
    "landedCostUsd": 28.98,
