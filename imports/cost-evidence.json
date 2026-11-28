@@ -769,6 +769,10 @@
    "landedCostUsd": 27.18,
    "source": "catalog-20261123-batch22-bindings.json"
   },
+  "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue": {
+   "landedCostUsd": 19.21,
+   "source": "catalog-20261123-batch67-bindings.json"
+  },
   "danika-black-halter-midi-dress": {
    "landedCostUsd": 24.44,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
@@ -1181,9 +1185,21 @@
    "landedCostUsd": 44.59,
    "source": "markup-3x-20261025 (pilot)"
   },
+  "floral-ruffle-strap-maxi-dress-apricot-floral": {
+   "landedCostUsd": 25.89,
+   "source": "catalog-20261123-batch67-bindings.json"
+  },
   "floral-ruffle-strap-maxi-dress-butter-yellow": {
    "landedCostUsd": 25.89,
    "source": "catalog-20261123-batch66-bindings.json"
+  },
+  "floral-ruffle-strap-maxi-dress-navy-polka-dot": {
+   "landedCostUsd": 25.89,
+   "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "floral-ruffle-strap-maxi-dress-sage-floral": {
+   "landedCostUsd": 25.89,
+   "source": "catalog-20261123-batch67-bindings.json"
   },
   "florenza-bloom-maxi-kaftan": {
    "landedCostUsd": 27.38,
@@ -1948,6 +1964,10 @@
   "mavella-leopard-maxi-kaftan-leopard": {
    "landedCostUsd": 31.53,
    "source": "catalog-20261123-batch22-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-champagne": {
+   "landedCostUsd": 19.24,
+   "source": "catalog-20261123-batch67-bindings.json"
   },
   "melisse-lapel-knit-midi-dress-light-grey": {
    "landedCostUsd": 46.06,
@@ -2837,6 +2857,10 @@
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
   },
+  "roselle-square-neck-puff-sleeve-midi-dress-ivory": {
+   "landedCostUsd": 24.71,
+   "source": "catalog-20261123-batch67-bindings.json"
+  },
   "rosvienne-split-hem-button-maxi-skirt-black": {
    "landedCostUsd": 23.78,
    "source": "catalog-20261123-batch21-bindings.json"
@@ -2996,6 +3020,10 @@
   "seravina-sequin-halter-gown-rose-pink": {
    "landedCostUsd": 207.83,
    "source": "catalog-20261123-batch35-bindings.json"
+  },
+  "serelle-tie-neck-satin-blouse-pearl-white": {
+   "landedCostUsd": 19.94,
+   "source": "catalog-20261123-batch67-bindings.json"
   },
   "serenella-ruffle-corset-three-piece-set-beige": {
    "landedCostUsd": 85.21,
@@ -3412,6 +3440,18 @@
   "viorelle-beaded-mermaid-gown-ruby-red": {
    "landedCostUsd": 161.53,
    "source": "catalog-20261123-batch35-bindings.json"
+  },
+  "virelle-button-vest-wide-leg-set-petrol-blue": {
+   "landedCostUsd": 21.22,
+   "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "virelle-button-vest-wide-leg-set-sage-olive": {
+   "landedCostUsd": 21.22,
+   "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "virelle-button-vest-wide-leg-set-warm-sand": {
+   "landedCostUsd": 21.22,
+   "source": "catalog-20261123-batch67-bindings.json"
   },
   "virelle-woven-crossbody-bag-berry-rose": {
    "landedCostUsd": 27.34,

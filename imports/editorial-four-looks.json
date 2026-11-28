@@ -2,44 +2,44 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
-      "slug": "floral-ruffle-strap-maxi-dress-butter-yellow",
-      "name": "Floral Ruffle-Strap Maxi Dress — Butter Yellow",
-      "image": "/products/floral-ruffle-strap-maxi-dress-butter-yellow/front.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "An ankle-length floral slip dress with a soft V-neckline, ruffled straps and a small front tie.",
+      "slug": "roselle-square-neck-puff-sleeve-midi-dress-ivory",
+      "name": "Roselle Square-Neck Puff-Sleeve Midi Dress — Ivory Rose",
+      "image": "/products/roselle-square-neck-puff-sleeve-midi-dress-ivory/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "An ivory midi dress dotted with small burgundy roses.",
       "category": "Dresses",
-      "arrivalRank": 1345,
+      "arrivalRank": 1355,
       "classification": "detected-model"
     },
     {
-      "slug": "mozision-draped-one-shoulder-maxi-dress-red",
-      "name": "Mozision Draped One-Shoulder Maxi Dress — Red",
-      "image": "/products/mozision-draped-one-shoulder-maxi-dress-red/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
-      "copy": "A floor-length one-shoulder dress with an open back, diagonal back strap and ruching.",
-      "category": "Dresses",
-      "arrivalRank": 1344,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "celianne-lace-trim-sequin-slip-mini-dress-blush-merlot",
-      "name": "Celianne Lace-Trim Sequin Slip Mini Dress — Blush Merlot",
-      "image": "/products/celianne-lace-trim-sequin-slip-mini-dress-blush-merlot/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A fitted mini slip dress in sheer blush sequin mesh with merlot lace accents and slender shoulder straps.",
-      "category": "Dresses",
-      "arrivalRank": 1338,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "levienne-rainbow-stripe-lounge-set-black",
-      "name": "Levienne Rainbow-Stripe Lounge Set — Black",
-      "image": "/products/levienne-rainbow-stripe-lounge-set-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A relaxed crewneck and drawstring jogger set with a retro stripe across the chest and contrasting side stripes down the legs.",
+      "slug": "virelle-button-vest-wide-leg-set-petrol-blue",
+      "name": "Virelle Button-Vest and Wide-Leg Trouser Set — Petrol Blue",
+      "image": "/products/virelle-button-vest-wide-leg-set-petrol-blue/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A two-piece set with a sleeveless V-neck waistcoat and full-length wide-leg trousers.",
       "category": "Sets",
-      "arrivalRank": 1333,
-      "classification": "verified-model"
+      "arrivalRank": 1354,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-apricot-floral",
+      "name": "Floral Ruffle-Strap Maxi Dress — Apricot Floral",
+      "image": "/products/floral-ruffle-strap-maxi-dress-apricot-floral/front.webp",
+      "eyebrow": "THE PRINT EDIT",
+      "copy": "An ankle-length slip dress with a scattered apricot floral print.",
+      "category": "Dresses",
+      "arrivalRank": 1353,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue",
+      "name": "Danelle Embroidered-Pocket Denim Midi Skirt — Vintage Blue",
+      "image": "/products/danelle-embroidered-pocket-denim-midi-skirt-vintage-blue/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A high-rise washed denim midi skirt with a front slit and contrast embroidery at the pockets.",
+      "category": "Skirts",
+      "arrivalRank": 1352,
+      "classification": "detected-model"
     }
   ]
 }

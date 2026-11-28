@@ -6155,5 +6155,92 @@
    "S": 2,
    "M": 3
   }
+ },
+ "roselle-square-neck-puff-sleeve-midi-dress-ivory": {
+  "stockBySize": {
+   "XXXL": 500,
+   "XXL": 499,
+   "XL": 500,
+   "L": 500,
+   "M": 497,
+   "S": 500
+  }
+ },
+ "virelle-button-vest-wide-leg-set-petrol-blue": {
+  "stockBySize": {
+   "L": 6,
+   "M": 9,
+   "XXL": 9,
+   "XL": 6,
+   "S": 7
+  }
+ },
+ "floral-ruffle-strap-maxi-dress-apricot-floral": {
+  "stockBySize": {
+   "L": 3,
+   "XL": 3,
+   "S": 3,
+   "M": 3
+  }
+ },
+ "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue": {
+  "stockBySize": {
+   "L": 995,
+   "M": 992,
+   "S": 994,
+   "XXL": 995,
+   "XL": 993
+  }
+ },
+ "serelle-tie-neck-satin-blouse-pearl-white": {
+  "stockBySize": {
+   "XL": 976,
+   "L": 975,
+   "XXL": 977,
+   "M": 970,
+   "S": 977
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-champagne": {
+  "stockBySize": {
+   "S": 663,
+   "M": 663,
+   "L": 665,
+   "XL": 664
+  }
+ },
+ "virelle-button-vest-wide-leg-set-sage-olive": {
+  "stockBySize": {
+   "M": 8,
+   "S": 9,
+   "XL": 9,
+   "L": 3,
+   "XXL": 4
+  }
+ },
+ "floral-ruffle-strap-maxi-dress-navy-polka-dot": {
+  "stockBySize": {
+   "L": 3,
+   "XL": 3,
+   "S": 3,
+   "M": 3
+  }
+ },
+ "virelle-button-vest-wide-leg-set-warm-sand": {
+  "stockBySize": {
+   "M": 10,
+   "S": 10,
+   "XL": 10,
+   "L": 7,
+   "XXL": 10
+  }
+ },
+ "floral-ruffle-strap-maxi-dress-sage-floral": {
+  "stockBySize": {
+   "L": 3,
+   "XL": 3,
+   "S": 3,
+   "M": 3
+  }
  }
 }

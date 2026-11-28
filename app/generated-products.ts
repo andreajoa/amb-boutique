@@ -39941,6 +39941,373 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005011823737882",
   "sourceColor": "Yellow"
+},
+{
+  "slug": "roselle-square-neck-puff-sleeve-midi-dress-ivory",
+  "name": "Roselle Square-Neck Puff-Sleeve Midi Dress — Ivory Rose",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 74.9,
+  "colors": [
+    "#EFE7D8"
+  ],
+  "colorNames": [
+    "Ivory Rose"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "An ivory midi dress dotted with small burgundy roses. The square neckline, gathered puff sleeves and smocked back frame a softly flared skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/roselle-square-neck-puff-sleeve-midi-dress-ivory/front.webp",
+    "/products/roselle-square-neck-puff-sleeve-midi-dress-ivory/back.webp",
+    "/products/roselle-square-neck-puff-sleeve-midi-dress-ivory/left.webp",
+    "/products/roselle-square-neck-puff-sleeve-midi-dress-ivory/right.webp"
+  ],
+  "stock": 2996,
+  "unitCostUsd": 24.71,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012776452044",
+  "sourceColor": "Beige"
+},
+{
+  "slug": "virelle-button-vest-wide-leg-set-petrol-blue",
+  "name": "Virelle Button-Vest and Wide-Leg Trouser Set — Petrol Blue",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 63.9,
+  "colors": [
+    "#244D61"
+  ],
+  "colorNames": [
+    "Petrol Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A two-piece set with a sleeveless V-neck waistcoat and full-length wide-leg trousers. The vest closes with small buttons above a pointed hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-button-vest-wide-leg-set-petrol-blue/front.webp",
+    "/products/virelle-button-vest-wide-leg-set-petrol-blue/back.webp",
+    "/products/virelle-button-vest-wide-leg-set-petrol-blue/left.webp",
+    "/products/virelle-button-vest-wide-leg-set-petrol-blue/right.webp"
+  ],
+  "stock": 37,
+  "unitCostUsd": 21.22,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012481697791",
+  "sourceColor": "Blue"
+},
+{
+  "slug": "floral-ruffle-strap-maxi-dress-apricot-floral",
+  "name": "Floral Ruffle-Strap Maxi Dress — Apricot Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#E9D8D0"
+  ],
+  "colorNames": [
+    "Apricot Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length slip dress with a scattered apricot floral print. Ruffled straps frame a soft V-neckline with a small front tie.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/floral-ruffle-strap-maxi-dress-apricot-floral/front.webp",
+    "/products/floral-ruffle-strap-maxi-dress-apricot-floral/back.webp",
+    "/products/floral-ruffle-strap-maxi-dress-apricot-floral/left.webp",
+    "/products/floral-ruffle-strap-maxi-dress-apricot-floral/right.webp"
+  ],
+  "stock": 12,
+  "unitCostUsd": 25.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011823737882",
+  "sourceColor": "Apricot flowers"
+},
+{
+  "slug": "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue",
+  "name": "Danelle Embroidered-Pocket Denim Midi Skirt — Vintage Blue",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#70879A"
+  ],
+  "colorNames": [
+    "Vintage Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A high-rise washed denim midi skirt with a front slit and contrast embroidery at the pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-embroidered-pocket-denim-midi-skirt-vintage-blue/front.webp",
+    "/products/danelle-embroidered-pocket-denim-midi-skirt-vintage-blue/back.webp",
+    "/products/danelle-embroidered-pocket-denim-midi-skirt-vintage-blue/left.webp",
+    "/products/danelle-embroidered-pocket-denim-midi-skirt-vintage-blue/right.webp"
+  ],
+  "stock": 4969,
+  "unitCostUsd": 19.21,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012387715320",
+  "sourceColor": "Vintage Blue"
+},
+{
+  "slug": "serelle-tie-neck-satin-blouse-pearl-white",
+  "name": "Serelle Tie-Neck Satin Blouse — Pearl White",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#F1EEE7"
+  ],
+  "colorNames": [
+    "Pearl White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A pearl-white satin blouse with a softly draped neck tie, a V-shaped opening and long sleeves ending in slim cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/serelle-tie-neck-satin-blouse-pearl-white/front.webp",
+    "/products/serelle-tie-neck-satin-blouse-pearl-white/back.webp",
+    "/products/serelle-tie-neck-satin-blouse-pearl-white/left.webp",
+    "/products/serelle-tie-neck-satin-blouse-pearl-white/right.webp"
+  ],
+  "stock": 4875,
+  "unitCostUsd": 19.94,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012411680732",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-champagne",
+  "name": "Meliane Satin A-Line Midi Skirt — Champagne",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#CEB596"
+  ],
+  "colorNames": [
+    "Champagne"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted champagne satin midi skirt that follows the hips before falling to a soft A-line hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-champagne/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-champagne/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-champagne/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-champagne/right.webp"
+  ],
+  "stock": 2655,
+  "unitCostUsd": 19.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "Champagne"
+},
+{
+  "slug": "virelle-button-vest-wide-leg-set-sage-olive",
+  "name": "Virelle Button-Vest and Wide-Leg Trouser Set — Sage Olive",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 63.9,
+  "colors": [
+    "#777C68"
+  ],
+  "colorNames": [
+    "Sage Olive"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A two-piece set with a sleeveless V-neck waistcoat and full-length wide-leg trousers. The vest closes with small buttons above a pointed hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-button-vest-wide-leg-set-sage-olive/front.webp",
+    "/products/virelle-button-vest-wide-leg-set-sage-olive/back.webp",
+    "/products/virelle-button-vest-wide-leg-set-sage-olive/left.webp",
+    "/products/virelle-button-vest-wide-leg-set-sage-olive/right.webp"
+  ],
+  "stock": 33,
+  "unitCostUsd": 21.22,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012481697791",
+  "sourceColor": "Green"
+},
+{
+  "slug": "floral-ruffle-strap-maxi-dress-navy-polka-dot",
+  "name": "Ruffle-Strap Maxi Dress — Navy Polka Dot",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#E8E8E2"
+  ],
+  "colorNames": [
+    "Navy Polka Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length white slip dress with small navy dots, a soft V-neckline and ruffled straps. A small tie finishes the front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/floral-ruffle-strap-maxi-dress-navy-polka-dot/front.webp",
+    "/products/floral-ruffle-strap-maxi-dress-navy-polka-dot/back.webp",
+    "/products/floral-ruffle-strap-maxi-dress-navy-polka-dot/left.webp",
+    "/products/floral-ruffle-strap-maxi-dress-navy-polka-dot/right.webp"
+  ],
+  "stock": 12,
+  "unitCostUsd": 25.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011823737882",
+  "sourceColor": "White polka dot"
+},
+{
+  "slug": "virelle-button-vest-wide-leg-set-warm-sand",
+  "name": "Virelle Button-Vest and Wide-Leg Trouser Set — Warm Sand",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 63.9,
+  "colors": [
+    "#C2AE96"
+  ],
+  "colorNames": [
+    "Warm Sand"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A two-piece set with a sleeveless V-neck waistcoat and full-length wide-leg trousers. The vest closes with small buttons above a pointed hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-button-vest-wide-leg-set-warm-sand/front.webp",
+    "/products/virelle-button-vest-wide-leg-set-warm-sand/back.webp",
+    "/products/virelle-button-vest-wide-leg-set-warm-sand/left.webp",
+    "/products/virelle-button-vest-wide-leg-set-warm-sand/right.webp"
+  ],
+  "stock": 47,
+  "unitCostUsd": 21.22,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012481697791",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "floral-ruffle-strap-maxi-dress-sage-floral",
+  "name": "Floral Ruffle-Strap Maxi Dress — Sage Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#A7AB72"
+  ],
+  "colorNames": [
+    "Sage Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A slim ankle-length slip dress with tonal sage florals, ruffled straps and a small tie at the neckline.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/floral-ruffle-strap-maxi-dress-sage-floral/front.webp",
+    "/products/floral-ruffle-strap-maxi-dress-sage-floral/back.webp",
+    "/products/floral-ruffle-strap-maxi-dress-sage-floral/left.webp",
+    "/products/floral-ruffle-strap-maxi-dress-sage-floral/right.webp"
+  ],
+  "stock": 12,
+  "unitCostUsd": 25.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011823737882",
+  "sourceColor": "green pattern"
 }
 ];
 
@@ -39950,6 +40317,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "roselle-square-neck-puff-sleeve-midi-dress-ivory",
+  "virelle-button-vest-wide-leg-set-petrol-blue",
+  "floral-ruffle-strap-maxi-dress-apricot-floral",
+  "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue",
+  "serelle-tie-neck-satin-blouse-pearl-white",
+  "meliane-satin-a-line-midi-skirt-champagne",
+  "virelle-button-vest-wide-leg-set-sage-olive",
+  "floral-ruffle-strap-maxi-dress-navy-polka-dot",
+  "virelle-button-vest-wide-leg-set-warm-sand",
+  "floral-ruffle-strap-maxi-dress-sage-floral",
+
   "floral-ruffle-strap-maxi-dress-butter-yellow",
 
   "mozision-draped-one-shoulder-maxi-dress-red",
