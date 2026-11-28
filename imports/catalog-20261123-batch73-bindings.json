@@ -1,0 +1,78 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "maelle-contrast-collar-polo-mini-dress-black",
+      "sourceProductId": "1005012075730376",
+      "sourceColor": "black",
+      "supplierId": "cmx0gh89m008u1rqn8yf5wf0r",
+      "sourceSkuIdsBySize": {
+        "Asian S": "12000057457330449",
+        "Asian M": "12000057457330450",
+        "Asian L": "12000057457330451",
+        "Asian XL": "12000057457330452",
+        "Asian XXL": "12000057457330453"
+      },
+      "landedCostUsdBySize": {
+        "Asian S": 10.48,
+        "Asian M": 10.48,
+        "Asian L": 10.68,
+        "Asian XL": 10.84,
+        "Asian XXL": 10.78
+      },
+      "stockBySize": {
+        "Asian S": 89,
+        "Asian M": 1,
+        "Asian L": 78,
+        "Asian XL": 86,
+        "Asian XXL": 87
+      },
+      "retailPriceUsd": 32.9,
+      "verifiedAtUtc": "2026-11-28T20:16:16.333Z"
+    },
+    {
+      "slug": "odelle-contrast-rib-polo-dress-royal-blue",
+      "sourceProductId": "1005011802541031",
+      "sourceColor": "BLUE",
+      "supplierId": "cmx0gh89s008v1rqn5w08ylcy",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000056616910673"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 13.28
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-28T20:16:16.175Z"
+    },
+    {
+      "slug": "sorelle-striped-fringe-boucle-jacket-ivory",
+      "sourceProductId": "1005013230134270",
+      "sourceColor": "jacket",
+      "supplierId": "cmx0i2zdl00ue1rqnfss1i9k8",
+      "sourceSkuIdsBySize": {
+        "XL": "12000060604160461",
+        "L": "12000060604160460",
+        "M": "12000060604160459",
+        "S": "12000060604160458"
+      },
+      "landedCostUsdBySize": {
+        "XL": 160.61,
+        "L": 160.61,
+        "M": 160.61,
+        "S": 160.61
+      },
+      "stockBySize": {
+        "XL": 19,
+        "L": 20,
+        "M": 20,
+        "S": 20
+      },
+      "retailPriceUsd": 481.9,
+      "verifiedAtUtc": "2026-11-28T20:16:15.952Z"
+    }
+  ]
+}

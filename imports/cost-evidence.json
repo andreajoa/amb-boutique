@@ -1861,6 +1861,10 @@
    "landedCostUsd": 21.84,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
   },
+  "maelle-contrast-collar-polo-mini-dress-black": {
+   "landedCostUsd": 10.84,
+   "source": "catalog-20261123-batch73-bindings.json"
+  },
   "maelle-lace-bow-high-low-dress-grey": {
    "landedCostUsd": 38.08,
    "source": "catalog-20261123-batch57-bindings.json"
@@ -2604,6 +2608,10 @@
   "odelise-tulip-hem-sweater-dress-olive": {
    "landedCostUsd": 39.78,
    "source": "catalog-20261123-batch10-bindings.json"
+  },
+  "odelle-contrast-rib-polo-dress-royal-blue": {
+   "landedCostUsd": 13.28,
+   "source": "catalog-20261123-batch73-bindings.json"
   },
   "odessa-polka-dot-halter-swing-dress-black": {
    "landedCostUsd": 29.95,
@@ -3360,6 +3368,10 @@
   "sorelle-scalloped-rib-knit-cardigan-wine": {
    "landedCostUsd": 35.82,
    "source": "catalog-20261123-batch70-bindings.json"
+  },
+  "sorelle-striped-fringe-boucle-jacket-ivory": {
+   "landedCostUsd": 160.61,
+   "source": "catalog-20261123-batch73-bindings.json"
   },
   "stella-galaxy-swing-dress": {
    "landedCostUsd": 28.98,
