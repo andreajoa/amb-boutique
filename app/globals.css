@@ -2669,3 +2669,35 @@ button { cursor: pointer; }
     aspect-ratio: 1 / 1;
   }
 }
+
+/* Story bubble: pinned near the top so it shows inside Instagram's minimised browser bar. */
+.story-bubble { position: fixed; z-index: 150; top: 44px; left: 62px; width: 66px; height: 66px; animation: story-bubble-in .5s cubic-bezier(.22,.8,.24,1) both; }
+@keyframes story-bubble-in { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: none; } }
+.story-bubble-face { position: relative; width: 100%; height: 100%; padding: 3px; border: 0; border-radius: 50%; background: conic-gradient(from 210deg, #c8552e, #e1bd61, #b98a63, #c8552e); box-shadow: 0 8px 24px rgba(20,15,12,.28); overflow: hidden; cursor: pointer; }
+.story-bubble-face::before { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: #f8f2e9; }
+.story-bubble-face img { position: absolute; inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); border-radius: 50%; object-fit: cover; object-position: center 18%; opacity: 0; transform: scale(1.12); transition: opacity .8s ease, transform 2.6s ease; }
+.story-bubble-face img.is-active { opacity: 1; transform: scale(1); }
+.story-bubble-hide { position: absolute; top: -4px; left: -4px; width: 22px; height: 22px; padding: 0; border: 2px solid white; border-radius: 50%; background: #171512; color: white; font-size: 13px; line-height: 1; display: grid; place-items: center; cursor: pointer; }
+.story-viewer { position: fixed; z-index: 240; inset: 0; background: #0d0b09; color: white; display: flex; align-items: center; justify-content: center; }
+.story-image { width: 100%; height: 100%; max-width: 560px; object-fit: cover; object-position: center 20%; animation: story-image-in .5s ease both; }
+@keyframes story-image-in { from { opacity: .3; transform: scale(1.04); } to { opacity: 1; transform: none; } }
+.story-progress { position: absolute; z-index: 3; top: 10px; left: 50%; transform: translateX(-50%); width: min(540px, calc(100% - 20px)); display: flex; gap: 4px; }
+.story-progress span { flex: 1; height: 2px; border-radius: 2px; background: rgba(255,255,255,.35); position: relative; overflow: hidden; }
+.story-progress span::after { content: ""; position: absolute; inset: 0; background: white; transform-origin: left; transform: scaleX(0); }
+.story-progress span.done::after { transform: scaleX(1); }
+.story-progress span.active::after { animation: story-fill linear forwards; animation-duration: inherit; }
+.story-progress span.paused::after { animation-play-state: paused; }
+@keyframes story-fill { to { transform: scaleX(1); } }
+.story-top { position: absolute; z-index: 3; top: 20px; left: 50%; transform: translateX(-50%); width: min(540px, calc(100% - 24px)); display: flex; align-items: center; justify-content: space-between; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+.story-brand { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+.story-brand img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; object-position: center 18%; border: 1px solid rgba(255,255,255,.7); }
+.story-top button { width: 40px; height: 40px; border: 0; background: transparent; color: white; font-size: 30px; line-height: 1; }
+.story-tap { position: absolute; z-index: 2; top: 70px; bottom: 150px; border: 0; background: transparent; }
+.story-tap-prev { left: 0; width: 32%; }
+.story-tap-next { right: 0; width: 68%; }
+.story-caption { position: absolute; z-index: 3; left: 50%; bottom: 0; transform: translateX(-50%); width: min(560px, 100%); padding: 70px 20px max(22px, env(safe-area-inset-bottom)); background: linear-gradient(0deg, rgba(13,11,9,.88), rgba(13,11,9,0)); display: flex; flex-direction: column; gap: 6px; }
+.story-caption small { color: #e1bd61; font-size: 9px; font-weight: 700; letter-spacing: .18em; }
+.story-caption strong { font: 500 26px/1.05 var(--font-cormorant), Georgia, serif; }
+.story-caption a { margin-top: 10px; height: 48px; border-radius: 30px; background: white; color: #171512; display: grid; place-items: center; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+@media (min-width: 901px) { .story-bubble { top: 52px; left: 28px; width: 74px; height: 74px; } }
+@media (prefers-reduced-motion: reduce) { .story-bubble, .story-image, .story-bubble-face img { animation: none; transition: none; } }

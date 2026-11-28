@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
 import { FIRST_ORDER_CODE, markets } from "./commerce";
 import { useStore } from "./store-provider";
+import { isSocialInApp } from "./social-in-app";
 
 const dismissedKey = "amb-welcome-offer-v1";
 const consentKey = "amb-cookie-consent-v1";
@@ -28,8 +29,12 @@ export function MarketingPopup() {
     if (blockedRoute || window.localStorage.getItem(dismissedKey)) return;
     let timer: number | undefined;
     let started = false;
+    // Instagram/Facebook visitors decide fast: show the welcome offer sooner for them.
+    const delay = isSocialInApp() ? 4000 : 12000;
     const show = () => {
       window.clearTimeout(timer);
+      // Never cover the looks story while it is open; try again shortly after.
+      if (document.documentElement.getAttribute("data-amb-story") === "open") { timer = window.setTimeout(show, 3000); return; }
       window.removeEventListener("scroll", onScroll);
       setVisible(true);
     };
@@ -40,7 +45,7 @@ export function MarketingPopup() {
     const start = () => {
       if (started || window.localStorage.getItem(dismissedKey)) return;
       started = true;
-      timer = window.setTimeout(show, 12000);
+      timer = window.setTimeout(show, delay);
       window.addEventListener("scroll", onScroll, { passive: true });
     };
     const onConsent = () => start();

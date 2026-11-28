@@ -7,6 +7,7 @@ import { CookieConsent } from "./cookie-consent";
 import { StructuredData } from "./structured-data";
 import { ScrollReveal } from "./scroll-reveal";
 import { MarketingPopup } from "./marketing-popup";
+import { StoryBubble } from "./story-bubble";
 import { AnalyticsTracker } from "./analytics-tracker";
 import { GA4EcommerceTracker } from "./ga4-ecommerce-tracker";
 import { AhrefsAnalytics } from "./ahrefs-analytics";
@@ -146,6 +147,7 @@ export default function RootLayout({
           <ScrollReveal />
           <PremiumInteractions />
           <CookieConsent />
+          <StoryBubble />
           <MarketingPopup />
         </StoreProvider>
       </body>
