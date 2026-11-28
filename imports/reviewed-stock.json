@@ -6667,5 +6667,27 @@
   "stockBySize": {
    "One Size": 297
   }
+ },
+ "maelle-contrast-collar-polo-mini-dress-black": {
+  "stockBySize": {
+   "Asian S": 89,
+   "Asian M": 1,
+   "Asian L": 78,
+   "Asian XL": 86,
+   "Asian XXL": 87
+  }
+ },
+ "odelle-contrast-rib-polo-dress-royal-blue": {
+  "stockBySize": {
+   "One Size": 1
+  }
+ },
+ "sorelle-striped-fringe-boucle-jacket-ivory": {
+  "stockBySize": {
+   "XL": 19,
+   "L": 20,
+   "M": 20,
+   "S": 20
+  }
  }
 }

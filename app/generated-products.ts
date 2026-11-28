@@ -42140,6 +42140,112 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012916398308",
   "sourceColor": "Brown"
+},
+{
+  "slug": "maelle-contrast-collar-polo-mini-dress-black",
+  "name": "Maelle Contrast-Collar Polo Mini Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 32.9,
+  "colors": [
+    "#1D1C21"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "Asian S",
+    "Asian M",
+    "Asian L",
+    "Asian XL",
+    "Asian XXL"
+  ],
+  "description": "A black short-sleeve mini dress with a crisp white pointed collar, a short button placket and a gently flared skirt. Sizes follow the supplier's Asian sizing labels.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maelle-contrast-collar-polo-mini-dress-black/front.webp",
+    "/products/maelle-contrast-collar-polo-mini-dress-black/back.webp",
+    "/products/maelle-contrast-collar-polo-mini-dress-black/left.webp",
+    "/products/maelle-contrast-collar-polo-mini-dress-black/right.webp"
+  ],
+  "stock": 341,
+  "unitCostUsd": 10.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012075730376",
+  "sourceColor": "black"
+},
+{
+  "slug": "odelle-contrast-rib-polo-dress-royal-blue",
+  "name": "Odelle Contrast Rib Polo Dress — Royal Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#2C589C"
+  ],
+  "colorNames": [
+    "Royal Blue"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A close-fitting royal-blue rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket. Offered in the supplier's single size.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odelle-contrast-rib-polo-dress-royal-blue/front.webp",
+    "/products/odelle-contrast-rib-polo-dress-royal-blue/back.webp",
+    "/products/odelle-contrast-rib-polo-dress-royal-blue/left.webp",
+    "/products/odelle-contrast-rib-polo-dress-royal-blue/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 13.28,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011802541031",
+  "sourceColor": "BLUE"
+},
+{
+  "slug": "sorelle-striped-fringe-boucle-jacket-ivory",
+  "name": "Sorelle Striped Fringe Bouclé Jacket — Ivory",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 481.9,
+  "colors": [
+    "#DEDACC"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ivory cropped jacket with a textured striped bouclé weave, fringe trim and crystal-style floral buttons. Two low patch pockets finish the front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/sorelle-striped-fringe-boucle-jacket-ivory/front.webp",
+    "/products/sorelle-striped-fringe-boucle-jacket-ivory/back.webp",
+    "/products/sorelle-striped-fringe-boucle-jacket-ivory/left.webp",
+    "/products/sorelle-striped-fringe-boucle-jacket-ivory/right.webp"
+  ],
+  "stock": 79,
+  "unitCostUsd": 160.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013230134270",
+  "sourceColor": "jacket"
 }
 ];
 
@@ -42149,6 +42255,10 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "maelle-contrast-collar-polo-mini-dress-black",
+  "odelle-contrast-rib-polo-dress-royal-blue",
+  "sorelle-striped-fringe-boucle-jacket-ivory",
+
   "sorelle-scalloped-rib-knit-cardigan-black",
   "lorette-floral-openwork-button-cardigan-apricot",
   "danelle-crease-front-wide-leg-trousers-petal-pink",
