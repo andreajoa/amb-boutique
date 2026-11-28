@@ -40674,6 +40674,372 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012063309515",
   "sourceColor": "black"
+},
+{
+  "slug": "dorella-tiered-denim-shirt-dress-dark-wash",
+  "name": "Dorella Tiered Denim Shirt Dress — Dark Wash",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 99.9,
+  "colors": [
+    "#577792"
+  ],
+  "colorNames": [
+    "Dark Wash"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A short-sleeve washed denim shirt dress with a pointed collar and a button front. Gathered seams at the back shape the easy A-line skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/dorella-tiered-denim-shirt-dress-dark-wash/front.webp",
+    "/products/dorella-tiered-denim-shirt-dress-dark-wash/back.webp",
+    "/products/dorella-tiered-denim-shirt-dress-dark-wash/left.webp",
+    "/products/dorella-tiered-denim-shirt-dress-dark-wash/right.webp"
+  ],
+  "stock": 1999,
+  "unitCostUsd": 33.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008336377560",
+  "sourceColor": "Dark blue"
+},
+{
+  "slug": "fiorelle-flower-button-knit-cardigan-butter-yellow",
+  "name": "Fiorelle Flower-Button Knit Cardigan — Butter Yellow",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#EACB78"
+  ],
+  "colorNames": [
+    "Butter Yellow"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A butter-yellow short-sleeve knit cardigan, finished with multicolored flower-shaped buttons and fine ribbed edging.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/fiorelle-flower-button-knit-cardigan-butter-yellow/front.webp",
+    "/products/fiorelle-flower-button-knit-cardigan-butter-yellow/back.webp",
+    "/products/fiorelle-flower-button-knit-cardigan-butter-yellow/left.webp",
+    "/products/fiorelle-flower-button-knit-cardigan-butter-yellow/right.webp"
+  ],
+  "stock": 23,
+  "unitCostUsd": 25.68,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012411526697",
+  "sourceColor": "Ginger Yellow"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-caramel-taupe",
+  "name": "Norelle Pleated Wide-Leg Trousers — Caramel Taupe",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#907A6D"
+  ],
+  "colorNames": [
+    "Caramel Taupe"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "High-rise wide-leg trousers with front pleats and angled side pockets. A softly gathered back waist gives the relaxed cut some ease.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-caramel-taupe/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-caramel-taupe/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-caramel-taupe/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-caramel-taupe/right.webp"
+  ],
+  "stock": 596,
+  "unitCostUsd": 22.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "Caramel color"
+},
+{
+  "slug": "dorella-tiered-denim-shirt-dress-light-wash",
+  "name": "Dorella Tiered Denim Shirt Dress — Light Wash",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 99.9,
+  "colors": [
+    "#A9BCD1"
+  ],
+  "colorNames": [
+    "Light Wash"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A short-sleeve light-wash denim shirt dress with a pointed collar and a button front. Gathered seams at the back shape the easy A-line skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/dorella-tiered-denim-shirt-dress-light-wash/front.webp",
+    "/products/dorella-tiered-denim-shirt-dress-light-wash/back.webp",
+    "/products/dorella-tiered-denim-shirt-dress-light-wash/left.webp",
+    "/products/dorella-tiered-denim-shirt-dress-light-wash/right.webp"
+  ],
+  "stock": 2000,
+  "unitCostUsd": 33.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008336377560",
+  "sourceColor": "Light blue"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-midnight-blue",
+  "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Midnight Blue",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#293756"
+  ],
+  "colorNames": [
+    "Midnight Blue"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A midnight blue two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-midnight-blue/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-midnight-blue/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-midnight-blue/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-midnight-blue/right.webp"
+  ],
+  "stock": 5327,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "2"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-olive-taupe",
+  "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Olive Taupe",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#776D56"
+  ],
+  "colorNames": [
+    "Olive Taupe"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "An olive taupe two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-olive-taupe/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-olive-taupe/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-olive-taupe/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-olive-taupe/right.webp"
+  ],
+  "stock": 5327,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "20"
+},
+{
+  "slug": "brivelle-pleated-bermuda-shorts-sand",
+  "name": "Brivelle Pleated Bermuda Shorts — Sand",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 54.9,
+  "colors": [
+    "#B49F76"
+  ],
+  "colorNames": [
+    "Sand"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise Bermuda shorts with front pleats, slanted side pockets and a loose, straight leg that falls near the knee.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/brivelle-pleated-bermuda-shorts-sand/front.webp",
+    "/products/brivelle-pleated-bermuda-shorts-sand/back.webp",
+    "/products/brivelle-pleated-bermuda-shorts-sand/left.webp",
+    "/products/brivelle-pleated-bermuda-shorts-sand/right.webp"
+  ],
+  "stock": 3996,
+  "unitCostUsd": 18.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012583454842",
+  "sourceColor": "C"
+},
+{
+  "slug": "norielle-center-zip-top-handle-satchel-black",
+  "name": "Norielle Center-Zip Top-Handle Satchel — Black",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 69.9,
+  "colors": [
+    "#222123"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A softly structured black satchel with rolled top handles, a center-front zip pocket and a detachable shoulder strap. The top zip opens to a lined interior.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norielle-center-zip-top-handle-satchel-black/front.webp",
+    "/products/norielle-center-zip-top-handle-satchel-black/back.webp",
+    "/products/norielle-center-zip-top-handle-satchel-black/left.webp",
+    "/products/norielle-center-zip-top-handle-satchel-black/right.webp",
+    "/products/norielle-center-zip-top-handle-satchel-black/inside.webp"
+  ],
+  "stock": 500,
+  "unitCostUsd": 23.09,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008727852222",
+  "sourceColor": "black"
+},
+{
+  "slug": "celora-woven-turnlock-box-bag-cream-chestnut",
+  "name": "Celora Woven Turnlock Box Bag — Cream and Chestnut",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 96.9,
+  "colors": [
+    "#CEB9A2"
+  ],
+  "colorNames": [
+    "Cream and Chestnut"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A compact cream woven-texture bag with a chestnut flap and top handle. An oval gold-tone turnlock closes the front, and the matching shoulder strap detaches.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celora-woven-turnlock-box-bag-cream-chestnut/front.webp",
+    "/products/celora-woven-turnlock-box-bag-cream-chestnut/back.webp",
+    "/products/celora-woven-turnlock-box-bag-cream-chestnut/left.webp",
+    "/products/celora-woven-turnlock-box-bag-cream-chestnut/right.webp",
+    "/products/celora-woven-turnlock-box-bag-cream-chestnut/inside.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 32.13,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010360183185",
+  "sourceColor": "Creamy-white"
+},
+{
+  "slug": "noelle-mesh-pointed-slingback-stiletto-black",
+  "name": "Noelle Mesh Pointed Slingback Stiletto — Black",
+  "category": "Shoes",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 111.9,
+  "colors": [
+    "#232124"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42"
+  ],
+  "subcategory": "Heels",
+  "description": "A pointed black slingback with sheer mesh panels, curved stitched bands and a slim stiletto heel. The back strap adjusts with a small buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/noelle-mesh-pointed-slingback-stiletto-black/front.webp",
+    "/products/noelle-mesh-pointed-slingback-stiletto-black/back.webp",
+    "/products/noelle-mesh-pointed-slingback-stiletto-black/left.webp",
+    "/products/noelle-mesh-pointed-slingback-stiletto-black/right.webp"
+  ],
+  "stock": 1600,
+  "unitCostUsd": 37.26,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012266203654",
+  "sourceColor": "black"
 }
 ];
 
@@ -40683,6 +41049,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "dorella-tiered-denim-shirt-dress-dark-wash",
+  "fiorelle-flower-button-knit-cardigan-butter-yellow",
+  "norelle-pleated-wide-leg-trousers-caramel-taupe",
+  "dorella-tiered-denim-shirt-dress-light-wash",
+  "alvienne-sleeveless-shell-wide-leg-set-midnight-blue",
+  "alvienne-sleeveless-shell-wide-leg-set-olive-taupe",
+  "brivelle-pleated-bermuda-shorts-sand",
+  "norielle-center-zip-top-handle-satchel-black",
+  "celora-woven-turnlock-box-bag-cream-chestnut",
+  "noelle-mesh-pointed-slingback-stiletto-black",
+
   "marielle-blue-floral-square-neck-maxi-dress",
   "averelle-stand-collar-herringbone-jacket-warm-charcoal",
   "alvienne-sleeveless-shell-wide-leg-set-marigold",

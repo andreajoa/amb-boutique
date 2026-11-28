@@ -1,0 +1,275 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "dorella-tiered-denim-shirt-dress-dark-wash",
+      "sourceProductId": "1005008336377560",
+      "sourceColor": "Dark blue",
+      "supplierId": "cmx0iuco600yy1rqnppxbvjlx",
+      "sourceSkuIdsBySize": {
+        "M": "12000044643619813",
+        "S": "12000044643619812",
+        "XL": "12000044643619815",
+        "L": "12000044643619814"
+      },
+      "landedCostUsdBySize": {
+        "M": 33.16,
+        "S": 33.16,
+        "XL": 33.16,
+        "L": 33.16
+      },
+      "stockBySize": {
+        "M": 500,
+        "S": 500,
+        "XL": 499,
+        "L": 500
+      },
+      "retailPriceUsd": 99.9,
+      "verifiedAtUtc": "2026-11-28T14:44:42.178Z"
+    },
+    {
+      "slug": "fiorelle-flower-button-knit-cardigan-butter-yellow",
+      "sourceProductId": "1005012411526697",
+      "sourceColor": "Ginger Yellow",
+      "supplierId": "cmx0ivsup014v1rqn9p42x7ge",
+      "sourceSkuIdsBySize": {
+        "S": "12000058294059277",
+        "L": "12000058294059279",
+        "M": "12000058294059278"
+      },
+      "landedCostUsdBySize": {
+        "S": 25.68,
+        "L": 24.54,
+        "M": 24.14
+      },
+      "stockBySize": {
+        "S": 13,
+        "L": 6,
+        "M": 4
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-28T14:45:46.725Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-caramel-taupe",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "Caramel color",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000059020965321",
+        "XL": "12000059020965320",
+        "XXXL": "12000059020965322",
+        "S": "12000059020965317",
+        "L": "12000059020965319",
+        "M": "12000059020965318"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 22.24,
+        "XL": 21.68,
+        "XXXL": 22.08,
+        "S": 21.64,
+        "L": 21.58,
+        "M": 21.44
+      },
+      "stockBySize": {
+        "XXL": 99,
+        "XL": 100,
+        "XXXL": 98,
+        "S": 99,
+        "L": 100,
+        "M": 100
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-28T14:45:33.833Z"
+    },
+    {
+      "slug": "dorella-tiered-denim-shirt-dress-light-wash",
+      "sourceProductId": "1005008336377560",
+      "sourceColor": "Light blue",
+      "supplierId": "cmx0iuco600yy1rqnppxbvjlx",
+      "sourceSkuIdsBySize": {
+        "M": "12000044643619817",
+        "S": "12000044643619816",
+        "XL": "12000044643619819",
+        "L": "12000044643619818"
+      },
+      "landedCostUsdBySize": {
+        "M": 33.16,
+        "S": 33.16,
+        "XL": 33.16,
+        "L": 33.16
+      },
+      "stockBySize": {
+        "M": 500,
+        "S": 500,
+        "XL": 500,
+        "L": 500
+      },
+      "retailPriceUsd": 99.9,
+      "verifiedAtUtc": "2026-11-28T14:44:42.178Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-midnight-blue",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "2",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "M": "12000058012211933",
+        "S": "12000058012211932",
+        "XL": "12000058012211935",
+        "L": "12000058012211934",
+        "XS": "12000058012211931",
+        "XXL": "12000058012211936"
+      },
+      "landedCostUsdBySize": {
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 19.67,
+        "XXL": 19.67
+      },
+      "stockBySize": {
+        "M": 888,
+        "S": 888,
+        "XL": 887,
+        "L": 888,
+        "XS": 888,
+        "XXL": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T14:24:27.118Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-olive-taupe",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "20",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058035296044",
+        "M": "12000058035296041",
+        "S": "12000058035296040",
+        "XL": "12000058035296043",
+        "L": "12000058035296042",
+        "XS": "12000058035296039"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 19.67
+      },
+      "stockBySize": {
+        "XXL": 887,
+        "M": 888,
+        "S": 888,
+        "XL": 888,
+        "L": 888,
+        "XS": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T14:24:27.118Z"
+    },
+    {
+      "slug": "brivelle-pleated-bermuda-shorts-sand",
+      "sourceProductId": "1005012583454842",
+      "sourceColor": "C",
+      "supplierId": "cmx0i2md900t61rqnr11we6qs",
+      "sourceSkuIdsBySize": {
+        "S": "12000058742911010",
+        "M": "12000058742911011",
+        "L": "12000058742911012",
+        "XL": "12000058742911013"
+      },
+      "landedCostUsdBySize": {
+        "S": 18.18,
+        "M": 18.18,
+        "L": 18.18,
+        "XL": 18.18
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 999,
+        "L": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 54.9,
+      "verifiedAtUtc": "2026-11-28T14:23:08.671Z"
+    },
+    {
+      "slug": "norielle-center-zip-top-handle-satchel-black",
+      "sourceProductId": "1005008727852222",
+      "sourceColor": "black",
+      "supplierId": "cmx0iu0eh00y71rqn1b2j3g5l",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000046416666700"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 23.09
+      },
+      "stockBySize": {
+        "One Size": 500
+      },
+      "retailPriceUsd": 69.9,
+      "verifiedAtUtc": "2026-11-28T14:44:23.754Z"
+    },
+    {
+      "slug": "celora-woven-turnlock-box-bag-cream-chestnut",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Creamy-white",
+      "supplierId": "cmx0iw3el015e1rqnl71zguhw",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052123293964"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 32.13
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 96.9,
+      "verifiedAtUtc": "2026-11-28T14:46:01.559Z"
+    },
+    {
+      "slug": "noelle-mesh-pointed-slingback-stiletto-black",
+      "sourceProductId": "1005012266203654",
+      "sourceColor": "black",
+      "supplierId": "cmx0iwiza016k1rqnubn5roha",
+      "sourceSkuIdsBySize": {
+        "35": "12000057940164802",
+        "36": "12000057940164803",
+        "37": "12000057940164804",
+        "38": "12000057940164805",
+        "39": "12000057940164806",
+        "40": "12000057940164807",
+        "41": "12000057940164808",
+        "42": "12000057940164809"
+      },
+      "landedCostUsdBySize": {
+        "35": 37.26,
+        "36": 37.26,
+        "37": 37.26,
+        "38": 37.26,
+        "39": 37.26,
+        "40": 37.26,
+        "41": 37.26,
+        "42": 37.26
+      },
+      "stockBySize": {
+        "35": 200,
+        "36": 200,
+        "37": 200,
+        "38": 200,
+        "39": 200,
+        "40": 200,
+        "41": 200,
+        "42": 200
+      },
+      "retailPriceUsd": 111.9,
+      "verifiedAtUtc": "2026-11-28T14:46:24.378Z"
+    }
+  ]
+}

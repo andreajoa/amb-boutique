@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
-      "slug": "marielle-blue-floral-square-neck-maxi-dress",
-      "name": "Marielle Square-Neck Floral Maxi Dress — Delft Blue",
-      "image": "/products/marielle-blue-floral-square-neck-maxi-dress/front.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "A white maxi dress with an allover blue floral print, a softly squared neckline and short puff sleeves.",
+      "slug": "dorella-tiered-denim-shirt-dress-dark-wash",
+      "name": "Dorella Tiered Denim Shirt Dress — Dark Wash",
+      "image": "/products/dorella-tiered-denim-shirt-dress-dark-wash/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A short-sleeve washed denim shirt dress with a pointed collar and a button front.",
       "category": "Dresses",
-      "arrivalRank": 1365,
+      "arrivalRank": 1375,
       "classification": "detected-model"
     },
     {
-      "slug": "averelle-stand-collar-herringbone-jacket-warm-charcoal",
-      "name": "Averelle Stand-Collar Herringbone Jacket — Warm Charcoal",
-      "image": "/products/averelle-stand-collar-herringbone-jacket-warm-charcoal/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A cropped herringbone jacket with a contrasting black stand collar, an offset closure and long button-cuff sleeves.",
-      "category": "Tops",
-      "arrivalRank": 1364,
+      "slug": "fiorelle-flower-button-knit-cardigan-butter-yellow",
+      "name": "Fiorelle Flower-Button Knit Cardigan — Butter Yellow",
+      "image": "/products/fiorelle-flower-button-knit-cardigan-butter-yellow/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A butter-yellow short-sleeve knit cardigan, finished with multicolored flower-shaped buttons and fine ribbed edging.",
+      "category": "Knitwear",
+      "arrivalRank": 1374,
       "classification": "detected-model"
     },
     {
-      "slug": "alvienne-sleeveless-shell-wide-leg-set-marigold",
-      "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Marigold",
-      "image": "/products/alvienne-sleeveless-shell-wide-leg-set-marigold/front.webp",
+      "slug": "norelle-pleated-wide-leg-trousers-caramel-taupe",
+      "name": "Norelle Pleated Wide-Leg Trousers — Caramel Taupe",
+      "image": "/products/norelle-pleated-wide-leg-trousers-caramel-taupe/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "High-rise wide-leg trousers with front pleats and angled side pockets.",
+      "category": "Pants",
+      "arrivalRank": 1373,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-midnight-blue",
+      "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Midnight Blue",
+      "image": "/products/alvienne-sleeveless-shell-wide-leg-set-midnight-blue/front.webp",
       "eyebrow": "MODERN TAILORING",
-      "copy": "A marigold two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
+      "copy": "A midnight blue two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
       "category": "Sets",
-      "arrivalRank": 1363,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "serelle-tie-neck-satin-blouse-deep-fuchsia",
-      "name": "Serelle Tie-Neck Satin Blouse — Deep Fuchsia",
-      "image": "/products/serelle-tie-neck-satin-blouse-deep-fuchsia/front.webp",
-      "eyebrow": "SAN DIEGO EDIT",
-      "copy": "A deep fuchsia satin blouse with a softly draped neck tie, a V-shaped opening and long sleeves ending in slim cuffs.",
-      "category": "Tops",
-      "arrivalRank": 1362,
+      "arrivalRank": 1371,
       "classification": "detected-model"
     }
   ]
