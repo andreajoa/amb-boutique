@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
-      "slug": "ardenne-belted-denim-midi-shirt-dress-indigo",
-      "name": "Ardenne Belted Denim Midi Shirt Dress — Indigo",
-      "image": "/products/ardenne-belted-denim-midi-shirt-dress-indigo/front.webp",
+      "slug": "sorelle-scalloped-rib-knit-cardigan-midnight-navy",
+      "name": "Sorelle Scalloped Rib-Knit Cardigan — Midnight Navy",
+      "image": "/products/sorelle-scalloped-rib-knit-cardigan-midnight-navy/front.webp",
       "eyebrow": "NEW ARRIVAL",
-      "copy": "A long-sleeve indigo denim shirt dress with a pointed collar, a matching waist belt and an A-line midi skirt.",
-      "category": "Dresses",
-      "arrivalRank": 1385,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "sorelle-scalloped-rib-knit-cardigan-wine",
-      "name": "Sorelle Scalloped Rib-Knit Cardigan — Wine",
-      "image": "/products/sorelle-scalloped-rib-knit-cardigan-wine/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A slim rib-knit cardigan with a scalloped V-neckline, a button front and long sleeves.",
       "category": "Knitwear",
-      "arrivalRank": 1384,
+      "arrivalRank": 1395,
       "classification": "detected-model"
     },
     {
-      "slug": "dorella-tiered-denim-shirt-dress-charcoal-wash",
-      "name": "Dorella Tiered Denim Shirt Dress — Charcoal Wash",
-      "image": "/products/dorella-tiered-denim-shirt-dress-charcoal-wash/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A short-sleeve charcoal-wash shirt dress with a pointed collar and a button front.",
-      "category": "Dresses",
-      "arrivalRank": 1383,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "norelle-pleated-wide-leg-trousers-natural",
-      "name": "Norelle Pleated Wide-Leg Trousers — Natural",
-      "image": "/products/norelle-pleated-wide-leg-trousers-natural/front.webp",
-      "eyebrow": "SAN DIEGO EDIT",
-      "copy": "High-rise wide-leg trousers with front pleats, angled side pockets and a softly gathered back waist.",
+      "slug": "orielle-pleated-wide-leg-culottes-oat",
+      "name": "Orielle Pleated Wide-Leg Culottes — Oat Beige",
+      "image": "/products/orielle-pleated-wide-leg-culottes-oat/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A high-rise pair of cropped wide-leg trousers with front pleats and angled side pockets.",
       "category": "Pants",
-      "arrivalRank": 1382,
+      "arrivalRank": 1394,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-cocoa",
+      "name": "Mirelle Satin Maxi Skirt — Cocoa",
+      "image": "/products/mirelle-satin-maxi-skirt-cocoa/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "A high-waisted satin maxi skirt with a smooth waistband and a softly flared ankle-length hem.",
+      "category": "Skirts",
+      "arrivalRank": 1392,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-black",
+      "name": "Danelle Crease-Front Wide-Leg Trousers — Black",
+      "image": "/products/danelle-crease-front-wide-leg-trousers-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "High-rise full-length trousers with front creases and a straight wide leg.",
+      "category": "Pants",
+      "arrivalRank": 1388,
       "classification": "detected-model"
     }
   ]

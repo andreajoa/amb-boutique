@@ -41407,6 +41407,377 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012672269326",
   "sourceColor": "Dark Green"
+},
+{
+  "slug": "sorelle-scalloped-rib-knit-cardigan-midnight-navy",
+  "name": "Sorelle Scalloped Rib-Knit Cardigan — Midnight Navy",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 107.9,
+  "colors": [
+    "#252E44"
+  ],
+  "colorNames": [
+    "Midnight Navy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A slim rib-knit cardigan with a scalloped V-neckline, a button front and long sleeves.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/sorelle-scalloped-rib-knit-cardigan-midnight-navy/front.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-midnight-navy/back.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-midnight-navy/left.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-midnight-navy/right.webp"
+  ],
+  "stock": 500,
+  "unitCostUsd": 35.82,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010764964942",
+  "sourceColor": "zangqing"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-oat",
+  "name": "Orielle Pleated Wide-Leg Culottes — Oat Beige",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#C4B399"
+  ],
+  "colorNames": [
+    "Oat Beige"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A high-rise pair of cropped wide-leg trousers with front pleats and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-oat/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-oat/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-oat/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-oat/right.webp"
+  ],
+  "stock": 588,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Beige"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-black",
+  "name": "Orielle Pleated Wide-Leg Culottes — Black",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#222224"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A high-rise pair of cropped wide-leg trousers with front pleats and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-black/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-black/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-black/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-black/right.webp"
+  ],
+  "stock": 597,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Black"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-cocoa",
+  "name": "Mirelle Satin Maxi Skirt — Cocoa",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#65483D"
+  ],
+  "colorNames": [
+    "Cocoa"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin maxi skirt with a smooth waistband and a softly flared ankle-length hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-cocoa/front.webp",
+    "/products/mirelle-satin-maxi-skirt-cocoa/back.webp",
+    "/products/mirelle-satin-maxi-skirt-cocoa/left.webp",
+    "/products/mirelle-satin-maxi-skirt-cocoa/right.webp"
+  ],
+  "stock": 3995,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "Brown"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-olive",
+  "name": "Mirelle Satin Maxi Skirt — Olive Gold",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#A18D55"
+  ],
+  "colorNames": [
+    "Olive Gold"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin maxi skirt with a smooth waistband and a softly flared ankle-length hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-olive/front.webp",
+    "/products/mirelle-satin-maxi-skirt-olive/back.webp",
+    "/products/mirelle-satin-maxi-skirt-olive/left.webp",
+    "/products/mirelle-satin-maxi-skirt-olive/right.webp"
+  ],
+  "stock": 3995,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "mustard"
+},
+{
+  "slug": "avelie-pointed-buckle-slingback-flat-raspberry",
+  "name": "Avelie Pointed Buckle Slingback Flat — Raspberry",
+  "category": "Shoes",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#8D3953"
+  ],
+  "colorNames": [
+    "Raspberry"
+  ],
+  "sizes": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+  ],
+  "subcategory": "Heels",
+  "description": "A pointed raspberry slingback with a slim low heel and an adjustable oval buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/avelie-pointed-buckle-slingback-flat-raspberry/front.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-raspberry/back.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-raspberry/left.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-raspberry/right.webp"
+  ],
+  "stock": 516,
+  "unitCostUsd": 31.85,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010483971218",
+  "sourceColor": "Red"
+},
+{
+  "slug": "avelie-pointed-buckle-slingback-flat-black",
+  "name": "Avelie Pointed Buckle Slingback Flat — Black",
+  "category": "Shoes",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#232329"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+  ],
+  "subcategory": "Heels",
+  "description": "A pointed black slingback with a slim low heel and an adjustable oval buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/avelie-pointed-buckle-slingback-flat-black/front.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-black/back.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-black/left.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-black/right.webp"
+  ],
+  "stock": 514,
+  "unitCostUsd": 31.85,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010483971218",
+  "sourceColor": "Black"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-black",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Black",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#222125"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with front creases and a straight wide leg.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-black/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-black/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-black/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-black/right.webp"
+  ],
+  "stock": 39,
+  "unitCostUsd": 15.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Black"
+},
+{
+  "slug": "lorenne-four-pocket-cropped-tweed-jacket-olive",
+  "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Olive",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 124.9,
+  "colors": [
+    "#746E4E"
+  ],
+  "colorNames": [
+    "Olive"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A cropped olive jacket with a round neckline, four buttoned flap pockets and gold-tone buttons.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-olive/front.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-olive/back.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-olive/left.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-olive/right.webp"
+  ],
+  "stock": 39,
+  "unitCostUsd": 41.58,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005007409078335",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-emerald",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Emerald Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#276C4C"
+  ],
+  "colorNames": [
+    "Emerald Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "An emerald floral midi dress with a square neckline, short puff sleeves and a tiered skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-emerald/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-emerald/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-emerald/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-emerald/right.webp"
+  ],
+  "stock": 1800,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "Green flower"
 }
 ];
 
@@ -41416,6 +41787,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "sorelle-scalloped-rib-knit-cardigan-midnight-navy",
+  "orielle-pleated-wide-leg-culottes-oat",
+  "orielle-pleated-wide-leg-culottes-black",
+  "mirelle-satin-maxi-skirt-cocoa",
+  "mirelle-satin-maxi-skirt-olive",
+  "avelie-pointed-buckle-slingback-flat-raspberry",
+  "avelie-pointed-buckle-slingback-flat-black",
+  "danelle-crease-front-wide-leg-trousers-black",
+  "lorenne-four-pocket-cropped-tweed-jacket-olive",
+  "celinne-ditsy-floral-tiered-midi-dress-emerald",
+
   "ardenne-belted-denim-midi-shirt-dress-indigo",
   "sorelle-scalloped-rib-knit-cardigan-wine",
   "dorella-tiered-denim-shirt-dress-charcoal-wash",

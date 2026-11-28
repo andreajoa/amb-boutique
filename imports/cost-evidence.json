@@ -249,6 +249,14 @@
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
   },
+  "avelie-pointed-buckle-slingback-flat-black": {
+   "landedCostUsd": 31.85,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "avelie-pointed-buckle-slingback-flat-raspberry": {
+   "landedCostUsd": 31.85,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
   "aveline-printed-blouse-black-leopard": {
    "landedCostUsd": 7.88,
    "source": "catalog-20261123-batch01-bindings.json"
@@ -573,6 +581,10 @@
    "landedCostUsd": 35.19,
    "source": "catalog-20261123-batch45-bindings.json"
   },
+  "celinne-ditsy-floral-tiered-midi-dress-emerald": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
   "celivana-lace-up-halter-gown-antique-gold": {
    "landedCostUsd": 85.3,
    "source": "catalog-20261123-batch35-bindings.json"
@@ -808,6 +820,10 @@
   "cosmo-swirl-swing-midi-dress": {
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-black": {
+   "landedCostUsd": 15.88,
+   "source": "catalog-20261123-batch71-bindings.json"
   },
   "danelle-distressed-raw-hem-denim-shorts-dark-wash": {
    "landedCostUsd": 27.18,
@@ -1637,6 +1653,10 @@
    "landedCostUsd": 23.64,
    "source": "catalog-20261123-batch60-bindings.json"
   },
+  "lorenne-four-pocket-cropped-tweed-jacket-olive": {
+   "landedCostUsd": 41.58,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
   "loretta-cold-shoulder-midi-dress-burnt-orange": {
    "landedCostUsd": 22.51,
    "source": "catalog-20261123-batch03-bindings.json"
@@ -2189,6 +2209,14 @@
    "landedCostUsd": 36.16,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
   },
+  "mirelle-satin-maxi-skirt-cocoa": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-olive": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
   "mirevie-smile-hoodie-jogger-set-black": {
    "landedCostUsd": 30.38,
    "source": "catalog-20261123-batch57-bindings.json"
@@ -2608,6 +2636,14 @@
   "oriana-green-satin-midi-dress": {
    "landedCostUsd": 21.94,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
+  },
+  "orielle-pleated-wide-leg-culottes-black": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "orielle-pleated-wide-leg-culottes-oat": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch71-bindings.json"
   },
   "orlena-lace-balloon-sleeve-mini-dress-beige": {
    "landedCostUsd": 30.19,
@@ -3284,6 +3320,10 @@
   "sorelle-draped-halter-maxi-dress-taupe": {
    "landedCostUsd": 25.75,
    "source": "catalog-20261123-batch02-bindings.json"
+  },
+  "sorelle-scalloped-rib-knit-cardigan-midnight-navy": {
+   "landedCostUsd": 35.82,
+   "source": "catalog-20261123-batch71-bindings.json"
   },
   "sorelle-scalloped-rib-knit-cardigan-wine": {
    "landedCostUsd": 35.82,

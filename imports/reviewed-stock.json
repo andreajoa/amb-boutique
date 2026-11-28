@@ -6497,5 +6497,94 @@
    "L": 98,
    "M": 100
   }
+ },
+ "sorelle-scalloped-rib-knit-cardigan-midnight-navy": {
+  "stockBySize": {
+   "XXL": 100,
+   "L": 100,
+   "XL": 100,
+   "S": 100,
+   "M": 100
+  }
+ },
+ "orielle-pleated-wide-leg-culottes-oat": {
+  "stockBySize": {
+   "XXL": 99,
+   "L": 99,
+   "XL": 99,
+   "S": 97,
+   "M": 96,
+   "XXXL": 98
+  }
+ },
+ "orielle-pleated-wide-leg-culottes-black": {
+  "stockBySize": {
+   "M": 99,
+   "XXXL": 99,
+   "XXL": 100,
+   "L": 100,
+   "XL": 99,
+   "S": 100
+  }
+ },
+ "mirelle-satin-maxi-skirt-cocoa": {
+  "stockBySize": {
+   "L": 998,
+   "M": 999,
+   "S": 999,
+   "XL": 999
+  }
+ },
+ "mirelle-satin-maxi-skirt-olive": {
+  "stockBySize": {
+   "L": 999,
+   "M": 999,
+   "S": 998,
+   "XL": 999
+  }
+ },
+ "avelie-pointed-buckle-slingback-flat-raspberry": {
+  "stockBySize": {
+   "37": 104,
+   "38": 104,
+   "39": 102,
+   "40": 103,
+   "41": 103
+  }
+ },
+ "avelie-pointed-buckle-slingback-flat-black": {
+  "stockBySize": {
+   "37": 102,
+   "38": 103,
+   "39": 103,
+   "40": 103,
+   "41": 103
+  }
+ },
+ "danelle-crease-front-wide-leg-trousers-black": {
+  "stockBySize": {
+   "XL": 16,
+   "M": 11,
+   "L": 6,
+   "S": 6
+  }
+ },
+ "lorenne-four-pocket-cropped-tweed-jacket-olive": {
+  "stockBySize": {
+   "M": 7,
+   "L": 5,
+   "XS": 6,
+   "S": 21
+  }
+ },
+ "celinne-ditsy-floral-tiered-midi-dress-emerald": {
+  "stockBySize": {
+   "XXXL": 300,
+   "XXL": 300,
+   "XL": 300,
+   "L": 300,
+   "M": 300,
+   "S": 300
+  }
  }
 }
