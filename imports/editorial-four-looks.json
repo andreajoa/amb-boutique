@@ -1,5 +1,5 @@
 {
-  "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
+  "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
       "slug": "valerine-bow-cuff-satin-blouse-rose",
@@ -9,6 +9,16 @@
       "copy": "A rose satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
       "category": "Tops",
       "arrivalRank": 1424,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "dalienne-wide-pleat-bermuda-white",
+      "name": "Dalienne Wide-Pleat Bermuda Shorts — White",
+      "image": "/products/dalienne-wide-pleat-bermuda-white/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "White high-rise Bermuda shorts with a wide knee-length leg, front pleats and slanted pockets.",
+      "category": "Shorts",
+      "arrivalRank": 1423,
       "classification": "detected-model"
     },
     {
@@ -25,20 +35,10 @@
       "slug": "odelle-contrast-rib-polo-dress-royal-blue",
       "name": "Odelle Contrast Rib Polo Dress — Royal Blue",
       "image": "/products/odelle-contrast-rib-polo-dress-royal-blue/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "SAN DIEGO EDIT",
       "copy": "A close-fitting royal-blue rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket.",
       "category": "Dresses",
       "arrivalRank": 1407,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "sorelle-striped-fringe-boucle-jacket-ivory",
-      "name": "Sorelle Striped Fringe Bouclé Jacket — Ivory",
-      "image": "/products/sorelle-striped-fringe-boucle-jacket-ivory/front.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "An ivory cropped jacket with a textured striped bouclé weave, fringe trim and crystal-style floral buttons.",
-      "category": "Tops",
-      "arrivalRank": 1406,
       "classification": "detected-model"
     }
   ]
