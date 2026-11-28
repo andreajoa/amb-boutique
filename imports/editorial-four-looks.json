@@ -2,10 +2,20 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
+      "slug": "floral-ruffle-strap-maxi-dress-butter-yellow",
+      "name": "Floral Ruffle-Strap Maxi Dress — Butter Yellow",
+      "image": "/products/floral-ruffle-strap-maxi-dress-butter-yellow/front.webp",
+      "eyebrow": "THE PRINT EDIT",
+      "copy": "An ankle-length floral slip dress with a soft V-neckline, ruffled straps and a small front tie.",
+      "category": "Dresses",
+      "arrivalRank": 1345,
+      "classification": "detected-model"
+    },
+    {
       "slug": "mozision-draped-one-shoulder-maxi-dress-red",
       "name": "Mozision Draped One-Shoulder Maxi Dress — Red",
       "image": "/products/mozision-draped-one-shoulder-maxi-dress-red/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A floor-length one-shoulder dress with an open back, diagonal back strap and ruching.",
       "category": "Dresses",
       "arrivalRank": 1344,
@@ -29,16 +39,6 @@
       "copy": "A relaxed crewneck and drawstring jogger set with a retro stripe across the chest and contrasting side stripes down the legs.",
       "category": "Sets",
       "arrivalRank": 1333,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "cordelie-wide-neck-striped-sweater-gray",
-      "name": "Cordelie Wide-Neck Striped Sweater — Pearl Gray",
-      "image": "/products/cordelie-wide-neck-striped-sweater-gray/front.webp",
-      "eyebrow": "SAN DIEGO EDIT",
-      "copy": "A relaxed long-sleeve knit with a wide neckline and bold cream-and-color horizontal stripes.",
-      "category": "Knitwear",
-      "arrivalRank": 1327,
       "classification": "verified-model"
     }
   ]
