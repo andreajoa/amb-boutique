@@ -1,0 +1,287 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "roselle-square-neck-puff-sleeve-midi-dress-ivory",
+      "sourceProductId": "1005012776452044",
+      "sourceColor": "Beige",
+      "supplierId": "cmx0gk0eh00p61rqnm1b5gai0",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059330138927",
+        "XXL": "12000059330138926",
+        "XL": "12000059330138925",
+        "L": "12000059330138924",
+        "M": "12000059330138923",
+        "S": "12000059330138922"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 24.71,
+        "XXL": 24.71,
+        "XL": 24.71,
+        "L": 24.71,
+        "M": 24.71,
+        "S": 24.71
+      },
+      "stockBySize": {
+        "XXXL": 500,
+        "XXL": 499,
+        "XL": 500,
+        "L": 500,
+        "M": 497,
+        "S": 500
+      },
+      "retailPriceUsd": 74.9,
+      "verifiedAtUtc": "2026-11-28T13:40:41.011Z"
+    },
+    {
+      "slug": "virelle-button-vest-wide-leg-set-petrol-blue",
+      "sourceProductId": "1005012481697791",
+      "sourceColor": "Blue",
+      "supplierId": "cmx0ghb7j00a81rqnewactxcd",
+      "sourceSkuIdsBySize": {
+        "L": "12000058535244273",
+        "M": "12000058535244272",
+        "XXL": "12000058535244275",
+        "XL": "12000058535244274",
+        "S": "12000058535244271"
+      },
+      "landedCostUsdBySize": {
+        "L": 21.22,
+        "M": 21.22,
+        "XXL": 21.22,
+        "XL": 21.22,
+        "S": 21.22
+      },
+      "stockBySize": {
+        "L": 6,
+        "M": 9,
+        "XXL": 9,
+        "XL": 6,
+        "S": 7
+      },
+      "retailPriceUsd": 63.9,
+      "verifiedAtUtc": "2026-11-28T13:38:35.838Z"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-apricot-floral",
+      "sourceProductId": "1005011823737882",
+      "sourceColor": "Apricot flowers",
+      "supplierId": "cmx0ewnq1006s1rqnqhphrh4z",
+      "sourceSkuIdsBySize": {
+        "L": "12000056699043398",
+        "XL": "12000056699043399",
+        "S": "12000056699043396",
+        "M": "12000056699043397"
+      },
+      "landedCostUsdBySize": {
+        "L": 25.89,
+        "XL": 25.89,
+        "S": 25.89,
+        "M": 25.89
+      },
+      "stockBySize": {
+        "L": 3,
+        "XL": 3,
+        "S": 3,
+        "M": 3
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-28T13:38:27.230Z"
+    },
+    {
+      "slug": "danelle-embroidered-pocket-denim-midi-skirt-vintage-blue",
+      "sourceProductId": "1005012387715320",
+      "sourceColor": "Vintage Blue",
+      "supplierId": "cmx0gkn5b00pv1rqn75hxx8yd",
+      "sourceSkuIdsBySize": {
+        "L": "12000058271336191",
+        "M": "12000058271336190",
+        "S": "12000058271336189",
+        "XXL": "12000058271336193",
+        "XL": "12000058271336192"
+      },
+      "landedCostUsdBySize": {
+        "L": 19.21,
+        "M": 19.21,
+        "S": 19.21,
+        "XXL": 19.21,
+        "XL": 19.21
+      },
+      "stockBySize": {
+        "L": 995,
+        "M": 992,
+        "S": 994,
+        "XXL": 995,
+        "XL": 993
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-28T13:41:08.086Z"
+    },
+    {
+      "slug": "serelle-tie-neck-satin-blouse-pearl-white",
+      "sourceProductId": "1005012411680732",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0gl0wy00qx1rqnje9o3q7o",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058294297413",
+        "L": "12000058294297412",
+        "XXL": "12000058294297414",
+        "M": "12000058294297411",
+        "S": "12000058294297410"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.78,
+        "L": 19.64,
+        "XXL": 19.94,
+        "M": 19.54,
+        "S": 19.44
+      },
+      "stockBySize": {
+        "XL": 976,
+        "L": 975,
+        "XXL": 977,
+        "M": 970,
+        "S": 977
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T13:41:29.794Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-champagne",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "Champagne",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892640",
+        "M": "12000057430892641",
+        "L": "12000057430892642",
+        "XL": "12000057430892643"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 663,
+        "M": 663,
+        "L": 665,
+        "XL": 664
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-28T13:40:14.474Z"
+    },
+    {
+      "slug": "virelle-button-vest-wide-leg-set-sage-olive",
+      "sourceProductId": "1005012481697791",
+      "sourceColor": "Green",
+      "supplierId": "cmx0ghb7j00a81rqnewactxcd",
+      "sourceSkuIdsBySize": {
+        "M": "12000058535244267",
+        "S": "12000058535244266",
+        "XL": "12000058535244269",
+        "L": "12000058535244268",
+        "XXL": "12000058535244270"
+      },
+      "landedCostUsdBySize": {
+        "M": 21.22,
+        "S": 21.22,
+        "XL": 21.22,
+        "L": 21.22,
+        "XXL": 21.22
+      },
+      "stockBySize": {
+        "M": 8,
+        "S": 9,
+        "XL": 9,
+        "L": 3,
+        "XXL": 4
+      },
+      "retailPriceUsd": 63.9,
+      "verifiedAtUtc": "2026-11-28T13:38:35.838Z"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-navy-polka-dot",
+      "sourceProductId": "1005011823737882",
+      "sourceColor": "White polka dot",
+      "supplierId": "cmx0ewnq1006s1rqnqhphrh4z",
+      "sourceSkuIdsBySize": {
+        "L": "12000056699043390",
+        "XL": "12000056699043391",
+        "S": "12000056699043388",
+        "M": "12000056699043389"
+      },
+      "landedCostUsdBySize": {
+        "L": 25.89,
+        "XL": 25.89,
+        "S": 25.89,
+        "M": 25.89
+      },
+      "stockBySize": {
+        "L": 3,
+        "XL": 3,
+        "S": 3,
+        "M": 3
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-28T13:38:27.230Z"
+    },
+    {
+      "slug": "virelle-button-vest-wide-leg-set-warm-sand",
+      "sourceProductId": "1005012481697791",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0ghb7j00a81rqnewactxcd",
+      "sourceSkuIdsBySize": {
+        "M": "12000058535244277",
+        "S": "12000058535244276",
+        "XL": "12000058535244279",
+        "L": "12000058535244278",
+        "XXL": "12000058535244280"
+      },
+      "landedCostUsdBySize": {
+        "M": 21.22,
+        "S": 21.22,
+        "XL": 21.22,
+        "L": 21.22,
+        "XXL": 21.22
+      },
+      "stockBySize": {
+        "M": 10,
+        "S": 10,
+        "XL": 10,
+        "L": 7,
+        "XXL": 10
+      },
+      "retailPriceUsd": 63.9,
+      "verifiedAtUtc": "2026-11-28T13:38:35.838Z"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-sage-floral",
+      "sourceProductId": "1005011823737882",
+      "sourceColor": "green pattern",
+      "supplierId": "cmx0ewnq1006s1rqnqhphrh4z",
+      "sourceSkuIdsBySize": {
+        "L": "12000056699043394",
+        "XL": "12000056699043395",
+        "S": "12000056699043392",
+        "M": "12000056699043393"
+      },
+      "landedCostUsdBySize": {
+        "L": 25.89,
+        "XL": 25.89,
+        "S": 25.89,
+        "M": 25.89
+      },
+      "stockBySize": {
+        "L": 3,
+        "XL": 3,
+        "S": 3,
+        "M": 3
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-28T13:38:27.230Z"
+    }
+  ]
+}
