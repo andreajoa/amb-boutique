@@ -581,6 +581,10 @@
    "landedCostUsd": 35.19,
    "source": "catalog-20261123-batch45-bindings.json"
   },
+  "celinne-ditsy-floral-tiered-midi-dress-dusty-rose": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch72-bindings.json"
+  },
   "celinne-ditsy-floral-tiered-midi-dress-emerald": {
    "landedCostUsd": 19.9,
    "source": "catalog-20261123-batch71-bindings.json"
@@ -824,6 +828,10 @@
   "danelle-crease-front-wide-leg-trousers-black": {
    "landedCostUsd": 15.88,
    "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-petal-pink": {
+   "landedCostUsd": 15.84,
+   "source": "catalog-20261123-batch72-bindings.json"
   },
   "danelle-distressed-raw-hem-denim-shorts-dark-wash": {
    "landedCostUsd": 27.18,
@@ -1529,6 +1537,14 @@
    "landedCostUsd": 22.69,
    "source": "catalog-20261123-batch58-bindings.json"
   },
+  "lianelle-ruffle-trim-knit-cardigan-bright-blue": {
+   "landedCostUsd": 30.64,
+   "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "lianelle-ruffle-trim-knit-cardigan-burgundy": {
+   "landedCostUsd": 30.64,
+   "source": "catalog-20261123-batch72-bindings.json"
+  },
   "linea-stripe-maxi-dress": {
    "landedCostUsd": 13.14,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
@@ -1700,6 +1716,10 @@
   "loretta-navy-floral-maxi-dress": {
    "landedCostUsd": 21.04,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
+  },
+  "lorette-floral-openwork-button-cardigan-apricot": {
+   "landedCostUsd": 22.01,
+   "source": "catalog-20261123-batch72-bindings.json"
   },
   "lorette-floral-openwork-button-cardigan-ivory": {
    "landedCostUsd": 21.84,
@@ -2085,6 +2105,10 @@
    "landedCostUsd": 49,
    "source": "catalog-20261123-batch20-bindings.json"
   },
+  "merelle-patch-pocket-cropped-tweed-jacket-black": {
+   "landedCostUsd": 43.18,
+   "source": "catalog-20261123-batch72-bindings.json"
+  },
   "merovia-contrast-spot-mini-shirtdress-ivory-red": {
    "landedCostUsd": 32.49,
    "source": "catalog-20261123-batch25-bindings.json"
@@ -2256,6 +2280,10 @@
   "mono-block-maxi-dress": {
    "landedCostUsd": 14.21,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
+  },
+  "morielle-patterned-flap-top-handle-satchel-brown": {
+   "landedCostUsd": 24.35,
+   "source": "catalog-20261123-batch72-bindings.json"
   },
   "mosaica-geometric-maxi-kaftan": {
    "landedCostUsd": 27.38,
@@ -3321,6 +3349,10 @@
    "landedCostUsd": 25.75,
    "source": "catalog-20261123-batch02-bindings.json"
   },
+  "sorelle-scalloped-rib-knit-cardigan-black": {
+   "landedCostUsd": 35.82,
+   "source": "catalog-20261123-batch72-bindings.json"
+  },
   "sorelle-scalloped-rib-knit-cardigan-midnight-navy": {
    "landedCostUsd": 35.82,
    "source": "catalog-20261123-batch71-bindings.json"
@@ -3508,6 +3540,14 @@
   "verdelle-lace-bodice-pleated-gown-green": {
    "landedCostUsd": 62.85,
    "source": "catalog-20261026-new-products-bindings.json"
+  },
+  "verelle-cuffed-relaxed-shorts-midnight-blue": {
+   "landedCostUsd": 17.32,
+   "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "verelle-cuffed-relaxed-shorts-olive": {
+   "landedCostUsd": 17.38,
+   "source": "catalog-20261123-batch72-bindings.json"
   },
   "verelle-keyhole-halter-maxi-dress-butter-yellow": {
    "landedCostUsd": 25.75,
