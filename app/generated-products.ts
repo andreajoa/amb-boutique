@@ -42246,6 +42246,548 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005013230134270",
   "sourceColor": "jacket"
+},
+{
+  "slug": "valerine-bow-cuff-satin-blouse-rose",
+  "name": "Valerine Bow-Cuff Satin Blouse — Rose",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 71.9,
+  "colors": [
+    "#B7737D"
+  ],
+  "colorNames": [
+    "Rose"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A rose satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/valerine-bow-cuff-satin-blouse-rose/front.webp",
+    "/products/valerine-bow-cuff-satin-blouse-rose/back.webp",
+    "/products/valerine-bow-cuff-satin-blouse-rose/left.webp",
+    "/products/valerine-bow-cuff-satin-blouse-rose/right.webp"
+  ],
+  "stock": 4999,
+  "unitCostUsd": 23.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013287023070",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "dalienne-wide-pleat-bermuda-white",
+  "name": "Dalienne Wide-Pleat Bermuda Shorts — White",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 56.9,
+  "colors": [
+    "#E9E6DC"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "White high-rise Bermuda shorts with a wide knee-length leg, front pleats and slanted pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/dalienne-wide-pleat-bermuda-white/front.webp",
+    "/products/dalienne-wide-pleat-bermuda-white/back.webp",
+    "/products/dalienne-wide-pleat-bermuda-white/left.webp",
+    "/products/dalienne-wide-pleat-bermuda-white/right.webp"
+  ],
+  "stock": 2953,
+  "unitCostUsd": 18.8,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012453674957",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "merielle-star-eyelet-denim-belt-blue",
+  "name": "Merielle Star-Eyelet Denim Belt — Washed Blue",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 51.9,
+  "colors": [
+    "#558BAB"
+  ],
+  "colorNames": [
+    "Washed Blue"
+  ],
+  "sizes": [
+    "105CM"
+  ],
+  "description": "A washed blue denim belt with silver-tone star accents, eyelets and a rectangular pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merielle-star-eyelet-denim-belt-blue/front.webp",
+    "/products/merielle-star-eyelet-denim-belt-blue/back.webp",
+    "/products/merielle-star-eyelet-denim-belt-blue/left.webp",
+    "/products/merielle-star-eyelet-denim-belt-blue/right.webp"
+  ],
+  "stock": 5,
+  "unitCostUsd": 16.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256809987314799",
+  "sourceColor": "1pc-blue"
+},
+{
+  "slug": "calvera-cone-stud-belt-black",
+  "name": "Calvera Cone-Stud Belt — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 96.9,
+  "colors": [
+    "#232326"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "120cm"
+  ],
+  "description": "A black belt with pointed silver-tone studs, round adjustment eyelets and a rectangular pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calvera-cone-stud-belt-black/front.webp",
+    "/products/calvera-cone-stud-belt-black/back.webp",
+    "/products/calvera-cone-stud-belt-black/left.webp",
+    "/products/calvera-cone-stud-belt-black/right.webp"
+  ],
+  "stock": 98,
+  "unitCostUsd": 32.19,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811915366715",
+  "sourceColor": "black"
+},
+{
+  "slug": "sable-pyramid-stud-belt-black",
+  "name": "Sable Pyramid-Stud Belt — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 37.9,
+  "colors": [
+    "#242326"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A black belt with three rows of silver-tone pyramid studs, metal eyelets and a square pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/sable-pyramid-stud-belt-black/front.webp",
+    "/products/sable-pyramid-stud-belt-black/back.webp",
+    "/products/sable-pyramid-stud-belt-black/left.webp",
+    "/products/sable-pyramid-stud-belt-black/right.webp"
+  ],
+  "stock": 5,
+  "unitCostUsd": 12.48,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813240561128",
+  "sourceColor": "Default"
+},
+{
+  "slug": "odrina-round-stud-belt-coffee",
+  "name": "Odrina Round-Stud Belt — Coffee",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#563828"
+  ],
+  "colorNames": [
+    "Coffee"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A coffee-brown belt with small round studs and an antiqued brass-tone rectangular buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odrina-round-stud-belt-coffee/front.webp",
+    "/products/odrina-round-stud-belt-coffee/back.webp",
+    "/products/odrina-round-stud-belt-coffee/left.webp",
+    "/products/odrina-round-stud-belt-coffee/right.webp"
+  ],
+  "stock": 65,
+  "unitCostUsd": 13.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Coffee"
+},
+{
+  "slug": "virelle-graduated-stone-necklace-forest",
+  "name": "Virelle Graduated Stone Necklace — Forest Green",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 185.9,
+  "colors": [
+    "#25493A"
+  ],
+  "colorNames": [
+    "Forest Green"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine silver-tone necklace with a graduated row of round forest-green stones at the front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/virelle-graduated-stone-necklace-forest/front.webp",
+    "/products/virelle-graduated-stone-necklace-forest/back.webp",
+    "/products/virelle-graduated-stone-necklace-forest/left.webp",
+    "/products/virelle-graduated-stone-necklace-forest/right.webp"
+  ],
+  "stock": 14,
+  "unitCostUsd": 61.69,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811986436938",
+  "sourceColor": "dark green"
+},
+{
+  "slug": "naelle-halo-stud-earrings-sky",
+  "name": "Naelle Halo Stud Earrings — Sky Blue",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 141.9,
+  "colors": [
+    "#B9DFE5"
+  ],
+  "colorNames": [
+    "Sky Blue"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "Sky-blue round stud earrings with a fine clear halo, silver-tone settings and butterfly backs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/naelle-halo-stud-earrings-sky/front.webp",
+    "/products/naelle-halo-stud-earrings-sky/back.webp",
+    "/products/naelle-halo-stud-earrings-sky/left.webp",
+    "/products/naelle-halo-stud-earrings-sky/right.webp"
+  ],
+  "stock": 31,
+  "unitCostUsd": 46.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811990712167",
+  "sourceColor": "blue"
+},
+{
+  "slug": "avilene-hummingbird-open-ring-green",
+  "name": "Avilene Hummingbird Open Ring — Green and Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 30.9,
+  "colors": [
+    "#408466"
+  ],
+  "colorNames": [
+    "Green and Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An open silver-tone ring with a hummingbird motif, a green accent and a delicate botanical end.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/avilene-hummingbird-open-ring-green/front.webp",
+    "/products/avilene-hummingbird-open-ring-green/back.webp",
+    "/products/avilene-hummingbird-open-ring-green/left.webp",
+    "/products/avilene-hummingbird-open-ring-green/right.webp"
+  ],
+  "stock": 23,
+  "unitCostUsd": 10.05,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812679542745",
+  "sourceColor": "TTR083"
+},
+{
+  "slug": "orielle-oval-stack-ring-set-silver",
+  "name": "Orielle Oval Stack Ring Set — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 35.9,
+  "colors": [
+    "#C2C5CD"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "description": "Two silver-tone rings to wear stacked or separately. One features a clear oval center stone with pavé shoulders, paired with a slim pavé band.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-oval-stack-ring-set-silver/front.webp",
+    "/products/orielle-oval-stack-ring-set-silver/back.webp",
+    "/products/orielle-oval-stack-ring-set-silver/left.webp",
+    "/products/orielle-oval-stack-ring-set-silver/right.webp"
+  ],
+  "stock": 62,
+  "unitCostUsd": 11.94,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812534225475",
+  "sourceColor": "Silver"
+},
+{
+  "slug": "lucette-six-prong-solitaire-studs-silver",
+  "name": "Lucette Six-Prong Solitaire Studs — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 242.9,
+  "colors": [
+    "#C2C5CD"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A pair of clear round solitaire studs with six-prong silver-tone settings and butterfly backs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lucette-six-prong-solitaire-studs-silver/front.webp",
+    "/products/lucette-six-prong-solitaire-studs-silver/back.webp",
+    "/products/lucette-six-prong-solitaire-studs-silver/left.webp",
+    "/products/lucette-six-prong-solitaire-studs-silver/right.webp"
+  ],
+  "stock": 7,
+  "unitCostUsd": 80.79,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256811844032190",
+  "sourceColor": "Silver"
+},
+{
+  "slug": "talienne-paperclip-layered-necklace-gold",
+  "name": "Talienne Paperclip Layered Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C9A35A"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A layered gold-tone necklace with a smooth, gently flattened upper strand and longer open paperclip links.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/talienne-paperclip-layered-necklace-gold/front.webp",
+    "/products/talienne-paperclip-layered-necklace-gold/back.webp",
+    "/products/talienne-paperclip-layered-necklace-gold/left.webp",
+    "/products/talienne-paperclip-layered-necklace-gold/right.webp"
+  ],
+  "stock": 1550,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C45 Gold"
+},
+{
+  "slug": "lunelle-moon-star-lariat-gold",
+  "name": "Lunelle Moon and Star Lariat — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 9.9,
+  "colors": [
+    "#CAAB66"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A delicate gold-tone lariat with a crescent at the junction and a small open star at the end of the drop.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lunelle-moon-star-lariat-gold/front.webp",
+    "/products/lunelle-moon-star-lariat-gold/back.webp",
+    "/products/lunelle-moon-star-lariat-gold/left.webp",
+    "/products/lunelle-moon-star-lariat-gold/right.webp"
+  ],
+  "stock": 637,
+  "unitCostUsd": 3.02,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256803691648246",
+  "sourceColor": "N319-01"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-gold-sky",
+  "name": "Marcielle Equestrian Square Scarf — Gold and Sky",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#D7A44D"
+  ],
+  "colorNames": [
+    "Gold and Sky"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A 70 × 70 cm satin-finish square scarf with equestrian motifs in gold, sky blue and cream, framed by a dark border.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-gold-sky/front.webp",
+    "/products/marcielle-equestrian-square-scarf-gold-sky/back.webp",
+    "/products/marcielle-equestrian-square-scarf-gold-sky/left.webp",
+    "/products/marcielle-equestrian-square-scarf-gold-sky/right.webp"
+  ],
+  "stock": 7,
+  "unitCostUsd": 5.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "1"
+},
+{
+  "slug": "fiorelle-daisy-ribbon-scarf-multi",
+  "name": "Fiorelle Daisy Ribbon Scarf — Multicolor",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 35.9,
+  "colors": [
+    "#DC6B61"
+  ],
+  "colorNames": [
+    "Multicolor"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A narrow, pointed-end scarf with a bright all-over daisy print. Tie it at the neck, around the hair or on a bag handle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/fiorelle-daisy-ribbon-scarf-multi/front.webp",
+    "/products/fiorelle-daisy-ribbon-scarf-multi/back.webp",
+    "/products/fiorelle-daisy-ribbon-scarf-multi/left.webp",
+    "/products/fiorelle-daisy-ribbon-scarf-multi/right.webp"
+  ],
+  "stock": 78,
+  "unitCostUsd": 11.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812628440067",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-white",
+  "name": "Aurelle Sheer Wrap Scarf — White",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#F0EEE6"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight white wrap with a sheer drape and a narrow finished edge.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-white/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-white/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-white/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-white/right.webp"
+  ],
+  "stock": 20,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
 }
 ];
 
@@ -42255,6 +42797,23 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "valerine-bow-cuff-satin-blouse-rose",
+  "dalienne-wide-pleat-bermuda-white",
+  "merielle-star-eyelet-denim-belt-blue",
+  "calvera-cone-stud-belt-black",
+  "sable-pyramid-stud-belt-black",
+  "odrina-round-stud-belt-coffee",
+  "virelle-graduated-stone-necklace-forest",
+  "naelle-halo-stud-earrings-sky",
+  "avilene-hummingbird-open-ring-green",
+  "orielle-oval-stack-ring-set-silver",
+  "lucette-six-prong-solitaire-studs-silver",
+  "talienne-paperclip-layered-necklace-gold",
+  "lunelle-moon-star-lariat-gold",
+  "marcielle-equestrian-square-scarf-gold-sky",
+  "fiorelle-daisy-ribbon-scarf-multi",
+  "aurelle-sheer-wrap-scarf-white",
+
   "maelle-contrast-collar-polo-mini-dress-black",
   "odelle-contrast-rib-polo-dress-royal-blue",
   "sorelle-striped-fringe-boucle-jacket-ivory",

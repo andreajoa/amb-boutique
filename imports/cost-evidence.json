@@ -237,6 +237,10 @@
    "landedCostUsd": 42.11,
    "source": "catalog-20261123-batch02-bindings.json"
   },
+  "aurelle-sheer-wrap-scarf-white": {
+   "landedCostUsd": 8.38,
+   "source": "catalog-20261123-batch74-bindings.json"
+  },
   "aurevella-strapless-floral-lace-gown-champagne": {
    "landedCostUsd": 132.99,
    "source": "catalog-20261123-batch40-bindings.json"
@@ -308,6 +312,10 @@
   "avessa-ruched-mesh-ankle-boot-black": {
    "landedCostUsd": 96.55,
    "source": "catalog-20261123-batch36-bindings.json"
+  },
+  "avilene-hummingbird-open-ring-green": {
+   "landedCostUsd": 10.05,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "azul-tile-swing-dress": {
    "landedCostUsd": 28.98,
@@ -472,6 +480,10 @@
   "calla-maxi-dress": {
    "landedCostUsd": 39.22,
    "source": "markup-3x-20261025 (pilot)"
+  },
+  "calvera-cone-stud-belt-black": {
+   "landedCostUsd": 32.19,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "camelia-blush-iris-dress": {
    "landedCostUsd": 44.59,
@@ -824,6 +836,10 @@
   "cosmo-swirl-swing-midi-dress": {
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
+  },
+  "dalienne-wide-pleat-bermuda-white": {
+   "landedCostUsd": 18.8,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "danelle-crease-front-wide-leg-trousers-black": {
    "landedCostUsd": 15.88,
@@ -1216,6 +1232,10 @@
   "fioranna-lantern-sleeve-midi-dress-white": {
    "landedCostUsd": 29.79,
    "source": "catalog-20261123-batch40-bindings.json"
+  },
+  "fiorelle-daisy-ribbon-scarf-multi": {
+   "landedCostUsd": 11.89,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "fiorelle-flower-button-knit-cardigan-butter-yellow": {
    "landedCostUsd": 25.68,
@@ -1733,6 +1753,10 @@
    "landedCostUsd": 85.21,
    "source": "catalog-20261123-batch30-bindings.json"
   },
+  "lucette-six-prong-solitaire-studs-silver": {
+   "landedCostUsd": 80.79,
+   "source": "catalog-20261123-batch74-bindings.json"
+  },
   "luma-utility-romper": {
    "landedCostUsd": 48.8,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -1744,6 +1768,10 @@
   "lumielle-sequin-slip-mini-dress-silver": {
    "landedCostUsd": 14.28,
    "source": "catalog-20261026-new-products-bindings.json"
+  },
+  "lunelle-moon-star-lariat-gold": {
+   "landedCostUsd": 3.02,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "lunessa-folded-bow-pump-black-10-5cm": {
    "landedCostUsd": 31.35,
@@ -1908,6 +1936,10 @@
   "mali-mudcloth-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-gold-sky": {
+   "landedCostUsd": 5.38,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "marena-frayed-hem-denim-shorts-red": {
    "landedCostUsd": 24.31,
@@ -2112,6 +2144,10 @@
   "merelle-patch-pocket-cropped-tweed-jacket-black": {
    "landedCostUsd": 43.18,
    "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "merielle-star-eyelet-denim-belt-blue": {
+   "landedCostUsd": 16.99,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "merovia-contrast-spot-mini-shirtdress-ivory-red": {
    "landedCostUsd": 32.49,
@@ -2320,6 +2356,10 @@
   "nadia-wide-leg-trousers": {
    "landedCostUsd": 29.53,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
+  },
+  "naelle-halo-stud-earrings-sky": {
+   "landedCostUsd": 46.99,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "nell-maxi-dress": {
    "landedCostUsd": 36.42,
@@ -2637,6 +2677,10 @@
    "landedCostUsd": 29.95,
    "source": "catalog-20261026-new-products-bindings.json"
   },
+  "odrina-round-stud-belt-coffee": {
+   "landedCostUsd": 13.24,
+   "source": "catalog-20261123-batch74-bindings.json"
+  },
   "olive-gingham-maxi-skirt-blue": {
    "landedCostUsd": 15.18,
    "source": "catalog-20261123-batch01-bindings.json"
@@ -2672,6 +2716,10 @@
   "oriana-green-satin-midi-dress": {
    "landedCostUsd": 21.94,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
+  },
+  "orielle-oval-stack-ring-set-silver": {
+   "landedCostUsd": 11.94,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "orielle-pleated-wide-leg-culottes-black": {
    "landedCostUsd": 25.34,
@@ -3105,6 +3153,10 @@
    "landedCostUsd": 35.13,
    "source": "cost-evidence-extra-20261028.json: price-audit-refresh 25/10 via all-codex-links (3256811432198463|black, 2026-10-25T03:00:01.514Z) · identidade confirmada"
   },
+  "sable-pyramid-stud-belt-black": {
+   "landedCostUsd": 12.48,
+   "source": "catalog-20261123-batch74-bindings.json"
+  },
   "safari-mixed-print-maxi-kaftan": {
    "landedCostUsd": 27.37,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
@@ -3397,6 +3449,10 @@
    "landedCostUsd": 33.47,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
   },
+  "talienne-paperclip-layered-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch74-bindings.json"
+  },
   "talisse-triple-zip-crossbody-bag-cherry-red": {
    "landedCostUsd": 11.58,
    "source": "catalog-20261123-batch37-bindings.json"
@@ -3504,6 +3560,10 @@
   "valeria-pink-tiered-mermaid-gown": {
    "landedCostUsd": 149.38,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-08-48.193261+00-00/analysis-2026-10-25T03-06-30.755854+00-00)"
+  },
+  "valerine-bow-cuff-satin-blouse-rose": {
+   "landedCostUsd": 23.88,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "vela-ivory-tailored-set": {
    "landedCostUsd": 47.35,
@@ -3664,6 +3724,10 @@
   "virelle-button-vest-wide-leg-set-warm-sand": {
    "landedCostUsd": 21.22,
    "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "virelle-graduated-stone-necklace-forest": {
+   "landedCostUsd": 61.69,
+   "source": "catalog-20261123-batch74-bindings.json"
   },
   "virelle-woven-crossbody-bag-berry-rose": {
    "landedCostUsd": 27.34,

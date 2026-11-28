@@ -2,6 +2,16 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
+      "slug": "valerine-bow-cuff-satin-blouse-rose",
+      "name": "Valerine Bow-Cuff Satin Blouse — Rose",
+      "image": "/products/valerine-bow-cuff-satin-blouse-rose/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A rose satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
+      "category": "Tops",
+      "arrivalRank": 1424,
+      "classification": "detected-model"
+    },
+    {
       "slug": "maelle-contrast-collar-polo-mini-dress-black",
       "name": "Maelle Contrast-Collar Polo Mini Dress — Black",
       "image": "/products/maelle-contrast-collar-polo-mini-dress-black/front.webp",
@@ -15,7 +25,7 @@
       "slug": "odelle-contrast-rib-polo-dress-royal-blue",
       "name": "Odelle Contrast Rib Polo Dress — Royal Blue",
       "image": "/products/odelle-contrast-rib-polo-dress-royal-blue/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A close-fitting royal-blue rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket.",
       "category": "Dresses",
       "arrivalRank": 1407,
@@ -29,16 +39,6 @@
       "copy": "An ivory cropped jacket with a textured striped bouclé weave, fringe trim and crystal-style floral buttons.",
       "category": "Tops",
       "arrivalRank": 1406,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "sorelle-scalloped-rib-knit-cardigan-black",
-      "name": "Sorelle Scalloped Rib-Knit Cardigan — Black",
-      "image": "/products/sorelle-scalloped-rib-knit-cardigan-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A slim rib-knit cardigan with a scalloped V-neckline, a button front and long sleeves.",
-      "category": "Knitwear",
-      "arrivalRank": 1405,
       "classification": "detected-model"
     }
   ]

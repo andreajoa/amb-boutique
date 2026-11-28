@@ -1,0 +1,320 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "valerine-bow-cuff-satin-blouse-rose",
+      "sourceProductId": "1005013287023070",
+      "sourceColor": "Pink",
+      "supplierId": "cmx0i4s6400w31rqnwc9hh8tu",
+      "sourceSkuIdsBySize": {
+        "S": "12000060789734840",
+        "M": "12000060789734844",
+        "L": "12000060789734848",
+        "XL": "12000060789734852",
+        "XXL": "12000060789734856"
+      },
+      "landedCostUsdBySize": {
+        "S": 23.18,
+        "M": 23.28,
+        "L": 23.41,
+        "XL": 23.54,
+        "XXL": 23.88
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 999
+      },
+      "retailPriceUsd": 71.9,
+      "verifiedAtUtc": "2026-11-28T20:43:43.597Z"
+    },
+    {
+      "slug": "dalienne-wide-pleat-bermuda-white",
+      "sourceProductId": "1005012453674957",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0i5tgb00xl1rqnzznq7pp8",
+      "sourceSkuIdsBySize": {
+        "S": "12000058400779316",
+        "M": "12000058400779317",
+        "L": "12000058400779318"
+      },
+      "landedCostUsdBySize": {
+        "S": 18.8,
+        "M": 18.8,
+        "L": 18.8
+      },
+      "stockBySize": {
+        "S": 977,
+        "M": 987,
+        "L": 989
+      },
+      "retailPriceUsd": 56.9,
+      "verifiedAtUtc": "2026-11-28T20:43:37.433Z"
+    },
+    {
+      "slug": "merielle-star-eyelet-denim-belt-blue",
+      "sourceProductId": "3256809987314799",
+      "sourceColor": "1pc-blue",
+      "supplierId": "cmx0kdsh702041rqnq00m2a41",
+      "sourceSkuIdsBySize": {
+        "105CM": "12000061345202652"
+      },
+      "landedCostUsdBySize": {
+        "105CM": 16.99
+      },
+      "stockBySize": {
+        "105CM": 5
+      },
+      "retailPriceUsd": 51.9,
+      "verifiedAtUtc": "2026-11-28T20:43:38.867Z"
+    },
+    {
+      "slug": "calvera-cone-stud-belt-black",
+      "sourceProductId": "3256811915366715",
+      "sourceColor": "black",
+      "supplierId": "cmx0kin71020h1rqnkrwghu8l",
+      "sourceSkuIdsBySize": {
+        "120cm": "12000057514173437"
+      },
+      "landedCostUsdBySize": {
+        "120cm": 32.19
+      },
+      "stockBySize": {
+        "120cm": 98
+      },
+      "retailPriceUsd": 96.9,
+      "verifiedAtUtc": "2026-11-28T20:43:39.434Z"
+    },
+    {
+      "slug": "sable-pyramid-stud-belt-black",
+      "sourceProductId": "3256813240561128",
+      "sourceColor": "Default",
+      "supplierId": "cmx0kkj0i020s1rqnaoguvx6a",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061101749438"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 12.48
+      },
+      "stockBySize": {
+        "One Size": 5
+      },
+      "retailPriceUsd": 37.9,
+      "verifiedAtUtc": "2026-11-28T20:43:38.873Z"
+    },
+    {
+      "slug": "odrina-round-stud-belt-coffee",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "Coffee",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "80": "12000059429293953",
+        "90": "12000059429293952",
+        "100": "12000059429293954",
+        "110": "12000059429293955"
+      },
+      "landedCostUsdBySize": {
+        "80": 13.24,
+        "90": 13.24,
+        "100": 13.24,
+        "110": 13.24
+      },
+      "stockBySize": {
+        "80": 20,
+        "90": 20,
+        "100": 20,
+        "110": 5
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-28T20:44:04.430Z"
+    },
+    {
+      "slug": "virelle-graduated-stone-necklace-forest",
+      "sourceProductId": "3256811986436938",
+      "sourceColor": "dark green",
+      "supplierId": "cmx0t9kvt028d1rqnw5zqqydu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057698274046"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 61.69
+      },
+      "stockBySize": {
+        "One Size": 14
+      },
+      "retailPriceUsd": 185.9,
+      "verifiedAtUtc": "2026-11-28T20:43:44.459Z"
+    },
+    {
+      "slug": "naelle-halo-stud-earrings-sky",
+      "sourceProductId": "3256811990712167",
+      "sourceColor": "blue",
+      "supplierId": "cmx0tdzf2028t1rqnt6yigsfn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057680821576"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 46.99
+      },
+      "stockBySize": {
+        "One Size": 31
+      },
+      "retailPriceUsd": 141.9,
+      "verifiedAtUtc": "2026-11-28T20:43:45.426Z"
+    },
+    {
+      "slug": "avilene-hummingbird-open-ring-green",
+      "sourceProductId": "3256812679542745",
+      "sourceColor": "TTR083",
+      "supplierId": "cmx0tf40202981rqnykgu2bfj",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059603782708"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 10.05
+      },
+      "stockBySize": {
+        "One Size": 23
+      },
+      "retailPriceUsd": 30.9,
+      "verifiedAtUtc": "2026-11-28T20:43:43.352Z"
+    },
+    {
+      "slug": "orielle-oval-stack-ring-set-silver",
+      "sourceProductId": "3256812534225475",
+      "sourceColor": "Silver",
+      "supplierId": "cmx0th54k029w1rqnhs6jkayf",
+      "sourceSkuIdsBySize": {
+        "5": "12000059163044495",
+        "6": "12000059163044497",
+        "7": "12000059163044499",
+        "8": "12000059163044501",
+        "9": "12000059163044503",
+        "10": "12000059163044505"
+      },
+      "landedCostUsdBySize": {
+        "5": 11.94,
+        "6": 11.94,
+        "7": 11.94,
+        "8": 11.94,
+        "9": 11.94,
+        "10": 11.94
+      },
+      "stockBySize": {
+        "5": 8,
+        "6": 14,
+        "7": 10,
+        "8": 10,
+        "9": 10,
+        "10": 10
+      },
+      "retailPriceUsd": 35.9,
+      "verifiedAtUtc": "2026-11-28T20:43:51.208Z"
+    },
+    {
+      "slug": "lucette-six-prong-solitaire-studs-silver",
+      "sourceProductId": "3256811844032190",
+      "sourceColor": "Silver",
+      "supplierId": "cmx0tiuoz02au1rqn1j2ruy7c",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057335128795"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 80.79
+      },
+      "stockBySize": {
+        "One Size": 7
+      },
+      "retailPriceUsd": 242.9,
+      "verifiedAtUtc": "2026-11-28T20:43:49.644Z"
+    },
+    {
+      "slug": "talienne-paperclip-layered-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C45 Gold",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057193"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 1550
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-28T20:43:56.373Z"
+    },
+    {
+      "slug": "lunelle-moon-star-lariat-gold",
+      "sourceProductId": "3256803691648246",
+      "sourceColor": "N319-01",
+      "supplierId": "cmx0ttjk802e51rqnkmqspfdp",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027373606865"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 3.02
+      },
+      "stockBySize": {
+        "One Size": 637
+      },
+      "retailPriceUsd": 9.9,
+      "verifiedAtUtc": "2026-11-28T20:44:55.603Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-gold-sky",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "1",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000038948996585"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.38
+      },
+      "stockBySize": {
+        "70x70cm": 7
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-28T20:44:59.402Z"
+    },
+    {
+      "slug": "fiorelle-daisy-ribbon-scarf-multi",
+      "sourceProductId": "3256812628440067",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u0xko02fq1rqnwfegxwx6",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059394021782"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 11.89
+      },
+      "stockBySize": {
+        "One Size": 78
+      },
+      "retailPriceUsd": 35.9,
+      "verifiedAtUtc": "2026-11-28T20:45:02.903Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-white",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142751"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 20
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-28T20:45:06.562Z"
+    }
+  ]
+}
