@@ -1,0 +1,233 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "valerine-bow-cuff-satin-blouse-champagne",
+      "sourceProductId": "1005013287023070",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0i4s6400w31rqnwc9hh8tu",
+      "sourceSkuIdsBySize": {
+        "S": "12000060789734839",
+        "M": "12000060789734843",
+        "L": "12000060789734847",
+        "XL": "12000060789734851",
+        "XXL": "12000060789734855"
+      },
+      "landedCostUsdBySize": {
+        "S": 23.18,
+        "M": 23.28,
+        "L": 23.41,
+        "XL": 23.54,
+        "XXL": 23.74
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000
+      },
+      "retailPriceUsd": 71.9,
+      "verifiedAtUtc": "2026-11-28T21:12:46.441Z"
+    },
+    {
+      "slug": "valerine-bow-cuff-satin-blouse-pearl-white",
+      "sourceProductId": "1005013287023070",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0i4s6400w31rqnwc9hh8tu",
+      "sourceSkuIdsBySize": {
+        "S": "12000060789734842",
+        "M": "12000060789734846",
+        "L": "12000060789734850",
+        "XL": "12000060789734854",
+        "XXL": "12000060789734858"
+      },
+      "landedCostUsdBySize": {
+        "S": 23.18,
+        "M": 23.28,
+        "L": 23.41,
+        "XL": 23.54,
+        "XXL": 23.74
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000
+      },
+      "retailPriceUsd": 71.9,
+      "verifiedAtUtc": "2026-11-28T21:12:46.441Z"
+    },
+    {
+      "slug": "valerine-bow-cuff-satin-blouse-black",
+      "sourceProductId": "1005013287023070",
+      "sourceColor": "black",
+      "supplierId": "cmx0i4s6400w31rqnwc9hh8tu",
+      "sourceSkuIdsBySize": {
+        "S": "12000060789734841",
+        "M": "12000060789734845",
+        "L": "12000060789734849",
+        "XL": "12000060789734853",
+        "XXL": "12000060789734857"
+      },
+      "landedCostUsdBySize": {
+        "S": 23.18,
+        "M": 23.28,
+        "L": 23.41,
+        "XL": 23.54,
+        "XXL": 23.74
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000
+      },
+      "retailPriceUsd": 71.9,
+      "verifiedAtUtc": "2026-11-28T21:12:46.441Z"
+    },
+    {
+      "slug": "dalienne-wide-pleat-bermuda-black",
+      "sourceProductId": "1005012453674957",
+      "sourceColor": "black",
+      "supplierId": "cmx0i5tgb00xl1rqnzznq7pp8",
+      "sourceSkuIdsBySize": {
+        "S": "12000058400779313",
+        "M": "12000058400779314",
+        "L": "12000058400779315"
+      },
+      "landedCostUsdBySize": {
+        "S": 18.8,
+        "M": 18.8,
+        "L": 18.8
+      },
+      "stockBySize": {
+        "S": 959,
+        "M": 962,
+        "L": 979
+      },
+      "retailPriceUsd": 56.9,
+      "verifiedAtUtc": "2026-11-28T21:12:45.830Z"
+    },
+    {
+      "slug": "odelle-contrast-rib-polo-dress-black",
+      "sourceProductId": "1005011802541031",
+      "sourceColor": "BLACK",
+      "supplierId": "cmx0gh89s008v1rqn5w08ylcy",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000056616910677"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 13.28
+      },
+      "stockBySize": {
+        "One Size": 3
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-28T21:12:45.017Z"
+    },
+    {
+      "slug": "odelle-contrast-rib-polo-dress-white",
+      "sourceProductId": "1005011802541031",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0gh89s008v1rqn5w08ylcy",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000056616910674"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 13.18
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-28T21:12:45.017Z"
+    },
+    {
+      "slug": "odelle-contrast-rib-polo-dress-warm-cream",
+      "sourceProductId": "1005011802541031",
+      "sourceColor": "XINGSE",
+      "supplierId": "cmx0gh89s008v1rqn5w08ylcy",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000056616910675"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 13.18
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-28T21:12:45.017Z"
+    },
+    {
+      "slug": "odelle-contrast-rib-polo-dress-taupe",
+      "sourceProductId": "1005011802541031",
+      "sourceColor": "KAKI",
+      "supplierId": "cmx0gh89s008v1rqn5w08ylcy",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000056616910676"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 13.64
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 41.9,
+      "verifiedAtUtc": "2026-11-28T21:12:45.017Z"
+    },
+    {
+      "slug": "odelle-contrast-rib-polo-dress-rose-pink",
+      "sourceProductId": "1005011802541031",
+      "sourceColor": "Pink",
+      "supplierId": "cmx0gh89s008v1rqn5w08ylcy",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000056616910678"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 13.74
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 41.9,
+      "verifiedAtUtc": "2026-11-28T21:12:45.017Z"
+    },
+    {
+      "slug": "orielle-oval-stack-ring-set-gold",
+      "sourceProductId": "3256812534225475",
+      "sourceColor": "Gold",
+      "supplierId": "cmx0th54k029w1rqnhs6jkayf",
+      "sourceSkuIdsBySize": {
+        "5": "12000059163044496",
+        "6": "12000059163044498",
+        "7": "12000059163044500",
+        "8": "12000059163044502",
+        "9": "12000059163044504",
+        "10": "12000059163044506"
+      },
+      "landedCostUsdBySize": {
+        "5": 11.94,
+        "6": 11.94,
+        "7": 11.94,
+        "8": 11.94,
+        "9": 11.94,
+        "10": 11.94
+      },
+      "stockBySize": {
+        "5": 10,
+        "6": 10,
+        "7": 8,
+        "8": 10,
+        "9": 10,
+        "10": 10
+      },
+      "retailPriceUsd": 35.9,
+      "verifiedAtUtc": "2026-11-28T21:12:46.299Z"
+    }
+  ]
+}

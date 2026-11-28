@@ -42788,6 +42788,355 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256812658840320",
   "sourceColor": "Multicolor"
+},
+{
+  "slug": "valerine-bow-cuff-satin-blouse-champagne",
+  "name": "Valerine Bow-Cuff Satin Blouse — Champagne",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 71.9,
+  "colors": [
+    "#C9B29B"
+  ],
+  "colorNames": [
+    "Champagne"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A champagne satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/valerine-bow-cuff-satin-blouse-champagne/front.webp",
+    "/products/valerine-bow-cuff-satin-blouse-champagne/back.webp",
+    "/products/valerine-bow-cuff-satin-blouse-champagne/left.webp",
+    "/products/valerine-bow-cuff-satin-blouse-champagne/right.webp"
+  ],
+  "stock": 5000,
+  "unitCostUsd": 23.74,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013287023070",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "valerine-bow-cuff-satin-blouse-pearl-white",
+  "name": "Valerine Bow-Cuff Satin Blouse — Pearl White",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 71.9,
+  "colors": [
+    "#F0E9DF"
+  ],
+  "colorNames": [
+    "Pearl White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A pearl-white satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/valerine-bow-cuff-satin-blouse-pearl-white/front.webp",
+    "/products/valerine-bow-cuff-satin-blouse-pearl-white/back.webp",
+    "/products/valerine-bow-cuff-satin-blouse-pearl-white/left.webp",
+    "/products/valerine-bow-cuff-satin-blouse-pearl-white/right.webp"
+  ],
+  "stock": 5000,
+  "unitCostUsd": 23.74,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013287023070",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "valerine-bow-cuff-satin-blouse-black",
+  "name": "Valerine Bow-Cuff Satin Blouse — Black",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 71.9,
+  "colors": [
+    "#242326"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A black satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/valerine-bow-cuff-satin-blouse-black/front.webp",
+    "/products/valerine-bow-cuff-satin-blouse-black/back.webp",
+    "/products/valerine-bow-cuff-satin-blouse-black/left.webp",
+    "/products/valerine-bow-cuff-satin-blouse-black/right.webp"
+  ],
+  "stock": 5000,
+  "unitCostUsd": 23.74,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013287023070",
+  "sourceColor": "black"
+},
+{
+  "slug": "dalienne-wide-pleat-bermuda-black",
+  "name": "Dalienne Wide-Pleat Bermuda Shorts — Black",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 56.9,
+  "colors": [
+    "#242328"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "Black high-rise Bermuda shorts with a wide knee-length leg, front pleats and slanted pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/dalienne-wide-pleat-bermuda-black/front.webp",
+    "/products/dalienne-wide-pleat-bermuda-black/back.webp",
+    "/products/dalienne-wide-pleat-bermuda-black/left.webp",
+    "/products/dalienne-wide-pleat-bermuda-black/right.webp"
+  ],
+  "stock": 2900,
+  "unitCostUsd": 18.8,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012453674957",
+  "sourceColor": "black"
+},
+{
+  "slug": "odelle-contrast-rib-polo-dress-black",
+  "name": "Odelle Contrast Rib Polo Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#252428"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A close-fitting black rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket. Offered in the supplier's single size.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odelle-contrast-rib-polo-dress-black/front.webp",
+    "/products/odelle-contrast-rib-polo-dress-black/back.webp",
+    "/products/odelle-contrast-rib-polo-dress-black/left.webp",
+    "/products/odelle-contrast-rib-polo-dress-black/right.webp"
+  ],
+  "stock": 3,
+  "unitCostUsd": 13.28,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011802541031",
+  "sourceColor": "BLACK"
+},
+{
+  "slug": "odelle-contrast-rib-polo-dress-white",
+  "name": "Odelle Contrast Rib Polo Dress — White",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#F1ECE2"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A close-fitting white rib-knit dress with short sleeves, a dark-trimmed polo collar and a slim button placket. Offered in the supplier's single size.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odelle-contrast-rib-polo-dress-white/front.webp",
+    "/products/odelle-contrast-rib-polo-dress-white/back.webp",
+    "/products/odelle-contrast-rib-polo-dress-white/left.webp",
+    "/products/odelle-contrast-rib-polo-dress-white/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 13.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011802541031",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "odelle-contrast-rib-polo-dress-warm-cream",
+  "name": "Odelle Contrast Rib Polo Dress — Warm Cream",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#D8C8AC"
+  ],
+  "colorNames": [
+    "Warm Cream"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A close-fitting warm cream rib-knit dress with short sleeves, a dark-trimmed polo collar and a slim button placket. Offered in the supplier's single size.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odelle-contrast-rib-polo-dress-warm-cream/front.webp",
+    "/products/odelle-contrast-rib-polo-dress-warm-cream/back.webp",
+    "/products/odelle-contrast-rib-polo-dress-warm-cream/left.webp",
+    "/products/odelle-contrast-rib-polo-dress-warm-cream/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 13.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011802541031",
+  "sourceColor": "XINGSE"
+},
+{
+  "slug": "odelle-contrast-rib-polo-dress-taupe",
+  "name": "Odelle Contrast Rib Polo Dress — Taupe",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 41.9,
+  "colors": [
+    "#86736A"
+  ],
+  "colorNames": [
+    "Taupe"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A close-fitting taupe rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket. Offered in the supplier's single size.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odelle-contrast-rib-polo-dress-taupe/front.webp",
+    "/products/odelle-contrast-rib-polo-dress-taupe/back.webp",
+    "/products/odelle-contrast-rib-polo-dress-taupe/left.webp",
+    "/products/odelle-contrast-rib-polo-dress-taupe/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 13.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011802541031",
+  "sourceColor": "KAKI"
+},
+{
+  "slug": "odelle-contrast-rib-polo-dress-rose-pink",
+  "name": "Odelle Contrast Rib Polo Dress — Rose Pink",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 41.9,
+  "colors": [
+    "#C68D97"
+  ],
+  "colorNames": [
+    "Rose Pink"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A close-fitting rose-pink rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket. Offered in the supplier's single size.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/odelle-contrast-rib-polo-dress-rose-pink/front.webp",
+    "/products/odelle-contrast-rib-polo-dress-rose-pink/back.webp",
+    "/products/odelle-contrast-rib-polo-dress-rose-pink/left.webp",
+    "/products/odelle-contrast-rib-polo-dress-rose-pink/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 13.74,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011802541031",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "orielle-oval-stack-ring-set-gold",
+  "name": "Orielle Oval Stack Ring Set — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 35.9,
+  "colors": [
+    "#CFA658"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "description": "Two gold-tone rings to wear stacked or separately. One features a clear oval center stone with pavé shoulders, paired with a slim pavé band.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-oval-stack-ring-set-gold/front.webp",
+    "/products/orielle-oval-stack-ring-set-gold/back.webp",
+    "/products/orielle-oval-stack-ring-set-gold/left.webp",
+    "/products/orielle-oval-stack-ring-set-gold/right.webp"
+  ],
+  "stock": 58,
+  "unitCostUsd": 11.94,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812534225475",
+  "sourceColor": "Gold"
 }
 ];
 
@@ -42797,6 +43146,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "valerine-bow-cuff-satin-blouse-champagne",
+  "valerine-bow-cuff-satin-blouse-pearl-white",
+  "valerine-bow-cuff-satin-blouse-black",
+  "dalienne-wide-pleat-bermuda-black",
+  "odelle-contrast-rib-polo-dress-black",
+  "odelle-contrast-rib-polo-dress-white",
+  "odelle-contrast-rib-polo-dress-warm-cream",
+  "odelle-contrast-rib-polo-dress-taupe",
+  "odelle-contrast-rib-polo-dress-rose-pink",
+  "orielle-oval-stack-ring-set-gold",
+
   "valerine-bow-cuff-satin-blouse-rose",
   "dalienne-wide-pleat-bermuda-white",
   "merielle-star-eyelet-denim-belt-blue",

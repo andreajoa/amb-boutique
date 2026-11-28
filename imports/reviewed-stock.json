@@ -6783,5 +6783,74 @@
   "stockBySize": {
    "One Size": 20
   }
+ },
+ "valerine-bow-cuff-satin-blouse-champagne": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000
+  }
+ },
+ "valerine-bow-cuff-satin-blouse-pearl-white": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000
+  }
+ },
+ "valerine-bow-cuff-satin-blouse-black": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000
+  }
+ },
+ "dalienne-wide-pleat-bermuda-black": {
+  "stockBySize": {
+   "S": 959,
+   "M": 962,
+   "L": 979
+  }
+ },
+ "odelle-contrast-rib-polo-dress-black": {
+  "stockBySize": {
+   "One Size": 3
+  }
+ },
+ "odelle-contrast-rib-polo-dress-white": {
+  "stockBySize": {
+   "One Size": 1
+  }
+ },
+ "odelle-contrast-rib-polo-dress-warm-cream": {
+  "stockBySize": {
+   "One Size": 1
+  }
+ },
+ "odelle-contrast-rib-polo-dress-taupe": {
+  "stockBySize": {
+   "One Size": 1
+  }
+ },
+ "odelle-contrast-rib-polo-dress-rose-pink": {
+  "stockBySize": {
+   "One Size": 1
+  }
+ },
+ "orielle-oval-stack-ring-set-gold": {
+  "stockBySize": {
+   "5": 10,
+   "6": 10,
+   "7": 8,
+   "8": 10,
+   "9": 10,
+   "10": 10
+  }
  }
 }
