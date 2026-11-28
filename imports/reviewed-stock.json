@@ -6586,5 +6586,86 @@
    "M": 300,
    "S": 300
   }
+ },
+ "sorelle-scalloped-rib-knit-cardigan-black": {
+  "stockBySize": {
+   "XXL": 100,
+   "L": 100,
+   "XL": 100,
+   "S": 100,
+   "M": 100
+  }
+ },
+ "lorette-floral-openwork-button-cardigan-apricot": {
+  "stockBySize": {
+   "One Size": 186
+  }
+ },
+ "danelle-crease-front-wide-leg-trousers-petal-pink": {
+  "stockBySize": {
+   "XL": 3,
+   "M": 2,
+   "L": 2,
+   "S": 4
+  }
+ },
+ "merelle-patch-pocket-cropped-tweed-jacket-black": {
+  "stockBySize": {
+   "XS": 100,
+   "M": 100,
+   "S": 98,
+   "L": 99
+  }
+ },
+ "lianelle-ruffle-trim-knit-cardigan-bright-blue": {
+  "stockBySize": {
+   "M": 200,
+   "L": 200,
+   "XL": 200,
+   "XXL": 200,
+   "XXXL": 200
+  }
+ },
+ "lianelle-ruffle-trim-knit-cardigan-burgundy": {
+  "stockBySize": {
+   "XXL": 200,
+   "XXXL": 200,
+   "M": 200,
+   "L": 200,
+   "XL": 200
+  }
+ },
+ "celinne-ditsy-floral-tiered-midi-dress-dusty-rose": {
+  "stockBySize": {
+   "XXXL": 300,
+   "XXL": 300,
+   "XL": 300,
+   "L": 300,
+   "M": 300,
+   "S": 300
+  }
+ },
+ "verelle-cuffed-relaxed-shorts-olive": {
+  "stockBySize": {
+   "M": 6661,
+   "L": 6661,
+   "S": 6666,
+   "XL": 6659,
+   "XXL": 6660
+  }
+ },
+ "verelle-cuffed-relaxed-shorts-midnight-blue": {
+  "stockBySize": {
+   "L": 6659,
+   "XL": 6656,
+   "S": 6666,
+   "M": 6658,
+   "XXL": 6663
+  }
+ },
+ "morielle-patterned-flap-top-handle-satchel-brown": {
+  "stockBySize": {
+   "One Size": 297
+  }
  }
 }

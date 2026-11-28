@@ -1,0 +1,269 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "sorelle-scalloped-rib-knit-cardigan-black",
+      "sourceProductId": "1005010764964942",
+      "sourceColor": "black",
+      "supplierId": "cmx0jm2ff01ei1rqng1vofx1e",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000053431941940",
+        "L": "12000053431941938",
+        "XL": "12000053431941939",
+        "S": "12000053431941936",
+        "M": "12000053431941937"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 35.82,
+        "L": 35.82,
+        "XL": 35.82,
+        "S": 35.82,
+        "M": 35.82
+      },
+      "stockBySize": {
+        "XXL": 100,
+        "L": 100,
+        "XL": 100,
+        "S": 100,
+        "M": 100
+      },
+      "retailPriceUsd": 107.9,
+      "verifiedAtUtc": "2026-11-28T15:06:17.137Z"
+    },
+    {
+      "slug": "lorette-floral-openwork-button-cardigan-apricot",
+      "sourceProductId": "1005008052881117",
+      "sourceColor": "Floral Apricot",
+      "supplierId": "cmx0iwvhx01881rqnc055k3xh",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057616949722"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 22.01
+      },
+      "stockBySize": {
+        "One Size": 186
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-28T14:46:37.051Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-petal-pink",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Pink",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058646029956",
+        "M": "12000058646029954",
+        "L": "12000058646029955",
+        "S": "12000058646029953"
+      },
+      "landedCostUsdBySize": {
+        "XL": 15.84,
+        "M": 14.84,
+        "L": 15.38,
+        "S": 15.08
+      },
+      "stockBySize": {
+        "XL": 3,
+        "M": 2,
+        "L": 2,
+        "S": 4
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-28T15:08:23.315Z"
+    },
+    {
+      "slug": "merelle-patch-pocket-cropped-tweed-jacket-black",
+      "sourceProductId": "1005012950658290",
+      "sourceColor": "black",
+      "supplierId": "cmx0jpnez01qv1rqnsba8rzvi",
+      "sourceSkuIdsBySize": {
+        "XS": "12000059805575747",
+        "M": "12000059805575749",
+        "S": "12000059805575748",
+        "L": "12000059805575750"
+      },
+      "landedCostUsdBySize": {
+        "XS": 43.18,
+        "M": 43.18,
+        "S": 43.18,
+        "L": 43.18
+      },
+      "stockBySize": {
+        "XS": 100,
+        "M": 100,
+        "S": 98,
+        "L": 99
+      },
+      "retailPriceUsd": 129.9,
+      "verifiedAtUtc": "2026-11-28T15:08:59.354Z"
+    },
+    {
+      "slug": "lianelle-ruffle-trim-knit-cardigan-bright-blue",
+      "sourceProductId": "1005013231436294",
+      "sourceColor": "blue",
+      "supplierId": "cmx0jq1u301rv1rqnd4cvzq81",
+      "sourceSkuIdsBySize": {
+        "M": "12000060555123932",
+        "L": "12000060555123933",
+        "XL": "12000060555123934",
+        "XXL": "12000060555123935",
+        "XXXL": "12000060555123936"
+      },
+      "landedCostUsdBySize": {
+        "M": 30.64,
+        "L": 30.64,
+        "XL": 30.64,
+        "XXL": 30.64,
+        "XXXL": 30.64
+      },
+      "stockBySize": {
+        "M": 200,
+        "L": 200,
+        "XL": 200,
+        "XXL": 200,
+        "XXXL": 200
+      },
+      "retailPriceUsd": 92.9,
+      "verifiedAtUtc": "2026-11-28T15:09:22.527Z"
+    },
+    {
+      "slug": "lianelle-ruffle-trim-knit-cardigan-burgundy",
+      "sourceProductId": "1005013231436294",
+      "sourceColor": "Burgundy",
+      "supplierId": "cmx0jq1u301rv1rqnd4cvzq81",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000060555123940",
+        "XXXL": "12000060555123941",
+        "M": "12000060555123937",
+        "L": "12000060555123938",
+        "XL": "12000060555123939"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 30.64,
+        "XXXL": 30.64,
+        "M": 30.64,
+        "L": 30.64,
+        "XL": 30.64
+      },
+      "stockBySize": {
+        "XXL": 200,
+        "XXXL": 200,
+        "M": 200,
+        "L": 200,
+        "XL": 200
+      },
+      "retailPriceUsd": 92.9,
+      "verifiedAtUtc": "2026-11-28T15:09:22.527Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-dusty-rose",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "Pink flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004146",
+        "XXL": "12000059521004145",
+        "XL": "12000059521004144",
+        "L": "12000059521004143",
+        "M": "12000059521004142",
+        "S": "12000059521004141"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 300,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-28T15:10:01.714Z"
+    },
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-olive",
+      "sourceProductId": "1005011783756331",
+      "sourceColor": "army green",
+      "supplierId": "cmx0jrhgn01xw1rqn5e8u8191",
+      "sourceSkuIdsBySize": {
+        "M": "12000056537531374",
+        "L": "12000056537531375",
+        "S": "12000056537531373",
+        "XL": "12000056537531376",
+        "XXL": "12000056537531377"
+      },
+      "landedCostUsdBySize": {
+        "M": 17.04,
+        "L": 17.04,
+        "S": 17.21,
+        "XL": 17.28,
+        "XXL": 17.38
+      },
+      "stockBySize": {
+        "M": 6661,
+        "L": 6661,
+        "S": 6666,
+        "XL": 6659,
+        "XXL": 6660
+      },
+      "retailPriceUsd": 52.9,
+      "verifiedAtUtc": "2026-11-28T15:10:36.434Z"
+    },
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-midnight-blue",
+      "sourceProductId": "1005011783756331",
+      "sourceColor": "DEEP BLUE",
+      "supplierId": "cmx0jrhgn01xw1rqn5e8u8191",
+      "sourceSkuIdsBySize": {
+        "L": "12000056537531390",
+        "XL": "12000056537531391",
+        "S": "12000056537531388",
+        "M": "12000056537531389",
+        "XXL": "12000056537531392"
+      },
+      "landedCostUsdBySize": {
+        "L": 17.24,
+        "XL": 17.28,
+        "S": 17.21,
+        "M": 17.04,
+        "XXL": 17.32
+      },
+      "stockBySize": {
+        "L": 6659,
+        "XL": 6656,
+        "S": 6666,
+        "M": 6658,
+        "XXL": 6663
+      },
+      "retailPriceUsd": 52.9,
+      "verifiedAtUtc": "2026-11-28T15:10:36.434Z"
+    },
+    {
+      "slug": "morielle-patterned-flap-top-handle-satchel-brown",
+      "sourceProductId": "1005012916398308",
+      "sourceColor": "Brown",
+      "supplierId": "cmx0jnor801k11rqnopw8itru",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059700999796"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 24.35
+      },
+      "stockBySize": {
+        "One Size": 297
+      },
+      "retailPriceUsd": 73.9,
+      "verifiedAtUtc": "2026-11-28T15:07:27.793Z"
+    }
+  ]
+}

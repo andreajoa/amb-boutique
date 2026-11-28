@@ -41778,6 +41778,368 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012839011342",
   "sourceColor": "Green flower"
+},
+{
+  "slug": "sorelle-scalloped-rib-knit-cardigan-black",
+  "name": "Sorelle Scalloped Rib-Knit Cardigan — Black",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 107.9,
+  "colors": [
+    "#212123"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A slim rib-knit cardigan with a scalloped V-neckline, a button front and long sleeves.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/sorelle-scalloped-rib-knit-cardigan-black/front.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-black/back.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-black/left.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-black/right.webp"
+  ],
+  "stock": 500,
+  "unitCostUsd": 35.82,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010764964942",
+  "sourceColor": "black"
+},
+{
+  "slug": "lorette-floral-openwork-button-cardigan-apricot",
+  "name": "Lorette Floral Openwork Button Cardigan — Apricot",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#C5A78E"
+  ],
+  "colorNames": [
+    "Apricot"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An apricot openwork cardigan with large floral motifs, a button front and scalloped edges at the hem and cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorette-floral-openwork-button-cardigan-apricot/front.webp",
+    "/products/lorette-floral-openwork-button-cardigan-apricot/back.webp",
+    "/products/lorette-floral-openwork-button-cardigan-apricot/left.webp",
+    "/products/lorette-floral-openwork-button-cardigan-apricot/right.webp"
+  ],
+  "stock": 186,
+  "unitCostUsd": 22.01,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008052881117",
+  "sourceColor": "Floral Apricot"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-petal-pink",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Petal Pink",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#DFC5CB"
+  ],
+  "colorNames": [
+    "Petal Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with front creases and a straight wide leg.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-petal-pink/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-petal-pink/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-petal-pink/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-petal-pink/right.webp"
+  ],
+  "stock": 11,
+  "unitCostUsd": 15.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "merelle-patch-pocket-cropped-tweed-jacket-black",
+  "name": "Merelle Patch-Pocket Cropped Tweed Jacket — Black",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 129.9,
+  "colors": [
+    "#232225"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A cropped black tweed jacket with a round neckline, low patch pockets and gold-tone buttons.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merelle-patch-pocket-cropped-tweed-jacket-black/front.webp",
+    "/products/merelle-patch-pocket-cropped-tweed-jacket-black/back.webp",
+    "/products/merelle-patch-pocket-cropped-tweed-jacket-black/left.webp",
+    "/products/merelle-patch-pocket-cropped-tweed-jacket-black/right.webp"
+  ],
+  "stock": 397,
+  "unitCostUsd": 43.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012950658290",
+  "sourceColor": "black"
+},
+{
+  "slug": "lianelle-ruffle-trim-knit-cardigan-bright-blue",
+  "name": "Lianelle Ruffle-Trim Knit Cardigan — Bright Blue",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 92.9,
+  "colors": [
+    "#3E8EBB"
+  ],
+  "colorNames": [
+    "Bright Blue"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A blue button-front cardigan with pale ruffle trim at the round neckline and cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lianelle-ruffle-trim-knit-cardigan-bright-blue/front.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-bright-blue/back.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-bright-blue/left.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-bright-blue/right.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 30.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013231436294",
+  "sourceColor": "blue"
+},
+{
+  "slug": "lianelle-ruffle-trim-knit-cardigan-burgundy",
+  "name": "Lianelle Ruffle-Trim Knit Cardigan — Burgundy",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 92.9,
+  "colors": [
+    "#712F38"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A burgundy button-front cardigan with pale ruffle trim at the round neckline and cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lianelle-ruffle-trim-knit-cardigan-burgundy/front.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-burgundy/back.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-burgundy/left.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-burgundy/right.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 30.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013231436294",
+  "sourceColor": "Burgundy"
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-dusty-rose",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Dusty Rose Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#A9797D"
+  ],
+  "colorNames": [
+    "Dusty Rose Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A dusty rose floral midi dress with a square neckline, short puff sleeves and a tiered skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-dusty-rose/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-dusty-rose/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-dusty-rose/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-dusty-rose/right.webp"
+  ],
+  "stock": 1800,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "Pink flower"
+},
+{
+  "slug": "verelle-cuffed-relaxed-shorts-olive",
+  "name": "Verelle Cuffed Relaxed Shorts — Olive",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 52.9,
+  "colors": [
+    "#797D61"
+  ],
+  "colorNames": [
+    "Olive"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "Relaxed olive shorts with turned-up hems, angled side pockets and a gathered back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verelle-cuffed-relaxed-shorts-olive/front.webp",
+    "/products/verelle-cuffed-relaxed-shorts-olive/back.webp",
+    "/products/verelle-cuffed-relaxed-shorts-olive/left.webp",
+    "/products/verelle-cuffed-relaxed-shorts-olive/right.webp"
+  ],
+  "stock": 33307,
+  "unitCostUsd": 17.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011783756331",
+  "sourceColor": "army green"
+},
+{
+  "slug": "verelle-cuffed-relaxed-shorts-midnight-blue",
+  "name": "Verelle Cuffed Relaxed Shorts — Midnight Blue",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 52.9,
+  "colors": [
+    "#29354C"
+  ],
+  "colorNames": [
+    "Midnight Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "Relaxed midnight-blue shorts with turned-up hems, angled side pockets and a gathered back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verelle-cuffed-relaxed-shorts-midnight-blue/front.webp",
+    "/products/verelle-cuffed-relaxed-shorts-midnight-blue/back.webp",
+    "/products/verelle-cuffed-relaxed-shorts-midnight-blue/left.webp",
+    "/products/verelle-cuffed-relaxed-shorts-midnight-blue/right.webp"
+  ],
+  "stock": 33302,
+  "unitCostUsd": 17.32,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011783756331",
+  "sourceColor": "DEEP BLUE"
+},
+{
+  "slug": "morielle-patterned-flap-top-handle-satchel-brown",
+  "name": "Morielle Patterned Flap Top-Handle Satchel — Brown",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 73.9,
+  "colors": [
+    "#584637"
+  ],
+  "colorNames": [
+    "Brown"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A compact brown top-handle satchel with a printed body, a smooth flap and a detachable shoulder strap.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/morielle-patterned-flap-top-handle-satchel-brown/front.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-brown/back.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-brown/left.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-brown/right.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-brown/inside.webp"
+  ],
+  "stock": 297,
+  "unitCostUsd": 24.35,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012916398308",
+  "sourceColor": "Brown"
 }
 ];
 
@@ -41787,6 +42149,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "sorelle-scalloped-rib-knit-cardigan-black",
+  "lorette-floral-openwork-button-cardigan-apricot",
+  "danelle-crease-front-wide-leg-trousers-petal-pink",
+  "merelle-patch-pocket-cropped-tweed-jacket-black",
+  "lianelle-ruffle-trim-knit-cardigan-bright-blue",
+  "lianelle-ruffle-trim-knit-cardigan-burgundy",
+  "celinne-ditsy-floral-tiered-midi-dress-dusty-rose",
+  "verelle-cuffed-relaxed-shorts-olive",
+  "verelle-cuffed-relaxed-shorts-midnight-blue",
+  "morielle-patterned-flap-top-handle-satchel-brown",
+
   "sorelle-scalloped-rib-knit-cardigan-midnight-navy",
   "orielle-pleated-wide-leg-culottes-oat",
   "orielle-pleated-wide-leg-culottes-black",

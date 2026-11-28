@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and cropped shorts).",
   "looks": [
     {
-      "slug": "sorelle-scalloped-rib-knit-cardigan-midnight-navy",
-      "name": "Sorelle Scalloped Rib-Knit Cardigan — Midnight Navy",
-      "image": "/products/sorelle-scalloped-rib-knit-cardigan-midnight-navy/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "slug": "sorelle-scalloped-rib-knit-cardigan-black",
+      "name": "Sorelle Scalloped Rib-Knit Cardigan — Black",
+      "image": "/products/sorelle-scalloped-rib-knit-cardigan-black/front.webp",
+      "eyebrow": "AFTER DARK",
       "copy": "A slim rib-knit cardigan with a scalloped V-neckline, a button front and long sleeves.",
       "category": "Knitwear",
-      "arrivalRank": 1395,
+      "arrivalRank": 1405,
       "classification": "detected-model"
     },
     {
-      "slug": "orielle-pleated-wide-leg-culottes-oat",
-      "name": "Orielle Pleated Wide-Leg Culottes — Oat Beige",
-      "image": "/products/orielle-pleated-wide-leg-culottes-oat/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
-      "copy": "A high-rise pair of cropped wide-leg trousers with front pleats and angled side pockets.",
-      "category": "Pants",
-      "arrivalRank": 1394,
+      "slug": "lorette-floral-openwork-button-cardigan-apricot",
+      "name": "Lorette Floral Openwork Button Cardigan — Apricot",
+      "image": "/products/lorette-floral-openwork-button-cardigan-apricot/front.webp",
+      "eyebrow": "THE PRINT EDIT",
+      "copy": "An apricot openwork cardigan with large floral motifs, a button front and scalloped edges at the hem and cuffs.",
+      "category": "Knitwear",
+      "arrivalRank": 1404,
       "classification": "detected-model"
     },
     {
-      "slug": "mirelle-satin-maxi-skirt-cocoa",
-      "name": "Mirelle Satin Maxi Skirt — Cocoa",
-      "image": "/products/mirelle-satin-maxi-skirt-cocoa/front.webp",
+      "slug": "danelle-crease-front-wide-leg-trousers-petal-pink",
+      "name": "Danelle Crease-Front Wide-Leg Trousers — Petal Pink",
+      "image": "/products/danelle-crease-front-wide-leg-trousers-petal-pink/front.webp",
       "eyebrow": "CONFIDENT COLOR",
-      "copy": "A high-waisted satin maxi skirt with a smooth waistband and a softly flared ankle-length hem.",
-      "category": "Skirts",
-      "arrivalRank": 1392,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "danelle-crease-front-wide-leg-trousers-black",
-      "name": "Danelle Crease-Front Wide-Leg Trousers — Black",
-      "image": "/products/danelle-crease-front-wide-leg-trousers-black/front.webp",
-      "eyebrow": "AFTER DARK",
       "copy": "High-rise full-length trousers with front creases and a straight wide leg.",
       "category": "Pants",
-      "arrivalRank": 1388,
+      "arrivalRank": 1403,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "merelle-patch-pocket-cropped-tweed-jacket-black",
+      "name": "Merelle Patch-Pocket Cropped Tweed Jacket — Black",
+      "image": "/products/merelle-patch-pocket-cropped-tweed-jacket-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A cropped black tweed jacket with a round neckline, low patch pockets and gold-tone buttons.",
+      "category": "Tops",
+      "arrivalRank": 1402,
       "classification": "detected-model"
     }
   ]
