@@ -6,6 +6,10 @@ const retiredProducts: Record<string, string> = retired.redirects;
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  ...(process.env.AMB_STANDALONE === "1" ? {
+    output: "standalone",
+    outputFileTracingExcludes: { "/*": ["./public/**/*"] },
+  } : {}),
   poweredByHeader: false,
   serverExternalPackages: ["pg", "sharp"],
   images: { unoptimized: true },
