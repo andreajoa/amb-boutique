@@ -41040,6 +41040,373 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012266203654",
   "sourceColor": "black"
+},
+{
+  "slug": "ardenne-belted-denim-midi-shirt-dress-indigo",
+  "name": "Ardenne Belted Denim Midi Shirt Dress — Indigo",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#2E455D"
+  ],
+  "colorNames": [
+    "Indigo"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A long-sleeve indigo denim shirt dress with a pointed collar, a matching waist belt and an A-line midi skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/ardenne-belted-denim-midi-shirt-dress-indigo/front.webp",
+    "/products/ardenne-belted-denim-midi-shirt-dress-indigo/back.webp",
+    "/products/ardenne-belted-denim-midi-shirt-dress-indigo/left.webp",
+    "/products/ardenne-belted-denim-midi-shirt-dress-indigo/right.webp"
+  ],
+  "stock": 399995,
+  "unitCostUsd": 36.04,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012017625247",
+  "sourceColor": "blue"
+},
+{
+  "slug": "sorelle-scalloped-rib-knit-cardigan-wine",
+  "name": "Sorelle Scalloped Rib-Knit Cardigan — Wine",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 107.9,
+  "colors": [
+    "#842535"
+  ],
+  "colorNames": [
+    "Wine"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A slim rib-knit cardigan with a scalloped V-neckline, a button front and long sleeves.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/sorelle-scalloped-rib-knit-cardigan-wine/front.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-wine/back.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-wine/left.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-wine/right.webp"
+  ],
+  "stock": 1400,
+  "unitCostUsd": 35.82,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010764964942",
+  "sourceColor": "Red wine"
+},
+{
+  "slug": "dorella-tiered-denim-shirt-dress-charcoal-wash",
+  "name": "Dorella Tiered Denim Shirt Dress — Charcoal Wash",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 99.9,
+  "colors": [
+    "#535457"
+  ],
+  "colorNames": [
+    "Charcoal Wash"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A short-sleeve charcoal-wash shirt dress with a pointed collar and a button front. Gathered seams at the back shape its A-line skirt.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/dorella-tiered-denim-shirt-dress-charcoal-wash/front.webp",
+    "/products/dorella-tiered-denim-shirt-dress-charcoal-wash/back.webp",
+    "/products/dorella-tiered-denim-shirt-dress-charcoal-wash/left.webp",
+    "/products/dorella-tiered-denim-shirt-dress-charcoal-wash/right.webp"
+  ],
+  "stock": 2000,
+  "unitCostUsd": 33.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008336377560",
+  "sourceColor": "Grey"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-natural",
+  "name": "Norelle Pleated Wide-Leg Trousers — Natural",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#D6D1C5"
+  ],
+  "colorNames": [
+    "Natural"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "High-rise wide-leg trousers with front pleats, angled side pockets and a softly gathered back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-natural/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-natural/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-natural/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-natural/right.webp"
+  ],
+  "stock": 597,
+  "unitCostUsd": 22.04,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "Beige"
+},
+{
+  "slug": "marvella-embroidered-belted-denim-midi-dress-blue",
+  "name": "Marvella Embroidered Belted Denim Midi Dress — Embroidered Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 115.9,
+  "colors": [
+    "#315779"
+  ],
+  "colorNames": [
+    "Embroidered Blue"
+  ],
+  "sizes": [
+    "M",
+    "L"
+  ],
+  "description": "A belted denim midi dress with short sleeves, a full button front and golden floral embroidery across the bodice.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marvella-embroidered-belted-denim-midi-dress-blue/front.webp",
+    "/products/marvella-embroidered-belted-denim-midi-dress-blue/back.webp",
+    "/products/marvella-embroidered-belted-denim-midi-dress-blue/left.webp",
+    "/products/marvella-embroidered-belted-denim-midi-dress-blue/right.webp"
+  ],
+  "stock": 10,
+  "unitCostUsd": 38.63,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005004060881565",
+  "sourceColor": "Blue"
+},
+{
+  "slug": "lorette-floral-openwork-button-cardigan-ivory",
+  "name": "Lorette Floral Openwork Button Cardigan — Ivory",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 65.9,
+  "colors": [
+    "#EEE7D8"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An ivory openwork cardigan with large floral motifs, a button front and scalloped edges at the hem and cuffs.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorette-floral-openwork-button-cardigan-ivory/front.webp",
+    "/products/lorette-floral-openwork-button-cardigan-ivory/back.webp",
+    "/products/lorette-floral-openwork-button-cardigan-ivory/left.webp",
+    "/products/lorette-floral-openwork-button-cardigan-ivory/right.webp"
+  ],
+  "stock": 193,
+  "unitCostUsd": 21.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008052881117",
+  "sourceColor": "Floral White"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-dusty-blush",
+  "name": "Alvienne Sleeveless Shell and Wide-Leg Trouser Set — Dusty Blush",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#C29E9D"
+  ],
+  "colorNames": [
+    "Dusty Blush"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A dusty blush two-piece set with a loose sleeveless round-neck shell and matching full-length wide-leg trousers.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-dusty-blush/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-dusty-blush/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-dusty-blush/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-dusty-blush/right.webp"
+  ],
+  "stock": 5325,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "6"
+},
+{
+  "slug": "brivelle-pleated-bermuda-shorts-ivory",
+  "name": "Brivelle Pleated Bermuda Shorts — Ivory",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 54.9,
+  "colors": [
+    "#EEECE5"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise Bermuda shorts with front pleats, slanted side pockets and a loose, straight leg that falls near the knee.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/brivelle-pleated-bermuda-shorts-ivory/front.webp",
+    "/products/brivelle-pleated-bermuda-shorts-ivory/back.webp",
+    "/products/brivelle-pleated-bermuda-shorts-ivory/left.webp",
+    "/products/brivelle-pleated-bermuda-shorts-ivory/right.webp"
+  ],
+  "stock": 3993,
+  "unitCostUsd": 18.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012583454842",
+  "sourceColor": "D"
+},
+{
+  "slug": "noelle-mesh-pointed-slingback-stiletto-warm-brown",
+  "name": "Noelle Mesh Pointed Slingback Stiletto — Warm Brown",
+  "category": "Shoes",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 111.9,
+  "colors": [
+    "#83593B"
+  ],
+  "colorNames": [
+    "Warm Brown"
+  ],
+  "sizes": [
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42"
+  ],
+  "subcategory": "Heels",
+  "description": "A warm brown pointed slingback with sheer mesh panels, curved stitched bands and a slim stiletto heel. The back strap adjusts with a small buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/noelle-mesh-pointed-slingback-stiletto-warm-brown/front.webp",
+    "/products/noelle-mesh-pointed-slingback-stiletto-warm-brown/back.webp",
+    "/products/noelle-mesh-pointed-slingback-stiletto-warm-brown/left.webp",
+    "/products/noelle-mesh-pointed-slingback-stiletto-warm-brown/right.webp"
+  ],
+  "stock": 1596,
+  "unitCostUsd": 37.26,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012266203654",
+  "sourceColor": "Brown"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-forest-green",
+  "name": "Norelle Pleated Wide-Leg Trousers — Forest Green",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 65.9,
+  "colors": [
+    "#1F473C"
+  ],
+  "colorNames": [
+    "Forest Green"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "High-rise wide-leg trousers with front pleats, angled side pockets and a softly gathered back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-forest-green/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-forest-green/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-forest-green/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-forest-green/right.webp"
+  ],
+  "stock": 597,
+  "unitCostUsd": 21.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "Dark Green"
 }
 ];
 
@@ -41049,6 +41416,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "ardenne-belted-denim-midi-shirt-dress-indigo",
+  "sorelle-scalloped-rib-knit-cardigan-wine",
+  "dorella-tiered-denim-shirt-dress-charcoal-wash",
+  "norelle-pleated-wide-leg-trousers-natural",
+  "marvella-embroidered-belted-denim-midi-dress-blue",
+  "lorette-floral-openwork-button-cardigan-ivory",
+  "alvienne-sleeveless-shell-wide-leg-set-dusty-blush",
+  "brivelle-pleated-bermuda-shorts-ivory",
+  "noelle-mesh-pointed-slingback-stiletto-warm-brown",
+  "norelle-pleated-wide-leg-trousers-forest-green",
+
   "dorella-tiered-denim-shirt-dress-dark-wash",
   "fiorelle-flower-button-knit-cardigan-butter-yellow",
   "norelle-pleated-wide-leg-trousers-caramel-taupe",

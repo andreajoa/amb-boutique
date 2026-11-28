@@ -6411,5 +6411,91 @@
    "41": 200,
    "42": 200
   }
+ },
+ "ardenne-belted-denim-midi-shirt-dress-indigo": {
+  "stockBySize": {
+   "M": 99999,
+   "S": 99999,
+   "XL": 99998,
+   "L": 99999
+  }
+ },
+ "sorelle-scalloped-rib-knit-cardigan-wine": {
+  "stockBySize": {
+   "XL": 1000,
+   "XXL": 100,
+   "M": 100,
+   "L": 100,
+   "S": 100
+  }
+ },
+ "dorella-tiered-denim-shirt-dress-charcoal-wash": {
+  "stockBySize": {
+   "M": 500,
+   "S": 500,
+   "XL": 500,
+   "L": 500
+  }
+ },
+ "norelle-pleated-wide-leg-trousers-natural": {
+  "stockBySize": {
+   "XXL": 98,
+   "XL": 100,
+   "XXXL": 99,
+   "S": 100,
+   "L": 100,
+   "M": 100
+  }
+ },
+ "marvella-embroidered-belted-denim-midi-dress-blue": {
+  "stockBySize": {
+   "M": 5,
+   "L": 5
+  }
+ },
+ "lorette-floral-openwork-button-cardigan-ivory": {
+  "stockBySize": {
+   "One Size": 193
+  }
+ },
+ "alvienne-sleeveless-shell-wide-leg-set-dusty-blush": {
+  "stockBySize": {
+   "XXL": 888,
+   "M": 886,
+   "S": 888,
+   "XL": 888,
+   "L": 887,
+   "XS": 888
+  }
+ },
+ "brivelle-pleated-bermuda-shorts-ivory": {
+  "stockBySize": {
+   "S": 999,
+   "M": 998,
+   "L": 997,
+   "XL": 999
+  }
+ },
+ "noelle-mesh-pointed-slingback-stiletto-warm-brown": {
+  "stockBySize": {
+   "35": 200,
+   "36": 196,
+   "37": 200,
+   "38": 200,
+   "39": 200,
+   "40": 200,
+   "41": 200,
+   "42": 200
+  }
+ },
+ "norelle-pleated-wide-leg-trousers-forest-green": {
+  "stockBySize": {
+   "XXL": 100,
+   "XL": 100,
+   "XXXL": 99,
+   "S": 100,
+   "L": 98,
+   "M": 100
+  }
  }
 }
