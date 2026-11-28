@@ -41,6 +41,14 @@
    "landedCostUsd": 19.67,
    "source": "catalog-20261123-batch68-bindings.json"
   },
+  "alvienne-sleeveless-shell-wide-leg-set-midnight-blue": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-olive-taupe": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch69-bindings.json"
+  },
   "amalfi-dumpling-bag-large-black-alligator": {
    "landedCostUsd": 53.58,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
@@ -385,6 +393,10 @@
    "landedCostUsd": 18.18,
    "source": "catalog-20261123-batch68-bindings.json"
   },
+  "brivelle-pleated-bermuda-shorts-sand": {
+   "landedCostUsd": 18.18,
+   "source": "catalog-20261123-batch69-bindings.json"
+  },
   "bronze-brown-halter-gown": {
    "landedCostUsd": 112.75,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -596,6 +608,10 @@
   "celivana-lace-up-halter-gown-white": {
    "landedCostUsd": 85.3,
    "source": "catalog-20261123-batch36-bindings.json"
+  },
+  "celora-woven-turnlock-box-bag-cream-chestnut": {
+   "landedCostUsd": 32.13,
+   "source": "catalog-20261123-batch69-bindings.json"
   },
   "celoria-pleated-floral-maxi-dress-blue-sage": {
    "landedCostUsd": 26.88,
@@ -844,6 +860,14 @@
   "domino-stripe-maxi-kaftan": {
    "landedCostUsd": 27.68,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
+  },
+  "dorella-tiered-denim-shirt-dress-dark-wash": {
+   "landedCostUsd": 33.16,
+   "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "dorella-tiered-denim-shirt-dress-light-wash": {
+   "landedCostUsd": 33.16,
+   "source": "catalog-20261123-batch69-bindings.json"
   },
   "dorelle-deep-v-rib-knit-midi-dress-black": {
    "landedCostUsd": 40.82,
@@ -1152,6 +1176,10 @@
   "fioranna-lantern-sleeve-midi-dress-white": {
    "landedCostUsd": 29.79,
    "source": "catalog-20261123-batch40-bindings.json"
+  },
+  "fiorelle-flower-button-knit-cardigan-butter-yellow": {
+   "landedCostUsd": 25.68,
+   "source": "catalog-20261123-batch69-bindings.json"
   },
   "fiorenne-mini-floral-backpack-apricot": {
    "landedCostUsd": 6.94,
@@ -2345,6 +2373,10 @@
    "landedCostUsd": 13.51,
    "source": "catalog-20261123-batch50-bindings.json"
   },
+  "noelle-mesh-pointed-slingback-stiletto-black": {
+   "landedCostUsd": 37.26,
+   "source": "catalog-20261123-batch69-bindings.json"
+  },
   "noemi-maxi-dress": {
    "landedCostUsd": 33.79,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -2360,6 +2392,10 @@
   "nola-a-line-dress": {
    "landedCostUsd": 42.48,
    "source": "markup-3x-20261025 (pilot)"
+  },
+  "norelle-pleated-wide-leg-trousers-caramel-taupe": {
+   "landedCostUsd": 22.24,
+   "source": "catalog-20261123-batch69-bindings.json"
   },
   "norelle-ribbed-v-neck-long-dress-black": {
    "landedCostUsd": 22.32,
@@ -2396,6 +2432,10 @@
   "norelle-ribbed-v-neck-long-dress-warm-taupe": {
    "landedCostUsd": 22.14,
    "source": "catalog-20261123-batch16-bindings.json"
+  },
+  "norielle-center-zip-top-handle-satchel-black": {
+   "landedCostUsd": 23.09,
+   "source": "catalog-20261123-batch69-bindings.json"
   },
   "nova-galaxy-swing-dress": {
    "landedCostUsd": 28.98,

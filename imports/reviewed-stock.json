@@ -6328,5 +6328,88 @@
    "L": 664,
    "XL": 664
   }
+ },
+ "dorella-tiered-denim-shirt-dress-dark-wash": {
+  "stockBySize": {
+   "M": 500,
+   "S": 500,
+   "XL": 499,
+   "L": 500
+  }
+ },
+ "fiorelle-flower-button-knit-cardigan-butter-yellow": {
+  "stockBySize": {
+   "S": 13,
+   "L": 6,
+   "M": 4
+  }
+ },
+ "norelle-pleated-wide-leg-trousers-caramel-taupe": {
+  "stockBySize": {
+   "XXL": 99,
+   "XL": 100,
+   "XXXL": 98,
+   "S": 99,
+   "L": 100,
+   "M": 100
+  }
+ },
+ "dorella-tiered-denim-shirt-dress-light-wash": {
+  "stockBySize": {
+   "M": 500,
+   "S": 500,
+   "XL": 500,
+   "L": 500
+  }
+ },
+ "alvienne-sleeveless-shell-wide-leg-set-midnight-blue": {
+  "stockBySize": {
+   "M": 888,
+   "S": 888,
+   "XL": 887,
+   "L": 888,
+   "XS": 888,
+   "XXL": 888
+  }
+ },
+ "alvienne-sleeveless-shell-wide-leg-set-olive-taupe": {
+  "stockBySize": {
+   "XXL": 887,
+   "M": 888,
+   "S": 888,
+   "XL": 888,
+   "L": 888,
+   "XS": 888
+  }
+ },
+ "brivelle-pleated-bermuda-shorts-sand": {
+  "stockBySize": {
+   "S": 999,
+   "M": 999,
+   "L": 999,
+   "XL": 999
+  }
+ },
+ "norielle-center-zip-top-handle-satchel-black": {
+  "stockBySize": {
+   "One Size": 500
+  }
+ },
+ "celora-woven-turnlock-box-bag-cream-chestnut": {
+  "stockBySize": {
+   "One Size": 1000
+  }
+ },
+ "noelle-mesh-pointed-slingback-stiletto-black": {
+  "stockBySize": {
+   "35": 200,
+   "36": 200,
+   "37": 200,
+   "38": 200,
+   "39": 200,
+   "40": 200,
+   "41": 200,
+   "42": 200
+  }
  }
 }
