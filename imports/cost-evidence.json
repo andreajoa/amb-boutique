@@ -1,6 +1,10 @@
 {
  "generatedBy": "scripts/build-cost-evidence.mjs",
  "products": {
+  "adeline-flex-mesh-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch76-bindings.json"
+  },
   "aleria-draped-cold-shoulder-midi-dress-black": {
    "landedCostUsd": 22.57,
    "source": "catalog-20261123-batch30-bindings.json"
@@ -816,6 +820,10 @@
   "cordelia-burgundy-tiered-mermaid-gown": {
    "landedCostUsd": 149.38,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-08-48.193261+00-00/analysis-2026-10-25T03-06-30.755854+00-00)"
+  },
+  "cordelie-floral-texture-belt-pink": {
+   "landedCostUsd": 12.98,
+   "source": "catalog-20261123-batch76-bindings.json"
   },
   "cordelie-wide-neck-striped-sweater-army-green": {
    "landedCostUsd": 23.54,
@@ -1777,6 +1785,10 @@
    "landedCostUsd": 3.02,
    "source": "catalog-20261123-batch74-bindings.json"
   },
+  "lunelle-moon-star-lariat-silver": {
+   "landedCostUsd": 3.03,
+   "source": "catalog-20261123-batch76-bindings.json"
+  },
   "lunessa-folded-bow-pump-black-10-5cm": {
    "landedCostUsd": 31.35,
    "source": "catalog-20261123-batch38-bindings.json"
@@ -2149,6 +2161,10 @@
    "landedCostUsd": 43.18,
    "source": "catalog-20261123-batch72-bindings.json"
   },
+  "merielle-star-eyelet-denim-belt-black": {
+   "landedCostUsd": 16.49,
+   "source": "catalog-20261123-batch76-bindings.json"
+  },
   "merielle-star-eyelet-denim-belt-blue": {
    "landedCostUsd": 16.99,
    "source": "catalog-20261123-batch74-bindings.json"
@@ -2360,6 +2376,14 @@
   "nadia-wide-leg-trousers": {
    "landedCostUsd": 29.53,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
+  },
+  "naelle-halo-stud-earrings-clear": {
+   "landedCostUsd": 46.99,
+   "source": "catalog-20261123-batch76-bindings.json"
+  },
+  "naelle-halo-stud-earrings-golden-yellow": {
+   "landedCostUsd": 46.99,
+   "source": "catalog-20261123-batch76-bindings.json"
   },
   "naelle-halo-stud-earrings-sky": {
    "landedCostUsd": 46.99,
@@ -2700,6 +2724,10 @@
   "odessa-polka-dot-halter-swing-dress-white": {
    "landedCostUsd": 29.95,
    "source": "catalog-20261026-new-products-bindings.json"
+  },
+  "odrina-round-stud-belt-black": {
+   "landedCostUsd": 12.98,
+   "source": "catalog-20261123-batch76-bindings.json"
   },
   "odrina-round-stud-belt-coffee": {
    "landedCostUsd": 13.24,
@@ -3481,6 +3509,10 @@
    "landedCostUsd": 9.72,
    "source": "catalog-20261123-batch74-bindings.json"
   },
+  "talienne-paperclip-layered-necklace-silver": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch76-bindings.json"
+  },
   "talisse-triple-zip-crossbody-bag-cherry-red": {
    "landedCostUsd": 11.58,
    "source": "catalog-20261123-batch37-bindings.json"
@@ -3764,6 +3796,14 @@
   "virelle-button-vest-wide-leg-set-warm-sand": {
    "landedCostUsd": 21.22,
    "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "virelle-graduated-stone-necklace-black": {
+   "landedCostUsd": 61.69,
+   "source": "catalog-20261123-batch76-bindings.json"
+  },
+  "virelle-graduated-stone-necklace-clear": {
+   "landedCostUsd": 61.69,
+   "source": "catalog-20261123-batch76-bindings.json"
   },
   "virelle-graduated-stone-necklace-forest": {
    "landedCostUsd": 61.69,
