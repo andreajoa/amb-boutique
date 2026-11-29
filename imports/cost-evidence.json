@@ -309,6 +309,22 @@
    "landedCostUsd": 42.11,
    "source": "catalog-20261123-batch02-bindings.json"
   },
+  "aurelle-sheer-wrap-scarf-beige": {
+   "landedCostUsd": 8.38,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "aurelle-sheer-wrap-scarf-gray": {
+   "landedCostUsd": 8.38,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "aurelle-sheer-wrap-scarf-pink": {
+   "landedCostUsd": 8.38,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "aurelle-sheer-wrap-scarf-red": {
+   "landedCostUsd": 8.38,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
   "aurelle-sheer-wrap-scarf-white": {
    "landedCostUsd": 8.38,
    "source": "catalog-20261123-batch74-bindings.json"
@@ -757,9 +773,25 @@
    "landedCostUsd": 85.3,
    "source": "catalog-20261123-batch36-bindings.json"
   },
+  "celora-woven-turnlock-box-bag-black": {
+   "landedCostUsd": 32.13,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
   "celora-woven-turnlock-box-bag-cream-chestnut": {
    "landedCostUsd": 32.13,
    "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "celora-woven-turnlock-box-bag-dark-brown": {
+   "landedCostUsd": 32.13,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "celora-woven-turnlock-box-bag-green": {
+   "landedCostUsd": 32.13,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "celora-woven-turnlock-box-bag-pink": {
+   "landedCostUsd": 32.13,
+   "source": "catalog-20261123-batch83-bindings.json"
   },
   "celoria-pleated-floral-maxi-dress-blue-sage": {
    "landedCostUsd": 26.88,
@@ -2177,9 +2209,53 @@
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
   },
+  "marcielle-equestrian-square-scarf-forest-orange": {
+   "landedCostUsd": 5.38,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-gold-ivory": {
+   "landedCostUsd": 5.41,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
   "marcielle-equestrian-square-scarf-gold-sky": {
    "landedCostUsd": 5.38,
    "source": "catalog-20261123-batch74-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-green-check": {
+   "landedCostUsd": 5.64,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-green-ivory": {
+   "landedCostUsd": 5.48,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-navy-orange": {
+   "landedCostUsd": 5.41,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-orange-check": {
+   "landedCostUsd": 5.54,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-orange-geometry": {
+   "landedCostUsd": 5.44,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-orange-stripe": {
+   "landedCostUsd": 5.44,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-taupe-gold": {
+   "landedCostUsd": 5.44,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-teal-cream": {
+   "landedCostUsd": 5.44,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
+  "marcielle-equestrian-square-scarf-warm-taupe": {
+   "landedCostUsd": 5.44,
+   "source": "catalog-20261123-batch83-bindings.json"
   },
   "marena-frayed-hem-denim-shorts-red": {
    "landedCostUsd": 24.31,
@@ -2637,9 +2713,17 @@
    "landedCostUsd": 14.21,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
   },
+  "morielle-patterned-flap-top-handle-satchel-black": {
+   "landedCostUsd": 24.18,
+   "source": "catalog-20261123-batch83-bindings.json"
+  },
   "morielle-patterned-flap-top-handle-satchel-brown": {
    "landedCostUsd": 24.35,
    "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "morielle-patterned-flap-top-handle-satchel-white": {
+   "landedCostUsd": 24.32,
+   "source": "catalog-20261123-batch83-bindings.json"
   },
   "mosaica-geometric-maxi-kaftan": {
    "landedCostUsd": 27.38,
@@ -2936,6 +3020,10 @@
   "norielle-center-zip-top-handle-satchel-black": {
    "landedCostUsd": 23.09,
    "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "norielle-center-zip-top-handle-satchel-brown": {
+   "landedCostUsd": 23.09,
+   "source": "catalog-20261123-batch83-bindings.json"
   },
   "nova-galaxy-swing-dress": {
    "landedCostUsd": 28.98,

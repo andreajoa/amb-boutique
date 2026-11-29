@@ -1,0 +1,380 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "marcielle-equestrian-square-scarf-orange-geometry",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "2",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055758"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.44
+      },
+      "stockBySize": {
+        "70x70cm": 4
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-teal-cream",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "3",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055759"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.44
+      },
+      "stockBySize": {
+        "70x70cm": 6
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-warm-taupe",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "4",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055760"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.44
+      },
+      "stockBySize": {
+        "70x70cm": 5
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-navy-orange",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "5",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055761"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.41
+      },
+      "stockBySize": {
+        "70x70cm": 7
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-green-ivory",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "6",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055762"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.48
+      },
+      "stockBySize": {
+        "70x70cm": 12
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-gold-ivory",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "7",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055763"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.41
+      },
+      "stockBySize": {
+        "70x70cm": 7
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-forest-orange",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "8",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055764"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.38
+      },
+      "stockBySize": {
+        "70x70cm": 8
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-taupe-gold",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "9",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055765"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.44
+      },
+      "stockBySize": {
+        "70x70cm": 2
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-orange-check",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "10",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055766"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.54
+      },
+      "stockBySize": {
+        "70x70cm": 10
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-green-check",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "11",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055767"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.64
+      },
+      "stockBySize": {
+        "70x70cm": 8
+      },
+      "retailPriceUsd": 17.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "marcielle-equestrian-square-scarf-orange-stripe",
+      "sourceProductId": "3256806799207168",
+      "sourceColor": "12",
+      "supplierId": "cmx0tyc5p02et1rqntrq40m5d",
+      "sourceSkuIdsBySize": {
+        "70x70cm": "12000044503055768"
+      },
+      "landedCostUsdBySize": {
+        "70x70cm": 5.44
+      },
+      "stockBySize": {
+        "70x70cm": 7
+      },
+      "retailPriceUsd": 16.9,
+      "verifiedAtUtc": "2026-11-29T13:10:24.602Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-gray",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142750"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 6
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T13:10:23.522Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-red",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142745"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T13:10:23.522Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-pink",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142749"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 9
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T13:10:23.522Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-beige",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142743"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 20
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T13:10:23.522Z"
+    },
+    {
+      "slug": "celora-woven-turnlock-box-bag-black",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Black",
+      "supplierId": "cmx0iw3el015e1rqnl71zguhw",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052123293965"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 32.13
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 96.9,
+      "verifiedAtUtc": "2026-11-29T13:10:22.458Z"
+    },
+    {
+      "slug": "celora-woven-turnlock-box-bag-green",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Green",
+      "supplierId": "cmx0iw3el015e1rqnl71zguhw",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052123293967"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 32.13
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 96.9,
+      "verifiedAtUtc": "2026-11-29T13:10:22.458Z"
+    },
+    {
+      "slug": "celora-woven-turnlock-box-bag-dark-brown",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Dark Brown",
+      "supplierId": "cmx0iw3el015e1rqnl71zguhw",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052123293966"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 32.13
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 96.9,
+      "verifiedAtUtc": "2026-11-29T13:10:22.458Z"
+    },
+    {
+      "slug": "celora-woven-turnlock-box-bag-pink",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Pink",
+      "supplierId": "cmx0iw3el015e1rqnl71zguhw",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052123293968"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 32.13
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 96.9,
+      "verifiedAtUtc": "2026-11-29T13:10:22.458Z"
+    },
+    {
+      "slug": "morielle-patterned-flap-top-handle-satchel-black",
+      "sourceProductId": "1005012916398308",
+      "sourceColor": "Black",
+      "supplierId": "cmx0jnor801k11rqnopw8itru",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059700999797"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 24.18
+      },
+      "stockBySize": {
+        "One Size": 299
+      },
+      "retailPriceUsd": 72.9,
+      "verifiedAtUtc": "2026-11-29T13:10:22.384Z"
+    },
+    {
+      "slug": "morielle-patterned-flap-top-handle-satchel-white",
+      "sourceProductId": "1005012916398308",
+      "sourceColor": "White",
+      "supplierId": "cmx0jnor801k11rqnopw8itru",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059700999795"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 24.32
+      },
+      "stockBySize": {
+        "One Size": 297
+      },
+      "retailPriceUsd": 73.9,
+      "verifiedAtUtc": "2026-11-29T13:10:22.384Z"
+    },
+    {
+      "slug": "norielle-center-zip-top-handle-satchel-brown",
+      "sourceProductId": "1005008727852222",
+      "sourceColor": "Brown",
+      "supplierId": "cmx0iu0eh00y71rqn1b2j3g5l",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000046416666701"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 23.09
+      },
+      "stockBySize": {
+        "One Size": 500
+      },
+      "retailPriceUsd": 69.9,
+      "verifiedAtUtc": "2026-11-29T13:10:23.883Z"
+    }
+  ]
+}
