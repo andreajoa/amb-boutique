@@ -1,15 +1,95 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Footer, Header, ProductCard } from "./components";
-import { products } from "./data";
+import { Footer, Header, ProductCard, type ProductCardProduct } from "./components";
+import { products, type Product } from "./data";
 import { NewsletterForm } from "./newsletter-form";
 import { HeroCarousel } from "./hero-carousel";
+import { NewInCarousel } from "./new-in-carousel";
 import { PersonalizedProducts } from "./personalized-products";
 import { EditorialStackMotion } from "./editorial-stack-motion";
 import { EditorialHorizontal, type EditorialLook } from "./editorial-horizontal";
 import { DressingRoom, type DressingRoomLook } from "./dressing-room";
-import { storefrontNewArrivals, storefrontReadyProducts } from "./storefront-products";
+import { arrivalRank, storefrontNewArrivals, storefrontReadyProducts } from "./storefront-products";
 import editorialFourLooks from "../imports/editorial-four-looks.json";
+import newInCarouselManifest from "../imports/new-in-carousel.json";
+import editorialModelOverrides from "../imports/editorial-model-overrides.json";
+
+const NEW_IN_CAROUSEL_LIMIT = 16;
+const APPAREL_CATEGORIES = new Set([
+  "Dresses",
+  "Sets",
+  "Playsuits",
+  "Tops",
+  "Skirts",
+  "Pants",
+  "Shorts",
+  "Knitwear",
+]);
+const MANNEQUIN_SLUGS = new Set(editorialModelOverrides.mannequin || []);
+
+function toCarouselCardProduct(product: Product): ProductCardProduct {
+  return {
+    slug: product.slug,
+    name: product.name,
+    price: product.price,
+    sizePrices: product.sizePrices,
+    compareAt: product.compareAt,
+    badge: product.badge,
+    sheet: product.sheet,
+    quadrant: product.quadrant,
+    colors: product.colors,
+    rating: product.rating,
+    images: product.images,
+    gallerySprite: product.gallerySprite,
+    galleryAtlasIndex: product.galleryAtlasIndex,
+    galleryAtlasCount: product.galleryAtlasCount,
+    heelAtlasIndex: product.heelAtlasIndex,
+  };
+}
+
+function styleFamily(name: string): string {
+  return name.split("—")[0].trim().toLowerCase();
+}
+
+function selectNewInCarouselProducts(): ProductCardProduct[] {
+  const readyBySlug = new Map(storefrontReadyProducts.map((product) => [product.slug, product]));
+  const highestManifestRank = newInCarouselManifest.looks[0]?.arrivalRank ?? 0;
+  const selected: ProductCardProduct[] = [];
+  const usedSlugs = new Set<string>();
+  const usedFamilies = new Set<string>();
+
+  const tryPush = (product: Product | undefined) => {
+    if (!product || selected.length >= NEW_IN_CAROUSEL_LIMIT) return;
+    if (usedSlugs.has(product.slug) || MANNEQUIN_SLUGS.has(product.slug)) return;
+    if (!APPAREL_CATEGORIES.has(product.category)) return;
+    const family = styleFamily(product.name);
+    if (usedFamilies.has(family)) return;
+    usedSlugs.add(product.slug);
+    usedFamilies.add(family);
+    selected.push(toCarouselCardProduct(product));
+  };
+
+  // Automatically surface brand-new arrivals added even before prebuild re-runs.
+  for (const arrival of storefrontNewArrivals) {
+    if (arrivalRank(arrival.slug) <= highestManifestRank) break;
+    tryPush(arrival);
+  }
+
+  // Verified human-model arrivals generated automatically during prebuild.
+  for (const entry of newInCarouselManifest.looks) {
+    tryPush(readyBySlug.get(entry.slug));
+  }
+
+  // Fallback fill if any manifest item went out of stock.
+  if (selected.length < NEW_IN_CAROUSEL_LIMIT) {
+    for (const arrival of storefrontNewArrivals) {
+      if (selected.length >= NEW_IN_CAROUSEL_LIMIT) break;
+      tryPush(arrival);
+    }
+  }
+
+  return selected;
+}
 
 const collections = [
   { title: "Dresses", subtitle: "Made for every plan", image: "category-one q1", href: "/collections/dresses" },
@@ -18,6 +98,7 @@ const collections = [
 ];
 
 export default function Home() {
+  const newInCarouselProducts = selectNewInCarouselProducts();
   const finishingTouches = products.filter((product) => product.category === "Bags" || product.category === "Shoes").slice(0, 4);
   const bySlug = (slug: string) => storefrontReadyProducts.find((product) => product.slug === slug);
   const editorialLooks: EditorialLook[] = editorialFourLooks.looks.flatMap((entry) => {
@@ -44,10 +125,7 @@ export default function Home() {
       <Header />
       <HeroCarousel />
 
-      <section className="section shell" aria-labelledby="home-new-in">
-        <div className="section-heading"><h2 id="home-new-in">New In</h2><Link href="/collections/new-in">View all new arrivals</Link></div>
-        <div className="product-row">{storefrontNewArrivals.slice(0, 4).map((p) => <ProductCard key={p.slug} product={p} compact />)}</div>
-      </section>
+      <NewInCarousel products={newInCarouselProducts} />
 
       <section className="statement-strip" data-reveal><p className="rotating-copy" aria-label="New season, new perspective, confidence and expression"><span>New season, new</span><span className="rotating-window" aria-hidden="true"><span className="rotating-track"><span>perspective.</span><span>confidence.</span><span>expression.</span><span>perspective.</span></span></span></p><span>Curated in San Diego · Designed for wherever life takes you.</span><Link href="/collections">Discover the Edit</Link></section>
 

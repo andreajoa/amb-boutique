@@ -6,7 +6,10 @@ import ts from "typescript";
 const root = process.cwd();
 const overridesPath = path.join(root, "imports", "editorial-model-overrides.json");
 const outputPath = path.join(root, "imports", "editorial-four-looks.json");
+const carouselOutputPath = path.join(root, "imports", "new-in-carousel.json");
 
+const FOUR_LOOKS_COUNT = 4;
+const NEW_IN_CAROUSEL_COUNT = 16;
 const ELIGIBLE_CATEGORIES = new Set(["Dresses", "Sets", "Playsuits", "Tops", "Skirts", "Pants", "Shorts", "Knitwear"]);
 const FACE_EDGE_THRESHOLD = 40;
 
@@ -142,7 +145,7 @@ export async function buildEditorialLooks() {
   const usedFamilies = new Set();
 
   for (const product of storefrontNewArrivals) {
-    if (selected.length >= 4) break;
+    if (selected.length >= NEW_IN_CAROUSEL_COUNT) break;
     if (!ELIGIBLE_CATEGORIES.has(product.category)) continue;
     const primaryImage = product.images?.[0];
     if (!primaryImage) continue;
@@ -175,17 +178,26 @@ export async function buildEditorialLooks() {
     });
   }
 
-  if (selected.length < 4) {
-    throw new Error(`Expected 4 human-model looks for Four Looks editorial, found only ${selected.length}`);
+  if (selected.length < FOUR_LOOKS_COUNT) {
+    throw new Error(`Expected ${FOUR_LOOKS_COUNT} human-model looks for Four Looks editorial, found only ${selected.length}`);
   }
 
+  const fourLooks = selected.slice(0, FOUR_LOOKS_COUNT);
   const payload = {
     rule: "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
-    looks: selected,
+    looks: fourLooks,
   };
   fs.writeFileSync(outputPath, `${JSON.stringify(payload, null, 2)}\n`);
-  console.log(`editorial-four-looks.json written (${selected.map((l) => l.slug).join(", ")})`);
-  return payload;
+
+  const carouselPayload = {
+    rule: "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
+    looks: selected,
+  };
+  fs.writeFileSync(carouselOutputPath, `${JSON.stringify(carouselPayload, null, 2)}\n`);
+
+  console.log(`editorial-four-looks.json written (${fourLooks.map((l) => l.slug).join(", ")})`);
+  console.log(`new-in-carousel.json written (${selected.length} human-model arrivals)`);
+  return { ...payload, carouselLooks: selected };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

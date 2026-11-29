@@ -16,6 +16,7 @@ const buttonSelector = [
 
 const pointerLightSelector = [
   ".product-photo",
+  ".new-in-card-media",
   ".collection-tile",
   ".explore-card",
   ".horizontal-look-image",

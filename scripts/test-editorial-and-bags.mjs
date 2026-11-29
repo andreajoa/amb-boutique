@@ -5,6 +5,7 @@ import { buildEditorialLooks, detectHumanModelPhoto } from "./build-editorial-lo
 
 const result = await buildEditorialLooks();
 assert.equal(result.looks.length, 4, "Four Looks must always contain exactly 4 items");
+assert.equal(result.carouselLooks.length, 16, "New In carousel must contain 16 human-model arrivals");
 
 const forbiddenMannequins = new Set([
   "vespera-tailored-vest-trouser-set-black",
@@ -37,12 +38,24 @@ assert.equal(mannequinCheck.isModel, false, `Expected mannequin=false, got ${JSO
 const modelCheck = await detectHumanModelPhoto("/products/aster-eyelet-two-piece-set-beige/front.webp");
 assert.equal(modelCheck.isModel, true, `Expected model=true, got ${JSON.stringify(modelCheck)}`);
 
-// Verify ordering is strictly newest-first
-for (let i = 1; i < result.looks.length; i++) {
-  assert.ok(
-    result.looks[i - 1].arrivalRank >= result.looks[i].arrivalRank,
-    "Four Looks must be ordered newest-first",
-  );
+// Verify ordering is strictly newest-first across all 16 New In carousel items
+const carouselFamilies = new Set();
+for (let i = 0; i < result.carouselLooks.length; i++) {
+  const look = result.carouselLooks[i];
+  assert.ok(!forbiddenMannequins.has(look.slug), `Mannequin leaked into New In carousel: ${look.slug}`);
+  assert.notEqual(look.category, "Bags");
+  assert.notEqual(look.category, "Shoes");
+  const family = look.name.split("—")[0].trim().toLowerCase();
+  assert.ok(!carouselFamilies.has(family), `Duplicate style family in New In carousel: ${family}`);
+  carouselFamilies.add(family);
+  const fullImg = path.resolve("public", look.image.split("?")[0].replace(/^\//, ""));
+  assert.ok(fs.existsSync(fullImg), `Missing image file for New In carousel look ${look.slug}: ${fullImg}`);
+  if (i > 0) {
+    assert.ok(
+      result.carouselLooks[i - 1].arrivalRank >= look.arrivalRank,
+      "New In carousel looks must be ordered newest-first",
+    );
+  }
 }
 
 console.log(JSON.stringify({

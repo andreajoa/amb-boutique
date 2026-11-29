@@ -1,0 +1,165 @@
+{
+  "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
+  "looks": [
+    {
+      "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
+      "name": "Dorella Tiered Denim Shirt Dress — Sea Blue",
+      "image": "/products/dorella-tiered-denim-shirt-dress-sea-blue/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A short-sleeve denim shirt dress with a button front, waist seam and gathered back tiers.",
+      "category": "Dresses",
+      "arrivalRank": 1583,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "lorette-medallion-crochet-cardigan-white",
+      "name": "Lorette Medallion Crochet Cardigan — White",
+      "image": "/products/lorette-medallion-crochet-cardigan-white/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "An openwork crochet cardigan with round medallions and a button front.",
+      "category": "Knitwear",
+      "arrivalRank": 1582,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "selienne-tie-halter-skirt-set-sage",
+      "name": "Selienne Beaded Halter Skirt Set — Sage",
+      "image": "/products/selienne-tie-halter-skirt-set-sage/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A ruched halter top and a draped maxi skirt finished with bead trim.",
+      "category": "Sets",
+      "arrivalRank": 1580,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "auralie-open-back-sequin-mini-dress-smoked-bronze",
+      "name": "Auralie Open-Back Sequin Mini Dress — Smoked Bronze",
+      "image": "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "An open-back halter mini dress with oversized, overlapping dark sequins that pick up bronze tones in the light.",
+      "category": "Dresses",
+      "arrivalRank": 1579,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "celianne-lace-trim-sequin-slip-mini-dress-lime-lace",
+      "name": "Celianne Lace-Trim Sequin Slip Mini Dress — Lime Lace",
+      "image": "/products/celianne-lace-trim-sequin-slip-mini-dress-lime-lace/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A slim lime sequin slip dress with contrasting pale floral lace and slender shoulder straps.",
+      "category": "Dresses",
+      "arrivalRank": 1578,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-white",
+      "name": "Verelle Cuffed Relaxed Shorts — White",
+      "image": "/products/verelle-cuffed-relaxed-shorts-white/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
+      "category": "Shorts",
+      "arrivalRank": 1531,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "lianelle-ruffle-trim-knit-cardigan-charcoal",
+      "name": "Lianelle Ruffle-Trim Knit Cardigan — Charcoal",
+      "image": "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "A button-front knit cardigan with a round neckline and delicate ruffle trim.",
+      "category": "Knitwear",
+      "arrivalRank": 1527,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
+      "name": "Alvienne Sleeveless Shell Wide-Leg Set — Deep Olive",
+      "image": "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+      "category": "Sets",
+      "arrivalRank": 1510,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "lorenne-four-pocket-cropped-tweed-jacket-ivory",
+      "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Ivory",
+      "image": "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A collarless cropped jacket with four buttoned flap pockets and a textured finish.",
+      "category": "Tops",
+      "arrivalRank": 1494,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "sorelle-scalloped-rib-knit-cardigan-white",
+      "name": "Sorelle Scalloped Rib-Knit Cardigan — White",
+      "image": "/products/sorelle-scalloped-rib-knit-cardigan-white/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A fitted rib-knit cardigan with a scalloped V-neck, long sleeves, and a button front.",
+      "category": "Knitwear",
+      "arrivalRank": 1491,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-olive-mustard",
+      "name": "Norelle Pleated Wide-Leg Trousers — Olive Mustard",
+      "image": "/products/norelle-pleated-wide-leg-trousers-olive-mustard/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+      "category": "Pants",
+      "arrivalRank": 1488,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-wine",
+      "name": "Danelle Crease-Front Wide-Leg Trousers — Wine",
+      "image": "/products/danelle-crease-front-wide-leg-trousers-wine/front.webp",
+      "eyebrow": "SAN DIEGO EDIT",
+      "copy": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+      "category": "Pants",
+      "arrivalRank": 1482,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-dusty-pink",
+      "name": "Mirelle Satin Maxi Skirt — Dusty Pink",
+      "image": "/products/mirelle-satin-maxi-skirt-dusty-pink/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+      "category": "Skirts",
+      "arrivalRank": 1476,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-charcoal",
+      "name": "Orielle Pleated Wide-Leg Culottes — Charcoal",
+      "image": "/products/orielle-pleated-wide-leg-culottes-charcoal/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+      "category": "Pants",
+      "arrivalRank": 1468,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "mozision-draped-one-shoulder-maxi-dress-black",
+      "name": "Mozision Draped One-Shoulder Maxi Dress — Black",
+      "image": "/products/mozision-draped-one-shoulder-maxi-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A fitted full-length gown with a diagonal one-shoulder neckline, low open back, and a trailing side drape.",
+      "category": "Dresses",
+      "arrivalRank": 1464,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-aqua-floral",
+      "name": "Floral Ruffle-Strap Maxi Dress — Aqua Floral",
+      "image": "/products/floral-ruffle-strap-maxi-dress-aqua-floral/front.webp",
+      "eyebrow": "THE PRINT EDIT",
+      "copy": "A slim floral maxi dress with delicate straps and a softly ruffled neckline.",
+      "category": "Dresses",
+      "arrivalRank": 1461,
+      "classification": "verified-model"
+    }
+  ]
+}
