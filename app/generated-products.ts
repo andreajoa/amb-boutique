@@ -43840,6 +43840,525 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012191853408",
   "sourceColor": "Sky Blue"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-charcoal",
+  "name": "Orielle Pleated Wide-Leg Culottes — Charcoal",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#4C5255"
+  ],
+  "colorNames": [
+    "Charcoal"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-charcoal/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-charcoal/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-charcoal/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-charcoal/right.webp"
+  ],
+  "stock": 599,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Dark Gray"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-khaki",
+  "name": "Orielle Pleated Wide-Leg Culottes — Warm Khaki",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#B49B76"
+  ],
+  "colorNames": [
+    "Warm Khaki"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-khaki/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-khaki/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-khaki/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-khaki/right.webp"
+  ],
+  "stock": 599,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-navy",
+  "name": "Orielle Pleated Wide-Leg Culottes — Navy",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#344156"
+  ],
+  "colorNames": [
+    "Navy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-navy/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-navy/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-navy/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-navy/right.webp"
+  ],
+  "stock": 594,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Navy"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-white",
+  "name": "Orielle Pleated Wide-Leg Culottes — White",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#E9E7E0"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-white/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-white/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-white/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-white/right.webp"
+  ],
+  "stock": 597,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "White"
+},
+{
+  "slug": "mozision-draped-one-shoulder-maxi-dress-black",
+  "name": "Mozision Draped One-Shoulder Maxi Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 82.9,
+  "colors": [
+    "#202021"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A fitted full-length gown with a diagonal one-shoulder neckline, low open back, and a trailing side drape.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mozision-draped-one-shoulder-maxi-dress-black/front.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-black/back.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-black/left.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-black/right.webp"
+  ],
+  "stock": 27239,
+  "unitCostUsd": 27.54,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005005429700441",
+  "sourceColor": "Black"
+},
+{
+  "slug": "mozision-draped-one-shoulder-maxi-dress-white",
+  "name": "Mozision Draped One-Shoulder Maxi Dress — White",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 82.9,
+  "colors": [
+    "#F1EEE7"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A fitted full-length gown with a diagonal one-shoulder neckline, low open back, and a trailing side drape.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mozision-draped-one-shoulder-maxi-dress-white/front.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-white/back.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-white/left.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-white/right.webp"
+  ],
+  "stock": 27433,
+  "unitCostUsd": 27.54,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005005429700441",
+  "sourceColor": "White"
+},
+{
+  "slug": "mozision-draped-one-shoulder-maxi-dress-fuchsia",
+  "name": "Mozision Draped One-Shoulder Maxi Dress — Fuchsia",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 82.9,
+  "colors": [
+    "#DE2373"
+  ],
+  "colorNames": [
+    "Fuchsia"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A fitted full-length gown with a diagonal one-shoulder neckline, low open back, and a trailing side drape.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mozision-draped-one-shoulder-maxi-dress-fuchsia/front.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-fuchsia/back.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-fuchsia/left.webp",
+    "/products/mozision-draped-one-shoulder-maxi-dress-fuchsia/right.webp"
+  ],
+  "stock": 27458,
+  "unitCostUsd": 27.54,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005005429700441",
+  "sourceColor": "Rose Red"
+},
+{
+  "slug": "floral-ruffle-strap-maxi-dress-aqua-floral",
+  "name": "Floral Ruffle-Strap Maxi Dress — Aqua Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#ADD0CB"
+  ],
+  "colorNames": [
+    "Aqua Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A slim floral maxi dress with delicate straps and a softly ruffled neckline.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/floral-ruffle-strap-maxi-dress-aqua-floral/front.webp",
+    "/products/floral-ruffle-strap-maxi-dress-aqua-floral/back.webp",
+    "/products/floral-ruffle-strap-maxi-dress-aqua-floral/left.webp",
+    "/products/floral-ruffle-strap-maxi-dress-aqua-floral/right.webp"
+  ],
+  "stock": 12,
+  "unitCostUsd": 25.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011823737882",
+  "sourceColor": "Light green"
+},
+{
+  "slug": "floral-ruffle-strap-maxi-dress-blush-floral",
+  "name": "Floral Ruffle-Strap Maxi Dress — Blush Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#DCACB9"
+  ],
+  "colorNames": [
+    "Blush Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A slim floral maxi dress with delicate straps and a softly ruffled neckline.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/floral-ruffle-strap-maxi-dress-blush-floral/front.webp",
+    "/products/floral-ruffle-strap-maxi-dress-blush-floral/back.webp",
+    "/products/floral-ruffle-strap-maxi-dress-blush-floral/left.webp",
+    "/products/floral-ruffle-strap-maxi-dress-blush-floral/right.webp"
+  ],
+  "stock": 12,
+  "unitCostUsd": 25.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011823737882",
+  "sourceColor": "Light pink."
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-lavender-floral",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Lavender Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#8975B8"
+  ],
+  "colorNames": [
+    "Lavender Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A square-neck floral midi dress with short puff sleeves, a fitted waist, and a gathered lower tier.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-lavender-floral/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-lavender-floral/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-lavender-floral/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-lavender-floral/right.webp"
+  ],
+  "stock": 1800,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "Purple flower"
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-cobalt-floral",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Cobalt Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#3B70AF"
+  ],
+  "colorNames": [
+    "Cobalt Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A square-neck floral midi dress with short puff sleeves, a fitted waist, and a gathered lower tier.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-cobalt-floral/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-cobalt-floral/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-cobalt-floral/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-cobalt-floral/right.webp"
+  ],
+  "stock": 1800,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "Blue flower"
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-ivory-floral",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Ivory Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#EFEBE4"
+  ],
+  "colorNames": [
+    "Ivory Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A square-neck floral midi dress with short puff sleeves, a fitted waist, and a gathered lower tier.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-ivory-floral/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-ivory-floral/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-ivory-floral/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-ivory-floral/right.webp"
+  ],
+  "stock": 1800,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "White flower"
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-wine-floral",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Wine Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#902F3D"
+  ],
+  "colorNames": [
+    "Wine Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A square-neck floral midi dress with short puff sleeves, a fitted waist, and a gathered lower tier.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-wine-floral/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-wine-floral/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-wine-floral/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-wine-floral/right.webp"
+  ],
+  "stock": 1799,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "Red flower"
+},
+{
+  "slug": "celinne-ditsy-floral-tiered-midi-dress-black-floral",
+  "name": "Celinne Ditsy Floral Tiered Midi Dress — Black Floral",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#272627"
+  ],
+  "colorNames": [
+    "Black Floral"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A square-neck floral midi dress with short puff sleeves, a fitted waist, and a gathered lower tier.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celinne-ditsy-floral-tiered-midi-dress-black-floral/front.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-black-floral/back.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-black-floral/left.webp",
+    "/products/celinne-ditsy-floral-tiered-midi-dress-black-floral/right.webp"
+  ],
+  "stock": 1799,
+  "unitCostUsd": 19.9,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012839011342",
+  "sourceColor": "Black flower"
 }
 ];
 
@@ -43849,6 +44368,21 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "orielle-pleated-wide-leg-culottes-charcoal",
+  "orielle-pleated-wide-leg-culottes-khaki",
+  "orielle-pleated-wide-leg-culottes-navy",
+  "orielle-pleated-wide-leg-culottes-white",
+  "mozision-draped-one-shoulder-maxi-dress-black",
+  "mozision-draped-one-shoulder-maxi-dress-white",
+  "mozision-draped-one-shoulder-maxi-dress-fuchsia",
+  "floral-ruffle-strap-maxi-dress-aqua-floral",
+  "floral-ruffle-strap-maxi-dress-blush-floral",
+  "celinne-ditsy-floral-tiered-midi-dress-lavender-floral",
+  "celinne-ditsy-floral-tiered-midi-dress-cobalt-floral",
+  "celinne-ditsy-floral-tiered-midi-dress-ivory-floral",
+  "celinne-ditsy-floral-tiered-midi-dress-wine-floral",
+  "celinne-ditsy-floral-tiered-midi-dress-black-floral",
+
   "serelle-tie-neck-satin-blouse-dusty-rose",
   "meliane-satin-a-line-midi-skirt-emerald",
   "orielle-pleated-wide-leg-culottes-chestnut",

@@ -1,0 +1,415 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-charcoal",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Dark Gray",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XL": "12000057722183077",
+        "S": "12000057722183076",
+        "M": "12000057722183075",
+        "XXXL": "12000057722183074",
+        "XXL": "12000057722183073",
+        "L": "12000057722183072"
+      },
+      "landedCostUsdBySize": {
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34,
+        "XXL": 25.34,
+        "L": 25.34
+      },
+      "stockBySize": {
+        "XL": 100,
+        "S": 100,
+        "M": 100,
+        "XXXL": 100,
+        "XXL": 100,
+        "L": 99
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-khaki",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "M": "12000057722183087",
+        "XXXL": "12000057722183086",
+        "XXL": "12000057722183085",
+        "L": "12000057722183084",
+        "XL": "12000057722183089",
+        "S": "12000057722183088"
+      },
+      "landedCostUsdBySize": {
+        "M": 25.34,
+        "XXXL": 25.34,
+        "XXL": 25.34,
+        "L": 25.34,
+        "XL": 25.34,
+        "S": 25.34
+      },
+      "stockBySize": {
+        "M": 100,
+        "XXXL": 100,
+        "XXL": 100,
+        "L": 100,
+        "XL": 99,
+        "S": 100
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-navy",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Navy",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XL": "12000057722183095",
+        "S": "12000057722183094",
+        "M": "12000057722183093",
+        "XXXL": "12000057722183092",
+        "XXL": "12000057722183091",
+        "L": "12000057722183090"
+      },
+      "landedCostUsdBySize": {
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34,
+        "XXL": 25.34,
+        "L": 25.34
+      },
+      "stockBySize": {
+        "XL": 99,
+        "S": 100,
+        "M": 99,
+        "XXXL": 98,
+        "XXL": 99,
+        "L": 99
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-white",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "White",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000057722183103",
+        "L": "12000057722183102",
+        "XL": "12000057722183107",
+        "S": "12000057722183106",
+        "M": "12000057722183105",
+        "XXXL": "12000057722183104"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 25.34,
+        "L": 25.34,
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34
+      },
+      "stockBySize": {
+        "XXL": 100,
+        "L": 99,
+        "XL": 99,
+        "S": 100,
+        "M": 100,
+        "XXXL": 99
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    },
+    {
+      "slug": "mozision-draped-one-shoulder-maxi-dress-black",
+      "sourceProductId": "1005005429700441",
+      "sourceColor": "Black",
+      "supplierId": "cmx004qts004w1rqnadlomq81",
+      "sourceSkuIdsBySize": {
+        "M": "12000033036731405",
+        "S": "12000033036731402",
+        "L": "12000033036731408"
+      },
+      "landedCostUsdBySize": {
+        "M": 27.54,
+        "S": 27.54,
+        "L": 27.54
+      },
+      "stockBySize": {
+        "M": 9114,
+        "S": 8940,
+        "L": 9185
+      },
+      "retailPriceUsd": 82.9,
+      "verifiedAtUtc": "2026-11-29T02:28:04.568Z"
+    },
+    {
+      "slug": "mozision-draped-one-shoulder-maxi-dress-white",
+      "sourceProductId": "1005005429700441",
+      "sourceColor": "White",
+      "supplierId": "cmx004qts004w1rqnadlomq81",
+      "sourceSkuIdsBySize": {
+        "M": "12000033036731406",
+        "S": "12000033036731403",
+        "L": "12000033036731409"
+      },
+      "landedCostUsdBySize": {
+        "M": 27.54,
+        "S": 27.54,
+        "L": 27.54
+      },
+      "stockBySize": {
+        "M": 9156,
+        "S": 9065,
+        "L": 9212
+      },
+      "retailPriceUsd": 82.9,
+      "verifiedAtUtc": "2026-11-29T02:28:04.568Z"
+    },
+    {
+      "slug": "mozision-draped-one-shoulder-maxi-dress-fuchsia",
+      "sourceProductId": "1005005429700441",
+      "sourceColor": "Rose Red",
+      "supplierId": "cmx004qts004w1rqnadlomq81",
+      "sourceSkuIdsBySize": {
+        "L": "12000033036731407",
+        "M": "12000033036731404",
+        "S": "12000033036731401"
+      },
+      "landedCostUsdBySize": {
+        "L": 27.54,
+        "M": 27.54,
+        "S": 27.54
+      },
+      "stockBySize": {
+        "L": 9229,
+        "M": 9162,
+        "S": 9067
+      },
+      "retailPriceUsd": 82.9,
+      "verifiedAtUtc": "2026-11-29T02:28:04.568Z"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-aqua-floral",
+      "sourceProductId": "1005011823737882",
+      "sourceColor": "Light green",
+      "supplierId": "cmx0ewnq1006s1rqnqhphrh4z",
+      "sourceSkuIdsBySize": {
+        "L": "12000056699043382",
+        "XL": "12000056699043383",
+        "S": "12000056699043380",
+        "M": "12000056699043381"
+      },
+      "landedCostUsdBySize": {
+        "L": 25.89,
+        "XL": 25.89,
+        "S": 25.89,
+        "M": 25.89
+      },
+      "stockBySize": {
+        "L": 3,
+        "XL": 3,
+        "S": 3,
+        "M": 3
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-29T02:28:33.410Z"
+    },
+    {
+      "slug": "floral-ruffle-strap-maxi-dress-blush-floral",
+      "sourceProductId": "1005011823737882",
+      "sourceColor": "Light pink.",
+      "supplierId": "cmx0ewnq1006s1rqnqhphrh4z",
+      "sourceSkuIdsBySize": {
+        "L": "12000056699043386",
+        "XL": "12000056699043387",
+        "S": "12000056699043384",
+        "M": "12000056699043385"
+      },
+      "landedCostUsdBySize": {
+        "L": 25.89,
+        "XL": 25.89,
+        "S": 25.89,
+        "M": 25.89
+      },
+      "stockBySize": {
+        "L": 3,
+        "XL": 3,
+        "S": 3,
+        "M": 3
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-11-29T02:28:33.410Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-lavender-floral",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "Purple flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004170",
+        "XXL": "12000059521004169",
+        "XL": "12000059521004168",
+        "L": "12000059521004167",
+        "M": "12000059521004166",
+        "S": "12000059521004165"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 300,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:28:41.250Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-cobalt-floral",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "Blue flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004164",
+        "XXL": "12000059521004163",
+        "XL": "12000059521004162",
+        "L": "12000059521004161",
+        "M": "12000059521004160",
+        "S": "12000059521004159"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 300,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:28:41.250Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-ivory-floral",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "White flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004158",
+        "XXL": "12000059521004157",
+        "XL": "12000059521004156",
+        "L": "12000059521004155",
+        "M": "12000059521004154",
+        "S": "12000059521004153"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 300,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:28:41.250Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-wine-floral",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "Red flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004152",
+        "XXL": "12000059521004151",
+        "XL": "12000059521004150",
+        "L": "12000059521004149",
+        "M": "12000059521004148",
+        "S": "12000059521004147"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 299,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:28:41.250Z"
+    },
+    {
+      "slug": "celinne-ditsy-floral-tiered-midi-dress-black-floral",
+      "sourceProductId": "1005012839011342",
+      "sourceColor": "Black flower",
+      "supplierId": "cmx0jqpc901ud1rqnmc5om5pa",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059521004134",
+        "XXL": "12000059521004133",
+        "XL": "12000059521004132",
+        "L": "12000059521004131",
+        "M": "12000059521004130",
+        "S": "12000059521004129"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 19.9,
+        "XXL": 19.9,
+        "XL": 19.9,
+        "L": 19.9,
+        "M": 19.9,
+        "S": 19.9
+      },
+      "stockBySize": {
+        "XXXL": 300,
+        "XXL": 299,
+        "XL": 300,
+        "L": 300,
+        "M": 300,
+        "S": 300
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:28:41.250Z"
+    }
+  ]
+}
