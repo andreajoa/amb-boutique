@@ -8063,162 +8063,766 @@ const allGeneratedProducts: Product[] = [
     "badge": "Just In"
   },
   ...august2026Products,
-  ...september2026Products
+  ...september2026Products,
+
+{
+  "slug": "aveline-ruffle-halter-blouse",
+  "name": "Aveline Ruffle Halter Blouse",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Tops",
+  "price": 35.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#efe6d7"
+  ],
+  "colorNames": [
+    "Ivory Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ivory polka-dot blouse with a sculptural halter neckline, cold-shoulder cut and soft cascading ruffles. Aveline adds a feminine statement to tailored trousers, skirts and evening separates.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/aveline-ruffle-halter-blouse/01.webp",
+    "/products/aveline-ruffle-halter-blouse/02.webp",
+    "/products/aveline-ruffle-halter-blouse/03.webp",
+    "/products/aveline-ruffle-halter-blouse/04.webp",
+    "/products/aveline-ruffle-halter-blouse/05.webp",
+    "/products/aveline-ruffle-halter-blouse/06.webp"
+  ],
+  "stock": 3539,
+  "weightOz": 6.35,
+  "unitCostUsd": 10.43,
+  "inboundFreightUsd": 3.55,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256810489776560",
+  "sourceColor": "dot print"
+},
+{
+  "slug": "colette-coffee-bow-blouse",
+  "name": "Colette Coffee Bow Blouse",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Tops",
+  "price": 48.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#5b4035"
+  ],
+  "colorNames": [
+    "Coffee"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A coffee-brown polka-dot chiffon blouse with a softly gathered neckline, tie detail and voluminous lantern sleeves. Colette balances romantic movement with an easy polished shape.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/colette-coffee-bow-blouse/01.webp",
+    "/products/colette-coffee-bow-blouse/02.webp"
+  ],
+  "stock": 119,
+  "weightOz": 7.51,
+  "unitCostUsd": 17.22,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256811859732538",
+  "sourceColor": "Coffee"
+},
+{
+  "slug": "sabine-ivory-bow-blouse",
+  "name": "Sabine Ivory Bow Blouse",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Tops",
+  "price": 48.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f3eee3"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "An ivory polka-dot chiffon blouse with a softly gathered neckline, delicate bow tie and airy lantern sleeves. Sabine is an elegant layer for office looks, dinners and refined everyday styling.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/sabine-ivory-bow-blouse/01.webp",
+    "/products/sabine-ivory-bow-blouse/02.webp",
+    "/products/sabine-ivory-bow-blouse/03.webp"
+  ],
+  "stock": 142,
+  "weightOz": 7.51,
+  "unitCostUsd": 17.19,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256811859732538",
+  "sourceColor": "WH"
+},
+{
+  "slug": "noelle-draped-polka-blouse",
+  "name": "Noelle Draped Polka Blouse",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Tops",
+  "price": 40.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171717"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A black polka-dot chiffon blouse with a draped wrap front, flutter sleeves and a long waist tie. Noelle creates a graceful, defined silhouette with light movement and evening-ready polish.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/noelle-draped-polka-blouse/01.webp",
+    "/products/noelle-draped-polka-blouse/02.webp",
+    "/products/noelle-draped-polka-blouse/03.webp",
+    "/products/noelle-draped-polka-blouse/04.webp",
+    "/products/noelle-draped-polka-blouse/05.webp"
+  ],
+  "stock": 1773,
+  "weightOz": 7.05,
+  "unitCostUsd": 13.92,
+  "inboundFreightUsd": 2.07,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256812291476006",
+  "sourceColor": "black"
+},
+{
+  "slug": "marielle-ruffle-blouse",
+  "name": "Marielle Ruffle Blouse",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Tops",
+  "price": 45.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f1eadf"
+  ],
+  "colorNames": [
+    "Ivory Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed ivory polka-dot blouse with long sleeves and layered ruffle detailing. Marielle pairs a soft, airy shape with a feminine finish for effortless day-to-evening styling.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/marielle-ruffle-blouse/01.webp",
+    "/products/marielle-ruffle-blouse/02.webp",
+    "/products/marielle-ruffle-blouse/03.webp",
+    "/products/marielle-ruffle-blouse/04.webp",
+    "/products/marielle-ruffle-blouse/05.webp",
+    "/products/marielle-ruffle-blouse/06.webp"
+  ],
+  "stock": 59963,
+  "weightOz": 7.05,
+  "unitCostUsd": 15.53,
+  "inboundFreightUsd": 2.72,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256807281435676",
+  "sourceColor": "white polka dot"
+},
+{
+  "slug": "renee-red-halter-mini-dress",
+  "name": "Renée Red Halter Mini Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 31.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#b21f2d"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A red polka-dot mini dress with a high halter neckline and a close, streamlined silhouette. Renée is a playful statement for warm evenings, parties and vacation plans.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/renee-red-halter-mini-dress/01.webp"
+  ],
+  "stock": 43,
+  "weightOz": 6.35,
+  "unitCostUsd": 10.31,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256809107787633",
+  "sourceColor": "Red"
+},
+{
+  "slug": "claudine-black-halter-mini-dress",
+  "name": "Claudine Black Halter Mini Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 31.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171717"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A black polka-dot mini dress with a high halter neckline and a clean, body-skimming silhouette. Claudine delivers a polished graphic look for nights out and modern occasion dressing.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/claudine-black-halter-mini-dress/01.webp",
+    "/products/claudine-black-halter-mini-dress/02.webp",
+    "/products/claudine-black-halter-mini-dress/03.webp"
+  ],
+  "stock": 68,
+  "weightOz": 6.35,
+  "unitCostUsd": 10.42,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256809107787633",
+  "sourceColor": "Black"
+},
+{
+  "slug": "ariane-white-halter-mini-dress",
+  "name": "Ariane White Halter Mini Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 31.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f5f1e8"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A white polka-dot mini dress with a high halter neckline and a sleek, easy silhouette. Ariane feels fresh and feminine for warm-weather dinners, vacations and weekend plans.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/ariane-white-halter-mini-dress/01.webp",
+    "/products/ariane-white-halter-mini-dress/02.webp"
+  ],
+  "stock": 43,
+  "weightOz": 6.35,
+  "unitCostUsd": 10.5,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256809107787633",
+  "sourceColor": "White"
+},
+{
+  "slug": "vivienne-polka-halter-mini-dress",
+  "name": "Vivienne Polka Halter Mini Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 83.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f0e7d8"
+  ],
+  "colorNames": [
+    "Ivory Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "An ivory polka-dot halter mini dress with a deep neckline, fitted waist and softly flared skirt. Vivienne blends vintage-inspired charm with a light, feminine vacation silhouette.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/vivienne-polka-halter-mini-dress/01.webp",
+    "/products/vivienne-polka-halter-mini-dress/02.webp",
+    "/products/vivienne-polka-halter-mini-dress/03.webp",
+    "/products/vivienne-polka-halter-mini-dress/04.webp",
+    "/products/vivienne-polka-halter-mini-dress/05.webp",
+    "/products/vivienne-polka-halter-mini-dress/06.webp"
+  ],
+  "stock": 616,
+  "weightOz": 9.17,
+  "unitCostUsd": 26.65,
+  "inboundFreightUsd": 6.85,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256808172061368",
+  "sourceColor": "as picture"
+},
+{
+  "slug": "daphne-black-polka-midi-dress",
+  "name": "Daphne Black Polka Midi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 23.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171717"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A black polka-dot dress with slender straps, a softly gathered bodice and an easy A-line shape. Daphne Black is a versatile warm-weather piece for weekends, travel and casual evenings.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/daphne-black-polka-midi-dress/01.webp",
+    "/products/daphne-black-polka-midi-dress/02.webp",
+    "/products/daphne-black-polka-midi-dress/03.webp"
+  ],
+  "stock": 51,
+  "weightOz": 5.71,
+  "unitCostUsd": 7.53,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256806831941342",
+  "sourceColor": "black"
+},
+{
+  "slug": "daphne-red-polka-midi-dress",
+  "name": "Daphne Red Polka Midi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 23.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#b21f2d"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A red polka-dot dress with slender straps, a softly gathered bodice and an easy A-line shape. Daphne Red brings a bright feminine note to vacations, weekends and summer occasions.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/daphne-red-polka-midi-dress/01.webp",
+    "/products/daphne-red-polka-midi-dress/02.webp",
+    "/products/daphne-red-polka-midi-dress/03.webp"
+  ],
+  "stock": 15,
+  "weightOz": 5.71,
+  "unitCostUsd": 7.38,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256806831941342",
+  "sourceColor": "Red"
+},
+{
+  "slug": "isolde-lace-halter-mini-dress",
+  "name": "Isolde Lace Halter Mini Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 71.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f2eadf"
+  ],
+  "colorNames": [
+    "Ivory Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "An ivory polka-dot mini dress with a halter neckline, lace-trimmed detailing and a softly flared skirt. Isolde combines romantic texture with a fresh, vintage-inspired silhouette.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/isolde-lace-halter-mini-dress/01.webp",
+    "/products/isolde-lace-halter-mini-dress/02.webp",
+    "/products/isolde-lace-halter-mini-dress/03.webp",
+    "/products/isolde-lace-halter-mini-dress/04.webp",
+    "/products/isolde-lace-halter-mini-dress/05.webp",
+    "/products/isolde-lace-halter-mini-dress/06.webp"
+  ],
+  "stock": 1615,
+  "weightOz": 5.64,
+  "unitCostUsd": 22.81,
+  "inboundFreightUsd": 5.73,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256808748036289",
+  "sourceColor": "as picture"
+},
+{
+  "slug": "lucienne-dotted-maxi-dress",
+  "name": "Lucienne Dotted Maxi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 86.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f5f1e8"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A white maxi dress with bold black dots, slender straps and a dramatic open-back silhouette. Lucienne is designed for vacations, evening plans and confident warm-weather dressing.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/lucienne-dotted-maxi-dress/01.webp",
+    "/products/lucienne-dotted-maxi-dress/02.webp",
+    "/products/lucienne-dotted-maxi-dress/03.webp",
+    "/products/lucienne-dotted-maxi-dress/04.webp",
+    "/products/lucienne-dotted-maxi-dress/05.webp",
+    "/products/lucienne-dotted-maxi-dress/06.webp"
+  ],
+  "stock": 31,
+  "weightOz": 8.82,
+  "unitCostUsd": 32.68,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256806795175477",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "camille-lace-waist-maxi-dress",
+  "name": "Camille Lace-Waist Maxi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 79.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f3ecdf"
+  ],
+  "colorNames": [
+    "Ivory Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "An ivory polka-dot maxi dress with a plunging halter neckline, sheer black lace waist and fluid floor-length skirt. Camille makes an elegant statement for dinners, celebrations and resort evenings.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/camille-lace-waist-maxi-dress/01.webp",
+    "/products/camille-lace-waist-maxi-dress/02.webp",
+    "/products/camille-lace-waist-maxi-dress/03.webp",
+    "/products/camille-lace-waist-maxi-dress/04.webp",
+    "/products/camille-lace-waist-maxi-dress/05.webp",
+    "/products/camille-lace-waist-maxi-dress/06.webp"
+  ],
+  "stock": 29358,
+  "weightOz": 8.11,
+  "unitCostUsd": 25.35,
+  "inboundFreightUsd": 6.41,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256809998682147",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "nadine-polka-mini-dress",
+  "name": "Nadine Polka Mini Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 24.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171717"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A black polka-dot mini dress with slim straps, a low open back and a close bodycon fit. Nadine delivers a sleek, playful silhouette for nights out and statement weekend looks.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/nadine-polka-mini-dress/01.webp",
+    "/products/nadine-polka-mini-dress/02.webp",
+    "/products/nadine-polka-mini-dress/03.webp",
+    "/products/nadine-polka-mini-dress/04.webp",
+    "/products/nadine-polka-mini-dress/05.webp",
+    "/products/nadine-polka-mini-dress/06.webp"
+  ],
+  "stock": 10,
+  "weightOz": 4.55,
+  "unitCostUsd": 7.6,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "1005010734251631",
+  "sourceColor": "black"
+},
+{
+  "slug": "elara-scarf-maxi-dress",
+  "name": "Elara Scarf Maxi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 87.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171717"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A black polka-dot maxi dress with slim straps, a softly flared hem and a coordinating scarf detail. Elara pairs understated drama with a refined, elongated silhouette.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/elara-scarf-maxi-dress/01.webp",
+    "/products/elara-scarf-maxi-dress/02.webp",
+    "/products/elara-scarf-maxi-dress/03.webp",
+    "/products/elara-scarf-maxi-dress/04.webp",
+    "/products/elara-scarf-maxi-dress/05.webp",
+    "/products/elara-scarf-maxi-dress/06.webp"
+  ],
+  "stock": 29533,
+  "weightOz": 10.58,
+  "unitCostUsd": 17.03,
+  "inboundFreightUsd": 17.93,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256809057494964",
+  "sourceColor": "black"
+},
+{
+  "slug": "seraphine-polka-maxi-dress",
+  "name": "Seraphine Polka Maxi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 77.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#d9bd8d"
+  ],
+  "colorNames": [
+    "Sand Dot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A sand-toned maxi dress with oversized black dots, slim straps and a long fluid silhouette. Seraphine brings effortless statement dressing to vacations, dinners and summer events.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/seraphine-polka-maxi-dress/01.webp",
+    "/products/seraphine-polka-maxi-dress/02.webp",
+    "/products/seraphine-polka-maxi-dress/03.webp",
+    "/products/seraphine-polka-maxi-dress/04.webp",
+    "/products/seraphine-polka-maxi-dress/05.webp",
+    "/products/seraphine-polka-maxi-dress/06.webp"
+  ],
+  "stock": 2932,
+  "weightOz": 14.11,
+  "unitCostUsd": 19.91,
+  "inboundFreightUsd": 11.24,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256812237893090",
+  "sourceColor": "MULTI"
+},
+{
+  "slug": "odette-black-halter-midi-dress",
+  "name": "Odette Black Halter Midi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 73.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171717"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A black polka-dot halter dress with a close fit and softly fluted hem. Odette Black offers a clean, graphic silhouette for dinners, events and polished summer evenings.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/odette-black-halter-midi-dress/01.webp",
+    "/products/odette-black-halter-midi-dress/02.webp",
+    "/products/odette-black-halter-midi-dress/03.webp"
+  ],
+  "stock": 48,
+  "weightOz": 9.21,
+  "unitCostUsd": 27.19,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256808746217270",
+  "sourceColor": "BLACK"
+},
+{
+  "slug": "odette-white-halter-midi-dress",
+  "name": "Odette White Halter Midi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 73.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f5f1e8"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A white polka-dot halter dress with a close fit and softly fluted hem. Odette White feels fresh, elegant and easy for vacations, dinners and warm-weather occasions.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/odette-white-halter-midi-dress/01.webp",
+    "/products/odette-white-halter-midi-dress/02.webp",
+    "/products/odette-white-halter-midi-dress/03.webp"
+  ],
+  "stock": 428,
+  "weightOz": 9.21,
+  "unitCostUsd": 23.68,
+  "inboundFreightUsd": 1.99,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256808746217270",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "delphine-ivory-polka-midi-dress",
+  "name": "Delphine Ivory Polka Midi Dress",
+  "vendor": "AMB BOUTIQUE",
+  "category": "Dresses",
+  "price": 89.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#eee5d5"
+  ],
+  "colorNames": [
+    "Ivory Dot"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M"
+  ],
+  "description": "An ivory polka-dot midi dress with a French-inspired V neckline, short puff sleeves and softly ruffled detailing. Delphine creates a romantic, feminine silhouette for lunches, parties and summer occasions.",
+  "materials": "Lightweight woven fabric with a smooth finish. Exact fiber composition appears on the garment care label.",
+  "care": "Check the garment care label before washing. Cold gentle wash and air dry recommended.",
+  "images": [
+    "/products/delphine-ivory-polka-midi-dress/01.webp",
+    "/products/delphine-ivory-polka-midi-dress/02.webp",
+    "/products/delphine-ivory-polka-midi-dress/03.webp",
+    "/products/delphine-ivory-polka-midi-dress/04.webp",
+    "/products/delphine-ivory-polka-midi-dress/05.webp",
+    "/products/delphine-ivory-polka-midi-dress/06.webp"
+  ],
+  "stock": 169,
+  "weightOz": 11.64,
+  "unitCostUsd": 35.94,
+  "inboundFreightUsd": 0.0,
+  "minimumMarginPercent": 40,
+  "sourceProductId": "3256808350251270",
+  "sourceColor": "as1"
+}
 ];
-
-// The first 81 records are the established catalogue that was live before the
-// 2026-08-23 import. Keep every one of them available. Products from the new
-// import are exposed only after their four-view gallery passes visual QA.
-const ESTABLISHED_CATALOGUE_COUNT = 81;
-export const approvedNewProductSlugs = new Set<string>([
-  ...august2026ProductSlugs,
-  ...september2026ProductSlugs,
-  "calla-maxi-dress",
-  "talia-wide-leg-trousers",
-  "mira-wide-leg-trousers",
-  "unity-wide-leg-trousers",
-  "xyla-wide-leg-trousers",
-  "kira-wide-leg-trousers",
-  "ivy-wide-leg-trousers",
-  "harlow-maxi-skirt",
-  "wynn-maxi-dress",
-  "ursa-print-dress",
-  "lux-print-dress",
-  "elise-maxi-skirt",
-  "eden-maxi-skirt",
-  "vita-maxi-skirt",
-  "ilana-blazer",
-  "dalia-mini-dress",
-  "vega-mini-dress",
-  "odette-mini-dress",
-  "lana-mini-dress",
-  "natasha-wide-leg-trousers",
-  "venus-trousers",
-  "vela-ivory-tailored-set",
-  "flora-pleated-dress",
-  "camelia-blush-iris-dress",
-  "azura-sky-iris-dress",
-  "nola-a-line-dress",
-  "gloria-maxi-skirt",
-  "ursula-maxi-dress",
-  "opal-mini-dress",
-  "indie-tank-top",
-  "lumi-pearl-ribbed-tank-top",
-  "nox-black-ribbed-tank-top",
-  "mist-slate-ribbed-tank-top",
-  "leia-denim-shorts",
-  "kenza-denim-shorts",
-  "briar-denim-shorts",
-  "paloma-denim-shorts",
-  "yvette-denim-shorts",
-  "olympia-romper",
-  "jade-knit-top",
-  "rio-mosaic-maxi-kaftan",
-  "solara-sunset-maxi-kaftan",
-  "leona-leopard-maxi-kaftan",
-  "orla-dress",
-  "elodie-maxi-skirt",
-  "jules-maxi-dress",
-  "lyra-mini-dress",
-  "xiomara-mini-dress",
-  "tamsin-maxi-skirt",
-  "petra-maxi-skirt",
-  "reina-maxi-skirt",
-  "fleur-maxi-skirt",
-  "ulla-maxi-skirt",
-  "zelda-maxi-skirt",
-  "ximena-maxi-skirt",
-  "gaia-midi-dress",
-  "fia-midi-dress",
-  "zinnia-midi-dress",
-  "ines-midi-dress",
-  "aria-midi-dress",
-  "remi-denim-shorts",
-  "honor-denim-shorts",
-  "wisteria-denim-shorts",
-  "sol-denim-shorts",
-  "elara-denim-shorts",
-  "daria-denim-shorts",
-  "aster-trousers",
-  "tallulah-pleated-skirt",
-  "anais-trousers",
-  "wren-maxi-dress",
-  "halcyon-midi-skirt",
-  "birdie-midi-skirt",
-  "maeve-midi-skirt",
-  "lotus-midi-skirt",
-  "tessa-midi-dress",
-  "suki-maxi-skirt",
-  "maven-maxi-skirt",
-  "mabel-print-dress",
-  "dune-print-dress",
-  "reva-print-dress",
-  "lavinia-print-dress",
-  "bliss-mini-dress",
-  "zuri-mini-dress",
-  "kaia-mini-dress",
-  "liora-mini-dress",
-  "halle-print-dress",
-  "uma-print-dress",
-  "drew-print-dress",
-  "faye-print-dress",
-  "alina-button-front-dress",
-  "yuna-dress",
-  "ember-dress",
-  "imani-dress",
-  "maren-button-front-dress",
-  "soleil-button-front-dress",
-  "rowan-dress",
-  "kendra-button-front-dress",
-  "adele-maxi-dress",
-  "josie-maxi-dress",
-  "tessa-mini-dress",
-  "maven-mini-dress",
-  "jules-mini-dress",
-  "lila-mini-dress-2",
-  "poppy-draped-midi-dress",
-  "sunny-draped-midi-dress",
-  "bonnie-denim-shorts",
-  "britt-tank-top",
-  "celeste-bodycon-dress",
-  "celine-pleated-skirt",
-  "clara-maxi-dress",
-  "cleo-pleated-skirt",
-  "cosima-bodycon-dress",
-  "demi-dress",
-  "fern-trousers",
-  "flor-maxi-skirt",
-  "gianna-maxi-skirt",
-  "greer-maxi-dress",
-  "haven-backless-dress",
-  "hope-tank-top",
-  "ilaria-dress",
-  "jaya-denim-shorts",
-  "kai-tank-top",
-  "kali-backless-dress",
-  "livia-denim-shorts",
-  "nadia-wide-leg-trousers",
-  "nell-maxi-dress",
-  "nico-maxi-dress",
-  "noemi-maxi-dress",
-  "nyx-slip-dress",
-  "oceane-print-dress",
-  "olive-maxi-skirt",
-  "ondine-midi-skirt",
-  "pearl-denim-shorts",
-  "pippa-backless-dress",
-  "rae-dress",
-  "seraphina-tulle-bridal-dress",
-  "stella-tailored-shorts",
-  "thea-maxi-skirt",
-  "valentina-wide-leg-trousers",
-  "willow-maxi-skirt",
-  "winter-print-dress",
-  "xara-bodycon-dress",
-  "xiomara-maxi-dress",
-  "zara-dress",
-]);
-
-export const generatedProducts: Product[] = allGeneratedProducts.filter(
-  (product, index) => index < ESTABLISHED_CATALOGUE_COUNT || approvedNewProductSlugs.has(product.slug),
-);
