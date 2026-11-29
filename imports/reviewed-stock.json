@@ -7924,5 +7924,25 @@
   "stockBySize": {
    "One Size": 20
   }
+ },
+ "aurelle-sheer-wrap-scarf-blue": {
+  "stockBySize": {
+   "One Size": 6
+  }
+ },
+ "aurelle-sheer-wrap-scarf-camel": {
+  "stockBySize": {
+   "One Size": 4
+  }
+ },
+ "aurelle-sheer-wrap-scarf-khaki": {
+  "stockBySize": {
+   "One Size": 4
+  }
+ },
+ "aurelle-sheer-wrap-scarf-brown": {
+  "stockBySize": {
+   "One Size": 10
+  }
  }
 }
