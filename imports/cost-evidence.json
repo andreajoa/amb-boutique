@@ -877,9 +877,33 @@
    "landedCostUsd": 15.88,
    "source": "catalog-20261123-batch71-bindings.json"
   },
+  "danelle-crease-front-wide-leg-trousers-burnt-orange": {
+   "landedCostUsd": 16.14,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-graphite": {
+   "landedCostUsd": 15.88,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-khaki": {
+   "landedCostUsd": 15.74,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-navy": {
+   "landedCostUsd": 15.68,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
   "danelle-crease-front-wide-leg-trousers-petal-pink": {
    "landedCostUsd": 15.84,
    "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-silver-gray": {
+   "landedCostUsd": 15.64,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "danelle-crease-front-wide-leg-trousers-wine": {
+   "landedCostUsd": 15.84,
+   "source": "catalog-20261123-batch79-bindings.json"
   },
   "danelle-distressed-raw-hem-denim-shorts-dark-wash": {
    "landedCostUsd": 27.18,
@@ -2345,13 +2369,45 @@
    "landedCostUsd": 36.16,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
   },
+  "mirelle-satin-maxi-skirt-black": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-burgundy": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-champagne": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
   "mirelle-satin-maxi-skirt-cocoa": {
    "landedCostUsd": 22.44,
    "source": "catalog-20261123-batch71-bindings.json"
   },
+  "mirelle-satin-maxi-skirt-cream": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-dusty-pink": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-lilac": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
   "mirelle-satin-maxi-skirt-olive": {
    "landedCostUsd": 22.44,
    "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-silver": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "mirelle-satin-maxi-skirt-taupe": {
+   "landedCostUsd": 22.44,
+   "source": "catalog-20261123-batch79-bindings.json"
   },
   "mirevie-smile-hoodie-jogger-set-black": {
    "landedCostUsd": 30.38,
@@ -2613,6 +2669,10 @@
    "landedCostUsd": 42.48,
    "source": "markup-3x-20261025 (pilot)"
   },
+  "norelle-pleated-wide-leg-trousers-black": {
+   "landedCostUsd": 22.24,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
   "norelle-pleated-wide-leg-trousers-caramel-taupe": {
    "landedCostUsd": 22.24,
    "source": "catalog-20261123-batch69-bindings.json"
@@ -2621,9 +2681,29 @@
    "landedCostUsd": 21.84,
    "source": "catalog-20261123-batch70-bindings.json"
   },
+  "norelle-pleated-wide-leg-trousers-golden-yellow": {
+   "landedCostUsd": 21.98,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
   "norelle-pleated-wide-leg-trousers-natural": {
    "landedCostUsd": 22.04,
    "source": "catalog-20261123-batch70-bindings.json"
+  },
+  "norelle-pleated-wide-leg-trousers-olive-mustard": {
+   "landedCostUsd": 21.84,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "norelle-pleated-wide-leg-trousers-slate-blue": {
+   "landedCostUsd": 21.68,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "norelle-pleated-wide-leg-trousers-terracotta": {
+   "landedCostUsd": 22.14,
+   "source": "catalog-20261123-batch79-bindings.json"
+  },
+  "norelle-pleated-wide-leg-trousers-white": {
+   "landedCostUsd": 21.98,
+   "source": "catalog-20261123-batch79-bindings.json"
   },
   "norelle-ribbed-v-neck-long-dress-black": {
    "landedCostUsd": 22.32,

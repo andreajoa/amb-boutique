@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "norelle-pleated-wide-leg-trousers-olive-mustard",
+      "name": "Norelle Pleated Wide-Leg Trousers — Olive Mustard",
+      "image": "/products/norelle-pleated-wide-leg-trousers-olive-mustard/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+      "category": "Pants",
+      "arrivalRank": 1488,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-wine",
+      "name": "Danelle Crease-Front Wide-Leg Trousers — Wine",
+      "image": "/products/danelle-crease-front-wide-leg-trousers-wine/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+      "category": "Pants",
+      "arrivalRank": 1482,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-dusty-pink",
+      "name": "Mirelle Satin Maxi Skirt — Dusty Pink",
+      "image": "/products/mirelle-satin-maxi-skirt-dusty-pink/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+      "category": "Skirts",
+      "arrivalRank": 1476,
+      "classification": "verified-model"
+    },
+    {
       "slug": "orielle-pleated-wide-leg-culottes-charcoal",
       "name": "Orielle Pleated Wide-Leg Culottes — Charcoal",
       "image": "/products/orielle-pleated-wide-leg-culottes-charcoal/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "SAN DIEGO EDIT",
       "copy": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
       "category": "Pants",
       "arrivalRank": 1468,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "mozision-draped-one-shoulder-maxi-dress-black",
-      "name": "Mozision Draped One-Shoulder Maxi Dress — Black",
-      "image": "/products/mozision-draped-one-shoulder-maxi-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A fitted full-length gown with a diagonal one-shoulder neckline, low open back, and a trailing side drape.",
-      "category": "Dresses",
-      "arrivalRank": 1464,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "floral-ruffle-strap-maxi-dress-aqua-floral",
-      "name": "Floral Ruffle-Strap Maxi Dress — Aqua Floral",
-      "image": "/products/floral-ruffle-strap-maxi-dress-aqua-floral/front.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "A slim floral maxi dress with delicate straps and a softly ruffled neckline.",
-      "category": "Dresses",
-      "arrivalRank": 1461,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "celinne-ditsy-floral-tiered-midi-dress-lavender-floral",
-      "name": "Celinne Ditsy Floral Tiered Midi Dress — Lavender Floral",
-      "image": "/products/celinne-ditsy-floral-tiered-midi-dress-lavender-floral/front.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "A square-neck floral midi dress with short puff sleeves, a fitted waist, and a gathered lower tier.",
-      "category": "Dresses",
-      "arrivalRank": 1459,
       "classification": "verified-model"
     }
   ]
