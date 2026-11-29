@@ -1,0 +1,23 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "aurelle-sheer-wrap-scarf-black",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142746"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 20
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T16:19:15.895Z"
+    }
+  ]
+}
