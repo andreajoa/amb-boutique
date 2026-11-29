@@ -7866,5 +7866,58 @@
   "stockBySize": {
    "One Size": 500
   }
+ },
+ "dorella-tiered-denim-shirt-dress-sea-blue": {
+  "stockBySize": {
+   "M": 500,
+   "S": 500,
+   "XL": 500,
+   "L": 500
+  }
+ },
+ "lorette-medallion-crochet-cardigan-white": {
+  "stockBySize": {
+   "One Size": 1
+  }
+ },
+ "lorette-medallion-crochet-cardigan-apricot": {
+  "stockBySize": {
+   "One Size": 4
+  }
+ },
+ "selienne-tie-halter-skirt-set-sage": {
+  "stockBySize": {
+   "M": 998,
+   "L": 997,
+   "S": 968
+  }
+ },
+ "auralie-open-back-sequin-mini-dress-smoked-bronze": {
+  "stockBySize": {
+   "L": 999,
+   "M": 999,
+   "S": 999
+  }
+ },
+ "celianne-lace-trim-sequin-slip-mini-dress-lime-lace": {
+  "stockBySize": {
+   "S": 996,
+   "M": 999,
+   "L": 999
+  }
+ },
+ "celianne-lace-trim-sequin-slip-mini-dress-espresso-rose": {
+  "stockBySize": {
+   "M": 999,
+   "S": 994,
+   "L": 998
+  }
+ },
+ "celianne-lace-trim-sequin-slip-mini-dress-tiger-sage": {
+  "stockBySize": {
+   "M": 998,
+   "S": 999,
+   "L": 999
+  }
  }
 }
