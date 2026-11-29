@@ -45089,6 +45089,831 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012306430170",
   "sourceColor": "gray"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Deep Olive",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#5A5934"
+  ],
+  "colorNames": [
+    "Deep Olive"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/right.webp"
+  ],
+  "stock": 5323,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "1"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-pine-green",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Pine Green",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#194539"
+  ],
+  "colorNames": [
+    "Pine Green"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-pine-green/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-pine-green/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-pine-green/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-pine-green/right.webp"
+  ],
+  "stock": 5321,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "3"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-red",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Red",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#B83738"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-red/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-red/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-red/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-red/right.webp"
+  ],
+  "stock": 5322,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "4"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-lavender",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Lavender",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#B49BC9"
+  ],
+  "colorNames": [
+    "Lavender"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-lavender/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-lavender/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-lavender/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-lavender/right.webp"
+  ],
+  "stock": 5324,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "5"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-magenta-paisley",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Magenta Paisley",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#BC4489"
+  ],
+  "colorNames": [
+    "Magenta Paisley"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-magenta-paisley/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-magenta-paisley/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-magenta-paisley/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-magenta-paisley/right.webp"
+  ],
+  "stock": 5325,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "7"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-sky-blue",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Sky Blue",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#81C4E0"
+  ],
+  "colorNames": [
+    "Sky Blue"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-sky-blue/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-sky-blue/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-sky-blue/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-sky-blue/right.webp"
+  ],
+  "stock": 5320,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "8"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-amber",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Amber",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#C7793A"
+  ],
+  "colorNames": [
+    "Amber"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-amber/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-amber/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-amber/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-amber/right.webp"
+  ],
+  "stock": 5323,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "10"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-plum",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Plum",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#513049"
+  ],
+  "colorNames": [
+    "Plum"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-plum/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-plum/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-plum/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-plum/right.webp"
+  ],
+  "stock": 5319,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "11"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-stone",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Stone",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#B4A397"
+  ],
+  "colorNames": [
+    "Stone"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-stone/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-stone/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-stone/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-stone/right.webp"
+  ],
+  "stock": 5325,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "12"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-black-paisley",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Black Paisley",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#373A34"
+  ],
+  "colorNames": [
+    "Black Paisley"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black-paisley/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black-paisley/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black-paisley/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black-paisley/right.webp"
+  ],
+  "stock": 5327,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "13"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-black",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Black",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#262525"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-black/right.webp"
+  ],
+  "stock": 5319,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "14"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-teal",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Teal",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#17738B"
+  ],
+  "colorNames": [
+    "Teal"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-teal/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-teal/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-teal/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-teal/right.webp"
+  ],
+  "stock": 5320,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "15"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-leaf-green",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Leaf Green",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#627657"
+  ],
+  "colorNames": [
+    "Leaf Green"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-leaf-green/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-leaf-green/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-leaf-green/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-leaf-green/right.webp"
+  ],
+  "stock": 5324,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "16"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-white",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — White",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#F1EEE9"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-white/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-white/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-white/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-white/right.webp"
+  ],
+  "stock": 5322,
+  "unitCostUsd": 19.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "17"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-blue-paisley",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Blue Paisley",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 61.9,
+  "colors": [
+    "#2C589E"
+  ],
+  "colorNames": [
+    "Blue Paisley"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-blue-paisley/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-blue-paisley/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-blue-paisley/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-blue-paisley/right.webp"
+  ],
+  "stock": 5325,
+  "unitCostUsd": 20.56,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "18"
+},
+{
+  "slug": "alvienne-sleeveless-shell-wide-leg-set-silver-gray",
+  "name": "Alvienne Sleeveless Shell Wide-Leg Set — Silver Gray",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 61.9,
+  "colors": [
+    "#B0B3B5"
+  ],
+  "colorNames": [
+    "Silver Gray"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/alvienne-sleeveless-shell-wide-leg-set-silver-gray/front.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-silver-gray/back.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-silver-gray/left.webp",
+    "/products/alvienne-sleeveless-shell-wide-leg-set-silver-gray/right.webp"
+  ],
+  "stock": 5328,
+  "unitCostUsd": 20.56,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012307166722",
+  "sourceColor": "19"
+},
+{
+  "slug": "lorenne-four-pocket-cropped-tweed-jacket-ivory",
+  "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Ivory",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 123.9,
+  "colors": [
+    "#E3D9BF"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "XS",
+    "M",
+    "L"
+  ],
+  "description": "A collarless cropped jacket with four buttoned flap pockets and a textured finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/front.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/back.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/left.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/right.webp"
+  ],
+  "stock": 13,
+  "unitCostUsd": 41.28,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005007409078335",
+  "sourceColor": "Beige"
+},
+{
+  "slug": "lorenne-four-pocket-cropped-tweed-jacket-black",
+  "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Black",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 128.9,
+  "colors": [
+    "#222126"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "XS",
+    "L"
+  ],
+  "description": "A collarless cropped jacket with four buttoned flap pockets and a textured finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-black/front.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-black/back.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-black/left.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-black/right.webp"
+  ],
+  "stock": 9,
+  "unitCostUsd": 42.78,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005007409078335",
+  "sourceColor": "black"
+},
+{
+  "slug": "lorenne-four-pocket-cropped-tweed-jacket-ink-navy",
+  "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Ink Navy",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#262B3C"
+  ],
+  "colorNames": [
+    "Ink Navy"
+  ],
+  "sizes": [
+    "XS",
+    "M",
+    "L"
+  ],
+  "description": "A collarless cropped jacket with four buttoned flap pockets and a textured finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ink-navy/front.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ink-navy/back.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ink-navy/left.webp",
+    "/products/lorenne-four-pocket-cropped-tweed-jacket-ink-navy/right.webp"
+  ],
+  "stock": 14,
+  "unitCostUsd": 43.48,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005007409078335",
+  "sourceColor": "Navy Blue"
+},
+{
+  "slug": "sorelle-scalloped-rib-knit-cardigan-white",
+  "name": "Sorelle Scalloped Rib-Knit Cardigan — White",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 107.9,
+  "colors": [
+    "#EDEAE4"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A fitted rib-knit cardigan with a scalloped V-neck, long sleeves, and a button front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/sorelle-scalloped-rib-knit-cardigan-white/front.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-white/back.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-white/left.webp",
+    "/products/sorelle-scalloped-rib-knit-cardigan-white/right.webp"
+  ],
+  "stock": 500,
+  "unitCostUsd": 35.82,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010764964942",
+  "sourceColor": "white"
+},
+{
+  "slug": "avelie-pointed-buckle-slingback-flat-taupe-brown",
+  "name": "Avelie Pointed Buckle Slingback Flat — Taupe Brown",
+  "category": "Shoes",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#61524C"
+  ],
+  "colorNames": [
+    "Taupe Brown"
+  ],
+  "sizes": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+  ],
+  "subcategory": "Heels",
+  "description": "A pointed-toe flat with an open heel and a buckled slingback strap.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/avelie-pointed-buckle-slingback-flat-taupe-brown/front.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-taupe-brown/back.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-taupe-brown/left.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-taupe-brown/right.webp"
+  ],
+  "stock": 511,
+  "unitCostUsd": 31.85,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010483971218",
+  "sourceColor": "Brown"
+},
+{
+  "slug": "avelie-pointed-buckle-slingback-flat-cobalt-blue",
+  "name": "Avelie Pointed Buckle Slingback Flat — Cobalt Blue",
+  "category": "Shoes",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#365895"
+  ],
+  "colorNames": [
+    "Cobalt Blue"
+  ],
+  "sizes": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+  ],
+  "subcategory": "Heels",
+  "description": "A pointed-toe flat with an open heel and a buckled slingback strap.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/avelie-pointed-buckle-slingback-flat-cobalt-blue/front.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-cobalt-blue/back.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-cobalt-blue/left.webp",
+    "/products/avelie-pointed-buckle-slingback-flat-cobalt-blue/right.webp"
+  ],
+  "stock": 516,
+  "unitCostUsd": 31.85,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010483971218",
+  "sourceColor": "blue"
 }
 ];
 
@@ -45098,6 +45923,29 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
+  "alvienne-sleeveless-shell-wide-leg-set-pine-green",
+  "alvienne-sleeveless-shell-wide-leg-set-red",
+  "alvienne-sleeveless-shell-wide-leg-set-lavender",
+  "alvienne-sleeveless-shell-wide-leg-set-magenta-paisley",
+  "alvienne-sleeveless-shell-wide-leg-set-sky-blue",
+  "alvienne-sleeveless-shell-wide-leg-set-amber",
+  "alvienne-sleeveless-shell-wide-leg-set-plum",
+  "alvienne-sleeveless-shell-wide-leg-set-stone",
+  "alvienne-sleeveless-shell-wide-leg-set-black-paisley",
+  "alvienne-sleeveless-shell-wide-leg-set-black",
+  "alvienne-sleeveless-shell-wide-leg-set-teal",
+  "alvienne-sleeveless-shell-wide-leg-set-leaf-green",
+  "alvienne-sleeveless-shell-wide-leg-set-white",
+  "alvienne-sleeveless-shell-wide-leg-set-blue-paisley",
+  "alvienne-sleeveless-shell-wide-leg-set-silver-gray",
+  "lorenne-four-pocket-cropped-tweed-jacket-ivory",
+  "lorenne-four-pocket-cropped-tweed-jacket-black",
+  "lorenne-four-pocket-cropped-tweed-jacket-ink-navy",
+  "sorelle-scalloped-rib-knit-cardigan-white",
+  "avelie-pointed-buckle-slingback-flat-taupe-brown",
+  "avelie-pointed-buckle-slingback-flat-cobalt-blue",
+
   "norelle-pleated-wide-leg-trousers-olive-mustard",
   "norelle-pleated-wide-leg-trousers-slate-blue",
   "norelle-pleated-wide-leg-trousers-terracotta",

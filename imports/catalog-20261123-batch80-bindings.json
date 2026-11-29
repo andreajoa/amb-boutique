@@ -1,0 +1,671 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "1",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058012211929",
+        "L": "12000058012211928",
+        "XXL": "12000058012211930",
+        "XS": "12000058012211925",
+        "M": "12000058012211927",
+        "S": "12000058012211926"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 886,
+        "L": 887,
+        "XXL": 888,
+        "XS": 888,
+        "M": 886,
+        "S": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-pine-green",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "3",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058012211941",
+        "L": "12000058012211940",
+        "XXL": "12000058012211942",
+        "XS": "12000058012211937",
+        "M": "12000058012211939",
+        "S": "12000058012211938"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 887,
+        "L": 887,
+        "XXL": 885,
+        "XS": 887,
+        "M": 887,
+        "S": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-red",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "4",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058012211948",
+        "M": "12000058012211945",
+        "S": "12000058012211944",
+        "XL": "12000058012211947",
+        "L": "12000058012211946",
+        "XS": "12000058012211943"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 19.67
+      },
+      "stockBySize": {
+        "XXL": 885,
+        "M": 885,
+        "S": 888,
+        "XL": 888,
+        "L": 888,
+        "XS": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-lavender",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "5",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XS": "12000058012211949",
+        "M": "12000058012211951",
+        "S": "12000058012211950",
+        "XL": "12000058012211953",
+        "L": "12000058012211952",
+        "XXL": "12000058012211954"
+      },
+      "landedCostUsdBySize": {
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67
+      },
+      "stockBySize": {
+        "XS": 888,
+        "M": 888,
+        "S": 888,
+        "XL": 886,
+        "L": 887,
+        "XXL": 887
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-magenta-paisley",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "7",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058012211965",
+        "L": "12000058012211964",
+        "XXL": "12000058012211966",
+        "XS": "12000058012211961",
+        "M": "12000058012211963",
+        "S": "12000058012211962"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 888,
+        "L": 886,
+        "XXL": 887,
+        "XS": 888,
+        "M": 888,
+        "S": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-sky-blue",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "8",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XS": "12000058012211967",
+        "XXL": "12000058012211972",
+        "M": "12000058012211969",
+        "S": "12000058012211968",
+        "XL": "12000058012211971",
+        "L": "12000058012211970"
+      },
+      "landedCostUsdBySize": {
+        "XS": 19.67,
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 15.22,
+        "XL": 19.67,
+        "L": 19.67
+      },
+      "stockBySize": {
+        "XS": 887,
+        "XXL": 887,
+        "M": 888,
+        "S": 885,
+        "XL": 887,
+        "L": 886
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-amber",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "10",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "M": "12000058012211981",
+        "S": "12000058012211980",
+        "XL": "12000058012211983",
+        "L": "12000058012211982",
+        "XS": "12000058012211979",
+        "XXL": "12000058012211984"
+      },
+      "landedCostUsdBySize": {
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 15.22,
+        "XXL": 19.67
+      },
+      "stockBySize": {
+        "M": 888,
+        "S": 888,
+        "XL": 887,
+        "L": 886,
+        "XS": 886,
+        "XXL": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-plum",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "11",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058012211989",
+        "L": "12000058012211988",
+        "XXL": "12000058012211990",
+        "XS": "12000058012211985",
+        "M": "12000058012211987",
+        "S": "12000058012211986"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 886,
+        "L": 886,
+        "XXL": 886,
+        "XS": 887,
+        "M": 886,
+        "S": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-stone",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "12",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058012211996",
+        "M": "12000058012211993",
+        "S": "12000058012211992",
+        "XL": "12000058012211995",
+        "L": "12000058012211994",
+        "XS": "12000058012211991"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 19.67
+      },
+      "stockBySize": {
+        "XXL": 888,
+        "M": 887,
+        "S": 888,
+        "XL": 886,
+        "L": 888,
+        "XS": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-black-paisley",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "13",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058035296001",
+        "XXL": "12000058035296002",
+        "XS": "12000058012211997",
+        "M": "12000058012211999",
+        "S": "12000058012211998",
+        "L": "12000058012212000"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "L": 19.67
+      },
+      "stockBySize": {
+        "XL": 887,
+        "XXL": 888,
+        "XS": 888,
+        "M": 888,
+        "S": 888,
+        "L": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-black",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "14",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058035296008",
+        "M": "12000058035296005",
+        "S": "12000058035296004",
+        "XL": "12000058035296007",
+        "L": "12000058035296006",
+        "XS": "12000058035296003"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67,
+        "XS": 19.67
+      },
+      "stockBySize": {
+        "XXL": 886,
+        "M": 888,
+        "S": 886,
+        "XL": 886,
+        "L": 885,
+        "XS": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-teal",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "15",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058035296013",
+        "L": "12000058035296012",
+        "XXL": "12000058035296014",
+        "XS": "12000058035296009",
+        "M": "12000058035296011",
+        "S": "12000058035296010"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 888,
+        "L": 886,
+        "XXL": 886,
+        "XS": 887,
+        "M": 885,
+        "S": 888
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-leaf-green",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "16",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XS": "12000058035296015",
+        "XXL": "12000058035296020",
+        "M": "12000058035296017",
+        "S": "12000058035296016",
+        "XL": "12000058035296019",
+        "L": "12000058035296018"
+      },
+      "landedCostUsdBySize": {
+        "XS": 19.67,
+        "XXL": 19.67,
+        "M": 19.67,
+        "S": 19.67,
+        "XL": 19.67,
+        "L": 19.67
+      },
+      "stockBySize": {
+        "XS": 888,
+        "XXL": 887,
+        "M": 887,
+        "S": 888,
+        "XL": 887,
+        "L": 887
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-white",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "17",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058035296025",
+        "L": "12000058035296024",
+        "XXL": "12000058035296026",
+        "XS": "12000058035296021",
+        "M": "12000058035296023",
+        "S": "12000058035296022"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 19.67,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 888,
+        "L": 888,
+        "XXL": 886,
+        "XS": 888,
+        "M": 887,
+        "S": 885
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-blue-paisley",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "18",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058035296032",
+        "M": "12000058035296029",
+        "S": "12000058035296028",
+        "XL": "12000058035296031",
+        "L": "12000058035296030",
+        "XS": "12000058035296027"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 20.56,
+        "M": 20.56,
+        "S": 20.56,
+        "XL": 20.56,
+        "L": 20.56,
+        "XS": 20.56
+      },
+      "stockBySize": {
+        "XXL": 887,
+        "M": 888,
+        "S": 888,
+        "XL": 888,
+        "L": 886,
+        "XS": 888
+      },
+      "retailPriceUsd": 61.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "alvienne-sleeveless-shell-wide-leg-set-silver-gray",
+      "sourceProductId": "1005012307166722",
+      "sourceColor": "19",
+      "supplierId": "cmx0ghuq900i41rqng8yxu6jv",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058035296037",
+        "L": "12000058035296036",
+        "XXL": "12000058035296038",
+        "XS": "12000058035296033",
+        "M": "12000058035296035",
+        "S": "12000058035296034"
+      },
+      "landedCostUsdBySize": {
+        "XL": 19.67,
+        "L": 19.67,
+        "XXL": 19.67,
+        "XS": 20.56,
+        "M": 19.67,
+        "S": 19.67
+      },
+      "stockBySize": {
+        "XL": 888,
+        "L": 888,
+        "XXL": 888,
+        "XS": 888,
+        "M": 888,
+        "S": 888
+      },
+      "retailPriceUsd": 61.9,
+      "verifiedAtUtc": "2026-11-29T02:40:05.856Z"
+    },
+    {
+      "slug": "lorenne-four-pocket-cropped-tweed-jacket-ivory",
+      "sourceProductId": "1005007409078335",
+      "sourceColor": "Beige",
+      "supplierId": "cmx0jpai201pn1rqnhgoqumbw",
+      "sourceSkuIdsBySize": {
+        "M": "12000040632839036",
+        "L": "12000040632839037",
+        "XS": "12000040632839034"
+      },
+      "landedCostUsdBySize": {
+        "M": 40.58,
+        "L": 40.88,
+        "XS": 41.28
+      },
+      "stockBySize": {
+        "M": 2,
+        "L": 4,
+        "XS": 7
+      },
+      "retailPriceUsd": 123.9,
+      "verifiedAtUtc": "2026-11-29T02:39:39.361Z"
+    },
+    {
+      "slug": "lorenne-four-pocket-cropped-tweed-jacket-black",
+      "sourceProductId": "1005007409078335",
+      "sourceColor": "black",
+      "supplierId": "cmx0jpai201pn1rqnhgoqumbw",
+      "sourceSkuIdsBySize": {
+        "L": "12000040632839041",
+        "XS": "12000040632839038"
+      },
+      "landedCostUsdBySize": {
+        "L": 42.78,
+        "XS": 40.58
+      },
+      "stockBySize": {
+        "L": 1,
+        "XS": 8
+      },
+      "retailPriceUsd": 128.9,
+      "verifiedAtUtc": "2026-11-29T02:39:39.361Z"
+    },
+    {
+      "slug": "lorenne-four-pocket-cropped-tweed-jacket-ink-navy",
+      "sourceProductId": "1005007409078335",
+      "sourceColor": "Navy Blue",
+      "supplierId": "cmx0jpai201pn1rqnhgoqumbw",
+      "sourceSkuIdsBySize": {
+        "XS": "12000040632839046",
+        "M": "12000040632839048",
+        "L": "12000040632839049"
+      },
+      "landedCostUsdBySize": {
+        "XS": 40.28,
+        "M": 41.88,
+        "L": 43.48
+      },
+      "stockBySize": {
+        "XS": 1,
+        "M": 1,
+        "L": 12
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-11-29T02:39:39.361Z"
+    },
+    {
+      "slug": "sorelle-scalloped-rib-knit-cardigan-white",
+      "sourceProductId": "1005010764964942",
+      "sourceColor": "white",
+      "supplierId": "cmx0jm2ff01ei1rqng1vofx1e",
+      "sourceSkuIdsBySize": {
+        "XL": "12000053431941934",
+        "XXL": "12000053431941935",
+        "M": "12000053431941932",
+        "L": "12000053431941933",
+        "S": "12000053431941931"
+      },
+      "landedCostUsdBySize": {
+        "XL": 35.82,
+        "XXL": 35.82,
+        "M": 35.82,
+        "L": 35.82,
+        "S": 35.82
+      },
+      "stockBySize": {
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "S": 100
+      },
+      "retailPriceUsd": 107.9,
+      "verifiedAtUtc": "2026-11-29T02:39:38.530Z"
+    },
+    {
+      "slug": "avelie-pointed-buckle-slingback-flat-taupe-brown",
+      "sourceProductId": "1005010483971218",
+      "sourceColor": "Brown",
+      "supplierId": "cmx0jo1z901kz1rqncu4cto2q",
+      "sourceSkuIdsBySize": {
+        "37": "12000052558332338",
+        "38": "12000052558332339",
+        "39": "12000052558332340",
+        "40": "12000052558332341",
+        "41": "12000052558332342"
+      },
+      "landedCostUsdBySize": {
+        "37": 31.85,
+        "38": 31.85,
+        "39": 31.85,
+        "40": 31.85,
+        "41": 31.85
+      },
+      "stockBySize": {
+        "37": 104,
+        "38": 103,
+        "39": 100,
+        "40": 102,
+        "41": 102
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-11-29T02:39:37.345Z"
+    },
+    {
+      "slug": "avelie-pointed-buckle-slingback-flat-cobalt-blue",
+      "sourceProductId": "1005010483971218",
+      "sourceColor": "blue",
+      "supplierId": "cmx0jo1z901kz1rqncu4cto2q",
+      "sourceSkuIdsBySize": {
+        "37": "12000052558332333",
+        "38": "12000052558332334",
+        "39": "12000052558332335",
+        "40": "12000052558332336",
+        "41": "12000052558332337"
+      },
+      "landedCostUsdBySize": {
+        "37": 31.85,
+        "38": 31.85,
+        "39": 31.85,
+        "40": 31.85,
+        "41": 31.85
+      },
+      "stockBySize": {
+        "37": 104,
+        "38": 103,
+        "39": 102,
+        "40": 103,
+        "41": 104
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-11-29T02:39:37.345Z"
+    }
+  ]
+}
