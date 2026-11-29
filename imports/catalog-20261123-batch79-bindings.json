@@ -1,0 +1,556 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-olive-mustard",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "Mustard yellow",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "L": "12000059020965325",
+        "M": "12000059020965324",
+        "XXL": "12000059020965327",
+        "XL": "12000059020965326",
+        "S": "12000059020965323",
+        "XXXL": "12000059020965328"
+      },
+      "landedCostUsdBySize": {
+        "L": 21.54,
+        "M": 21.48,
+        "XXL": 21.84,
+        "XL": 21.74,
+        "S": 21.38,
+        "XXXL": 21.84
+      },
+      "stockBySize": {
+        "L": 95,
+        "M": 97,
+        "XXL": 100,
+        "XL": 97,
+        "S": 99,
+        "XXXL": 99
+      },
+      "retailPriceUsd": 65.9,
+      "verifiedAtUtc": "2026-11-29T02:32:33.883Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-slate-blue",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "Navy blue",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059020965316",
+        "L": "12000059020965313",
+        "M": "12000059020965312",
+        "XXL": "12000059020965315",
+        "XL": "12000059020965314",
+        "S": "12000059020965311"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 21.68,
+        "L": 21.44,
+        "M": 21.44,
+        "XXL": 21.58,
+        "XL": 21.68,
+        "S": 21.32
+      },
+      "stockBySize": {
+        "XXXL": 98,
+        "L": 97,
+        "M": 99,
+        "XXL": 98,
+        "XL": 99,
+        "S": 100
+      },
+      "retailPriceUsd": 65.9,
+      "verifiedAtUtc": "2026-11-29T02:32:33.883Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-terracotta",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "ORANGE RED",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059020965340",
+        "L": "12000059020965337",
+        "M": "12000059020965336",
+        "XXL": "12000059020965339",
+        "XL": "12000059020965338",
+        "S": "12000059020965335"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 21.98,
+        "L": 21.94,
+        "M": 21.44,
+        "XXL": 21.84,
+        "XL": 22.14,
+        "S": 21.68
+      },
+      "stockBySize": {
+        "XXXL": 100,
+        "L": 99,
+        "M": 100,
+        "XXL": 100,
+        "XL": 99,
+        "S": 99
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-29T02:32:33.883Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-golden-yellow",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "YELLOW",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "S": "12000059020965293",
+        "L": "12000059020965295",
+        "M": "12000059020965294",
+        "XXL": "12000059020965297",
+        "XL": "12000059020965296",
+        "XXXL": "12000059020965298"
+      },
+      "landedCostUsdBySize": {
+        "S": 21.32,
+        "L": 21.58,
+        "M": 21.44,
+        "XXL": 21.84,
+        "XL": 21.68,
+        "XXXL": 21.98
+      },
+      "stockBySize": {
+        "S": 100,
+        "L": 100,
+        "M": 100,
+        "XXL": 100,
+        "XL": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-29T02:32:33.883Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-white",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059020965292",
+        "L": "12000059020965289",
+        "M": "12000059020965288",
+        "XXL": "12000059020965291",
+        "XL": "12000059020965290",
+        "S": "12000059020965287"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 21.98,
+        "L": 21.88,
+        "M": 21.44,
+        "XXL": 21.84,
+        "XL": 21.68,
+        "S": 21.32
+      },
+      "stockBySize": {
+        "XXXL": 100,
+        "L": 99,
+        "M": 100,
+        "XXL": 100,
+        "XL": 100,
+        "S": 100
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-29T02:32:33.883Z"
+    },
+    {
+      "slug": "norelle-pleated-wide-leg-trousers-black",
+      "sourceProductId": "1005012672269326",
+      "sourceColor": "black",
+      "supplierId": "cmx0iv3ft011k1rqn3io0k5er",
+      "sourceSkuIdsBySize": {
+        "XXXL": "12000059020965304",
+        "L": "12000059020965301",
+        "M": "12000059020965300",
+        "XXL": "12000059020965303",
+        "XL": "12000059020965302",
+        "S": "12000059020965299"
+      },
+      "landedCostUsdBySize": {
+        "XXXL": 21.98,
+        "L": 21.58,
+        "M": 21.44,
+        "XXL": 22.24,
+        "XL": 22.08,
+        "S": 21.32
+      },
+      "stockBySize": {
+        "XXXL": 100,
+        "L": 100,
+        "M": 100,
+        "XXL": 99,
+        "XL": 99,
+        "S": 100
+      },
+      "retailPriceUsd": 66.9,
+      "verifiedAtUtc": "2026-11-29T02:32:33.883Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-wine",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Wine",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "L": "12000058646029943",
+        "S": "12000058646029941",
+        "XL": "12000058646029944"
+      },
+      "landedCostUsdBySize": {
+        "L": 15.38,
+        "S": 15.14,
+        "XL": 15.84
+      },
+      "stockBySize": {
+        "L": 1,
+        "S": 3,
+        "XL": 6
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-29T02:32:25.517Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-burnt-orange",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Orange",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058646029940",
+        "M": "12000058646029938",
+        "L": "12000058646029939",
+        "S": "12000058646029937"
+      },
+      "landedCostUsdBySize": {
+        "XL": 16.14,
+        "M": 15.38,
+        "L": 15.54,
+        "S": 15.08
+      },
+      "stockBySize": {
+        "XL": 4,
+        "M": 4,
+        "L": 3,
+        "S": 4
+      },
+      "retailPriceUsd": 48.9,
+      "verifiedAtUtc": "2026-11-29T02:32:25.517Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-khaki",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058646029936",
+        "M": "12000058646029934",
+        "L": "12000058646029935",
+        "S": "12000058646029933"
+      },
+      "landedCostUsdBySize": {
+        "XL": 15.74,
+        "M": 15.24,
+        "L": 15.58,
+        "S": 15.08
+      },
+      "stockBySize": {
+        "XL": 17,
+        "M": 15,
+        "L": 17,
+        "S": 17
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-29T02:32:25.517Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-graphite",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Dark Gray",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "M": "12000058646029950",
+        "L": "12000058646029951",
+        "S": "12000058646029949",
+        "XL": "12000058646029952"
+      },
+      "landedCostUsdBySize": {
+        "M": 15.08,
+        "L": 15.71,
+        "S": 15.08,
+        "XL": 15.88
+      },
+      "stockBySize": {
+        "M": 7,
+        "L": 1,
+        "S": 2,
+        "XL": 4
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-29T02:32:25.517Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-silver-gray",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Gray",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058646029948",
+        "M": "12000058646029946",
+        "L": "12000058646029947",
+        "S": "12000058646029945"
+      },
+      "landedCostUsdBySize": {
+        "XL": 15.64,
+        "M": 15.24,
+        "L": 15.38,
+        "S": 15.14
+      },
+      "stockBySize": {
+        "XL": 9,
+        "M": 6,
+        "L": 7,
+        "S": 6
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-29T02:32:25.517Z"
+    },
+    {
+      "slug": "danelle-crease-front-wide-leg-trousers-navy",
+      "sourceProductId": "1005012500510470",
+      "sourceColor": "Navy",
+      "supplierId": "cmx0jom1n01n71rqnazo3hd8i",
+      "sourceSkuIdsBySize": {
+        "L": "12000058646029959",
+        "S": "12000058646029957",
+        "XL": "12000058646029960"
+      },
+      "landedCostUsdBySize": {
+        "L": 15.54,
+        "S": 15.32,
+        "XL": 15.68
+      },
+      "stockBySize": {
+        "L": 16,
+        "S": 3,
+        "XL": 13
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-11-29T02:32:25.517Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-dusty-pink",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "Pink",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810563",
+        "M": "12000058032810562",
+        "S": "12000058032810561",
+        "XL": "12000058032810564"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.44,
+        "S": 22.44,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-taupe",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "XL": "12000058032810560",
+        "L": "12000058032810559",
+        "M": "12000058032810558",
+        "S": "12000058032810557"
+      },
+      "landedCostUsdBySize": {
+        "XL": 22.44,
+        "L": 22.44,
+        "M": 22.44,
+        "S": 22.44
+      },
+      "stockBySize": {
+        "XL": 999,
+        "L": 999,
+        "M": 999,
+        "S": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-lilac",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "PURPLE",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810567",
+        "M": "12000058032810566",
+        "S": "12000058032810565",
+        "XL": "12000058032810568"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.44,
+        "S": 22.44,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-burgundy",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "Red",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810571",
+        "M": "12000058032810570",
+        "S": "12000058032810569",
+        "XL": "12000058032810572"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.44,
+        "S": 22.44,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-cream",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "APRICOT",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810575",
+        "M": "12000058032810574",
+        "S": "12000058032810573",
+        "XL": "12000058032810576"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.44,
+        "S": 22.44,
+        "XL": 22.14
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 999,
+        "XL": 998
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-champagne",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "Champagne",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810579",
+        "M": "12000058032810578",
+        "S": "12000058032810577",
+        "XL": "12000058032810580"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.04,
+        "S": 22.08,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 998,
+        "M": 998,
+        "S": 998,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-black",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "black",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810543",
+        "M": "12000058032810542",
+        "S": "12000058032810541",
+        "XL": "12000058032810544"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.44,
+        "S": 22.04,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 998,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    },
+    {
+      "slug": "mirelle-satin-maxi-skirt-silver",
+      "sourceProductId": "1005012306430170",
+      "sourceColor": "gray",
+      "supplierId": "cmx0jn1af01hi1rqnnnc4mce7",
+      "sourceSkuIdsBySize": {
+        "L": "12000058032810547",
+        "M": "12000058032810546",
+        "S": "12000058032810545",
+        "XL": "12000058032810548"
+      },
+      "landedCostUsdBySize": {
+        "L": 22.44,
+        "M": 22.08,
+        "S": 21.94,
+        "XL": 22.44
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 998,
+        "S": 998,
+        "XL": 999
+      },
+      "retailPriceUsd": 67.9,
+      "verifiedAtUtc": "2026-11-29T02:32:26.688Z"
+    }
+  ]
+}

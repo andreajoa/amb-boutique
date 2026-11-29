@@ -44359,6 +44359,736 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012839011342",
   "sourceColor": "Black flower"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-olive-mustard",
+  "name": "Norelle Pleated Wide-Leg Trousers — Olive Mustard",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 65.9,
+  "colors": [
+    "#A09146"
+  ],
+  "colorNames": [
+    "Olive Mustard"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-olive-mustard/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-olive-mustard/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-olive-mustard/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-olive-mustard/right.webp"
+  ],
+  "stock": 587,
+  "unitCostUsd": 21.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "Mustard yellow"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-slate-blue",
+  "name": "Norelle Pleated Wide-Leg Trousers — Slate Blue",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 65.9,
+  "colors": [
+    "#54708C"
+  ],
+  "colorNames": [
+    "Slate Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-slate-blue/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-slate-blue/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-slate-blue/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-slate-blue/right.webp"
+  ],
+  "stock": 591,
+  "unitCostUsd": 21.68,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "Navy blue"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-terracotta",
+  "name": "Norelle Pleated Wide-Leg Trousers — Terracotta",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#C86A47"
+  ],
+  "colorNames": [
+    "Terracotta"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-terracotta/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-terracotta/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-terracotta/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-terracotta/right.webp"
+  ],
+  "stock": 597,
+  "unitCostUsd": 22.14,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "ORANGE RED"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-golden-yellow",
+  "name": "Norelle Pleated Wide-Leg Trousers — Golden Yellow",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#C49F40"
+  ],
+  "colorNames": [
+    "Golden Yellow"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-golden-yellow/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-golden-yellow/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-golden-yellow/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-golden-yellow/right.webp"
+  ],
+  "stock": 600,
+  "unitCostUsd": 21.98,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "YELLOW"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-white",
+  "name": "Norelle Pleated Wide-Leg Trousers — White",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#E9E6DF"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-white/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-white/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-white/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-white/right.webp"
+  ],
+  "stock": 599,
+  "unitCostUsd": 21.98,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "norelle-pleated-wide-leg-trousers-black",
+  "name": "Norelle Pleated Wide-Leg Trousers — Black",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 66.9,
+  "colors": [
+    "#222224"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norelle-pleated-wide-leg-trousers-black/front.webp",
+    "/products/norelle-pleated-wide-leg-trousers-black/back.webp",
+    "/products/norelle-pleated-wide-leg-trousers-black/left.webp",
+    "/products/norelle-pleated-wide-leg-trousers-black/right.webp"
+  ],
+  "stock": 598,
+  "unitCostUsd": 22.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012672269326",
+  "sourceColor": "black"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-wine",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Wine",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#713643"
+  ],
+  "colorNames": [
+    "Wine"
+  ],
+  "sizes": [
+    "S",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-wine/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-wine/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-wine/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-wine/right.webp"
+  ],
+  "stock": 10,
+  "unitCostUsd": 15.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Wine"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-burnt-orange",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Burnt Orange",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 48.9,
+  "colors": [
+    "#B56F46"
+  ],
+  "colorNames": [
+    "Burnt Orange"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-burnt-orange/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-burnt-orange/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-burnt-orange/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-burnt-orange/right.webp"
+  ],
+  "stock": 15,
+  "unitCostUsd": 16.14,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Orange"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-khaki",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Khaki",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#A89673"
+  ],
+  "colorNames": [
+    "Khaki"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-khaki/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-khaki/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-khaki/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-khaki/right.webp"
+  ],
+  "stock": 66,
+  "unitCostUsd": 15.74,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-graphite",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Graphite",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#4A4E4B"
+  ],
+  "colorNames": [
+    "Graphite"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-graphite/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-graphite/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-graphite/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-graphite/right.webp"
+  ],
+  "stock": 14,
+  "unitCostUsd": 15.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Dark Gray"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-silver-gray",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Silver Gray",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#AAAAA8"
+  ],
+  "colorNames": [
+    "Silver Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-silver-gray/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-silver-gray/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-silver-gray/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-silver-gray/right.webp"
+  ],
+  "stock": 28,
+  "unitCostUsd": 15.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Gray"
+},
+{
+  "slug": "danelle-crease-front-wide-leg-trousers-navy",
+  "name": "Danelle Crease-Front Wide-Leg Trousers — Navy",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 47.9,
+  "colors": [
+    "#26354C"
+  ],
+  "colorNames": [
+    "Navy"
+  ],
+  "sizes": [
+    "S",
+    "L",
+    "XL"
+  ],
+  "description": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/danelle-crease-front-wide-leg-trousers-navy/front.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-navy/back.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-navy/left.webp",
+    "/products/danelle-crease-front-wide-leg-trousers-navy/right.webp"
+  ],
+  "stock": 32,
+  "unitCostUsd": 15.68,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012500510470",
+  "sourceColor": "Navy"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-dusty-pink",
+  "name": "Mirelle Satin Maxi Skirt — Dusty Pink",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#B88F94"
+  ],
+  "colorNames": [
+    "Dusty Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-dusty-pink/front.webp",
+    "/products/mirelle-satin-maxi-skirt-dusty-pink/back.webp",
+    "/products/mirelle-satin-maxi-skirt-dusty-pink/left.webp",
+    "/products/mirelle-satin-maxi-skirt-dusty-pink/right.webp"
+  ],
+  "stock": 3996,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-taupe",
+  "name": "Mirelle Satin Maxi Skirt — Taupe",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#8D8171"
+  ],
+  "colorNames": [
+    "Taupe"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-taupe/front.webp",
+    "/products/mirelle-satin-maxi-skirt-taupe/back.webp",
+    "/products/mirelle-satin-maxi-skirt-taupe/left.webp",
+    "/products/mirelle-satin-maxi-skirt-taupe/right.webp"
+  ],
+  "stock": 3996,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-lilac",
+  "name": "Mirelle Satin Maxi Skirt — Lilac",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#B8A2B8"
+  ],
+  "colorNames": [
+    "Lilac"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-lilac/front.webp",
+    "/products/mirelle-satin-maxi-skirt-lilac/back.webp",
+    "/products/mirelle-satin-maxi-skirt-lilac/left.webp",
+    "/products/mirelle-satin-maxi-skirt-lilac/right.webp"
+  ],
+  "stock": 3996,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "PURPLE"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-burgundy",
+  "name": "Mirelle Satin Maxi Skirt — Burgundy",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#773843"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-burgundy/front.webp",
+    "/products/mirelle-satin-maxi-skirt-burgundy/back.webp",
+    "/products/mirelle-satin-maxi-skirt-burgundy/left.webp",
+    "/products/mirelle-satin-maxi-skirt-burgundy/right.webp"
+  ],
+  "stock": 3996,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "Red"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-cream",
+  "name": "Mirelle Satin Maxi Skirt — Cream",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#E2D7C4"
+  ],
+  "colorNames": [
+    "Cream"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-cream/front.webp",
+    "/products/mirelle-satin-maxi-skirt-cream/back.webp",
+    "/products/mirelle-satin-maxi-skirt-cream/left.webp",
+    "/products/mirelle-satin-maxi-skirt-cream/right.webp"
+  ],
+  "stock": 3995,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "APRICOT"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-champagne",
+  "name": "Mirelle Satin Maxi Skirt — Champagne",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#C9B79A"
+  ],
+  "colorNames": [
+    "Champagne"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-champagne/front.webp",
+    "/products/mirelle-satin-maxi-skirt-champagne/back.webp",
+    "/products/mirelle-satin-maxi-skirt-champagne/left.webp",
+    "/products/mirelle-satin-maxi-skirt-champagne/right.webp"
+  ],
+  "stock": 3993,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "Champagne"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-black",
+  "name": "Mirelle Satin Maxi Skirt — Black",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#232225"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-black/front.webp",
+    "/products/mirelle-satin-maxi-skirt-black/back.webp",
+    "/products/mirelle-satin-maxi-skirt-black/left.webp",
+    "/products/mirelle-satin-maxi-skirt-black/right.webp"
+  ],
+  "stock": 3995,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "black"
+},
+{
+  "slug": "mirelle-satin-maxi-skirt-silver",
+  "name": "Mirelle Satin Maxi Skirt — Silver",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 67.9,
+  "colors": [
+    "#A6A6A7"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "An ankle-length satin skirt with a clean high waist and a gentle flare at the hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mirelle-satin-maxi-skirt-silver/front.webp",
+    "/products/mirelle-satin-maxi-skirt-silver/back.webp",
+    "/products/mirelle-satin-maxi-skirt-silver/left.webp",
+    "/products/mirelle-satin-maxi-skirt-silver/right.webp"
+  ],
+  "stock": 3994,
+  "unitCostUsd": 22.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012306430170",
+  "sourceColor": "gray"
 }
 ];
 
@@ -44368,6 +45098,27 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "norelle-pleated-wide-leg-trousers-olive-mustard",
+  "norelle-pleated-wide-leg-trousers-slate-blue",
+  "norelle-pleated-wide-leg-trousers-terracotta",
+  "norelle-pleated-wide-leg-trousers-golden-yellow",
+  "norelle-pleated-wide-leg-trousers-white",
+  "norelle-pleated-wide-leg-trousers-black",
+  "danelle-crease-front-wide-leg-trousers-wine",
+  "danelle-crease-front-wide-leg-trousers-burnt-orange",
+  "danelle-crease-front-wide-leg-trousers-khaki",
+  "danelle-crease-front-wide-leg-trousers-graphite",
+  "danelle-crease-front-wide-leg-trousers-silver-gray",
+  "danelle-crease-front-wide-leg-trousers-navy",
+  "mirelle-satin-maxi-skirt-dusty-pink",
+  "mirelle-satin-maxi-skirt-taupe",
+  "mirelle-satin-maxi-skirt-lilac",
+  "mirelle-satin-maxi-skirt-burgundy",
+  "mirelle-satin-maxi-skirt-cream",
+  "mirelle-satin-maxi-skirt-champagne",
+  "mirelle-satin-maxi-skirt-black",
+  "mirelle-satin-maxi-skirt-silver",
+
   "orielle-pleated-wide-leg-culottes-charcoal",
   "orielle-pleated-wide-leg-culottes-khaki",
   "orielle-pleated-wide-leg-culottes-navy",
