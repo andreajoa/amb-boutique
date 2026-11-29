@@ -47375,6 +47375,739 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256812634194523",
   "sourceColor": "2pcsChampagne"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-orange-geometry",
+  "name": "Marcielle Equestrian Square Scarf — Orange Geometry",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#C56736"
+  ],
+  "colorNames": [
+    "Orange Geometry"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-orange-geometry/front.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-geometry/back.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-geometry/left.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-geometry/right.webp"
+  ],
+  "stock": 4,
+  "unitCostUsd": 5.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "2"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-teal-cream",
+  "name": "Marcielle Equestrian Square Scarf — Teal and Cream",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#2E6E6D"
+  ],
+  "colorNames": [
+    "Teal and Cream"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-teal-cream/front.webp",
+    "/products/marcielle-equestrian-square-scarf-teal-cream/back.webp",
+    "/products/marcielle-equestrian-square-scarf-teal-cream/left.webp",
+    "/products/marcielle-equestrian-square-scarf-teal-cream/right.webp"
+  ],
+  "stock": 6,
+  "unitCostUsd": 5.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "3"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-warm-taupe",
+  "name": "Marcielle Equestrian Square Scarf — Warm Taupe",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#8F8174"
+  ],
+  "colorNames": [
+    "Warm Taupe"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-warm-taupe/front.webp",
+    "/products/marcielle-equestrian-square-scarf-warm-taupe/back.webp",
+    "/products/marcielle-equestrian-square-scarf-warm-taupe/left.webp",
+    "/products/marcielle-equestrian-square-scarf-warm-taupe/right.webp"
+  ],
+  "stock": 5,
+  "unitCostUsd": 5.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "4"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-navy-orange",
+  "name": "Marcielle Equestrian Square Scarf — Navy and Orange",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#222E47"
+  ],
+  "colorNames": [
+    "Navy and Orange"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-navy-orange/front.webp",
+    "/products/marcielle-equestrian-square-scarf-navy-orange/back.webp",
+    "/products/marcielle-equestrian-square-scarf-navy-orange/left.webp",
+    "/products/marcielle-equestrian-square-scarf-navy-orange/right.webp"
+  ],
+  "stock": 7,
+  "unitCostUsd": 5.41,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "5"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-green-ivory",
+  "name": "Marcielle Equestrian Square Scarf — Green and Ivory",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#508474"
+  ],
+  "colorNames": [
+    "Green and Ivory"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-green-ivory/front.webp",
+    "/products/marcielle-equestrian-square-scarf-green-ivory/back.webp",
+    "/products/marcielle-equestrian-square-scarf-green-ivory/left.webp",
+    "/products/marcielle-equestrian-square-scarf-green-ivory/right.webp"
+  ],
+  "stock": 12,
+  "unitCostUsd": 5.48,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "6"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-gold-ivory",
+  "name": "Marcielle Equestrian Square Scarf — Gold and Ivory",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#C39444"
+  ],
+  "colorNames": [
+    "Gold and Ivory"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-gold-ivory/front.webp",
+    "/products/marcielle-equestrian-square-scarf-gold-ivory/back.webp",
+    "/products/marcielle-equestrian-square-scarf-gold-ivory/left.webp",
+    "/products/marcielle-equestrian-square-scarf-gold-ivory/right.webp"
+  ],
+  "stock": 7,
+  "unitCostUsd": 5.41,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "7"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-forest-orange",
+  "name": "Marcielle Equestrian Square Scarf — Forest and Orange",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#3C5A44"
+  ],
+  "colorNames": [
+    "Forest and Orange"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-forest-orange/front.webp",
+    "/products/marcielle-equestrian-square-scarf-forest-orange/back.webp",
+    "/products/marcielle-equestrian-square-scarf-forest-orange/left.webp",
+    "/products/marcielle-equestrian-square-scarf-forest-orange/right.webp"
+  ],
+  "stock": 8,
+  "unitCostUsd": 5.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "8"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-taupe-gold",
+  "name": "Marcielle Equestrian Square Scarf — Taupe and Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#9C8976"
+  ],
+  "colorNames": [
+    "Taupe and Gold"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-taupe-gold/front.webp",
+    "/products/marcielle-equestrian-square-scarf-taupe-gold/back.webp",
+    "/products/marcielle-equestrian-square-scarf-taupe-gold/left.webp",
+    "/products/marcielle-equestrian-square-scarf-taupe-gold/right.webp"
+  ],
+  "stock": 2,
+  "unitCostUsd": 5.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "9"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-orange-check",
+  "name": "Marcielle Equestrian Square Scarf — Orange Check",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#BF5A2C"
+  ],
+  "colorNames": [
+    "Orange Check"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-orange-check/front.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-check/back.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-check/left.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-check/right.webp"
+  ],
+  "stock": 10,
+  "unitCostUsd": 5.54,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "10"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-green-check",
+  "name": "Marcielle Equestrian Square Scarf — Green Check",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 17.9,
+  "colors": [
+    "#4C8D73"
+  ],
+  "colorNames": [
+    "Green Check"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-green-check/front.webp",
+    "/products/marcielle-equestrian-square-scarf-green-check/back.webp",
+    "/products/marcielle-equestrian-square-scarf-green-check/left.webp",
+    "/products/marcielle-equestrian-square-scarf-green-check/right.webp"
+  ],
+  "stock": 8,
+  "unitCostUsd": 5.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "11"
+},
+{
+  "slug": "marcielle-equestrian-square-scarf-orange-stripe",
+  "name": "Marcielle Equestrian Square Scarf — Orange Stripe",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 16.9,
+  "colors": [
+    "#CF783C"
+  ],
+  "colorNames": [
+    "Orange Stripe"
+  ],
+  "sizes": [
+    "70x70cm"
+  ],
+  "description": "A square scarf with a printed border and an equestrian-inspired composition.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marcielle-equestrian-square-scarf-orange-stripe/front.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-stripe/back.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-stripe/left.webp",
+    "/products/marcielle-equestrian-square-scarf-orange-stripe/right.webp"
+  ],
+  "stock": 7,
+  "unitCostUsd": 5.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806799207168",
+  "sourceColor": "12"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-gray",
+  "name": "Aurelle Sheer Wrap Scarf — Gray",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#87818A"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap with a solid finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-gray/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-gray/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-gray/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-gray/right.webp"
+  ],
+  "stock": 6,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-red",
+  "name": "Aurelle Sheer Wrap Scarf — Wine Red",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#8C3648"
+  ],
+  "colorNames": [
+    "Wine Red"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap with a solid finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-red/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-red/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-red/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-red/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-pink",
+  "name": "Aurelle Sheer Wrap Scarf — Blush Pink",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#C59D93"
+  ],
+  "colorNames": [
+    "Blush Pink"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap with a solid finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-pink/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-pink/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-pink/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-pink/right.webp"
+  ],
+  "stock": 9,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-beige",
+  "name": "Aurelle Sheer Wrap Scarf — Cream Beige",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#D9C8A9"
+  ],
+  "colorNames": [
+    "Cream Beige"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap with a solid finish.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-beige/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-beige/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-beige/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-beige/right.webp"
+  ],
+  "stock": 20,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "celora-woven-turnlock-box-bag-black",
+  "name": "Celora Woven Turnlock Box Bag — Black",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 96.9,
+  "colors": [
+    "#292626"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celora-woven-turnlock-box-bag-black/front.webp",
+    "/products/celora-woven-turnlock-box-bag-black/back.webp",
+    "/products/celora-woven-turnlock-box-bag-black/left.webp",
+    "/products/celora-woven-turnlock-box-bag-black/right.webp",
+    "/products/celora-woven-turnlock-box-bag-black/inside.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 32.13,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010360183185",
+  "sourceColor": "Black"
+},
+{
+  "slug": "celora-woven-turnlock-box-bag-green",
+  "name": "Celora Woven Turnlock Box Bag — Forest Green",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 96.9,
+  "colors": [
+    "#374838"
+  ],
+  "colorNames": [
+    "Forest Green"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celora-woven-turnlock-box-bag-green/front.webp",
+    "/products/celora-woven-turnlock-box-bag-green/back.webp",
+    "/products/celora-woven-turnlock-box-bag-green/left.webp",
+    "/products/celora-woven-turnlock-box-bag-green/right.webp",
+    "/products/celora-woven-turnlock-box-bag-green/inside.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 32.13,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010360183185",
+  "sourceColor": "Green"
+},
+{
+  "slug": "celora-woven-turnlock-box-bag-dark-brown",
+  "name": "Celora Woven Turnlock Box Bag — Dark Brown",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 96.9,
+  "colors": [
+    "#493029"
+  ],
+  "colorNames": [
+    "Dark Brown"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celora-woven-turnlock-box-bag-dark-brown/front.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/back.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/left.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/right.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/inside.webp"
+  ],
+  "stock": 999,
+  "unitCostUsd": 32.13,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010360183185",
+  "sourceColor": "Dark Brown"
+},
+{
+  "slug": "celora-woven-turnlock-box-bag-pink",
+  "name": "Celora Woven Turnlock Box Bag — Blush Pink",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 96.9,
+  "colors": [
+    "#BF9997"
+  ],
+  "colorNames": [
+    "Blush Pink"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celora-woven-turnlock-box-bag-pink/front.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/back.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/left.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/right.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/inside.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 32.13,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005010360183185",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "morielle-patterned-flap-top-handle-satchel-black",
+  "name": "Morielle Patterned Flap Top-Handle Satchel — Black",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 72.9,
+  "colors": [
+    "#272A2D"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A patterned satchel with a curved flap, top handle, detachable strap, and a zippered center divider. The interior photo shows the same model in Brown.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/morielle-patterned-flap-top-handle-satchel-black/front.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/back.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/left.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/right.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/inside.webp"
+  ],
+  "stock": 299,
+  "unitCostUsd": 24.18,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012916398308",
+  "sourceColor": "Black"
+},
+{
+  "slug": "morielle-patterned-flap-top-handle-satchel-white",
+  "name": "Morielle Patterned Flap Top-Handle Satchel — Ivory and Brown",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 73.9,
+  "colors": [
+    "#DFD1B7"
+  ],
+  "colorNames": [
+    "Ivory and Brown"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A patterned satchel with a curved flap, top handle, detachable strap, and a zippered center divider. The interior photo shows the same model in Brown.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/morielle-patterned-flap-top-handle-satchel-white/front.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/back.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/left.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/right.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/inside.webp"
+  ],
+  "stock": 297,
+  "unitCostUsd": 24.32,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012916398308",
+  "sourceColor": "White"
+},
+{
+  "slug": "norielle-center-zip-top-handle-satchel-brown",
+  "name": "Norielle Center-Zip Top-Handle Satchel — Cognac",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 69.9,
+  "colors": [
+    "#9B572F"
+  ],
+  "colorNames": [
+    "Cognac"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A top-handle satchel with a center zipper accent and detachable shoulder strap. The interior photo shows the same model in Black.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norielle-center-zip-top-handle-satchel-brown/front.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/back.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/left.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/right.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/inside.webp"
+  ],
+  "stock": 500,
+  "unitCostUsd": 23.09,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008727852222",
+  "sourceColor": "Brown"
 }
 ];
 
@@ -47384,6 +48117,29 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "marcielle-equestrian-square-scarf-orange-geometry",
+  "marcielle-equestrian-square-scarf-teal-cream",
+  "marcielle-equestrian-square-scarf-warm-taupe",
+  "marcielle-equestrian-square-scarf-navy-orange",
+  "marcielle-equestrian-square-scarf-green-ivory",
+  "marcielle-equestrian-square-scarf-gold-ivory",
+  "marcielle-equestrian-square-scarf-forest-orange",
+  "marcielle-equestrian-square-scarf-taupe-gold",
+  "marcielle-equestrian-square-scarf-orange-check",
+  "marcielle-equestrian-square-scarf-green-check",
+  "marcielle-equestrian-square-scarf-orange-stripe",
+  "aurelle-sheer-wrap-scarf-gray",
+  "aurelle-sheer-wrap-scarf-red",
+  "aurelle-sheer-wrap-scarf-pink",
+  "aurelle-sheer-wrap-scarf-beige",
+  "celora-woven-turnlock-box-bag-black",
+  "celora-woven-turnlock-box-bag-green",
+  "celora-woven-turnlock-box-bag-dark-brown",
+  "celora-woven-turnlock-box-bag-pink",
+  "morielle-patterned-flap-top-handle-satchel-black",
+  "morielle-patterned-flap-top-handle-satchel-white",
+  "norielle-center-zip-top-handle-satchel-brown",
+
   "clarielle-slim-oval-link-necklace-gold",
   "elviere-fine-white-bead-necklace-ivory",
   "nacrielle-oval-bead-necklace-ivory",
