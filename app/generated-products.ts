@@ -43473,6 +43473,373 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256812634194523",
   "sourceColor": "Pink"
+},
+{
+  "slug": "serelle-tie-neck-satin-blouse-dusty-rose",
+  "name": "Serelle Tie-Neck Satin Blouse — Dusty Rose",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#B99690"
+  ],
+  "colorNames": [
+    "Dusty Rose"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A long-sleeve satin blouse with a soft tie at the V-neck and a lightly fitted shape.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/serelle-tie-neck-satin-blouse-dusty-rose/front.webp",
+    "/products/serelle-tie-neck-satin-blouse-dusty-rose/back.webp",
+    "/products/serelle-tie-neck-satin-blouse-dusty-rose/left.webp",
+    "/products/serelle-tie-neck-satin-blouse-dusty-rose/right.webp"
+  ],
+  "stock": 4883,
+  "unitCostUsd": 19.94,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012411680732",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-emerald",
+  "name": "Meliane Satin A-Line Midi Skirt — Emerald",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 58.9,
+  "colors": [
+    "#008C55"
+  ],
+  "colorNames": [
+    "Emerald"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-emerald/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-emerald/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-emerald/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-emerald/right.webp"
+  ],
+  "stock": 2657,
+  "unitCostUsd": 19.48,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "green"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-chestnut",
+  "name": "Orielle Pleated Wide-Leg Culottes — Chestnut",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#956347"
+  ],
+  "colorNames": [
+    "Chestnut"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-chestnut/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-chestnut/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-chestnut/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-chestnut/right.webp"
+  ],
+  "stock": 599,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Brown"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-lavender",
+  "name": "Meliane Satin A-Line Midi Skirt — Lavender",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#9A8CCC"
+  ],
+  "colorNames": [
+    "Lavender"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-lavender/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-lavender/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-lavender/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-lavender/right.webp"
+  ],
+  "stock": 2659,
+  "unitCostUsd": 19.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "Lavender"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-olive",
+  "name": "Orielle Pleated Wide-Leg Culottes — Olive",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#75744E"
+  ],
+  "colorNames": [
+    "Olive"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-olive/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-olive/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-olive/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-olive/right.webp"
+  ],
+  "stock": 598,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Green"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-royal-blue",
+  "name": "Meliane Satin A-Line Midi Skirt — Royal Blue",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#233F85"
+  ],
+  "colorNames": [
+    "Royal Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-royal-blue/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-royal-blue/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-royal-blue/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-royal-blue/right.webp"
+  ],
+  "stock": 2658,
+  "unitCostUsd": 19.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "Blue"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-blush-pink",
+  "name": "Meliane Satin A-Line Midi Skirt — Blush Pink",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 59.9,
+  "colors": [
+    "#D5A99B"
+  ],
+  "colorNames": [
+    "Blush Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-blush-pink/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-blush-pink/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-blush-pink/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-blush-pink/right.webp"
+  ],
+  "stock": 2659,
+  "unitCostUsd": 19.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "light pink"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-hot-pink",
+  "name": "Meliane Satin A-Line Midi Skirt — Hot Pink",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 57.9,
+  "colors": [
+    "#D91F75"
+  ],
+  "colorNames": [
+    "Hot Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-hot-pink/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-hot-pink/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-hot-pink/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-hot-pink/right.webp"
+  ],
+  "stock": 2664,
+  "unitCostUsd": 19.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "Rose Red"
+},
+{
+  "slug": "meliane-satin-a-line-midi-skirt-copper-red",
+  "name": "Meliane Satin A-Line Midi Skirt — Copper Red",
+  "category": "Skirts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 60.9,
+  "colors": [
+    "#AC3C23"
+  ],
+  "colorNames": [
+    "Copper Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/meliane-satin-a-line-midi-skirt-copper-red/front.webp",
+    "/products/meliane-satin-a-line-midi-skirt-copper-red/back.webp",
+    "/products/meliane-satin-a-line-midi-skirt-copper-red/left.webp",
+    "/products/meliane-satin-a-line-midi-skirt-copper-red/right.webp"
+  ],
+  "stock": 2659,
+  "unitCostUsd": 20.08,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012063309515",
+  "sourceColor": "Red"
+},
+{
+  "slug": "orielle-pleated-wide-leg-culottes-sky-blue",
+  "name": "Orielle Pleated Wide-Leg Culottes — Sky Blue",
+  "category": "Pants",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 76.9,
+  "colors": [
+    "#8EB4CB"
+  ],
+  "colorNames": [
+    "Sky Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orielle-pleated-wide-leg-culottes-sky-blue/front.webp",
+    "/products/orielle-pleated-wide-leg-culottes-sky-blue/back.webp",
+    "/products/orielle-pleated-wide-leg-culottes-sky-blue/left.webp",
+    "/products/orielle-pleated-wide-leg-culottes-sky-blue/right.webp"
+  ],
+  "stock": 600,
+  "unitCostUsd": 25.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012191853408",
+  "sourceColor": "Sky Blue"
 }
 ];
 
@@ -43482,6 +43849,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "serelle-tie-neck-satin-blouse-dusty-rose",
+  "meliane-satin-a-line-midi-skirt-emerald",
+  "orielle-pleated-wide-leg-culottes-chestnut",
+  "meliane-satin-a-line-midi-skirt-lavender",
+  "orielle-pleated-wide-leg-culottes-olive",
+  "meliane-satin-a-line-midi-skirt-royal-blue",
+  "meliane-satin-a-line-midi-skirt-blush-pink",
+  "meliane-satin-a-line-midi-skirt-hot-pink",
+  "meliane-satin-a-line-midi-skirt-copper-red",
+  "orielle-pleated-wide-leg-culottes-sky-blue",
+
   "merielle-star-eyelet-denim-belt-black",
   "virelle-graduated-stone-necklace-black",
   "virelle-graduated-stone-necklace-clear",

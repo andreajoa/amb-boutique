@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "serelle-tie-neck-satin-blouse-dusty-rose",
+      "name": "Serelle Tie-Neck Satin Blouse — Dusty Rose",
+      "image": "/products/serelle-tie-neck-satin-blouse-dusty-rose/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A long-sleeve satin blouse with a soft tie at the V-neck and a lightly fitted shape.",
+      "category": "Tops",
+      "arrivalRank": 1454,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-emerald",
+      "name": "Meliane Satin A-Line Midi Skirt — Emerald",
+      "image": "/products/meliane-satin-a-line-midi-skirt-emerald/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A high-waisted satin midi skirt with a fluid A-line drape and a softly flared hem.",
+      "category": "Skirts",
+      "arrivalRank": 1453,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-chestnut",
+      "name": "Orielle Pleated Wide-Leg Culottes — Chestnut",
+      "image": "/products/orielle-pleated-wide-leg-culottes-chestnut/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "Cropped wide-leg culottes with a high waist, front pleats, and angled side pockets.",
+      "category": "Pants",
+      "arrivalRank": 1452,
+      "classification": "verified-model"
+    },
+    {
       "slug": "valerine-bow-cuff-satin-blouse-champagne",
       "name": "Valerine Bow-Cuff Satin Blouse — Champagne",
       "image": "/products/valerine-bow-cuff-satin-blouse-champagne/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "SAN DIEGO EDIT",
       "copy": "A champagne satin-finish blouse with a wide self-tie bow at the neck, softly gathered sleeves and broad cuffs.",
       "category": "Tops",
       "arrivalRank": 1434,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "dalienne-wide-pleat-bermuda-black",
-      "name": "Dalienne Wide-Pleat Bermuda Shorts — Black",
-      "image": "/products/dalienne-wide-pleat-bermuda-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "Black high-rise Bermuda shorts with a wide knee-length leg, front pleats and slanted pockets.",
-      "category": "Shorts",
-      "arrivalRank": 1431,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "odelle-contrast-rib-polo-dress-black",
-      "name": "Odelle Contrast Rib Polo Dress — Black",
-      "image": "/products/odelle-contrast-rib-polo-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A close-fitting black rib-knit dress with short sleeves, an ivory-trimmed polo collar and a slim button placket.",
-      "category": "Dresses",
-      "arrivalRank": 1430,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "maelle-contrast-collar-polo-mini-dress-black",
-      "name": "Maelle Contrast-Collar Polo Mini Dress — Black",
-      "image": "/products/maelle-contrast-collar-polo-mini-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A black short-sleeve mini dress with a crisp white pointed collar, a short button placket and a gently flared skirt.",
-      "category": "Dresses",
-      "arrivalRank": 1408,
       "classification": "detected-model"
     }
   ]
