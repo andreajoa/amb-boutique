@@ -6908,5 +6908,92 @@
    "100": 20,
    "110": 7
   }
+ },
+ "serelle-tie-neck-satin-blouse-dusty-rose": {
+  "stockBySize": {
+   "XXL": 978,
+   "M": 975,
+   "S": 978,
+   "XL": 978,
+   "L": 974
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-emerald": {
+  "stockBySize": {
+   "S": 665,
+   "M": 663,
+   "L": 665,
+   "XL": 664
+  }
+ },
+ "orielle-pleated-wide-leg-culottes-chestnut": {
+  "stockBySize": {
+   "XL": 100,
+   "S": 100,
+   "M": 100,
+   "XXXL": 100,
+   "XXL": 100,
+   "L": 99
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-lavender": {
+  "stockBySize": {
+   "S": 663,
+   "M": 665,
+   "L": 666,
+   "XL": 665
+  }
+ },
+ "orielle-pleated-wide-leg-culottes-olive": {
+  "stockBySize": {
+   "XXL": 100,
+   "L": 100,
+   "XL": 99,
+   "S": 100,
+   "M": 99,
+   "XXXL": 100
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-royal-blue": {
+  "stockBySize": {
+   "S": 664,
+   "M": 663,
+   "L": 665,
+   "XL": 666
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-blush-pink": {
+  "stockBySize": {
+   "S": 666,
+   "M": 664,
+   "L": 663,
+   "XL": 666
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-hot-pink": {
+  "stockBySize": {
+   "S": 666,
+   "M": 666,
+   "L": 666,
+   "XL": 666
+  }
+ },
+ "meliane-satin-a-line-midi-skirt-copper-red": {
+  "stockBySize": {
+   "S": 664,
+   "M": 665,
+   "L": 665,
+   "XL": 665
+  }
+ },
+ "orielle-pleated-wide-leg-culottes-sky-blue": {
+  "stockBySize": {
+   "XL": 100,
+   "S": 100,
+   "M": 100,
+   "XXXL": 100,
+   "XXL": 100,
+   "L": 100
+  }
  }
 }

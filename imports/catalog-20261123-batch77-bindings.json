@@ -1,0 +1,287 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "serelle-tie-neck-satin-blouse-dusty-rose",
+      "sourceProductId": "1005012411680732",
+      "sourceColor": "Pink",
+      "supplierId": "cmx0gl0wy00qx1rqnje9o3q7o",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000058294297404",
+        "M": "12000058294297401",
+        "S": "12000058294297400",
+        "XL": "12000058294297403",
+        "L": "12000058294297402"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 19.44,
+        "M": 19.54,
+        "S": 19.44,
+        "XL": 19.94,
+        "L": 19.68
+      },
+      "stockBySize": {
+        "XXL": 978,
+        "M": 975,
+        "S": 978,
+        "XL": 978,
+        "L": 974
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:23:21.538Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-emerald",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "green",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892620",
+        "M": "12000057430892621",
+        "L": "12000057430892622",
+        "XL": "12000057430892623"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.08,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 19.48
+      },
+      "stockBySize": {
+        "S": 665,
+        "M": 663,
+        "L": 665,
+        "XL": 664
+      },
+      "retailPriceUsd": 58.9,
+      "verifiedAtUtc": "2026-11-29T02:23:26.781Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-chestnut",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Brown",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XL": "12000057722183071",
+        "S": "12000057722183070",
+        "M": "12000057722183069",
+        "XXXL": "12000057722183068",
+        "XXL": "12000057722183067",
+        "L": "12000057722183066"
+      },
+      "landedCostUsdBySize": {
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34,
+        "XXL": 25.34,
+        "L": 25.34
+      },
+      "stockBySize": {
+        "XL": 100,
+        "S": 100,
+        "M": 100,
+        "XXXL": 100,
+        "XXL": 100,
+        "L": 99
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-lavender",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "Lavender",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892624",
+        "M": "12000057430892625",
+        "L": "12000057430892626",
+        "XL": "12000057430892627"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 663,
+        "M": 665,
+        "L": 666,
+        "XL": 665
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-29T02:23:26.781Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-olive",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Green",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000057722183079",
+        "L": "12000057722183078",
+        "XL": "12000057722183083",
+        "S": "12000057722183082",
+        "M": "12000057722183081",
+        "XXXL": "12000057722183080"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 25.34,
+        "L": 25.34,
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34
+      },
+      "stockBySize": {
+        "XXL": 100,
+        "L": 100,
+        "XL": 99,
+        "S": 100,
+        "M": 99,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-royal-blue",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "Blue",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892616",
+        "M": "12000057430892617",
+        "L": "12000057430892618",
+        "XL": "12000057430892619"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.18,
+        "L": 19.24,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 664,
+        "M": 663,
+        "L": 665,
+        "XL": 666
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-29T02:23:26.781Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-blush-pink",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "light pink",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892608",
+        "M": "12000057430892609",
+        "L": "12000057430892610",
+        "XL": "12000057430892611"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.88,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 666,
+        "M": 664,
+        "L": 663,
+        "XL": 666
+      },
+      "retailPriceUsd": 59.9,
+      "verifiedAtUtc": "2026-11-29T02:23:26.781Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-hot-pink",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "Rose Red",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892636",
+        "M": "12000057430892637",
+        "L": "12000057430892638",
+        "XL": "12000057430892639"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 19.24
+      },
+      "stockBySize": {
+        "S": 666,
+        "M": 666,
+        "L": 666,
+        "XL": 666
+      },
+      "retailPriceUsd": 57.9,
+      "verifiedAtUtc": "2026-11-29T02:23:26.781Z"
+    },
+    {
+      "slug": "meliane-satin-a-line-midi-skirt-copper-red",
+      "sourceProductId": "1005012063309515",
+      "sourceColor": "Red",
+      "supplierId": "cmx0ghjdn00ck1rqnl16cnkja",
+      "sourceSkuIdsBySize": {
+        "S": "12000057430892628",
+        "M": "12000057430892629",
+        "L": "12000057430892630",
+        "XL": "12000057430892631"
+      },
+      "landedCostUsdBySize": {
+        "S": 19.24,
+        "M": 19.24,
+        "L": 19.24,
+        "XL": 20.08
+      },
+      "stockBySize": {
+        "S": 664,
+        "M": 665,
+        "L": 665,
+        "XL": 665
+      },
+      "retailPriceUsd": 60.9,
+      "verifiedAtUtc": "2026-11-29T02:23:26.781Z"
+    },
+    {
+      "slug": "orielle-pleated-wide-leg-culottes-sky-blue",
+      "sourceProductId": "1005012191853408",
+      "sourceColor": "Sky Blue",
+      "supplierId": "cmx0jlc9401aq1rqnlws84l2o",
+      "sourceSkuIdsBySize": {
+        "XL": "12000057722183101",
+        "S": "12000057722183100",
+        "M": "12000057722183099",
+        "XXXL": "12000057722183098",
+        "XXL": "12000057722183097",
+        "L": "12000057722183096"
+      },
+      "landedCostUsdBySize": {
+        "XL": 25.34,
+        "S": 25.34,
+        "M": 25.34,
+        "XXXL": 25.34,
+        "XXL": 25.34,
+        "L": 25.34
+      },
+      "stockBySize": {
+        "XL": 100,
+        "S": 100,
+        "M": 100,
+        "XXXL": 100,
+        "XXL": 100,
+        "L": 100
+      },
+      "retailPriceUsd": 76.9,
+      "verifiedAtUtc": "2026-11-29T02:23:31.139Z"
+    }
+  ]
+}

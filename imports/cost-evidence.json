@@ -2133,9 +2133,33 @@
    "landedCostUsd": 19.24,
    "source": "catalog-20261123-batch68-bindings.json"
   },
+  "meliane-satin-a-line-midi-skirt-blush-pink": {
+   "landedCostUsd": 19.88,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
   "meliane-satin-a-line-midi-skirt-champagne": {
    "landedCostUsd": 19.24,
    "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-copper-red": {
+   "landedCostUsd": 20.08,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-emerald": {
+   "landedCostUsd": 19.48,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-hot-pink": {
+   "landedCostUsd": 19.24,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-lavender": {
+   "landedCostUsd": 19.24,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "meliane-satin-a-line-midi-skirt-royal-blue": {
+   "landedCostUsd": 19.24,
+   "source": "catalog-20261123-batch77-bindings.json"
   },
   "meliane-satin-a-line-midi-skirt-smoke-silver": {
    "landedCostUsd": 19.24,
@@ -2781,9 +2805,21 @@
    "landedCostUsd": 25.34,
    "source": "catalog-20261123-batch71-bindings.json"
   },
+  "orielle-pleated-wide-leg-culottes-chestnut": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
   "orielle-pleated-wide-leg-culottes-oat": {
    "landedCostUsd": 25.34,
    "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "orielle-pleated-wide-leg-culottes-olive": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "orielle-pleated-wide-leg-culottes-sky-blue": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch77-bindings.json"
   },
   "orlena-lace-balloon-sleeve-mini-dress-beige": {
    "landedCostUsd": 30.19,
@@ -3312,6 +3348,10 @@
   "serelle-tie-neck-satin-blouse-deep-fuchsia": {
    "landedCostUsd": 19.84,
    "source": "catalog-20261123-batch68-bindings.json"
+  },
+  "serelle-tie-neck-satin-blouse-dusty-rose": {
+   "landedCostUsd": 19.94,
+   "source": "catalog-20261123-batch77-bindings.json"
   },
   "serelle-tie-neck-satin-blouse-pearl-white": {
    "landedCostUsd": 19.94,
