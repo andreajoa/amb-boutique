@@ -41,9 +41,41 @@
    "landedCostUsd": 35.43,
    "source": "catalog-20261123-batch21-bindings.json"
   },
+  "alvienne-sleeveless-shell-wide-leg-set-amber": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-black": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-black-paisley": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-blue-paisley": {
+   "landedCostUsd": 20.56,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-deep-olive": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
   "alvienne-sleeveless-shell-wide-leg-set-dusty-blush": {
    "landedCostUsd": 19.67,
    "source": "catalog-20261123-batch70-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-lavender": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-leaf-green": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-magenta-paisley": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
   },
   "alvienne-sleeveless-shell-wide-leg-set-marigold": {
    "landedCostUsd": 19.67,
@@ -56,6 +88,38 @@
   "alvienne-sleeveless-shell-wide-leg-set-olive-taupe": {
    "landedCostUsd": 19.67,
    "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-pine-green": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-plum": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-red": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-silver-gray": {
+   "landedCostUsd": 20.56,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-sky-blue": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-stone": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-teal": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "alvienne-sleeveless-shell-wide-leg-set-white": {
+   "landedCostUsd": 19.67,
+   "source": "catalog-20261123-batch80-bindings.json"
   },
   "amalfi-dumpling-bag-large-black-alligator": {
    "landedCostUsd": 53.58,
@@ -261,9 +325,17 @@
    "landedCostUsd": 31.85,
    "source": "catalog-20261123-batch71-bindings.json"
   },
+  "avelie-pointed-buckle-slingback-flat-cobalt-blue": {
+   "landedCostUsd": 31.85,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
   "avelie-pointed-buckle-slingback-flat-raspberry": {
    "landedCostUsd": 31.85,
    "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "avelie-pointed-buckle-slingback-flat-taupe-brown": {
+   "landedCostUsd": 31.85,
+   "source": "catalog-20261123-batch80-bindings.json"
   },
   "aveline-printed-blouse-black-leopard": {
    "landedCostUsd": 7.88,
@@ -1752,6 +1824,18 @@
   "lorelle-croc-embossed-crossbody-wine-red": {
    "landedCostUsd": 23.64,
    "source": "catalog-20261123-batch60-bindings.json"
+  },
+  "lorenne-four-pocket-cropped-tweed-jacket-black": {
+   "landedCostUsd": 42.78,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "lorenne-four-pocket-cropped-tweed-jacket-ink-navy": {
+   "landedCostUsd": 43.48,
+   "source": "catalog-20261123-batch80-bindings.json"
+  },
+  "lorenne-four-pocket-cropped-tweed-jacket-ivory": {
+   "landedCostUsd": 41.28,
+   "source": "catalog-20261123-batch80-bindings.json"
   },
   "lorenne-four-pocket-cropped-tweed-jacket-olive": {
    "landedCostUsd": 41.58,
@@ -3648,6 +3732,10 @@
   "sorelle-scalloped-rib-knit-cardigan-midnight-navy": {
    "landedCostUsd": 35.82,
    "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "sorelle-scalloped-rib-knit-cardigan-white": {
+   "landedCostUsd": 35.82,
+   "source": "catalog-20261123-batch80-bindings.json"
   },
   "sorelle-scalloped-rib-knit-cardigan-wine": {
    "landedCostUsd": 35.82,
