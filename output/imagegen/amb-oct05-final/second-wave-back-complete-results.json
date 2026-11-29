@@ -1,0 +1,100 @@
+[
+  {
+    "slug": "calienne-rhinestone-suit-blue",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Blue",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blue/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Blue colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#0080ff), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-d9466269-2828-4e11-b8f7-83b32cb5439e.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-red",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Red",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-red/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Red colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#ff0000), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-a66dc55d-d2dd-45ee-ac1f-9056c7d8ed67.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-grey",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "GRAY",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-grey/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual GRAY colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#999999), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-47ed3a70-f261-42a8-b3a0-d92b81ec4328.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-forest",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "green",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-forest/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual green colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#007000), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-819a28a2-3a13-4d14-9271-c436049a3a2b.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-khaki",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Khaki",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-khaki/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Khaki colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#dac9b9), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ff5eec4b-fd94-4716-a117-6cdc2ac9c963.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-orange",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Orange",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-orange/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Orange colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#ffa500), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-0366472d-d419-4843-b179-e0226146ddfb.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-blush",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Pink",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blush/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Pink colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#ffc0cb), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ae457674-0075-4989-bad2-2b59036ced6c.png"
+  }
+]

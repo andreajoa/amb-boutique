@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "calienne-rhinestone-suit-blue",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Blue",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blue/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-d9466269-2828-4e11-b8f7-83b32cb5439e.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-blue",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Blue",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blue/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-d9466269-2828-4e11-b8f7-83b32cb5439e.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-red",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Red",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-red/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-a66dc55d-d2dd-45ee-ac1f-9056c7d8ed67.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-red",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Red",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-red/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-a66dc55d-d2dd-45ee-ac1f-9056c7d8ed67.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-grey",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "GRAY",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-grey/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-47ed3a70-f261-42a8-b3a0-d92b81ec4328.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-grey",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "GRAY",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-grey/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-47ed3a70-f261-42a8-b3a0-d92b81ec4328.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-forest",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "green",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-forest/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-819a28a2-3a13-4d14-9271-c436049a3a2b.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-forest",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "green",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-forest/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-819a28a2-3a13-4d14-9271-c436049a3a2b.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-khaki",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Khaki",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-khaki/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ff5eec4b-fd94-4716-a117-6cdc2ac9c963.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-khaki",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Khaki",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-khaki/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ff5eec4b-fd94-4716-a117-6cdc2ac9c963.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-orange",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Orange",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-orange/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-0366472d-d419-4843-b179-e0226146ddfb.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-orange",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Orange",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-orange/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-0366472d-d419-4843-b179-e0226146ddfb.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-blush",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Pink",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blush/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ae457674-0075-4989-bad2-2b59036ced6c.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-blush",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Pink",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blush/front-20261005-final.webp",
+      "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ae457674-0075-4989-bad2-2b59036ced6c.png"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "swatch-supported same-colour front + user-authorized rear reconstruction; inferred side geometry"
+  }
+]

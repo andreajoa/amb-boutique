@@ -1,0 +1,324 @@
+[
+  {
+    "slug": "calienne-rhinestone-suit-blue",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Blue",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blue/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Blue colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#0080ff), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-d9466269-2828-4e11-b8f7-83b32cb5439e.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-red",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Red",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-red/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Red colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#ff0000), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-a66dc55d-d2dd-45ee-ac1f-9056c7d8ed67.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-grey",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "GRAY",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-grey/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual GRAY colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#999999), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-47ed3a70-f261-42a8-b3a0-d92b81ec4328.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-forest",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "green",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-forest/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual green colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#007000), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-819a28a2-3a13-4d14-9271-c436049a3a2b.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-khaki",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Khaki",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-khaki/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Khaki colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#dac9b9), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ff5eec4b-fd94-4716-a117-6cdc2ac9c963.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-orange",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Orange",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-orange/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Orange colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#ffa500), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-0366472d-d419-4843-b179-e0226146ddfb.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-blush",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "Pink",
+    "view": "back",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-blush/front-20261005-final.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "referenceBasis": "user-authorized plausible rear from same-colour front + inferred taupe rear geometry",
+    "prompt": "Generate exactly ONE new AMB BOUTIQUE square studio product photo in STRICT STRAIGHT BACK view. Image1 is the exact outfit front and its actual Pink colour; image2 is the accepted same outfit rear geometry in taupe, use ONLY geometry and styling from image2, never its colour. Show same headless cream cloth female tailoring mannequin with full cream cloth arms, no metal/stand/skin. Preserve same matte fabric, straight long wide-leg trousers, tailored strong-shoulder blazer length/shape, simple back jacket center seam/waist shaping and trouser back geometry exactly as image2. Blazer and trousers colour exactly image1 (#ffc0cb), neutral cream mannequin and backdrop unchanged, natural fabric shadow highlights. Original dark/silver leaf-rhinestone clusters on cuffs/trouser hems, exactly as references; no added rhinestones on jacket back, no new pockets/closures/buttons/belt/cutouts, no decorative invented features. This is user-authorized closest plausible reconstruction where exact supplier rear is unavailable. Continuous warm ivory #f7f4ee backdrop/floor, soft warm diffuse light, 70mm perspective, full garment from neckline through hems centered about82%frame height with generous top/bottom8% margins. No words/logos/jewellery/props/collage. One true back photo, not front.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-ae457674-0075-4989-bad2-2b59036ced6c.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-rose-floral",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Rose Red",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-rose-floral/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-rose-floral/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-14fa9050-3111-4047-9715-59449f814f67.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-rose-floral",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Rose Red",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-rose-floral/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-rose-floral/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-c6e1cbfb-b514-42ea-bf98-d8528e4362ae.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-brown-print",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "brown-1",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-brown-print/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-brown-print/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-05f7b80a-5ff4-40fe-8011-c5631179027b.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-brown-print",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "brown-1",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-brown-print/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-brown-print/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-3fa2a298-3d8c-4985-abdf-95128bea6599.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-burgundy",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Burgundy",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-burgundy/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-burgundy/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-f16aa41b-e559-4996-b1db-2dc62829bcc6.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-burgundy",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Burgundy",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-burgundy/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-burgundy/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-9d39d497-b792-4316-865a-f6121ab6096b.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-mesh",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-black-mesh/front-20261005-v2.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-black-mesh/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-d65a349f-5c8c-46f3-b953-d7edf425db19.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-mesh",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-black-mesh/front-20261005-v2.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-black-mesh/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-0a5d2dfe-5de5-4c0a-a857-3cf45b85b652.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-fuchsia",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Fuchsia",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-fuchsia/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-fuchsia/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-abdfca3e-17bf-42e4-8d79-46c13081b43f.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-fuchsia",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Fuchsia",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-fuchsia/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-fuchsia/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-0cf70864-35af-429a-ad9b-63d3fa4e92ef.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-leopard",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Dark Brown",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-leopard/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-leopard/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-8891bbe4-1e14-4f7b-8ae7-d7e0afe2e37c.png"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-leopard",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "Dark Brown",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-leopard/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elowyn-ruched-mesh-maxi-dress-leopard/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve EXACT original printed mesh motif/colour/scale, rounded crewneck, slim long sleeves with flared bell cuffs, gathered hip front and back, long slim maxi skirt flaring gently at bottom. Continuous opaque short camisole slip from chest through both hips to knee with NO waist gap, matching exact reference slip colour; mesh below knee translucent. Neutral cream CLOTH legs/torso visible through actual sheer portions, not gold, no human skin. Do not elongate slip to floor, no slit, cutout, exposed skin, train, new hardware or changed neckline. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-fbc56014-cce8-409b-b16c-b7cfd901e6ec.png"
+  },
+  {
+    "slug": "elaris-ruffle-gown-butter-yellow",
+    "sourceProductId": "3256812807042028",
+    "sourceColor": "model color",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elaris-ruffle-gown-butter-yellow/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elaris-ruffle-gown-butter-yellow/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve SAME adult brunette woman with elegant low bun, SAME closed strapless butter-yellow bodice, diagonal cross-pleating/wrap folds and vertical waterfall ruffles flowing down an A-line floor-length skirt. Closed plain strapless back, no straps, slit, cutout, lacing, new hardware, train or neckline changes. Identical fabric, hue, ruffle layout and fullness. Identical real adult model from references, no jewellery. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-b3c77eac-bf5d-4a72-b794-b8be682dac8d.png"
+  },
+  {
+    "slug": "elaris-ruffle-gown-butter-yellow",
+    "sourceProductId": "3256812807042028",
+    "sourceColor": "model color",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elaris-ruffle-gown-butter-yellow/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/elaris-ruffle-gown-butter-yellow/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve SAME adult brunette woman with elegant low bun, SAME closed strapless butter-yellow bodice, diagonal cross-pleating/wrap folds and vertical waterfall ruffles flowing down an A-line floor-length skirt. Closed plain strapless back, no straps, slit, cutout, lacing, new hardware, train or neckline changes. Identical fabric, hue, ruffle layout and fullness. Identical real adult model from references, no jewellery. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-58d8ca5f-372d-439a-8608-c4aaf24b6a98.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-taupe",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "as the picture",
+    "view": "left",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/front-20261005-v2.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE LEFT SIDE PROFILE, exactly90degrees from front. Wearer's left side visible, mannequin chest/nose faces toward IMAGE LEFT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single left side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-d64aafee-d6fd-4b43-8b48-566e24adf928.png"
+  },
+  {
+    "slug": "calienne-rhinestone-suit-taupe",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "as the picture",
+    "view": "right",
+    "version": "20261005-final",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/front-20261005-v2.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-final/assets/calienne-rhinestone-suit-taupe/back-20261005-final.webp"
+    ],
+    "prompt": "Generate ONE new square AMB BOUTIQUE studio product photograph. Reconstruct the exact SAME garment shown in image1(front) and image2(back), rotating it to a TRUE RIGHT SIDE PROFILE, exactly90degrees from front. Wearer's right side visible, mannequin chest/nose faces toward IMAGE RIGHT. Do not return front, rear or three-quarter view. Preserve exact matte tailored matching blazer + long straight wide-leg trouser suit, open-front notched blazer WITHOUT any fastener, strong shoulders, dark/silver leaf-cluster rhinestone lapels, cuffs, waistband and trouser hems. Side-visible clusters follow same placement; no new buttons, belt, pockets, added ornaments, camisole, back crystals or slit. Identical headless cream cloth tailoring mannequin with full cream cloth arms, no metal, human, jewellery or visible stand. Complete garment silhouette from neckline/head through floor hem inside frame, generous ivory top/bottom/side margins, garment about82%frame height. Continuous warm ivory#f7f4ee studio floor and background, soft warm diffuse neutral lighting,70mm perspective. Front and back references lock known design and colour; side is user's authorized closest plausible reconstruction of hidden geometry. Only minimal necessary side seams, no invention of features. No text, watermark, logo, props, collage, separate garments. ONE single right side photo.",
+    "referenceBasis": "source-supported front + user-authorized reconstructed rear; inferred side geometry",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-741e2839-c02b-4072-862f-9867c1d3514d.png"
+  }
+]
