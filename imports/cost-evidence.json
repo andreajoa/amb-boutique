@@ -597,6 +597,14 @@
    "landedCostUsd": 35.19,
    "source": "catalog-20261123-batch45-bindings.json"
   },
+  "celinne-ditsy-floral-tiered-midi-dress-black-floral": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
+  "celinne-ditsy-floral-tiered-midi-dress-cobalt-floral": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
   "celinne-ditsy-floral-tiered-midi-dress-dusty-rose": {
    "landedCostUsd": 19.9,
    "source": "catalog-20261123-batch72-bindings.json"
@@ -604,6 +612,18 @@
   "celinne-ditsy-floral-tiered-midi-dress-emerald": {
    "landedCostUsd": 19.9,
    "source": "catalog-20261123-batch71-bindings.json"
+  },
+  "celinne-ditsy-floral-tiered-midi-dress-ivory-floral": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
+  "celinne-ditsy-floral-tiered-midi-dress-lavender-floral": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
+  "celinne-ditsy-floral-tiered-midi-dress-wine-floral": {
+   "landedCostUsd": 19.9,
+   "source": "catalog-20261123-batch78-bindings.json"
   },
   "celivana-lace-up-halter-gown-antique-gold": {
    "landedCostUsd": 85.3,
@@ -1304,6 +1324,14 @@
   "floral-ruffle-strap-maxi-dress-apricot-floral": {
    "landedCostUsd": 25.89,
    "source": "catalog-20261123-batch67-bindings.json"
+  },
+  "floral-ruffle-strap-maxi-dress-aqua-floral": {
+   "landedCostUsd": 25.89,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
+  "floral-ruffle-strap-maxi-dress-blush-floral": {
+   "landedCostUsd": 25.89,
+   "source": "catalog-20261123-batch78-bindings.json"
   },
   "floral-ruffle-strap-maxi-dress-butter-yellow": {
    "landedCostUsd": 25.89,
@@ -2385,9 +2413,17 @@
    "landedCostUsd": 27.81,
    "source": "catalog-20261026-new-products-bindings.json"
   },
+  "mozision-draped-one-shoulder-maxi-dress-black": {
+   "landedCostUsd": 27.54,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
   "mozision-draped-one-shoulder-maxi-dress-emerald-green": {
    "landedCostUsd": 27.54,
    "source": "catalog-20261123-batch65-bindings.json"
+  },
+  "mozision-draped-one-shoulder-maxi-dress-fuchsia": {
+   "landedCostUsd": 27.54,
+   "source": "catalog-20261123-batch78-bindings.json"
   },
   "mozision-draped-one-shoulder-maxi-dress-orange": {
    "landedCostUsd": 27.54,
@@ -2396,6 +2432,10 @@
   "mozision-draped-one-shoulder-maxi-dress-red": {
    "landedCostUsd": 27.54,
    "source": "catalog-20261123-batch65-bindings.json"
+  },
+  "mozision-draped-one-shoulder-maxi-dress-white": {
+   "landedCostUsd": 27.54,
+   "source": "catalog-20261123-batch78-bindings.json"
   },
   "nadia-wide-leg-trousers": {
    "landedCostUsd": 29.53,
@@ -2805,9 +2845,21 @@
    "landedCostUsd": 25.34,
    "source": "catalog-20261123-batch71-bindings.json"
   },
+  "orielle-pleated-wide-leg-culottes-charcoal": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
   "orielle-pleated-wide-leg-culottes-chestnut": {
    "landedCostUsd": 25.34,
    "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "orielle-pleated-wide-leg-culottes-khaki": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch78-bindings.json"
+  },
+  "orielle-pleated-wide-leg-culottes-navy": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch78-bindings.json"
   },
   "orielle-pleated-wide-leg-culottes-oat": {
    "landedCostUsd": 25.34,
@@ -2820,6 +2872,10 @@
   "orielle-pleated-wide-leg-culottes-sky-blue": {
    "landedCostUsd": 25.34,
    "source": "catalog-20261123-batch77-bindings.json"
+  },
+  "orielle-pleated-wide-leg-culottes-white": {
+   "landedCostUsd": 25.34,
+   "source": "catalog-20261123-batch78-bindings.json"
   },
   "orlena-lace-balloon-sleeve-mini-dress-beige": {
    "landedCostUsd": 30.19,
