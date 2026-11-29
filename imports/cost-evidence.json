@@ -305,6 +305,10 @@
    "landedCostUsd": 42.11,
    "source": "catalog-20261123-batch03-bindings.json"
   },
+  "auralie-open-back-sequin-mini-dress-smoked-bronze": {
+   "landedCostUsd": 42.24,
+   "source": "catalog-20261123-batch84-bindings.json"
+  },
   "auralie-open-back-sequin-mini-dress-violet": {
    "landedCostUsd": 42.11,
    "source": "catalog-20261123-batch02-bindings.json"
@@ -681,6 +685,10 @@
    "landedCostUsd": 38.03,
    "source": "catalog-20261123-batch62-bindings.json"
   },
+  "celianne-lace-trim-sequin-slip-mini-dress-espresso-rose": {
+   "landedCostUsd": 40.23,
+   "source": "catalog-20261123-batch84-bindings.json"
+  },
   "celianne-lace-trim-sequin-slip-mini-dress-garnet-rose": {
    "landedCostUsd": 43.98,
    "source": "catalog-20261123-batch61-bindings.json"
@@ -688,6 +696,14 @@
   "celianne-lace-trim-sequin-slip-mini-dress-ice-blue": {
    "landedCostUsd": 43.98,
    "source": "catalog-20261123-batch61-bindings.json"
+  },
+  "celianne-lace-trim-sequin-slip-mini-dress-lime-lace": {
+   "landedCostUsd": 40.23,
+   "source": "catalog-20261123-batch84-bindings.json"
+  },
+  "celianne-lace-trim-sequin-slip-mini-dress-tiger-sage": {
+   "landedCostUsd": 40.23,
+   "source": "catalog-20261123-batch84-bindings.json"
   },
   "celine-pleat-romper": {
    "landedCostUsd": 32.1,
@@ -1132,6 +1148,10 @@
   "dorella-tiered-denim-shirt-dress-light-wash": {
    "landedCostUsd": 33.16,
    "source": "catalog-20261123-batch69-bindings.json"
+  },
+  "dorella-tiered-denim-shirt-dress-sea-blue": {
+   "landedCostUsd": 33.16,
+   "source": "catalog-20261123-batch84-bindings.json"
   },
   "dorelle-deep-v-rib-knit-midi-dress-black": {
    "landedCostUsd": 40.82,
@@ -2008,6 +2028,14 @@
   "lorette-floral-openwork-button-cardigan-ivory": {
    "landedCostUsd": 21.84,
    "source": "catalog-20261123-batch70-bindings.json"
+  },
+  "lorette-medallion-crochet-cardigan-apricot": {
+   "landedCostUsd": 17.74,
+   "source": "catalog-20261123-batch84-bindings.json"
+  },
+  "lorette-medallion-crochet-cardigan-white": {
+   "landedCostUsd": 18.84,
+   "source": "catalog-20261123-batch84-bindings.json"
   },
   "lorielle-ruffled-corset-three-piece-set-espresso": {
    "landedCostUsd": 85.21,
@@ -3708,6 +3736,10 @@
   "savelle-ribbed-v-neck-tank-apricot": {
    "landedCostUsd": 11.74,
    "source": "catalog-20261123-batch34-bindings.json"
+  },
+  "selienne-tie-halter-skirt-set-sage": {
+   "landedCostUsd": 43.58,
+   "source": "catalog-20261123-batch84-bindings.json"
   },
   "selorie-contrast-trim-tunic-midi-dress-ivory-with-black-trim": {
    "landedCostUsd": 8.48,

@@ -48108,6 +48108,283 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005008727852222",
   "sourceColor": "Brown"
+},
+{
+  "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
+  "name": "Dorella Tiered Denim Shirt Dress — Sea Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 99.9,
+  "colors": [
+    "#718EA4"
+  ],
+  "colorNames": [
+    "Sea Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A short-sleeve denim shirt dress with a button front, waist seam and gathered back tiers.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/dorella-tiered-denim-shirt-dress-sea-blue/front.webp",
+    "/products/dorella-tiered-denim-shirt-dress-sea-blue/back.webp",
+    "/products/dorella-tiered-denim-shirt-dress-sea-blue/left.webp",
+    "/products/dorella-tiered-denim-shirt-dress-sea-blue/right.webp"
+  ],
+  "stock": 2000,
+  "unitCostUsd": 33.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008336377560",
+  "sourceColor": "Sea Blue"
+},
+{
+  "slug": "lorette-medallion-crochet-cardigan-white",
+  "name": "Lorette Medallion Crochet Cardigan — White",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 56.9,
+  "colors": [
+    "#EEECE5"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An openwork crochet cardigan with round medallions and a button front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorette-medallion-crochet-cardigan-white/front.webp",
+    "/products/lorette-medallion-crochet-cardigan-white/back.webp",
+    "/products/lorette-medallion-crochet-cardigan-white/left.webp",
+    "/products/lorette-medallion-crochet-cardigan-white/right.webp"
+  ],
+  "stock": 1,
+  "unitCostUsd": 18.84,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008052881117",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "lorette-medallion-crochet-cardigan-apricot",
+  "name": "Lorette Medallion Crochet Cardigan — Apricot",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 53.9,
+  "colors": [
+    "#D9C6AF"
+  ],
+  "colorNames": [
+    "Apricot"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An openwork crochet cardigan with round medallions and a button front.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lorette-medallion-crochet-cardigan-apricot/front.webp",
+    "/products/lorette-medallion-crochet-cardigan-apricot/back.webp",
+    "/products/lorette-medallion-crochet-cardigan-apricot/left.webp",
+    "/products/lorette-medallion-crochet-cardigan-apricot/right.webp"
+  ],
+  "stock": 4,
+  "unitCostUsd": 17.74,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005008052881117",
+  "sourceColor": "APRICOT"
+},
+{
+  "slug": "selienne-tie-halter-skirt-set-sage",
+  "name": "Selienne Beaded Halter Skirt Set — Sage",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#819780"
+  ],
+  "colorNames": [
+    "Sage"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A ruched halter top and a draped maxi skirt finished with bead trim.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/selienne-tie-halter-skirt-set-sage/front.webp",
+    "/products/selienne-tie-halter-skirt-set-sage/back.webp",
+    "/products/selienne-tie-halter-skirt-set-sage/left.webp",
+    "/products/selienne-tie-halter-skirt-set-sage/right.webp"
+  ],
+  "stock": 2963,
+  "unitCostUsd": 43.58,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810383134237",
+  "sourceColor": "purple red"
+},
+{
+  "slug": "auralie-open-back-sequin-mini-dress-smoked-bronze",
+  "name": "Auralie Open-Back Sequin Mini Dress — Smoked Bronze",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 126.9,
+  "colors": [
+    "#302321"
+  ],
+  "colorNames": [
+    "Smoked Bronze"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "An open-back halter mini dress with oversized, overlapping dark sequins that pick up bronze tones in the light.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/front.webp",
+    "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/back.webp",
+    "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/left.webp",
+    "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/right.webp"
+  ],
+  "stock": 2997,
+  "unitCostUsd": 42.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812526151445",
+  "sourceColor": "green"
+},
+{
+  "slug": "celianne-lace-trim-sequin-slip-mini-dress-lime-lace",
+  "name": "Celianne Lace-Trim Sequin Slip Mini Dress — Lime Lace",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 120.9,
+  "colors": [
+    "#93C332"
+  ],
+  "colorNames": [
+    "Lime Lace"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A slim lime sequin slip dress with contrasting pale floral lace and slender shoulder straps.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-lime-lace/front.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-lime-lace/back.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-lime-lace/left.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-lime-lace/right.webp"
+  ],
+  "stock": 2994,
+  "unitCostUsd": 40.23,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012670415081",
+  "sourceColor": "green"
+},
+{
+  "slug": "celianne-lace-trim-sequin-slip-mini-dress-espresso-rose",
+  "name": "Celianne Lace-Trim Sequin Slip Mini Dress — Espresso Rose",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 120.9,
+  "colors": [
+    "#392429"
+  ],
+  "colorNames": [
+    "Espresso Rose"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A dark espresso sequin slip dress with rose-pink floral lace and slender shoulder straps.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-espresso-rose/front.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-espresso-rose/back.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-espresso-rose/left.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-espresso-rose/right.webp"
+  ],
+  "stock": 2991,
+  "unitCostUsd": 40.23,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012670415081",
+  "sourceColor": "Red-brown"
+},
+{
+  "slug": "celianne-lace-trim-sequin-slip-mini-dress-tiger-sage",
+  "name": "Celianne Lace-Trim Sequin Slip Mini Dress — Tiger and Sage",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 120.9,
+  "colors": [
+    "#8E715C"
+  ],
+  "colorNames": [
+    "Tiger and Sage"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A sequin slip dress with a dark tiger stripe print, light sage lace and slender shoulder straps.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-tiger-sage/front.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-tiger-sage/back.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-tiger-sage/left.webp",
+    "/products/celianne-lace-trim-sequin-slip-mini-dress-tiger-sage/right.webp"
+  ],
+  "stock": 2996,
+  "unitCostUsd": 40.23,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012670415081",
+  "sourceColor": "Animal grain color"
 }
 ];
 
@@ -48117,6 +48394,15 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "dorella-tiered-denim-shirt-dress-sea-blue",
+  "lorette-medallion-crochet-cardigan-white",
+  "lorette-medallion-crochet-cardigan-apricot",
+  "selienne-tie-halter-skirt-set-sage",
+  "auralie-open-back-sequin-mini-dress-smoked-bronze",
+  "celianne-lace-trim-sequin-slip-mini-dress-lime-lace",
+  "celianne-lace-trim-sequin-slip-mini-dress-espresso-rose",
+  "celianne-lace-trim-sequin-slip-mini-dress-tiger-sage",
+
   "marcielle-equestrian-square-scarf-orange-geometry",
   "marcielle-equestrian-square-scarf-teal-cream",
   "marcielle-equestrian-square-scarf-warm-taupe",

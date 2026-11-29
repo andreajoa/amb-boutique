@@ -1,0 +1,181 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
+      "sourceProductId": "1005008336377560",
+      "sourceColor": "Sea Blue",
+      "supplierId": "cmx0iuco600yy1rqnppxbvjlx",
+      "sourceSkuIdsBySize": {
+        "M": "12000044643619821",
+        "S": "12000044643619820",
+        "XL": "12000044643619823",
+        "L": "12000044643619822"
+      },
+      "landedCostUsdBySize": {
+        "M": 33.16,
+        "S": 33.16,
+        "XL": 33.16,
+        "L": 33.16
+      },
+      "stockBySize": {
+        "M": 500,
+        "S": 500,
+        "XL": 500,
+        "L": 500
+      },
+      "retailPriceUsd": 99.9,
+      "verifiedAtUtc": "2026-11-29T13:09:11.892Z"
+    },
+    {
+      "slug": "lorette-medallion-crochet-cardigan-white",
+      "sourceProductId": "1005008052881117",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0iwvhx01881rqnc055k3xh",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000045701699101"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 18.84
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 56.9,
+      "verifiedAtUtc": "2026-11-29T13:09:09.157Z"
+    },
+    {
+      "slug": "lorette-medallion-crochet-cardigan-apricot",
+      "sourceProductId": "1005008052881117",
+      "sourceColor": "APRICOT",
+      "supplierId": "cmx0iwvhx01881rqnc055k3xh",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000043454296544"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 17.74
+      },
+      "stockBySize": {
+        "One Size": 4
+      },
+      "retailPriceUsd": 53.9,
+      "verifiedAtUtc": "2026-11-29T13:09:09.157Z"
+    },
+    {
+      "slug": "selienne-tie-halter-skirt-set-sage",
+      "sourceProductId": "3256810383134237",
+      "sourceColor": "purple red",
+      "supplierId": "cmtahxzyo01ha04l4h0ir0onc",
+      "sourceSkuIdsBySize": {
+        "M": "12000052850608272",
+        "L": "12000052850608273",
+        "S": "12000052850608271"
+      },
+      "landedCostUsdBySize": {
+        "M": 43.58,
+        "L": 43.58,
+        "S": 43.58
+      },
+      "stockBySize": {
+        "M": 998,
+        "L": 997,
+        "S": 968
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-11-29T13:11:45.689Z"
+    },
+    {
+      "slug": "auralie-open-back-sequin-mini-dress-smoked-bronze",
+      "sourceProductId": "3256812526151445",
+      "sourceColor": "green",
+      "supplierId": "cmsyoolrp000y04kyth5a1r4k",
+      "sourceSkuIdsBySize": {
+        "L": "12000059506065660",
+        "M": "12000059506065673",
+        "S": "12000059506065676"
+      },
+      "landedCostUsdBySize": {
+        "L": 42.24,
+        "M": 42.24,
+        "S": 42.24
+      },
+      "stockBySize": {
+        "L": 999,
+        "M": 999,
+        "S": 999
+      },
+      "retailPriceUsd": 126.9,
+      "verifiedAtUtc": "2026-11-29T13:18:32.930Z"
+    },
+    {
+      "slug": "celianne-lace-trim-sequin-slip-mini-dress-lime-lace",
+      "sourceProductId": "1005012670415081",
+      "sourceColor": "green",
+      "supplierId": "cmwzbj2fl001m1rqnv9o3knhs",
+      "sourceSkuIdsBySize": {
+        "S": "12000059050674888",
+        "M": "12000059050674889",
+        "L": "12000059050674890"
+      },
+      "landedCostUsdBySize": {
+        "S": 40.23,
+        "M": 40.23,
+        "L": 40.23
+      },
+      "stockBySize": {
+        "S": 996,
+        "M": 999,
+        "L": 999
+      },
+      "retailPriceUsd": 120.9,
+      "verifiedAtUtc": "2026-11-29T13:20:22.688Z"
+    },
+    {
+      "slug": "celianne-lace-trim-sequin-slip-mini-dress-espresso-rose",
+      "sourceProductId": "1005012670415081",
+      "sourceColor": "Red-brown",
+      "supplierId": "cmwzbj2fl001m1rqnv9o3knhs",
+      "sourceSkuIdsBySize": {
+        "M": "12000059410910894",
+        "S": "12000059410910893",
+        "L": "12000059410910892"
+      },
+      "landedCostUsdBySize": {
+        "M": 40.23,
+        "S": 40.23,
+        "L": 40.23
+      },
+      "stockBySize": {
+        "M": 999,
+        "S": 994,
+        "L": 998
+      },
+      "retailPriceUsd": 120.9,
+      "verifiedAtUtc": "2026-11-29T13:20:22.688Z"
+    },
+    {
+      "slug": "celianne-lace-trim-sequin-slip-mini-dress-tiger-sage",
+      "sourceProductId": "1005012670415081",
+      "sourceColor": "Animal grain color",
+      "supplierId": "cmwzbj2fl001m1rqnv9o3knhs",
+      "sourceSkuIdsBySize": {
+        "M": "12000059410910890",
+        "S": "12000059410910889",
+        "L": "12000059410910896"
+      },
+      "landedCostUsdBySize": {
+        "M": 40.23,
+        "S": 40.23,
+        "L": 40.23
+      },
+      "stockBySize": {
+        "M": 998,
+        "S": 999,
+        "L": 999
+      },
+      "retailPriceUsd": 120.9,
+      "verifiedAtUtc": "2026-11-29T13:20:22.688Z"
+    }
+  ]
+}
