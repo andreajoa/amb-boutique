@@ -313,6 +313,10 @@
    "landedCostUsd": 132.99,
    "source": "catalog-20261123-batch40-bindings.json"
   },
+  "aurevia-sculpted-loop-necklace-gold": {
+   "landedCostUsd": 8.79,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
   "aurevia-sequin-v-neck-slip-mini-dress-silver": {
    "landedCostUsd": 13.64,
    "source": "catalog-20261123-batch49-bindings.json"
@@ -933,6 +937,14 @@
    "landedCostUsd": 23.54,
    "source": "catalog-20261123-batch58-bindings.json"
   },
+  "coselle-pave-bar-necklace-gold": {
+   "landedCostUsd": 8.79,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "coselle-pave-bar-necklace-silver": {
+   "landedCostUsd": 8.79,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
   "cosmo-swirl-swing-midi-dress": {
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
@@ -1012,6 +1024,10 @@
   "delft-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "delorie-oval-link-necklace-gold": {
+   "landedCostUsd": 10.91,
+   "source": "catalog-20261123-batch81-bindings.json"
   },
   "delyne-side-tie-wrap-knit-dress-black": {
    "landedCostUsd": 43.18,
@@ -1413,6 +1429,18 @@
    "landedCostUsd": 28.37,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
   },
+  "fleurine-clover-pendant-necklace-green": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "fleurine-clover-pendant-necklace-ivory": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "fleurine-clover-pendant-necklace-red": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
   "flora-pleated-dress": {
    "landedCostUsd": 44.59,
    "source": "markup-3x-20261025 (pilot)"
@@ -1700,6 +1728,14 @@
   "lianelle-ruffle-trim-knit-cardigan-burgundy": {
    "landedCostUsd": 30.64,
    "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "lianelle-ruffle-trim-knit-cardigan-charcoal": {
+   "landedCostUsd": 30.64,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "lianelle-ruffle-trim-knit-cardigan-ginger-yellow": {
+   "landedCostUsd": 30.64,
+   "source": "catalog-20261123-batch81-bindings.json"
   },
   "linea-stripe-maxi-dress": {
    "landedCostUsd": 13.14,
@@ -2260,6 +2296,14 @@
   "marvella-embroidered-belted-denim-midi-dress-blue": {
    "landedCostUsd": 38.63,
    "source": "catalog-20261123-batch70-bindings.json"
+  },
+  "marvelle-heart-pendant-necklace-black": {
+   "landedCostUsd": 8.34,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "marvelle-heart-pendant-necklace-green": {
+   "landedCostUsd": 8.34,
+   "source": "catalog-20261123-batch81-bindings.json"
   },
   "mavella-leopard-maxi-kaftan-leopard": {
    "landedCostUsd": 31.53,
@@ -3073,6 +3117,14 @@
    "landedCostUsd": 21.96,
    "source": "catalog-20261123-batch20-bindings.json"
   },
+  "orvaline-double-drop-lariat-gold": {
+   "landedCostUsd": 8.34,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "orvaline-double-drop-lariat-silver": {
+   "landedCostUsd": 8.34,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
   "orvella-knotted-halter-maxi-dress-black": {
    "landedCostUsd": 25.75,
    "source": "catalog-20261123-batch24-bindings.json"
@@ -3180,6 +3232,14 @@
   "peonia-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "perelle-ring-drop-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "perelle-ring-drop-necklace-silver": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
   },
   "petunia-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
@@ -3949,6 +4009,18 @@
    "landedCostUsd": 62.85,
    "source": "catalog-20261026-new-products-bindings.json"
   },
+  "verelle-cuffed-relaxed-shorts-black": {
+   "landedCostUsd": 17.32,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "verelle-cuffed-relaxed-shorts-gray": {
+   "landedCostUsd": 17.48,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "verelle-cuffed-relaxed-shorts-khaki": {
+   "landedCostUsd": 17.38,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
   "verelle-cuffed-relaxed-shorts-midnight-blue": {
    "landedCostUsd": 17.32,
    "source": "catalog-20261123-batch72-bindings.json"
@@ -3956,6 +4028,10 @@
   "verelle-cuffed-relaxed-shorts-olive": {
    "landedCostUsd": 17.38,
    "source": "catalog-20261123-batch72-bindings.json"
+  },
+  "verelle-cuffed-relaxed-shorts-white": {
+   "landedCostUsd": 17.28,
+   "source": "catalog-20261123-batch81-bindings.json"
   },
   "verelle-keyhole-halter-maxi-dress-butter-yellow": {
    "landedCostUsd": 25.75,
@@ -3980,6 +4056,14 @@
   "verenne-medallion-shopper-tote-deep-blue": {
    "landedCostUsd": 35.88,
    "source": "catalog-20261123-batch51-bindings.json"
+  },
+  "verline-recessed-frame-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "verline-recessed-frame-necklace-silver": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch81-bindings.json"
   },
   "vespera-tailored-vest-trouser-set-black": {
    "landedCostUsd": 33.12,
