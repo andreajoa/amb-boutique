@@ -48385,6 +48385,39 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012670415081",
   "sourceColor": "Animal grain color"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-black",
+  "name": "Aurelle Sheer Wrap Scarf — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#191919"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap in solid black. Gallery images are illustrations of the supplier’s Black variant.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-black/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-black/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-black/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-black/right.webp"
+  ],
+  "stock": 20,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
 }
 ];
 
@@ -48394,6 +48427,8 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "aurelle-sheer-wrap-scarf-black",
+
   "dorella-tiered-denim-shirt-dress-sea-blue",
   "lorette-medallion-crochet-cardigan-white",
   "lorette-medallion-crochet-cardigan-apricot",
