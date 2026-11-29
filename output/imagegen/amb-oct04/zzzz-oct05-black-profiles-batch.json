@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "althea-sculptural-set-black",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "03 Black",
+    "view": "left",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-37e8dcfc-0658-4634-b42f-1a4f911e0d3b.png",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 edit target corrected strict anatomical left profile of exact white Althea set. Images2/3 authoritative exact same black colourway source. Change ONLY fabric colour of top, shoulder strap, peplum and trousers to jet-black matching source photos. Preserve true90degree profile pose, full-length framing, model identity/body/skin/hair/face and lighting/ivory background EXACTLY. Preserve strap over anatomical LEFT shoulder and long pointed peplum on LEFT hip, bare right shoulder, wide plain trousers. Keep folds/texture visible in black. No pose changes, jewellery, new seams, pockets, cutouts, text/watermark. One square image target1600x1600.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-991dfcd3-b779-439b-8524-32add0442f86.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "althea-sculptural-set-black",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "03 Black",
+    "view": "right",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-1424b709-3933-45e5-8cc3-599215d59e8e.png",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 edit target corrected strict anatomical right profile of exact white Althea set. Images2/3 authoritative exact same black colourway source. Change ONLY fabric colour of top, shoulder strap, peplum and trousers to jet-black matching source photos. Preserve true90degree profile pose, full-length framing, model identity/body/skin/hair/face and lighting/ivory background EXACTLY. Preserve strap over anatomical LEFT shoulder and long pointed peplum on LEFT hip, bare right shoulder, wide plain trousers. Keep folds/texture visible in black. No pose changes, jewellery, new seams, pockets, cutouts, text/watermark. One square image target1600x1600.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-9262cd67-c994-425f-b10c-7b9645362a82.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

@@ -1,0 +1,7 @@
+# AMB October4 product preparation
+
+Goal: add11 real supplier items as38 active concrete colour products, preserve444existing products and fulfilment SKU mappings. Work in isolated existing-repository worktrees. User now authorizes AliExpress cost verification and markup3x. Email/CRM operations are out of scope. Preserve source front details, measurements and real stock.
+
+User requirement reaffirmed on October5: generate NEW AMB studio images for products. Supplier photographs are factual references only; never ask whether to publish or retain supplier photographs as the customer gallery. Every new garment gallery must contain four approved generated views (front, back, anatomical left/right), exported1600×1600 WebP sRGB with warm ivory AMB studio background. Continue source research/preparation for missing views; incomplete galleries are not published.
+
+Latest explicit user direction October5: search the actual AliExpress supplier listing for rear photos; if unavailable, GENERATE the closest plausible rear view. This overrides the earlier local requirement for an exact physical rear of each colour. Preserve every known front/construction detail and use same-product-family geometry where available; choose conservative undecorated solutions for unknown details. Record inferred angles honestly in evidence. Source colour swatches guide missing Calienne colour photographs. No source photos are published, and no stock/measurements are invented. Scope remains complete all38 products, not stop at frontal preparation.

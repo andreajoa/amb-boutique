@@ -1,0 +1,146 @@
+[
+  {
+    "path": "app/layout.tsx",
+    "sha": "eeb537d21b7c0c171cdd360d6b6481175f6375e8",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/generated-products.ts",
+    "sha": "e758b9cb2b8b0eb5c02e39f420092158bd2dcb74",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/data.ts",
+    "sha": "25a375d4e2774f903e8573ad63d49ef8a2e5b910",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/api/checkout/route.ts",
+    "sha": "9efae045e10da86f0b9d076d9a7b5c794da810bb",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/cart/page.tsx",
+    "sha": "7966098a76bda538340dc5d251c127e344a5e349",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/checkout/embedded-checkout.tsx",
+    "sha": "a368aef4ec349ebb7b194e5b4ea9b058f1c59698",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/email/commerce-lifecycle.ts",
+    "sha": "fa74a61769b02d5daecdd1efe7487faab75ce469",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/email/template.ts",
+    "sha": "4617bf44abb2c8c426b681db677708d6abc11a51",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/products/[slug]/page.tsx",
+    "sha": "cfa811e4e8632bdf6da613915e05bf02d964d634",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/products/[slug]/product-detail.tsx",
+    "sha": "1cbb5d485954f4573fa32fd9a1fcf8b25cbccb29",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "app/store-provider.tsx",
+    "sha": "909a6bff2e90da26ff75c8cd9a122d62a5e2fdc6",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  },
+  {
+    "path": "imports/products-20261004-release.json",
+    "sha": "b4dd81cafa2fd2e054e42cdf01f3163a38ca5e3b",
+    "keys": [
+      "content",
+      "encoding",
+      "sha",
+      "display_url",
+      "display_title"
+    ],
+    "isError": false
+  }
+]

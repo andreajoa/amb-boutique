@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "althea-sculptural-set-black",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "03 Black",
+    "view": "front",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/althea-sculptural-set-ivory/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 edit target, front studio view. Images2 and3 authoritative source black set front/rear. Change ONLY garment fabric colour from white to deep jet-black matching source. Preserve exact geometry, asymmetric sweetheart neckline, wide folded anatomical LEFT shoulder strap, right bare shoulder, long pointed left peplum, plain wide trousers. Preserve model face/body/pose, warm ivory background/light, full-length head and feet square framing. Keep real subtle fabric texture, seams and folds visible under black lighting. No extra seams, pockets, cutouts, jewellery, text, watermarks. One square full-length photograph, target1600x1600.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-f4b9e74d-f22a-417d-8b9c-1ce9f265e864.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "althea-sculptural-set-black",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "03 Black",
+    "view": "back",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/althea-sculptural-set-ivory/back-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 edit target, back studio view. Images2 and3 authoritative source black set front/rear. Change ONLY garment fabric colour from white to deep jet-black matching source. Preserve exact geometry, asymmetric sweetheart neckline, wide folded anatomical LEFT shoulder strap, right bare shoulder, long pointed left peplum, plain wide trousers. Preserve model face/body/pose, warm ivory background/light, full-length head and feet square framing. Keep real subtle fabric texture, seams and folds visible under black lighting. No extra seams, pockets, cutouts, jewellery, text, watermarks. One square full-length photograph, target1600x1600.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-a0e108ad-f04f-4a3d-b13a-9c9796e94365.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "althea-sculptural-set-black",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "03 Black",
+    "view": "left",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/althea-sculptural-set-ivory/left-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 edit target, left studio view. Images2 and3 authoritative source black set front/rear. Change ONLY garment fabric colour from white to deep jet-black matching source. Preserve exact geometry, asymmetric sweetheart neckline, wide folded anatomical LEFT shoulder strap, right bare shoulder, long pointed left peplum, plain wide trousers. Preserve model face/body/pose, warm ivory background/light, full-length head and feet square framing. Keep real subtle fabric texture, seams and folds visible under black lighting. No extra seams, pockets, cutouts, jewellery, text, watermarks. One square full-length photograph, target1600x1600.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-d493c87f-cca0-4ba5-9159-a2f4f2255b95.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "althea-sculptural-set-black",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "03 Black",
+    "view": "right",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/althea-sculptural-set-ivory/right-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-black-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 edit target, right studio view. Images2 and3 authoritative source black set front/rear. Change ONLY garment fabric colour from white to deep jet-black matching source. Preserve exact geometry, asymmetric sweetheart neckline, wide folded anatomical LEFT shoulder strap, right bare shoulder, long pointed left peplum, plain wide trousers. Preserve model face/body/pose, warm ivory background/light, full-length head and feet square framing. Keep real subtle fabric texture, seams and folds visible under black lighting. No extra seams, pockets, cutouts, jewellery, text, watermarks. One square full-length photograph, target1600x1600.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-a7b0b66d-9c59-4ca7-b54d-2ad16c514b4e.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-prismatic",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 1",
+    "view": "front",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/02.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, straight FRONT. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with emerald/teal, purple, pink, red, copper and silver slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-b31a6f79-2855-4ba3-a96e-b8149488ad47.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-prismatic",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 1",
+    "view": "back",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/02.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, straight BACK. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with emerald/teal, purple, pink, red, copper and silver slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-46a3fdaa-9e9c-4bd6-af71-44069b6f3e36.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-prismatic",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 1",
+    "view": "left",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/02.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, true anatomical LEFT side profile, model facing viewer left. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with emerald/teal, purple, pink, red, copper and silver slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-a640d65b-8889-4b63-9d01-1b77d6440235.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-prismatic",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 1",
+    "view": "right",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/02.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, true anatomical RIGHT side profile, model facing viewer right. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with emerald/teal, purple, pink, red, copper and silver slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-eb72c5f8-8002-4ca5-9a9c-fd40c81e8dd1.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-black-gold",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 2",
+    "view": "front",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/03.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/04.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, straight FRONT. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with silver, antique gold, subtle copper/olive slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-5b412f41-d86c-40ff-9e24-893ae3de40a7.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-black-gold",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 2",
+    "view": "back",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/03.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/04.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, straight BACK. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with silver, antique gold, subtle copper/olive slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-ed11b9f4-b60c-48e8-9772-0c997794f693.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-black-gold",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 2",
+    "view": "left",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/03.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/04.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, true anatomical LEFT side profile, model facing viewer left. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with silver, antique gold, subtle copper/olive slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-5db8ee9d-a6f9-46cf-b5d5-7fcea5d89f17.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "valeska-striped-sequin-gown-black-gold",
+    "sourceProductId": "3256810374659889",
+    "sourceColor": "Colour 2",
+    "view": "right",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/03.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256810374659889/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/04.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/aurelle-jumpsuit-black/front-20261004.webp"
+    ],
+    "prompt": "Use case product-mockup. Source-faithful AMB product studio gallery. Image1 authoritative actual front gown; image2 authoritative actual rear; image3 studio framing/background/light only, do not copy jumpsuit. ONE square photograph target1600x1600, true anatomical RIGHT side profile, model facing viewer right. Adult brunette model head to floor with simple heels, unadorned, no bag or jewellery. EXACT gown: high fitted halter collar with narrow concentric metallic lines, bare shoulders/arms, fitted long column with softly flared ankle/floor-length hem, deep open V-shaped back ending near lower waist, small collar clasp as rear source, back center seam only as source. Preserve exact diagonal/wavy sequin stripe direction, width, density and arrangement: black mesh base with silver, antique gold, subtle copper/olive slender metallic stripes. Sequins reflective stitched sparkle, not printed stripes. Match source opacity and lining, natural folds. Do not add slit, train, belt, shoulder straps, full back coverage, corset or new zipper. Side views must follow verified front/back garment edges and preserve pattern wrapping. Warm ivory beige clean studio background, soft realistic light. No text, collage or watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-57661190-e031-4b1f-a9eb-2949cc8c5785.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

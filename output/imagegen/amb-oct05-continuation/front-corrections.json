@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "calienne-rhinestone-suit-taupe",
+    "prompt": "Edit image1 into a corrected AMB BOUTIQUE studio product photo. Image2 is factual garment reference only. Keep headless cream CLOTH tailoring mannequin with full cloth arms/torso, NO human skin/anatomy. Preserve exact taupe blazer/trouser fabric, notched lapels, leaf crystal clusters on lapels/cuffs/waistband/trouser hems, ivory background, front camera. CRITICAL correction: remove BOTH invented round jewel buttons/fasteners at waist and leave blazer OPEN exactly as image2. Two front blazer edges remain separated all the way to their bottom, showing cream cloth torso above waistband and factual trouser waist crystal clusters, without camisole or accessory. Do not connect front edges or add a fastening/chain/belt/button. Match source relaxed open-front lapel angle, not sharply cinched hourglass. Garment unaltered otherwise. Reframe complete garment within about82% square image height, clear8% margins top/bottom. Exactly one photograph, no text/watermark.",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-continuation/assets/calienne-rhinestone-suit-taupe/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256811405926531/export/amb-boutique/produtos/womens-2-piece-rhinestone-suit-blazer-and-pants-set/imagens/originais/03.webp"
+    ],
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-deebca05-8d17-4fe3-a1d7-752b046466d7.png",
+    "reason": "Invented double waist fastening; source blazer is open"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-mesh",
+    "prompt": "Edit image1 AMB BOUTIQUE studio photograph. Image2 factual garment shows included black separate camisole slip. Keep black fine mesh maxi dress with small white dots, round outer neckline, long flared cuffs, gathered front hip ruching, floor hem, headless neutral cream CLOTH mannequin with cloth arms and legs, warm ivory studio. CRITICAL correction: present included BLACK opaque camisole slip WORN UNDER mesh as ONE CONTINUOUS short underdress, covering bust through ALL waist/abdomen and hips/upper legs to the existing above-knee hem. The entire waist/abdomen MUST be uniformly opaque black behind dots, no cream mannequin visible between bust and hips. No two-piece lining, no crop top, no bare/transparent abdomen. Outer neckline/upper chest above camisole neckline and sleeves remain original translucent mesh; below short slip hem keep original translucent mesh over neutral cloth legs. Do not extend lining floor-length. Preserve dot scale/color/density and garment cut exactly. Reframe entire garment within82% square height and8% top/bottom margins. One photo no props/text.",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/output/imagegen/amb-oct05-continuation/assets/elowyn-ruched-mesh-maxi-dress-black-mesh/front-20261005.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-supplier-full.jpg"
+    ],
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-5d01c4d7-992d-4461-96f3-98ba442cd769.png",
+    "reason": "Discontinuous opaque slip at waist"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "veloria-sequin-gown-plum",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "PURPLE",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-1e28bcdf-e9ac-400b-8bf9-3ee3b88b66fe.png",
+    "prompt": "Precise-object-edit. Image1 is edit target front gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to deep dark purple ground, visibly purple, with light silver and softly metallic sequin waves exactly as reference, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve front view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-plum",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "PURPLE",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-8cb01e87-fdcd-4fe9-85e3-807196ef56ed.png",
+    "prompt": "Precise-object-edit. Image1 is edit target back gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to deep dark purple ground, visibly purple, with light silver and softly metallic sequin waves exactly as reference, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve back view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-plum",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "PURPLE",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-823452da-d51d-4c75-9bf4-929a01f9f35d.png",
+    "prompt": "Precise-object-edit. Image1 is edit target left gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to deep dark purple ground, visibly purple, with light silver and softly metallic sequin waves exactly as reference, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve left view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-plum",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "PURPLE",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-e8465609-6e02-456d-818d-95b3da2d897c.png",
+    "prompt": "Precise-object-edit. Image1 is edit target right gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to deep dark purple ground, visibly purple, with light silver and softly metallic sequin waves exactly as reference, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve right view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "mode": "built-in imagegen",
+  "reason": "First output was rejected by image safety moderation; use neutral cloth product display form without human anatomy.",
+  "request": {
+    "slug": "calienne-rhinestone-suit-taupe",
+    "sourceProductId": "3256811405926531",
+    "sourceColor": "as the picture",
+    "view": "front",
+    "version": "20261005",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256811405926531/export/amb-boutique/produtos/womens-2-piece-rhinestone-suit-blazer-and-pants-set/imagens/originais/03.webp"
+    ],
+    "prompt": "Use case product-mockup. Generate ONE NEW square1600 AMB BOUTIQUE luxury studio product photograph, strict straight FRONT of exact TAUPE two-piece blazer and trousers in factual reference. Display garments on a headless neutral CREAM CLOTH tailoring display mannequin with full cream cloth arms and legs, solid fabric torso, no human skin, no face or body-anatomy details. Mannequin styling matches AMB garment studio. Entire neckline to trouser hems fully framed with8%margin, outfitabout82%height. Continuouswarmivory#f7f4ee backdrop/floor, softwarmdiffuselight,70mm productlens. Reproduce source taupe tailored single-breasted blazer with strongshoulders, exact notchedlapelshape, long sleeves, leaf-shaped dark/silver rhinestoneclusters bordering lapels and cuffs. Matching highwaist full-length wide-straight trousers with same leafclusters on waistbandand trouserhem borders. Matchcluster motif, scale and placement exactly; notdelicateuniform crystalstrips. Fasten blazer's actual waistbutton while retaining exactoriginalfrontneckline, solid creamfabric display form visible withinneckline. No invented camisole, extra accessories, added crystalcoverage, back features, slit, pocketsortrim. Exact warmgreige taupefabricdrape, nosatinmirror shineorgoldfabric. No text/logo/watermark/furniture/plants/props/collage. One standalone product photograph."
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "veloria-sequin-gown-gold",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-gold/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 is studio edit target. Image2 is authoritative supplier garment front pattern ORIENTATION reference only. Correct ONLY horizontal orientation of the sequin embroidery on image1 gown: the hip/thigh fan and branching point belongs on VIEWER RIGHT (model anatomical LEFT) exactly as image2, and the more vertical waves belong on viewer left; current image1 wrongly places hipfan on viewer left. Horizontally mirror the whole embroidery layout on bodice/skirt while maintaining unchanged garment fabric/sequin colours of image1, dress shape and straps, face/hair/body/pose, ivory background, lighting, framing. Keep sparkle and narrow curved sequin bands realistic, same density/width, small train; do not add slit or seams, do not recolour to supplier cream if edit target has different colour. One square full-length photograph target1600x1600. No text/watermark/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-455f1020-c16f-4f00-a4e6-35d941a630da.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-black",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-black/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 is studio edit target. Image2 is authoritative supplier garment front pattern ORIENTATION reference only. Correct ONLY horizontal orientation of the sequin embroidery on image1 gown: the hip/thigh fan and branching point belongs on VIEWER RIGHT (model anatomical LEFT) exactly as image2, and the more vertical waves belong on viewer left; current image1 wrongly places hipfan on viewer left. Horizontally mirror the whole embroidery layout on bodice/skirt while maintaining unchanged garment fabric/sequin colours of image1, dress shape and straps, face/hair/body/pose, ivory background, lighting, framing. Keep sparkle and narrow curved sequin bands realistic, same density/width, small train; do not add slit or seams, do not recolour to supplier cream if edit target has different colour. One square full-length photograph target1600x1600. No text/watermark/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-0212f45d-fb1a-4200-935d-a97f4183918b.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-wine",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-wine/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 is studio edit target. Image2 is authoritative supplier garment front pattern ORIENTATION reference only. Correct ONLY horizontal orientation of the sequin embroidery on image1 gown: the hip/thigh fan and branching point belongs on VIEWER RIGHT (model anatomical LEFT) exactly as image2, and the more vertical waves belong on viewer left; current image1 wrongly places hipfan on viewer left. Horizontally mirror the whole embroidery layout on bodice/skirt while maintaining unchanged garment fabric/sequin colours of image1, dress shape and straps, face/hair/body/pose, ivory background, lighting, framing. Keep sparkle and narrow curved sequin bands realistic, same density/width, small train; do not add slit or seams, do not recolour to supplier cream if edit target has different colour. One square full-length photograph target1600x1600. No text/watermark/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-204ab65a-a58f-4f46-b5e8-ffcc13da8c43.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-plum",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-plum/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 is studio edit target. Image2 is authoritative supplier garment front pattern ORIENTATION reference only. Correct ONLY horizontal orientation of the sequin embroidery on image1 gown: the hip/thigh fan and branching point belongs on VIEWER RIGHT (model anatomical LEFT) exactly as image2, and the more vertical waves belong on viewer left; current image1 wrongly places hipfan on viewer left. Horizontally mirror the whole embroidery layout on bodice/skirt while maintaining unchanged garment fabric/sequin colours of image1, dress shape and straps, face/hair/body/pose, ivory background, lighting, framing. Keep sparkle and narrow curved sequin bands realistic, same density/width, small train; do not add slit or seams, do not recolour to supplier cream if edit target has different colour. One square full-length photograph target1600x1600. No text/watermark/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-beb92276-7577-4f3d-847e-bd28be95792b.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "althea-sculptural-set-ivory",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "02 White",
+    "view": "left",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/althea-sculptural-set-ivory/left-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-white-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-white-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 studio edit target in wrong three-quarter pose. Images2/3 actual authoritative garment front/rear. Change only model orientation/camera to STRICT90degree anatomical LEFT side profile, facing viewer LEFT, broad LEFT shoulder strap on visible shoulder. Face exactly side-on with only one eye visible; shoulders/hips exactly side-on, do not show both bust cups or broad front torso. Preserve same model identity, full-length head-to-toe framing, true white fabric, asymmetrical sweetheart front with folded wide LEFT shoulder strap, fitted waist, asymmetrical peplum pointed down anatomical LEFT side, plain wide-legged trousers; preserve exact verified front/rear construction. No new seams/pockets/cutouts/belt/closure or jewellery. Keep warm ivory background, soft studio lighting, square target1600x1600. Single photograph, no text/watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-37e8dcfc-0658-4634-b42f-1a4f911e0d3b.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "althea-sculptural-set-ivory",
+    "sourceProductId": "3256809487579473",
+    "sourceColor": "02 White",
+    "view": "right",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/althea-sculptural-set-ivory/right-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-white-front.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809487579473/additional-seller-references/elagia-white-rear.jpg"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 studio edit target in wrong three-quarter pose. Images2/3 actual authoritative garment front/rear. Change only model orientation/camera to STRICT90degree anatomical RIGHT side profile, facing viewer RIGHT, bare RIGHT shoulder visible, broad LEFT shoulder strap hidden on far shoulder. Face exactly side-on with only one eye visible; shoulders/hips exactly side-on, do not show both bust cups or broad front torso. Preserve same model identity, full-length head-to-toe framing, true white fabric, asymmetrical sweetheart front with folded wide LEFT shoulder strap, fitted waist, asymmetrical peplum pointed down anatomical LEFT side, plain wide-legged trousers; preserve exact verified front/rear construction. No new seams/pockets/cutouts/belt/closure or jewellery. Keep warm ivory background, soft studio lighting, square target1600x1600. Single photograph, no text/watermark.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-1424b709-3933-45e5-8cc3-599215d59e8e.png",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

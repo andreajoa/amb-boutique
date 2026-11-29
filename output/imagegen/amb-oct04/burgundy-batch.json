@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "aurelle-jumpsuit-burgundy",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Burgundy",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-cf7d4183-160f-4363-9c1b-ca1e1a91dd26.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the front angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact deep wine burgundy red, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's front camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-burgundy",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Burgundy",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-999a17ba-6d66-4fa2-9b62-61f2f3c50df4.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the back angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact deep wine burgundy red, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's back camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-burgundy",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Burgundy",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-97637ba1-c807-4f0f-9ce1-052380f7568c.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the left angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact deep wine burgundy red, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's left camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-burgundy",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Burgundy",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-3a03e059-33b5-41d3-9611-94b35b88681a.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the right angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact deep wine burgundy red, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's right camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "orielle-draped-maxi-dress-sky",
+    "sourceProductId": "3256810010387571",
+    "sourceColor": "Light blue",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-025429fd-cfd8-4955-af2f-abfeaf311232.png",
+    "prompt": "Precise-object-edit. Image1 edit target. Fix ONLY the invented diagonal/crossing panel lines in the fitted waist of this pale blue dress. Image2 authoritative flat garment and image3 supplier front show that the section between shoulder drape and gathered skirt is ONE SMOOTH CONTINUOUS piece of blue fabric, not wrapped bands or crossed panels. Remove the X/diagonal seam-like line(s) across this entire waist. Retain only realistic subtle soft natural fabric creases and the real asymmetric lower seam where the gathered skirt begins. Preserve actual waistband height and silhouette, colour, bust/shoulder cape drape, gathered skirt shape, model identity, front angle, pose, background, framing, shadows, all other image pixels as much as possible. No new decoration, seams, accessories, closures, text or watermark. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending smooth waist correction",
+    "assetVersion": "20261004-v2"
+  },
+  {
+    "slug": "orielle-draped-maxi-dress-sky",
+    "sourceProductId": "3256810010387571",
+    "sourceColor": "Light blue",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-1b1dc9d2-23c7-4427-94c4-1f5459674bb2.png",
+    "prompt": "Precise-object-edit. Image1 edit target. Fix ONLY the invented diagonal/crossing panel lines in the fitted waist of this pale blue dress. Image2 authoritative flat garment and image3 supplier front show that the section between shoulder drape and gathered skirt is ONE SMOOTH CONTINUOUS piece of blue fabric, not wrapped bands or crossed panels. Remove the X/diagonal seam-like line(s) across this entire waist. Retain only realistic subtle soft natural fabric creases and the real asymmetric lower seam where the gathered skirt begins. Preserve actual waistband height and silhouette, colour, bust/shoulder cape drape, gathered skirt shape, model identity, back angle, pose, background, framing, shadows, all other image pixels as much as possible. No new decoration, seams, accessories, closures, text or watermark. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending smooth waist correction",
+    "assetVersion": "20261004-v2"
+  }
+]

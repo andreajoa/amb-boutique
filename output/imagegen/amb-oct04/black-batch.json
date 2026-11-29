@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "aurelle-jumpsuit-black",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "black",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-d6d4522a-e186-4e6c-823b-81459f85cc9f.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique gallery image. Image1 is the front angle edit target, image2 is the supplier's SAME jumpsuit in black. Change ONLY the jumpsuit fabric to the exact rich matte BLACK in supplier image2, preserving natural fabric highlights and folds. Lock all construction: single right shoulder, asymmetric softly draped top, circular metallic ring on front-left waist, cascading ruffle down anatomical left leg, two full-length wide trouser legs, waist seam and plain back. Preserve image1's front angle, model identity, hair, hands, full-length framing, shoes and soft ivory-beige studio background/light. Do not copy the mirror, phone, purse, jewelry or background of image2. No added sleeves, closures, pockets, details, text, marks or grid. Single image target1600x1600.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-black",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "black",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-cfd92a74-d4b4-4ee7-bfd6-99f91ff695ad.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique gallery image. Image1 is the back angle edit target, image2 is the supplier's SAME jumpsuit in black. Change ONLY the jumpsuit fabric to the exact rich matte BLACK in supplier image2, preserving natural fabric highlights and folds. Lock all construction: single right shoulder, asymmetric softly draped top, circular metallic ring on front-left waist, cascading ruffle down anatomical left leg, two full-length wide trouser legs, waist seam and plain back. Preserve image1's back angle, model identity, hair, hands, full-length framing, shoes and soft ivory-beige studio background/light. Do not copy the mirror, phone, purse, jewelry or background of image2. No added sleeves, closures, pockets, details, text, marks or grid. Single image target1600x1600.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-black",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "black",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-4a091efc-fb76-4db1-aed4-e80fe87b1203.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique gallery image. Image1 is the left angle edit target, image2 is the supplier's SAME jumpsuit in black. Change ONLY the jumpsuit fabric to the exact rich matte BLACK in supplier image2, preserving natural fabric highlights and folds. Lock all construction: single right shoulder, asymmetric softly draped top, circular metallic ring on front-left waist, cascading ruffle down anatomical left leg, two full-length wide trouser legs, waist seam and plain back. Preserve image1's left angle, model identity, hair, hands, full-length framing, shoes and soft ivory-beige studio background/light. Do not copy the mirror, phone, purse, jewelry or background of image2. No added sleeves, closures, pockets, details, text, marks or grid. Single image target1600x1600.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-black",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "black",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-f123c9f2-5089-44e7-bf41-ce7a49abb5e4.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique gallery image. Image1 is the right angle edit target, image2 is the supplier's SAME jumpsuit in black. Change ONLY the jumpsuit fabric to the exact rich matte BLACK in supplier image2, preserving natural fabric highlights and folds. Lock all construction: single right shoulder, asymmetric softly draped top, circular metallic ring on front-left waist, cascading ruffle down anatomical left leg, two full-length wide trouser legs, waist seam and plain back. Preserve image1's right angle, model identity, hair, hands, full-length framing, shoes and soft ivory-beige studio background/light. Do not copy the mirror, phone, purse, jewelry or background of image2. No added sleeves, closures, pockets, details, text, marks or grid. Single image target1600x1600.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "orielle-draped-maxi-dress-sky",
+    "sourceProductId": "3256810010387571",
+    "sourceColor": "Light blue",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-e5b5e548-0562-4db7-9685-594e27121e91.png",
+    "prompt": "Use case source-faithful fashion product gallery. ONE square full-length studio product photograph, target1600x1600, view straight front. Images1/2 are authoritative real garment front and rear-quarter, image3 studio style only. Reproduce EXACT pale sky-blue garment: round close neck, cape-like fabric wrapped in broad diagonal layered draped folds across upper chest/shoulders and upper back, arms emerging from cape openings, fitted smooth broad waistband, flowing gathered floor-length maxi skirt with rear/side diagonal draping as image2. No sleeves sewn like regular t-shirt, no cutouts, no new seams, no zipper/closure visible beyond real evidence, no invented back opening. Preserve actual blue shade, opaque fabric, length, waistband and drape. Source rear-quarter is sufficient only for visible draping; keep unshown covered cape regions free of invented decorative construction. Adult brunette female studio model full head to shoes, neutral pose for front, no purse/watch/jewelry. Match image3 warm ivory-beige seamless studio background/light/framing only; do not copy black dress. No text, watermark, collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "orielle-draped-maxi-dress-sky",
+    "sourceProductId": "3256810010387571",
+    "sourceColor": "Light blue",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-100d2efc-8729-49dd-b8c0-b825721ffd4c.png",
+    "prompt": "Use case source-faithful fashion product gallery. ONE square full-length studio product photograph, target1600x1600, view straight back, model facing away. Images1/2 are authoritative real garment front and rear-quarter, image3 studio style only. Reproduce EXACT pale sky-blue garment: round close neck, cape-like fabric wrapped in broad diagonal layered draped folds across upper chest/shoulders and upper back, arms emerging from cape openings, fitted smooth broad waistband, flowing gathered floor-length maxi skirt with rear/side diagonal draping as image2. No sleeves sewn like regular t-shirt, no cutouts, no new seams, no zipper/closure visible beyond real evidence, no invented back opening. Preserve actual blue shade, opaque fabric, length, waistband and drape. Source rear-quarter is sufficient only for visible draping; keep unshown covered cape regions free of invented decorative construction. Adult brunette female studio model full head to shoes, neutral pose for back, no purse/watch/jewelry. Match image3 warm ivory-beige seamless studio background/light/framing only; do not copy black dress. No text, watermark, collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "orielle-draped-maxi-dress-sky",
+    "sourceProductId": "3256810010387571",
+    "sourceColor": "Light blue",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-e70d86bb-443b-4912-adb4-031c319315f4.png",
+    "prompt": "Use case source-faithful fashion product gallery. ONE square full-length studio product photograph, target1600x1600, view strict left profile, model facing image left. Images1/2 are authoritative real garment front and rear-quarter, image3 studio style only. Reproduce EXACT pale sky-blue garment: round close neck, cape-like fabric wrapped in broad diagonal layered draped folds across upper chest/shoulders and upper back, arms emerging from cape openings, fitted smooth broad waistband, flowing gathered floor-length maxi skirt with rear/side diagonal draping as image2. No sleeves sewn like regular t-shirt, no cutouts, no new seams, no zipper/closure visible beyond real evidence, no invented back opening. Preserve actual blue shade, opaque fabric, length, waistband and drape. Source rear-quarter is sufficient only for visible draping; keep unshown covered cape regions free of invented decorative construction. Adult brunette female studio model full head to shoes, neutral pose for left, no purse/watch/jewelry. Match image3 warm ivory-beige seamless studio background/light/framing only; do not copy black dress. No text, watermark, collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "orielle-draped-maxi-dress-sky",
+    "sourceProductId": "3256810010387571",
+    "sourceColor": "Light blue",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-58ecdb1f-4837-4ebf-8bd5-c32344b7685b.png",
+    "prompt": "Use case source-faithful fashion product gallery. ONE square full-length studio product photograph, target1600x1600, view strict right profile, model facing image right. Images1/2 are authoritative real garment front and rear-quarter, image3 studio style only. Reproduce EXACT pale sky-blue garment: round close neck, cape-like fabric wrapped in broad diagonal layered draped folds across upper chest/shoulders and upper back, arms emerging from cape openings, fitted smooth broad waistband, flowing gathered floor-length maxi skirt with rear/side diagonal draping as image2. No sleeves sewn like regular t-shirt, no cutouts, no new seams, no zipper/closure visible beyond real evidence, no invented back opening. Preserve actual blue shade, opaque fabric, length, waistband and drape. Source rear-quarter is sufficient only for visible draping; keep unshown covered cape regions free of invented decorative construction. Adult brunette female studio model full head to shoes, neutral pose for right, no purse/watch/jewelry. Match image3 warm ivory-beige seamless studio background/light/framing only; do not copy black dress. No text, watermark, collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

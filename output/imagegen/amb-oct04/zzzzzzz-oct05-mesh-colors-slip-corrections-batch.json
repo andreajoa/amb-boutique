@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-i",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-1",
+    "view": "front",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-1-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-02.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single front catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-975deb59-15b2-4e62-a4ec-b690c55db0e2.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-i",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-1",
+    "view": "back",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/back-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-1-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-02.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single back catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-a7dfe5e9-c998-4439-891b-03b93f90a7d2.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/back-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/back-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-i",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-1",
+    "view": "left",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/left-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-1-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-02.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single left catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-897559af-0e7d-4e16-b63c-6afc2bb38f5c.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/left-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/left-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-i",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-1",
+    "view": "right",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/right-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-1-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-02.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single right catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-e3ae9a6b-40ee-4e71-a3e8-5737609122bd.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/right-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/right-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-iii",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-3",
+    "view": "front",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-3-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-39.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single front catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-7987e9b7-eecf-4d37-97ff-5bfc1a04829f.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/front-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/front-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-iii",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-3",
+    "view": "back",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/back-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-3-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-39.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single back catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-932bf7cb-262b-42b8-bce0-7b7b54df539d.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/back-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/back-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-iii",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-3",
+    "view": "left",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/left-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-3-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-39.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single left catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-ab96bca1-7289-4829-97b8-946b2d154db5.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/left-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/left-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  },
+  {
+    "slug": "elowyn-ruched-mesh-maxi-dress-black-print-iii",
+    "sourceProductId": "3256809742511895",
+    "sourceColor": "black-3",
+    "view": "right",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/right-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-lace/back-20261004-v3.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-3-supplier-full.jpg",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/additional-seller-references/eastsupplier-39.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EXACT EDIT TARGET, single right catalog photograph. Image2 is ONLY opaque-slip construction guide from another print, NOT pattern reference. Images3/4 are actual garment source front/back. CORRECT ONLY opacity of the UNDERDRESS in image1: add the actual included PLAIN BLACK OPAQUE ONE-PIECE KNEE-LENGTH SLIP beneath mesh. Slip must run CONTINUOUSLY from its scoop neckline down through torso/waist/both hips/seat/thighs to knee. No transparent waist patches, no cream hip bands or gap at V seam, no exposed cream across rear/side hips. Black slip covers waist and entire both hip areas uniformly even under ruched V. It is ONE continuous dress, not separate top and skirt. Use image2 uniform dark black torso/hip opacity as guide, but retain exact image1 small floral or large scroll print and current viewpoint. Keep sheer upper neckline and long sleeves, exact bell cuffs; below-knee long mesh remains translucent over cream cloth mannequin. Preserve image1 all printed motif shapes and placement, neckline, all ruching, gathered V, silhouette, hem length, mannequin orientation, ivory background, light and framing exactly. Do NOT change pattern to image2, add floorlength lining, collage or extra garment. ONE standalone square photo.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c93-c9c9-77e1-ab8a-d555efcd2131/exec-507c0e7c-4482-4453-8913-87eb6c6503c0.png",
+    "corrects": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/right-20261004.webp",
+    "finalFile": "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-iii/right-20261004-v2.webp",
+    "review": "approved-independent-review",
+    "reviewer": "/root/gallery_review",
+    "reviewEvidence": ".gauntlet/review-20261005.md",
+    "reviewScope": "Exact final WebP, four full views and source motif/cut/slip construction"
+  }
+]

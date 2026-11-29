@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "aurelle-jumpsuit-blush",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Pink",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-e93f801f-1c90-4aeb-9663-ee5ace626238.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the front angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact soft powder blush pink, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's front camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-blush",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Pink",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-a525f22d-f3e3-49ae-9065-005f774aa4f5.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the back angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact soft powder blush pink, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's back camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-blush",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Pink",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-293d09fb-62fe-425e-8bf0-9efdb1fd0cce.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the left angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact soft powder blush pink, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's left camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-blush",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Pink",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-560a6a26-c02c-4882-b182-ab151747e264.png",
+    "prompt": "Use case: precise-object-edit. ONE square AMB Boutique product gallery photo, target1600x1600. Image1 is the right angle edit target showing the same jumpsuit in white; image2 is authoritative supplier colour reference. Change ONLY the jumpsuit fabric to the supplier's exact soft powder blush pink, matching image2. Preserve precisely ALL garment geometry: same one covered anatomical right shoulder/bare left, draped front bodice, small circular metallic front-left waist detail, long cascading ruffle down anatomical left trouser leg, fitted waist seam, two wide full-length trouser legs and plain asymmetric back. Preserve image1's right camera angle, model identity and pose, face/hair/hands/shoes, framing, head-to-floor scale, ivory-beige studio background, light and floor shadows. Do not change the colour of the existing metallic waist ring. Keep realistic folds/highlights/shadows appropriate to the new fabric colour. Do not copy supplier phone, handbag, mirror, jewelry or background. No new seams, zips, cutouts, pockets, sleeves, accessories, text, watermark, logos or collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

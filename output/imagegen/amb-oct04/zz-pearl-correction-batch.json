@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "cressida-pearl-trim-set-ivory",
+    "sourceProductId": "3256811995662657",
+    "sourceColor": "WHITE",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-ec870939-993f-479e-a80c-391aa9458a58.png",
+    "prompt": "Use case precise-object-edit. Correct ONLY the lapels of the blazer in image1. Image2 is authoritative supplier close-up: this blazer has LARGE, SHARPLY UPWARD POINTED PEAK LAPELS, with clearly projecting triangular peaks beside the collar, not a conventional notched lapel. Reproduce the exact peak-lapel pattern from image2 on both sides. Preserve absolutely all other garment geometry, neckline depth, two covered buttons, pearl mesh strips only shoulders/outer sleeves, plain trousers, model identity/pose, front angle, full-length framing, shoes, background, lighting and shadows. Do not add pockets, buttons, embellishment, seams, accessories, text or watermark. Output one square studio image.",
+    "generator": "builtin imagegen",
+    "review": "pending peak-lapel correction",
+    "assetVersion": "20261004-v2"
+  },
+  {
+    "slug": "cressida-pearl-trim-set-ivory",
+    "sourceProductId": "3256811995662657",
+    "sourceColor": "WHITE",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-b622f2b5-9f1b-4ffe-a8a6-71b00eaccf11.png",
+    "prompt": "Use case precise-object-edit. Correct ONLY the lapels of the blazer in image1. Image2 is authoritative supplier close-up: this blazer has LARGE, SHARPLY UPWARD POINTED PEAK LAPELS, with clearly projecting triangular peaks beside the collar, not a conventional notched lapel. Reproduce the exact peak-lapel pattern from image2 on both sides. Preserve absolutely all other garment geometry, neckline depth, two covered buttons, pearl mesh strips only shoulders/outer sleeves, plain trousers, model identity/pose, left angle, full-length framing, shoes, background, lighting and shadows. Do not add pockets, buttons, embellishment, seams, accessories, text or watermark. Output one square studio image.",
+    "generator": "builtin imagegen",
+    "review": "pending peak-lapel correction",
+    "assetVersion": "20261004-v2"
+  },
+  {
+    "slug": "cressida-pearl-trim-set-ivory",
+    "sourceProductId": "3256811995662657",
+    "sourceColor": "WHITE",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-6915d527-338e-46ad-a8e3-d6387522d1dc.png",
+    "prompt": "Use case precise-object-edit. Correct ONLY the lapels of the blazer in image1. Image2 is authoritative supplier close-up: this blazer has LARGE, SHARPLY UPWARD POINTED PEAK LAPELS, with clearly projecting triangular peaks beside the collar, not a conventional notched lapel. Reproduce the exact peak-lapel pattern from image2 on both sides. Preserve absolutely all other garment geometry, neckline depth, two covered buttons, pearl mesh strips only shoulders/outer sleeves, plain trousers, model identity/pose, right angle, full-length framing, shoes, background, lighting and shadows. Do not add pockets, buttons, embellishment, seams, accessories, text or watermark. Output one square studio image.",
+    "generator": "builtin imagegen",
+    "review": "pending peak-lapel correction",
+    "assetVersion": "20261004-v2"
+  }
+]

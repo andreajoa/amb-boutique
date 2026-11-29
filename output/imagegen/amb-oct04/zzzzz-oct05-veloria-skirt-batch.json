@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "veloria-sequin-gown-wine",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v3",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-wine/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 exact studio edit target, image2 supplier garment front embroidery reference. Make exactly ONE local edit: ONLY mirror sequin wave PATTERN ON THE SKIRT BELOW the horizontal waist seam so the hip/thigh fan/branch point moves from VIEWER LEFT to VIEWER RIGHT, as image2. Everything AT AND ABOVE waist must remain EXACTLY pixel-faithful to image1: do NOT mirror or change bodice motif. Bodice diagonals must continue more open on viewer LEFT breast and more vertical on viewer RIGHT breast as original image1. Preserve the garment's original colours from image1, not cream image2. Preserve model face/hair/body/pose/skin, both straps, shape/length/train, ivory backdrop/framing/light. Change only below-waist sequin layout, realistic metallic sparkle with same band widths/density. Keep all materials and seams unchanged. One square image target1600x1600. No watermark/text/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-63079a5f-504a-400b-8d63-8d58a172da88.png"
+  },
+  {
+    "slug": "veloria-sequin-gown-plum",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v3",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-plum/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/01.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 exact studio edit target, image2 supplier garment front embroidery reference. Make exactly ONE local edit: ONLY mirror sequin wave PATTERN ON THE SKIRT BELOW the horizontal waist seam so the hip/thigh fan/branch point moves from VIEWER LEFT to VIEWER RIGHT, as image2. Everything AT AND ABOVE waist must remain EXACTLY pixel-faithful to image1: do NOT mirror or change bodice motif. Bodice diagonals must continue more open on viewer LEFT breast and more vertical on viewer RIGHT breast as original image1. Preserve the garment's original colours from image1, not cream image2. Preserve model face/hair/body/pose/skin, both straps, shape/length/train, ivory backdrop/framing/light. Change only below-waist sequin layout, realistic metallic sparkle with same band widths/density. Keep all materials and seams unchanged. One square image target1600x1600. No watermark/text/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10b09-03e1-7070-b6e0-1372ac941327/exec-62cfd931-2e50-4114-803f-98cd50507dad.png"
+  }
+]

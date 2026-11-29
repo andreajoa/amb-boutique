@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "veloria-sequin-gown-black",
+    "sourceProductId": "3256804518495457",
+    "view": "front",
+    "assetVersion": "20261004-v3",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/veloria-sequin-gown-black/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256804518495457/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/05.webp"
+    ],
+    "prompt": "Use case precise-object-edit. Image1 exact studio edit target, image2 authoritative supplier front. ONE local edit ONLY: mirror sequin wave PATTERN on SKIRT BELOW horizontal waist seam, moving hip/thigh branch fan from viewer LEFT to viewer RIGHT matching image2. Bodice AT AND ABOVE waist unchanged: diagonals more open viewerLEFT breast, more vertical viewerRIGHT breast. Preserve original black gold silver palette and all other pixels/model/straps/face/pose/shape/train/ivory background/framing/light. Change ONLY below waist pattern. ONE square1600x1600 photo, no text/collage.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-401439aa-55eb-4435-8544-a9ef2eff02db.png"
+  },
+  {
+    "slug": "solenne-floral-corset-gown-tangerine",
+    "sourceProductId": "3256812739138528",
+    "view": "back",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/solenne-floral-corset-gown-tangerine/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256812739138528/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/02.webp"
+    ],
+    "prompt": "ONE full-length studio square1600 photo of SAME adult model and actual tangerine satin dress in image1, source image2 establishes back. View straight BACK, one model facing directly away, shoulders level symmetrical. Dress boned strapless corset, mini draped skirt, centre back zipper, near horizontal rear neck. Satin rose and long separate side drape/train are ONLY on anatomical RIGHT hip. In back view rose and train on viewerRIGHT hip, mini rear skirt short and plain with centre zipper. Match exact shape/colour/fabric and garment in refs. Single model entire head heels and flowing train with margins, warm ivory seamless AMB backdrop soft diffuse light. No collage, no inset, no multiple figures, no text, no watermark, no extra closures/straps.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-307d8277-9eaa-45d3-b7fd-4ff638e5f68e.png"
+  },
+  {
+    "slug": "solenne-floral-corset-gown-tangerine",
+    "sourceProductId": "3256812739138528",
+    "view": "left",
+    "assetVersion": "20261004-v2",
+    "refs": [
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/solenne-floral-corset-gown-tangerine/front-20261004.webp",
+      "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256812739138528/export/amb-boutique/produtos/aliexpress-catalog-product/imagens/originais/02.webp"
+    ],
+    "prompt": "ONE full-length studio square1600 photo of SAME adult model and actual tangerine satin dress in image1, source image2 establishes back. View STRICT anatomical LEFT SIDE profile, face and torso point viewerLEFT, 90degree side-on, near hip is LEFT hip. Dress boned strapless corset, mini draped skirt, centre back zipper, near horizontal rear neck. Satin rose and long separate side drape/train are ONLY on anatomical RIGHT hip. Near LEFT hip has NO ROSE and NO train attachment; rose is on hidden far RIGHT side. Do not duplicate flower or relocate train. Match exact shape/colour/fabric and garment in refs. Single model entire head heels and flowing train with margins, warm ivory seamless AMB backdrop soft diffuse light. No collage, no inset, no multiple figures, no text, no watermark, no extra closures/straps.",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a10c91-5597-71c1-b939-d3db7aef7228/exec-41f28cf9-8c5f-48d9-a0ab-bbfa2c153c9f.png"
+  }
+]

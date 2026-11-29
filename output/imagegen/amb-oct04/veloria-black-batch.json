@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "veloria-sequin-gown-black",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "black",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-28fbc157-d7e3-4bbd-8817-be164d55dd1e.png",
+    "prompt": "Precise-object-edit. Image1 is edit target front gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to jet-black ground with metallic gold and white/silver sequin waves, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve front view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-black",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "black",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-14b3e2b0-b827-45a3-9bc5-e0b95a74b141.png",
+    "prompt": "Precise-object-edit. Image1 is edit target back gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to jet-black ground with metallic gold and white/silver sequin waves, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve back view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-black",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "black",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-78eb47b2-4c47-4b28-913d-622791726ec2.png",
+    "prompt": "Precise-object-edit. Image1 is edit target left gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to jet-black ground with metallic gold and white/silver sequin waves, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve left view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "veloria-sequin-gown-black",
+    "sourceProductId": "3256804518495457",
+    "sourceColor": "black",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-d59e75c8-5825-4d79-b490-a045d0e0322e.png",
+    "prompt": "Precise-object-edit. Image1 is edit target right gallery image for the already reviewed base garment. Image2 authoritative exact supplier colour reference. Change ONLY the gown's fabric/strap and sequin-wave colour palette to jet-black ground with metallic gold and white/silver sequin waves, matching image2 rather than guessed swatch. Preserve exactly the base garment geometry: V front, thin adjustable straps, low straight/curved back, fitted waist/hips, floor-length narrow mermaid hem and small train; preserve the same curved sequinwave pattern layout/density/waistfan and lowerhemfan. Preserve right view, modelidentity/pose, hair/face/hands, framing, ivory-beige background, light/shadows. Do not recolour skin, hair, shoes or studio. No new seams, slit, cutout, belt, accessories, text or watermark. Keep metallic sparkle and folds realistic; do not replace sequin embroidery with printed flat stripes. One square image.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

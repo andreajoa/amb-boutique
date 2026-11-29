@@ -1,0 +1,106 @@
+{
+  "mode": "built-in imagegen",
+  "stage": "fronts only; not a release",
+  "requests": [
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-rose-floral",
+      "sourceProductId": "3256809742511895",
+      "sourceColor": "Rose Red",
+      "customerColor": "Rose Floral",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/rose-red-supplier-full.jpg",
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE new AMB BOUTIQUE square studio product photograph, STRICT FRONT ONLY. Image1 factual exact supplier garment reference, image2 studio styling reference ONLY, never borrow its print. Match exact image1 garment cut, round neckline, long slim sleeves with bell cuffs, asymmetric-looking gathered front hip folds, central front ruching, long slim maxi skirt with gently flared hem, real motif scale/density/colors. Display on headless cream cloth female tailoring mannequin with full cream cloth arms, no human/skin, no metallic parts or visible stand. Garment worn with included matching opaque SHORT knee-length camisole slip continuously covering torso/waist/both hips/upper legs to knee; below knee original mesh remains translucent over neutral cream cloth mannequin legs. This is one continuous short slip, never a top/skirt with gaps, never full-length opaque lining. Source golden mannequin is not gold garment fabric. Strict straight front camera and centered symmetric framing; complete neckline through floor hem, about82% image height, margins8%. Studio backdrop/floor continuous warm ivory #f7f4ee; soft warm diffuse lighting, neutral70mm lens appearance. No words/watermark/logo/jewelry/pearlnecklace/hanger/separate slip/furniture/plants/collage. Preserve source exact print and fabric; do not invent slits, train, cutouts, closures, pockets, extra trims. Image2 only sets approved AMB mannequin/background/lining treatment; source image1 determines actual color/motif. Exactly one single photo. Color fidelity: Bright deep rose pink mesh with scattered irregular black floral sprig clusters. Included BLACK short slip behind pink mesh, not a pink invented slip. Retain exact pink/black print rather than solid pink or large roses."
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-brown-print",
+      "sourceProductId": "3256809742511895",
+      "sourceColor": "brown-1",
+      "customerColor": "Chocolate Floral",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/brown-1-supplier-full.jpg",
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE new AMB BOUTIQUE square studio product photograph, STRICT FRONT ONLY. Image1 factual exact supplier garment reference, image2 studio styling reference ONLY, never borrow its print. Match exact image1 garment cut, round neckline, long slim sleeves with bell cuffs, asymmetric-looking gathered front hip folds, central front ruching, long slim maxi skirt with gently flared hem, real motif scale/density/colors. Display on headless cream cloth female tailoring mannequin with full cream cloth arms, no human/skin, no metallic parts or visible stand. Garment worn with included matching opaque SHORT knee-length camisole slip continuously covering torso/waist/both hips/upper legs to knee; below knee original mesh remains translucent over neutral cream cloth mannequin legs. This is one continuous short slip, never a top/skirt with gaps, never full-length opaque lining. Source golden mannequin is not gold garment fabric. Strict straight front camera and centered symmetric framing; complete neckline through floor hem, about82% image height, margins8%. Studio backdrop/floor continuous warm ivory #f7f4ee; soft warm diffuse lighting, neutral70mm lens appearance. No words/watermark/logo/jewelry/pearlnecklace/hanger/separate slip/furniture/plants/collage. Preserve source exact print and fabric; do not invent slits, train, cutouts, closures, pockets, extra trims. Image2 only sets approved AMB mannequin/background/lining treatment; source image1 determines actual color/motif. Exactly one single photo. Color fidelity: Warm dark brown translucent mesh with small black floral sprigs. Included dark chocolate opaque short slip under body; preserve tiny botanical motif, never leopard spots or large damask."
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-burgundy",
+      "sourceProductId": "3256809742511895",
+      "sourceColor": "Burgundy",
+      "customerColor": "Burgundy Dots",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/burgundy-supplier-full.jpg",
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE new AMB BOUTIQUE square studio product photograph, STRICT FRONT ONLY. Image1 factual exact supplier garment reference, image2 studio styling reference ONLY, never borrow its print. Match exact image1 garment cut, round neckline, long slim sleeves with bell cuffs, asymmetric-looking gathered front hip folds, central front ruching, long slim maxi skirt with gently flared hem, real motif scale/density/colors. Display on headless cream cloth female tailoring mannequin with full cream cloth arms, no human/skin, no metallic parts or visible stand. Garment worn with included matching opaque SHORT knee-length camisole slip continuously covering torso/waist/both hips/upper legs to knee; below knee original mesh remains translucent over neutral cream cloth mannequin legs. This is one continuous short slip, never a top/skirt with gaps, never full-length opaque lining. Source golden mannequin is not gold garment fabric. Strict straight front camera and centered symmetric framing; complete neckline through floor hem, about82% image height, margins8%. Studio backdrop/floor continuous warm ivory #f7f4ee; soft warm diffuse lighting, neutral70mm lens appearance. No words/watermark/logo/jewelry/pearlnecklace/hanger/separate slip/furniture/plants/collage. Preserve source exact print and fabric; do not invent slits, train, cutouts, closures, pockets, extra trims. Image2 only sets approved AMB mannequin/background/lining treatment; source image1 determines actual color/motif. Exactly one single photo. Color fidelity: Deep wine burgundy mesh with small regular BLACK polka dots. Matching burgundy opaque short underdress. No floral motifs; keep dot shape/size/density and wine coloration."
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-black-mesh",
+      "sourceProductId": "3256809742511895",
+      "sourceColor": "black",
+      "customerColor": "Noir Dots",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/black-supplier-full.jpg",
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE new AMB BOUTIQUE square studio product photograph, STRICT FRONT ONLY. Image1 factual exact supplier garment reference, image2 studio styling reference ONLY, never borrow its print. Match exact image1 garment cut, round neckline, long slim sleeves with bell cuffs, asymmetric-looking gathered front hip folds, central front ruching, long slim maxi skirt with gently flared hem, real motif scale/density/colors. Display on headless cream cloth female tailoring mannequin with full cream cloth arms, no human/skin, no metallic parts or visible stand. Garment worn with included matching opaque SHORT knee-length camisole slip continuously covering torso/waist/both hips/upper legs to knee; below knee original mesh remains translucent over neutral cream cloth mannequin legs. This is one continuous short slip, never a top/skirt with gaps, never full-length opaque lining. Source golden mannequin is not gold garment fabric. Strict straight front camera and centered symmetric framing; complete neckline through floor hem, about82% image height, margins8%. Studio backdrop/floor continuous warm ivory #f7f4ee; soft warm diffuse lighting, neutral70mm lens appearance. No words/watermark/logo/jewelry/pearlnecklace/hanger/separate slip/furniture/plants/collage. Preserve source exact print and fabric; do not invent slits, train, cutouts, closures, pockets, extra trims. Image2 only sets approved AMB mannequin/background/lining treatment; source image1 determines actual color/motif. Exactly one single photo. Color fidelity: Black fine mesh with regularly spaced small IVORY/WHITE dots. BLACK opaque short slip. Do not convert white dots into flowers or gold points."
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-fuchsia",
+      "sourceProductId": "3256809742511895",
+      "sourceColor": "Fuchsia",
+      "customerColor": "Fuchsia",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/fuchsia-supplier-full.jpg",
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE new AMB BOUTIQUE square studio product photograph, STRICT FRONT ONLY. Image1 factual exact supplier garment reference, image2 studio styling reference ONLY, never borrow its print. Match exact image1 garment cut, round neckline, long slim sleeves with bell cuffs, asymmetric-looking gathered front hip folds, central front ruching, long slim maxi skirt with gently flared hem, real motif scale/density/colors. Display on headless cream cloth female tailoring mannequin with full cream cloth arms, no human/skin, no metallic parts or visible stand. Garment worn with included matching opaque SHORT knee-length camisole slip continuously covering torso/waist/both hips/upper legs to knee; below knee original mesh remains translucent over neutral cream cloth mannequin legs. This is one continuous short slip, never a top/skirt with gaps, never full-length opaque lining. Source golden mannequin is not gold garment fabric. Strict straight front camera and centered symmetric framing; complete neckline through floor hem, about82% image height, margins8%. Studio backdrop/floor continuous warm ivory #f7f4ee; soft warm diffuse lighting, neutral70mm lens appearance. No words/watermark/logo/jewelry/pearlnecklace/hanger/separate slip/furniture/plants/collage. Preserve source exact print and fabric; do not invent slits, train, cutouts, closures, pockets, extra trims. Image2 only sets approved AMB mannequin/background/lining treatment; source image1 determines actual color/motif. Exactly one single photo. Color fidelity: Vivid fuchsia pink mesh with delicate tonal pink floral/ornamental texture visible in image1, and matching deep fuchsia opaque short slip. Preserve tonal textile motif, never black flowers or a completely plain fabric."
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-leopard",
+      "sourceProductId": "3256809742511895",
+      "sourceColor": "Dark Brown",
+      "customerColor": "Mocha Print",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256809742511895/verified-colour-photos/dark-brown-supplier-full.jpg",
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-batch-2026-10-04/public/products/elowyn-ruched-mesh-maxi-dress-black-print-i/front-20261004-v2.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE new AMB BOUTIQUE square studio product photograph, STRICT FRONT ONLY. Image1 factual exact supplier garment reference, image2 studio styling reference ONLY, never borrow its print. Match exact image1 garment cut, round neckline, long slim sleeves with bell cuffs, asymmetric-looking gathered front hip folds, central front ruching, long slim maxi skirt with gently flared hem, real motif scale/density/colors. Display on headless cream cloth female tailoring mannequin with full cream cloth arms, no human/skin, no metallic parts or visible stand. Garment worn with included matching opaque SHORT knee-length camisole slip continuously covering torso/waist/both hips/upper legs to knee; below knee original mesh remains translucent over neutral cream cloth mannequin legs. This is one continuous short slip, never a top/skirt with gaps, never full-length opaque lining. Source golden mannequin is not gold garment fabric. Strict straight front camera and centered symmetric framing; complete neckline through floor hem, about82% image height, margins8%. Studio backdrop/floor continuous warm ivory #f7f4ee; soft warm diffuse lighting, neutral70mm lens appearance. No words/watermark/logo/jewelry/pearlnecklace/hanger/separate slip/furniture/plants/collage. Preserve source exact print and fabric; do not invent slits, train, cutouts, closures, pockets, extra trims. Image2 only sets approved AMB mannequin/background/lining treatment; source image1 determines actual color/motif. Exactly one single photo. Color fidelity: Rich dark brown mesh with dense black ornate botanical/paisley-like filigree print as source. Matching dark brown short opaque slip. Not a leopard print: retain exact intricate black motif rather than animal spots."
+    },
+    {
+      "slug": "calienne-rhinestone-suit-taupe",
+      "sourceProductId": "3256811405926531",
+      "sourceColor": "as the picture",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256811405926531/export/amb-boutique/produtos/womens-2-piece-rhinestone-suit-blazer-and-pants-set/imagens/originais/03.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE NEW square1600 AMB BOUTIQUE luxury studio photograph, strict straight FRONT view of EXACT taupe two-piece jacket and trouser suit in reference. Source image factual garment construction/colour reference. Adult brunette female model, natural studio pose squarely facing camera, same consistent future gallery model, nojewelry. Entire head through feet framed with8%margin, garmentabout82%height. Continuous warm ivory#f7f4ee AMB backdrop/floor, soft clean warm diffuse light,70mm productlensappearance. Reproduce tailored taupe single-breasted blazer with strong shoulders, notchedlapels and long sleeves, dark/silver botanical leaf-shaped rhinestone cluster borders on lapels and cuffs, same cluster accents at trouser high waistband and outer lower trouser hems. Exactcluster scale andplacement, not a uniform delicate crystal line. Long matching straight/wide-leg trousers, preserve relaxed full-length leg andsourcefabric drape. Jacket fastened at waist as reference with its actual deepV front; no fabricated camisole, extraaccessory or crystalcoverage. Botharms relaxedslightly away toshowcuffs, fullfronttrouser visible. No invented back features, slit, pocketsortrim. Sourcecolor taupe warmgreige, no satin-gloss/goldfabric. No logo/text/watermark/furniture/plants/collage. One standalone photograph."
+    },
+    {
+      "slug": "elaris-ruffle-gown-butter-yellow",
+      "sourceProductId": "3256812807042028",
+      "sourceColor": "model color",
+      "view": "front",
+      "version": "20261005",
+      "refs": [
+        "/Users/andrealmeida/Downloads/Organizados/Projetos/AMB-Boutique/amb-product-evidence-2026-10-04/3256812807042028/export/amb-boutique/produtos/ranadoo-a-line-prom-dress-with-ruffles-and-pleats/imagens/originais/01.webp"
+      ],
+      "prompt": "Use case product-mockup. Generate ONE NEW square1600 AMB BOUTIQUE luxury studio photograph, STRICT STRAIGHT FRONT view of exact butter-yellow floor-length gown in factual reference. Adult brunette female model withhairtiedback, fullydressednatural squarefront stance, armsrelaxed, sameconsistentmodel forfuturegallery, no jewelry. Entireheadthrough full hemwithin8%margin, garmentabout82%height. Continuouswarmivory#f7f4ee AMB backdrop/floor, softcleanwarmdiffuse light, neutral70mm lensappearance. Exact STRAPLESS gown, NO shoulderstraps. Broad softfolded fabric panels cross diagonally over bodice, forming pointed shallow sweetheart/V neckline and diagonal pleated wrapwaist. A-line fullfloorlength flowing skirt with several prominent VERTICAL cascading waterfallruffle strips, not stacked horizontal tieredruffles, nottulle, notcorsetbeading, noslit. Preserve lightbutter/lemon yellow exactsourcehue and softmatteflowingfabric. No addedbelt,train,sequins,roses,closure,cutouts,pockets. Factualfrontcutonly; do not invent unseenrear. Remove supplierwatermark/phone/shopmirror/curtainsbackground. One standalonephoto, no text/collage/props."
+    }
+  ]
+}

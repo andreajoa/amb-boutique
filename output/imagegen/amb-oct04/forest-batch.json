@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "aurelle-jumpsuit-forest",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Dark Green",
+    "view": "front",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-4aa4813a-f576-4505-b4be-952325d75f43.png",
+    "prompt": "Use case: precise-object-edit. AMB Boutique product gallery. Image1 is the edit target, a reviewed front angle studio photo of a white one-shoulder ruffle jumpsuit; image2 is the authoritative same supplier garment in Dark Green. CHANGE ONLY THE JUMPSUIT FABRIC COLOUR to the exact deep forest green seen in image2. Match the dark green hue and depth faithfully, keep fabric texture, realistic draped fold shading and highlights. Preserve EVERY garment construction detail and the existing anatomical front angle, model face/body/hair/pose, proportions, head-to-floor framing, small metallic waist ring, waterfall ruffle length/position, trouser widths, seam locations, shoes, ivory-beige background, floor and light. Do not alter metallic ring colour. Do not add phone, handbag, jewelry, accessories, text, logos or watermarks from image2. No style transfer from the supplier mirror scene. Single square image, target1600x1600, no collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-forest",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Dark Green",
+    "view": "back",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-07d29b83-bff6-47a2-b4d0-9847b32af8ed.png",
+    "prompt": "Use case: precise-object-edit. AMB Boutique product gallery. Image1 is the edit target, a reviewed back angle studio photo of a white one-shoulder ruffle jumpsuit; image2 is the authoritative same supplier garment in Dark Green. CHANGE ONLY THE JUMPSUIT FABRIC COLOUR to the exact deep forest green seen in image2. Match the dark green hue and depth faithfully, keep fabric texture, realistic draped fold shading and highlights. Preserve EVERY garment construction detail and the existing anatomical back angle, model face/body/hair/pose, proportions, head-to-floor framing, small metallic waist ring, waterfall ruffle length/position, trouser widths, seam locations, shoes, ivory-beige background, floor and light. Do not alter metallic ring colour. Do not add phone, handbag, jewelry, accessories, text, logos or watermarks from image2. No style transfer from the supplier mirror scene. Single square image, target1600x1600, no collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-forest",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Dark Green",
+    "view": "left",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-520fb088-c371-4fa5-a9fb-3873b108f523.png",
+    "prompt": "Use case: precise-object-edit. AMB Boutique product gallery. Image1 is the edit target, a reviewed left angle studio photo of a white one-shoulder ruffle jumpsuit; image2 is the authoritative same supplier garment in Dark Green. CHANGE ONLY THE JUMPSUIT FABRIC COLOUR to the exact deep forest green seen in image2. Match the dark green hue and depth faithfully, keep fabric texture, realistic draped fold shading and highlights. Preserve EVERY garment construction detail and the existing anatomical left angle, model face/body/hair/pose, proportions, head-to-floor framing, small metallic waist ring, waterfall ruffle length/position, trouser widths, seam locations, shoes, ivory-beige background, floor and light. Do not alter metallic ring colour. Do not add phone, handbag, jewelry, accessories, text, logos or watermarks from image2. No style transfer from the supplier mirror scene. Single square image, target1600x1600, no collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  },
+  {
+    "slug": "aurelle-jumpsuit-forest",
+    "sourceProductId": "3256811876607773",
+    "sourceColor": "Dark Green",
+    "view": "right",
+    "generatedFile": "/Users/andrealmeida/.codex/generated_images/01a104e9-3ab7-7593-9be8-536b2cb4f935/exec-8e806145-9b21-4bfd-8be2-ecff72234dcc.png",
+    "prompt": "Use case: precise-object-edit. AMB Boutique product gallery. Image1 is the edit target, a reviewed right angle studio photo of a white one-shoulder ruffle jumpsuit; image2 is the authoritative same supplier garment in Dark Green. CHANGE ONLY THE JUMPSUIT FABRIC COLOUR to the exact deep forest green seen in image2. Match the dark green hue and depth faithfully, keep fabric texture, realistic draped fold shading and highlights. Preserve EVERY garment construction detail and the existing anatomical right angle, model face/body/hair/pose, proportions, head-to-floor framing, small metallic waist ring, waterfall ruffle length/position, trouser widths, seam locations, shoes, ivory-beige background, floor and light. Do not alter metallic ring colour. Do not add phone, handbag, jewelry, accessories, text, logos or watermarks from image2. No style transfer from the supplier mirror scene. Single square image, target1600x1600, no collage.",
+    "generator": "builtin imagegen",
+    "review": "pending"
+  }
+]

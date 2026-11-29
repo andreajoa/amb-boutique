@@ -1,0 +1,225 @@
+{
+  "status": "local drafts only; not published",
+  "source": "visually inspected exact supplier fronts",
+  "receipt": [
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-rose-floral",
+      "before": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Rose Floral",
+        "colorNames": [
+          "Rose Floral"
+        ],
+        "description": "A close-fitting mesh maxi dress with long flared sleeves and gathered detailing."
+      },
+      "after": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Rose Floral",
+        "colorNames": [
+          "Rose Floral"
+        ],
+        "description": "A rose-pink mesh maxi dress with black floral sprigs, a round neckline, long flared sleeves and gathered detailing across the hips. Includes a separate short slip."
+      },
+      "preserved": {
+        "price": 108.9,
+        "sourceProductId": "3256809742511895",
+        "sourceColor": "Rose Red",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "stock": 3328
+      }
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-leopard",
+      "before": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Leopard",
+        "colorNames": [
+          "Leopard"
+        ],
+        "description": "A close-fitting mesh maxi dress with long flared sleeves and gathered detailing."
+      },
+      "after": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Mocha Print",
+        "colorNames": [
+          "Mocha Print"
+        ],
+        "description": "A dark-brown mesh maxi dress with intricate black ornamental motifs, a round neckline, long flared sleeves and gathered detailing across the hips. Includes a separate short slip."
+      },
+      "preserved": {
+        "price": 108.9,
+        "sourceProductId": "3256809742511895",
+        "sourceColor": "Dark Brown",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "stock": 3330
+      }
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-black-mesh",
+      "before": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Black Mesh",
+        "colorNames": [
+          "Black Mesh"
+        ],
+        "description": "A close-fitting mesh maxi dress with long flared sleeves and gathered detailing."
+      },
+      "after": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Noir Dots",
+        "colorNames": [
+          "Noir Dots"
+        ],
+        "description": "A black mesh maxi dress patterned with small ivory dots, a round neckline, long flared sleeves and gathered detailing across the hips. Includes a separate short slip."
+      },
+      "preserved": {
+        "price": 108.9,
+        "sourceProductId": "3256809742511895",
+        "sourceColor": "black",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "stock": 3329
+      }
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-fuchsia",
+      "before": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Fuchsia",
+        "colorNames": [
+          "Fuchsia"
+        ],
+        "description": "A close-fitting mesh maxi dress with long flared sleeves and gathered detailing."
+      },
+      "after": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Fuchsia",
+        "colorNames": [
+          "Fuchsia"
+        ],
+        "description": "A fuchsia mesh maxi dress with a delicate tonal motif, a round neckline, long flared sleeves and gathered detailing across the hips. Includes a separate short slip."
+      },
+      "preserved": {
+        "price": 108.9,
+        "sourceProductId": "3256809742511895",
+        "sourceColor": "Fuchsia",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "stock": 3330
+      }
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-burgundy",
+      "before": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Burgundy",
+        "colorNames": [
+          "Burgundy"
+        ],
+        "description": "A close-fitting mesh maxi dress with long flared sleeves and gathered detailing."
+      },
+      "after": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Burgundy Dots",
+        "colorNames": [
+          "Burgundy Dots"
+        ],
+        "description": "A burgundy mesh maxi dress patterned with small black dots, a round neckline, long flared sleeves and gathered detailing across the hips. Includes a separate short slip."
+      },
+      "preserved": {
+        "price": 108.9,
+        "sourceProductId": "3256809742511895",
+        "sourceColor": "Burgundy",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "stock": 3327
+      }
+    },
+    {
+      "slug": "elowyn-ruched-mesh-maxi-dress-brown-print",
+      "before": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Brown Print",
+        "colorNames": [
+          "Brown Print"
+        ],
+        "description": "A close-fitting mesh maxi dress with long flared sleeves and gathered detailing."
+      },
+      "after": {
+        "name": "Elowyn Ruched Mesh Maxi Dress — Chocolate Floral",
+        "colorNames": [
+          "Chocolate Floral"
+        ],
+        "description": "A chocolate-brown mesh maxi dress with small black floral sprigs, a round neckline, long flared sleeves and gathered detailing across the hips. Includes a separate short slip."
+      },
+      "preserved": {
+        "price": 108.9,
+        "sourceProductId": "3256809742511895",
+        "sourceColor": "brown-1",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "stock": 3327
+      }
+    },
+    {
+      "slug": "elaris-ruffle-gown-butter-yellow",
+      "before": {
+        "name": "Elaris Ruffle Gown — Butter Yellow",
+        "colorNames": [
+          "Butter Yellow"
+        ],
+        "description": "A strappy sweetheart gown with a fitted bodice and a full, layered ruffle skirt in soft yellow."
+      },
+      "after": {
+        "name": "Elaris Ruffle Gown — Butter Yellow",
+        "colorNames": [
+          "Butter Yellow"
+        ],
+        "description": "A strapless butter-yellow gown with a diagonally pleated crossover bodice and wrap waist. The flowing full-length A-line skirt is finished with vertical cascading ruffles."
+      },
+      "preserved": {
+        "price": 330.9,
+        "sourceProductId": "3256812807042028",
+        "sourceColor": "model color",
+        "sizes": [
+          "2",
+          "4",
+          "6",
+          "8",
+          "10",
+          "12",
+          "14",
+          "16",
+          "16W",
+          "18 W",
+          "20W",
+          "22W",
+          "24W",
+          "26W"
+        ],
+        "stock": 279
+      }
+    }
+  ]
+}
