@@ -1,0 +1,435 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-white",
+      "sourceProductId": "1005011783756331",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx0jrhgn01xw1rqn5e8u8191",
+      "sourceSkuIdsBySize": {
+        "S": "12000056537531363",
+        "XL": "12000056537531366",
+        "XXL": "12000056537531367",
+        "M": "12000056537531364",
+        "L": "12000056537531365"
+      },
+      "landedCostUsdBySize": {
+        "S": 17.01,
+        "XL": 17.18,
+        "XXL": 17.28,
+        "M": 16.94,
+        "L": 17.04
+      },
+      "stockBySize": {
+        "S": 6663,
+        "XL": 6662,
+        "XXL": 6662,
+        "M": 6660,
+        "L": 6661
+      },
+      "retailPriceUsd": 51.9,
+      "verifiedAtUtc": "2026-11-29T03:00:17.515Z"
+    },
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-khaki",
+      "sourceProductId": "1005011783756331",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx0jrhgn01xw1rqn5e8u8191",
+      "sourceSkuIdsBySize": {
+        "L": "12000056537531370",
+        "XL": "12000056537531371",
+        "S": "12000056537531368",
+        "M": "12000056537531369",
+        "XXL": "12000056537531372"
+      },
+      "landedCostUsdBySize": {
+        "L": 17.14,
+        "XL": 17.24,
+        "S": 16.91,
+        "M": 17.11,
+        "XXL": 17.38
+      },
+      "stockBySize": {
+        "L": 6652,
+        "XL": 6653,
+        "S": 6658,
+        "M": 6662,
+        "XXL": 6664
+      },
+      "retailPriceUsd": 52.9,
+      "verifiedAtUtc": "2026-11-29T03:00:17.515Z"
+    },
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-gray",
+      "sourceProductId": "1005011783756331",
+      "sourceColor": "GRAY",
+      "supplierId": "cmx0jrhgn01xw1rqn5e8u8191",
+      "sourceSkuIdsBySize": {
+        "S": "12000056537531383",
+        "XL": "12000056537531386",
+        "XXL": "12000056537531387",
+        "M": "12000056537531384",
+        "L": "12000056537531385"
+      },
+      "landedCostUsdBySize": {
+        "S": 16.98,
+        "XL": 17.48,
+        "XXL": 17.32,
+        "M": 17.11,
+        "L": 17.11
+      },
+      "stockBySize": {
+        "S": 6664,
+        "XL": 6661,
+        "XXL": 6664,
+        "M": 6661,
+        "L": 6662
+      },
+      "retailPriceUsd": 52.9,
+      "verifiedAtUtc": "2026-11-29T03:00:17.515Z"
+    },
+    {
+      "slug": "verelle-cuffed-relaxed-shorts-black",
+      "sourceProductId": "1005011783756331",
+      "sourceColor": "black",
+      "supplierId": "cmx0jrhgn01xw1rqn5e8u8191",
+      "sourceSkuIdsBySize": {
+        "M": "12000056537531394",
+        "L": "12000056537531395",
+        "S": "12000056537531393",
+        "XL": "12000056537531396",
+        "XXL": "12000056537531397"
+      },
+      "landedCostUsdBySize": {
+        "M": 17.14,
+        "L": 17.01,
+        "S": 16.98,
+        "XL": 17.24,
+        "XXL": 17.32
+      },
+      "stockBySize": {
+        "M": 6664,
+        "L": 6661,
+        "S": 6662,
+        "XL": 6660,
+        "XXL": 6663
+      },
+      "retailPriceUsd": 52.9,
+      "verifiedAtUtc": "2026-11-29T03:00:17.515Z"
+    },
+    {
+      "slug": "lianelle-ruffle-trim-knit-cardigan-charcoal",
+      "sourceProductId": "1005013231436294",
+      "sourceColor": "grey",
+      "supplierId": "cmx0jq1u301rv1rqnd4cvzq81",
+      "sourceSkuIdsBySize": {
+        "L": "12000060555123928",
+        "XL": "12000060555123929",
+        "XXL": "12000060555123930",
+        "XXXL": "12000060555123931",
+        "M": "12000060555123927"
+      },
+      "landedCostUsdBySize": {
+        "L": 30.64,
+        "XL": 30.64,
+        "XXL": 30.64,
+        "XXXL": 30.64,
+        "M": 30.64
+      },
+      "stockBySize": {
+        "L": 200,
+        "XL": 200,
+        "XXL": 200,
+        "XXXL": 200,
+        "M": 198
+      },
+      "retailPriceUsd": 92.9,
+      "verifiedAtUtc": "2026-11-29T03:00:13.989Z"
+    },
+    {
+      "slug": "lianelle-ruffle-trim-knit-cardigan-ginger-yellow",
+      "sourceProductId": "1005013231436294",
+      "sourceColor": "ginger yellow",
+      "supplierId": "cmx0jq1u301rv1rqnd4cvzq81",
+      "sourceSkuIdsBySize": {
+        "XL": "12000060555123944",
+        "XXL": "12000060555123945",
+        "XXXL": "12000060555123946",
+        "M": "12000060555123942",
+        "L": "12000060555123943"
+      },
+      "landedCostUsdBySize": {
+        "XL": 30.64,
+        "XXL": 30.64,
+        "XXXL": 30.64,
+        "M": 30.64,
+        "L": 30.64
+      },
+      "stockBySize": {
+        "XL": 200,
+        "XXL": 200,
+        "XXXL": 200,
+        "M": 200,
+        "L": 200
+      },
+      "retailPriceUsd": 92.9,
+      "verifiedAtUtc": "2026-11-29T03:00:13.989Z"
+    },
+    {
+      "slug": "coselle-pave-bar-necklace-silver",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C8 Silver",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057203"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.79
+      },
+      "stockBySize": {
+        "One Size": 3802
+      },
+      "retailPriceUsd": 26.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "coselle-pave-bar-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C8 Gold",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057202"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.79
+      },
+      "stockBySize": {
+        "One Size": 3694
+      },
+      "retailPriceUsd": 26.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "aurevia-sculpted-loop-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C26",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057201"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.79
+      },
+      "stockBySize": {
+        "One Size": 3123
+      },
+      "retailPriceUsd": 26.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "delorie-oval-link-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C22",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057200"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 10.91
+      },
+      "stockBySize": {
+        "One Size": 1128
+      },
+      "retailPriceUsd": 32.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "marvelle-heart-pendant-necklace-green",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C9 Green",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057195"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.34
+      },
+      "stockBySize": {
+        "One Size": 3974
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "marvelle-heart-pendant-necklace-black",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C9 Black",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057196"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.34
+      },
+      "stockBySize": {
+        "One Size": 996
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "perelle-ring-drop-necklace-silver",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C6 Silver",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057186"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3348
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "perelle-ring-drop-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C6 Gold",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057185"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 336
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "orvaline-double-drop-lariat-silver",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C44 Silver",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057174"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.34
+      },
+      "stockBySize": {
+        "One Size": 291
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "orvaline-double-drop-lariat-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C44 Gold",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057175"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.34
+      },
+      "stockBySize": {
+        "One Size": 557
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "fleurine-clover-pendant-necklace-red",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C49 Red",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057192"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3976
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "fleurine-clover-pendant-necklace-green",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C49 Green",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057190"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3884
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "fleurine-clover-pendant-necklace-ivory",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C49 White",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057172"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3892
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "verline-recessed-frame-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C4 Gold",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057182"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3681
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    },
+    {
+      "slug": "verline-recessed-frame-necklace-silver",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C4 Silver",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057183"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 870
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T03:00:20.538Z"
+    }
+  ]
+}

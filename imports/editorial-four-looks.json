@@ -2,6 +2,26 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "verelle-cuffed-relaxed-shorts-white",
+      "name": "Verelle Cuffed Relaxed Shorts — White",
+      "image": "/products/verelle-cuffed-relaxed-shorts-white/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
+      "category": "Shorts",
+      "arrivalRank": 1531,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "lianelle-ruffle-trim-knit-cardigan-charcoal",
+      "name": "Lianelle Ruffle-Trim Knit Cardigan — Charcoal",
+      "image": "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A button-front knit cardigan with a round neckline and delicate ruffle trim.",
+      "category": "Knitwear",
+      "arrivalRank": 1527,
+      "classification": "verified-model"
+    },
+    {
       "slug": "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
       "name": "Alvienne Sleeveless Shell Wide-Leg Set — Deep Olive",
       "image": "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/front.webp",
@@ -15,30 +35,10 @@
       "slug": "lorenne-four-pocket-cropped-tweed-jacket-ivory",
       "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Ivory",
       "image": "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "SAN DIEGO EDIT",
       "copy": "A collarless cropped jacket with four buttoned flap pockets and a textured finish.",
       "category": "Tops",
       "arrivalRank": 1494,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "sorelle-scalloped-rib-knit-cardigan-white",
-      "name": "Sorelle Scalloped Rib-Knit Cardigan — White",
-      "image": "/products/sorelle-scalloped-rib-knit-cardigan-white/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A fitted rib-knit cardigan with a scalloped V-neck, long sleeves, and a button front.",
-      "category": "Knitwear",
-      "arrivalRank": 1491,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "norelle-pleated-wide-leg-trousers-olive-mustard",
-      "name": "Norelle Pleated Wide-Leg Trousers — Olive Mustard",
-      "image": "/products/norelle-pleated-wide-leg-trousers-olive-mustard/front.webp",
-      "eyebrow": "SAN DIEGO EDIT",
-      "copy": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
-      "category": "Pants",
-      "arrivalRank": 1488,
       "classification": "verified-model"
     }
   ]

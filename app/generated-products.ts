@@ -45914,6 +45914,723 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005010483971218",
   "sourceColor": "blue"
+},
+{
+  "slug": "verelle-cuffed-relaxed-shorts-white",
+  "name": "Verelle Cuffed Relaxed Shorts — White",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 51.9,
+  "colors": [
+    "#EBE8E0"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verelle-cuffed-relaxed-shorts-white/front.webp",
+    "/products/verelle-cuffed-relaxed-shorts-white/back.webp",
+    "/products/verelle-cuffed-relaxed-shorts-white/left.webp",
+    "/products/verelle-cuffed-relaxed-shorts-white/right.webp"
+  ],
+  "stock": 33308,
+  "unitCostUsd": 17.28,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011783756331",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "verelle-cuffed-relaxed-shorts-khaki",
+  "name": "Verelle Cuffed Relaxed Shorts — Khaki",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 52.9,
+  "colors": [
+    "#A89D89"
+  ],
+  "colorNames": [
+    "Khaki"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verelle-cuffed-relaxed-shorts-khaki/front.webp",
+    "/products/verelle-cuffed-relaxed-shorts-khaki/back.webp",
+    "/products/verelle-cuffed-relaxed-shorts-khaki/left.webp",
+    "/products/verelle-cuffed-relaxed-shorts-khaki/right.webp"
+  ],
+  "stock": 33289,
+  "unitCostUsd": 17.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011783756331",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "verelle-cuffed-relaxed-shorts-gray",
+  "name": "Verelle Cuffed Relaxed Shorts — Gray",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 52.9,
+  "colors": [
+    "#727171"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verelle-cuffed-relaxed-shorts-gray/front.webp",
+    "/products/verelle-cuffed-relaxed-shorts-gray/back.webp",
+    "/products/verelle-cuffed-relaxed-shorts-gray/left.webp",
+    "/products/verelle-cuffed-relaxed-shorts-gray/right.webp"
+  ],
+  "stock": 33312,
+  "unitCostUsd": 17.48,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011783756331",
+  "sourceColor": "GRAY"
+},
+{
+  "slug": "verelle-cuffed-relaxed-shorts-black",
+  "name": "Verelle Cuffed Relaxed Shorts — Black",
+  "category": "Shorts",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 52.9,
+  "colors": [
+    "#232424"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verelle-cuffed-relaxed-shorts-black/front.webp",
+    "/products/verelle-cuffed-relaxed-shorts-black/back.webp",
+    "/products/verelle-cuffed-relaxed-shorts-black/left.webp",
+    "/products/verelle-cuffed-relaxed-shorts-black/right.webp"
+  ],
+  "stock": 33310,
+  "unitCostUsd": 17.32,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005011783756331",
+  "sourceColor": "black"
+},
+{
+  "slug": "lianelle-ruffle-trim-knit-cardigan-charcoal",
+  "name": "Lianelle Ruffle-Trim Knit Cardigan — Charcoal",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 92.9,
+  "colors": [
+    "#3E434B"
+  ],
+  "colorNames": [
+    "Charcoal"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A button-front knit cardigan with a round neckline and delicate ruffle trim.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/front.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/back.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/left.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/right.webp"
+  ],
+  "stock": 998,
+  "unitCostUsd": 30.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013231436294",
+  "sourceColor": "grey"
+},
+{
+  "slug": "lianelle-ruffle-trim-knit-cardigan-ginger-yellow",
+  "name": "Lianelle Ruffle-Trim Knit Cardigan — Ginger Yellow",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 92.9,
+  "colors": [
+    "#C6A94F"
+  ],
+  "colorNames": [
+    "Ginger Yellow"
+  ],
+  "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A button-front knit cardigan with a round neckline and delicate ruffle trim.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lianelle-ruffle-trim-knit-cardigan-ginger-yellow/front.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-ginger-yellow/back.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-ginger-yellow/left.webp",
+    "/products/lianelle-ruffle-trim-knit-cardigan-ginger-yellow/right.webp"
+  ],
+  "stock": 1000,
+  "unitCostUsd": 30.64,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005013231436294",
+  "sourceColor": "ginger yellow"
+},
+{
+  "slug": "coselle-pave-bar-necklace-silver",
+  "name": "Coselle Pavé Bar Necklace — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 26.9,
+  "colors": [
+    "#B6B7B9"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine chain with a cluster of polished and crystal-accented bars.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/coselle-pave-bar-necklace-silver/front.webp",
+    "/products/coselle-pave-bar-necklace-silver/back.webp",
+    "/products/coselle-pave-bar-necklace-silver/left.webp",
+    "/products/coselle-pave-bar-necklace-silver/right.webp"
+  ],
+  "stock": 3802,
+  "unitCostUsd": 8.79,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C8 Silver"
+},
+{
+  "slug": "coselle-pave-bar-necklace-gold",
+  "name": "Coselle Pavé Bar Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 26.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine chain with a cluster of polished and crystal-accented bars.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/coselle-pave-bar-necklace-gold/front.webp",
+    "/products/coselle-pave-bar-necklace-gold/back.webp",
+    "/products/coselle-pave-bar-necklace-gold/left.webp",
+    "/products/coselle-pave-bar-necklace-gold/right.webp"
+  ],
+  "stock": 3694,
+  "unitCostUsd": 8.79,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C8 Gold"
+},
+{
+  "slug": "aurevia-sculpted-loop-necklace-gold",
+  "name": "Aurevia Sculpted Loop Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 26.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine chain with an open sculptural loop pendant.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurevia-sculpted-loop-necklace-gold/front.webp",
+    "/products/aurevia-sculpted-loop-necklace-gold/back.webp",
+    "/products/aurevia-sculpted-loop-necklace-gold/left.webp",
+    "/products/aurevia-sculpted-loop-necklace-gold/right.webp"
+  ],
+  "stock": 3123,
+  "unitCostUsd": 8.79,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C26"
+},
+{
+  "slug": "delorie-oval-link-necklace-gold",
+  "name": "Delorie Oval-Link Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 32.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An oval-link chain necklace in a polished gold tone.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/delorie-oval-link-necklace-gold/front.webp",
+    "/products/delorie-oval-link-necklace-gold/back.webp",
+    "/products/delorie-oval-link-necklace-gold/left.webp",
+    "/products/delorie-oval-link-necklace-gold/right.webp"
+  ],
+  "stock": 1128,
+  "unitCostUsd": 10.91,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C22"
+},
+{
+  "slug": "marvelle-heart-pendant-necklace-green",
+  "name": "Marvelle Heart Pendant Necklace — Green",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#43765A"
+  ],
+  "colorNames": [
+    "Green"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A slim chain with a gold-tone framed green heart pendant.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marvelle-heart-pendant-necklace-green/front.webp",
+    "/products/marvelle-heart-pendant-necklace-green/back.webp",
+    "/products/marvelle-heart-pendant-necklace-green/left.webp",
+    "/products/marvelle-heart-pendant-necklace-green/right.webp"
+  ],
+  "stock": 3974,
+  "unitCostUsd": 8.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C9 Green"
+},
+{
+  "slug": "marvelle-heart-pendant-necklace-black",
+  "name": "Marvelle Heart Pendant Necklace — Black",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#242325"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A slim chain with a gold-tone framed black heart pendant.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/marvelle-heart-pendant-necklace-black/front.webp",
+    "/products/marvelle-heart-pendant-necklace-black/back.webp",
+    "/products/marvelle-heart-pendant-necklace-black/left.webp",
+    "/products/marvelle-heart-pendant-necklace-black/right.webp"
+  ],
+  "stock": 996,
+  "unitCostUsd": 8.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C9 Black"
+},
+{
+  "slug": "perelle-ring-drop-necklace-silver",
+  "name": "Perelle Ring Drop Necklace — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#B6B7B9"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine necklace with a circular accent and a pearl-like drop.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/perelle-ring-drop-necklace-silver/front.webp",
+    "/products/perelle-ring-drop-necklace-silver/back.webp",
+    "/products/perelle-ring-drop-necklace-silver/left.webp",
+    "/products/perelle-ring-drop-necklace-silver/right.webp"
+  ],
+  "stock": 3348,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C6 Silver"
+},
+{
+  "slug": "perelle-ring-drop-necklace-gold",
+  "name": "Perelle Ring Drop Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine necklace with a circular accent and a pearl-like drop.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/perelle-ring-drop-necklace-gold/front.webp",
+    "/products/perelle-ring-drop-necklace-gold/back.webp",
+    "/products/perelle-ring-drop-necklace-gold/left.webp",
+    "/products/perelle-ring-drop-necklace-gold/right.webp"
+  ],
+  "stock": 336,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C6 Gold"
+},
+{
+  "slug": "orvaline-double-drop-lariat-silver",
+  "name": "Orvaline Double-Drop Lariat — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#B6B7B9"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A delicate Y-shaped necklace with two dark circular drops.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orvaline-double-drop-lariat-silver/front.webp",
+    "/products/orvaline-double-drop-lariat-silver/back.webp",
+    "/products/orvaline-double-drop-lariat-silver/left.webp",
+    "/products/orvaline-double-drop-lariat-silver/right.webp"
+  ],
+  "stock": 291,
+  "unitCostUsd": 8.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C44 Silver"
+},
+{
+  "slug": "orvaline-double-drop-lariat-gold",
+  "name": "Orvaline Double-Drop Lariat — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A delicate Y-shaped necklace with two dark circular drops.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orvaline-double-drop-lariat-gold/front.webp",
+    "/products/orvaline-double-drop-lariat-gold/back.webp",
+    "/products/orvaline-double-drop-lariat-gold/left.webp",
+    "/products/orvaline-double-drop-lariat-gold/right.webp"
+  ],
+  "stock": 557,
+  "unitCostUsd": 8.34,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C44 Gold"
+},
+{
+  "slug": "fleurine-clover-pendant-necklace-red",
+  "name": "Fleurine Clover Pendant Necklace — Red",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#A93635"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine gold-tone chain with a four-lobed pendant and a small station accent.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/fleurine-clover-pendant-necklace-red/front.webp",
+    "/products/fleurine-clover-pendant-necklace-red/back.webp",
+    "/products/fleurine-clover-pendant-necklace-red/left.webp",
+    "/products/fleurine-clover-pendant-necklace-red/right.webp"
+  ],
+  "stock": 3976,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C49 Red"
+},
+{
+  "slug": "fleurine-clover-pendant-necklace-green",
+  "name": "Fleurine Clover Pendant Necklace — Green",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#337451"
+  ],
+  "colorNames": [
+    "Green"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine gold-tone chain with a four-lobed pendant and a small station accent.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/fleurine-clover-pendant-necklace-green/front.webp",
+    "/products/fleurine-clover-pendant-necklace-green/back.webp",
+    "/products/fleurine-clover-pendant-necklace-green/left.webp",
+    "/products/fleurine-clover-pendant-necklace-green/right.webp"
+  ],
+  "stock": 3884,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C49 Green"
+},
+{
+  "slug": "fleurine-clover-pendant-necklace-ivory",
+  "name": "Fleurine Clover Pendant Necklace — Ivory",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#DED9C7"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine gold-tone chain with a four-lobed pendant and a small station accent.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/fleurine-clover-pendant-necklace-ivory/front.webp",
+    "/products/fleurine-clover-pendant-necklace-ivory/back.webp",
+    "/products/fleurine-clover-pendant-necklace-ivory/left.webp",
+    "/products/fleurine-clover-pendant-necklace-ivory/right.webp"
+  ],
+  "stock": 3892,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C49 White"
+},
+{
+  "slug": "verline-recessed-frame-necklace-gold",
+  "name": "Verline Recessed-Frame Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A smooth fine chain with a small rounded rectangular pendant and one clear central accent.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verline-recessed-frame-necklace-gold/front.webp",
+    "/products/verline-recessed-frame-necklace-gold/back.webp",
+    "/products/verline-recessed-frame-necklace-gold/left.webp",
+    "/products/verline-recessed-frame-necklace-gold/right.webp"
+  ],
+  "stock": 3681,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C4 Gold"
+},
+{
+  "slug": "verline-recessed-frame-necklace-silver",
+  "name": "Verline Recessed-Frame Necklace — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#B6B7B9"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A smooth fine chain with a small rounded rectangular pendant and one clear central accent.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/verline-recessed-frame-necklace-silver/front.webp",
+    "/products/verline-recessed-frame-necklace-silver/back.webp",
+    "/products/verline-recessed-frame-necklace-silver/left.webp",
+    "/products/verline-recessed-frame-necklace-silver/right.webp"
+  ],
+  "stock": 870,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C4 Silver"
 }
 ];
 
@@ -45923,6 +46640,28 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "verelle-cuffed-relaxed-shorts-white",
+  "verelle-cuffed-relaxed-shorts-khaki",
+  "verelle-cuffed-relaxed-shorts-gray",
+  "verelle-cuffed-relaxed-shorts-black",
+  "lianelle-ruffle-trim-knit-cardigan-charcoal",
+  "lianelle-ruffle-trim-knit-cardigan-ginger-yellow",
+  "coselle-pave-bar-necklace-silver",
+  "coselle-pave-bar-necklace-gold",
+  "aurevia-sculpted-loop-necklace-gold",
+  "delorie-oval-link-necklace-gold",
+  "marvelle-heart-pendant-necklace-green",
+  "marvelle-heart-pendant-necklace-black",
+  "perelle-ring-drop-necklace-silver",
+  "perelle-ring-drop-necklace-gold",
+  "orvaline-double-drop-lariat-silver",
+  "orvaline-double-drop-lariat-gold",
+  "fleurine-clover-pendant-necklace-red",
+  "fleurine-clover-pendant-necklace-green",
+  "fleurine-clover-pendant-necklace-ivory",
+  "verline-recessed-frame-necklace-gold",
+  "verline-recessed-frame-necklace-silver",
+
   "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
   "alvienne-sleeveless-shell-wide-leg-set-pine-green",
   "alvienne-sleeveless-shell-wide-leg-set-red",
