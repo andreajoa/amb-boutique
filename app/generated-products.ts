@@ -48418,6 +48418,138 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256812658840320",
   "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-blue",
+  "name": "Aurelle Sheer Wrap Scarf — Blue",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#B8CDD8"
+  ],
+  "colorNames": [
+    "Blue"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap in solid blue. Gallery images are illustrations based on the supplier’s Blue variant reference.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-blue/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-blue/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-blue/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-blue/right.webp"
+  ],
+  "stock": 6,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-camel",
+  "name": "Aurelle Sheer Wrap Scarf — Camel",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#D9B49D"
+  ],
+  "colorNames": [
+    "Camel"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap in solid camel. Gallery images are illustrations based on the supplier’s Camel variant reference.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-camel/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-camel/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-camel/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-camel/right.webp"
+  ],
+  "stock": 4,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-khaki",
+  "name": "Aurelle Sheer Wrap Scarf — Khaki",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#C6A375"
+  ],
+  "colorNames": [
+    "Khaki"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap in solid khaki. Gallery images are illustrations based on the supplier’s Khaki variant reference.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-khaki/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-khaki/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-khaki/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-khaki/right.webp"
+  ],
+  "stock": 4,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "aurelle-sheer-wrap-scarf-brown",
+  "name": "Aurelle Sheer Wrap Scarf — Brown",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 25.9,
+  "colors": [
+    "#9C7E70"
+  ],
+  "colorNames": [
+    "Brown"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A lightweight, softly draped sheer wrap in solid brown. Gallery images are illustrations based on the supplier’s Brown variant reference.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurelle-sheer-wrap-scarf-brown/front.webp",
+    "/products/aurelle-sheer-wrap-scarf-brown/back.webp",
+    "/products/aurelle-sheer-wrap-scarf-brown/left.webp",
+    "/products/aurelle-sheer-wrap-scarf-brown/right.webp"
+  ],
+  "stock": 10,
+  "unitCostUsd": 8.38,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812658840320",
+  "sourceColor": "Multicolor"
 }
 ];
 
@@ -48427,6 +48559,11 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "aurelle-sheer-wrap-scarf-blue",
+  "aurelle-sheer-wrap-scarf-camel",
+  "aurelle-sheer-wrap-scarf-khaki",
+  "aurelle-sheer-wrap-scarf-brown",
+
   "aurelle-sheer-wrap-scarf-black",
 
   "dorella-tiered-denim-shirt-dress-sea-blue",

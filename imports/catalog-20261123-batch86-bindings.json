@@ -1,0 +1,74 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "aurelle-sheer-wrap-scarf-blue",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142747"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 6
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T16:45:51.823Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-camel",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142744"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 4
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T16:45:51.823Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-khaki",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142748"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 4
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T16:45:51.823Z"
+    },
+    {
+      "slug": "aurelle-sheer-wrap-scarf-brown",
+      "sourceProductId": "3256812658840320",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0u418j02ga1rqnmpcd0oge",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059538142752"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.38
+      },
+      "stockBySize": {
+        "One Size": 10
+      },
+      "retailPriceUsd": 25.9,
+      "verifiedAtUtc": "2026-11-29T16:45:51.823Z"
+    }
+  ]
+}
