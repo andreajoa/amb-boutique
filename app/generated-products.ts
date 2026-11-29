@@ -46631,6 +46631,750 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256807069277514",
   "sourceColor": "C4 Silver"
+},
+{
+  "slug": "clarielle-slim-oval-link-necklace-gold",
+  "name": "Clarielle Slim Oval-Link Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A slim gold-tone necklace made of interlocking oblong links.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/clarielle-slim-oval-link-necklace-gold/front.webp",
+    "/products/clarielle-slim-oval-link-necklace-gold/back.webp",
+    "/products/clarielle-slim-oval-link-necklace-gold/left.webp",
+    "/products/clarielle-slim-oval-link-necklace-gold/right.webp"
+  ],
+  "stock": 1803,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C15"
+},
+{
+  "slug": "elviere-fine-white-bead-necklace-ivory",
+  "name": "Elviere Fine White Bead Necklace — Ivory",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 27.9,
+  "colors": [
+    "#E6DFD4"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A strand of tiny white beads with a gold-tone extender.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/elviere-fine-white-bead-necklace-ivory/front.webp",
+    "/products/elviere-fine-white-bead-necklace-ivory/back.webp",
+    "/products/elviere-fine-white-bead-necklace-ivory/left.webp",
+    "/products/elviere-fine-white-bead-necklace-ivory/right.webp"
+  ],
+  "stock": 3993,
+  "unitCostUsd": 9.27,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C17"
+},
+{
+  "slug": "nacrielle-oval-bead-necklace-ivory",
+  "name": "Nacrielle Oval Bead Necklace — Ivory",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 37.9,
+  "colors": [
+    "#E6DFD4"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A strand of oval pearl-like beads finished with a gold-tone extender.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/nacrielle-oval-bead-necklace-ivory/front.webp",
+    "/products/nacrielle-oval-bead-necklace-ivory/back.webp",
+    "/products/nacrielle-oval-bead-necklace-ivory/left.webp",
+    "/products/nacrielle-oval-bead-necklace-ivory/right.webp"
+  ],
+  "stock": 97,
+  "unitCostUsd": 12.31,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C17"
+},
+{
+  "slug": "iliore-single-drop-necklace-gold",
+  "name": "Iliore Single-Drop Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine gold-tone chain with a single ivory pearl-like drop.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/iliore-single-drop-necklace-gold/front.webp",
+    "/products/iliore-single-drop-necklace-gold/back.webp",
+    "/products/iliore-single-drop-necklace-gold/left.webp",
+    "/products/iliore-single-drop-necklace-gold/right.webp"
+  ],
+  "stock": 3747,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C18"
+},
+{
+  "slug": "aurielle-three-strand-necklace-gold",
+  "name": "Aurielle Three-Strand Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 28.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "Three graduated strands in a warm gold tone.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurielle-three-strand-necklace-gold/front.webp",
+    "/products/aurielle-three-strand-necklace-gold/back.webp",
+    "/products/aurielle-three-strand-necklace-gold/left.webp",
+    "/products/aurielle-three-strand-necklace-gold/right.webp"
+  ],
+  "stock": 34,
+  "unitCostUsd": 9.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C19"
+},
+{
+  "slug": "lyore-bar-fringe-necklace-gold",
+  "name": "Lyore Bar-Fringe Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 26.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine chain with a fringe of slender gold-tone bars.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lyore-bar-fringe-necklace-gold/front.webp",
+    "/products/lyore-bar-fringe-necklace-gold/back.webp",
+    "/products/lyore-bar-fringe-necklace-gold/left.webp",
+    "/products/lyore-bar-fringe-necklace-gold/right.webp"
+  ],
+  "stock": 1843,
+  "unitCostUsd": 8.79,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C2"
+},
+{
+  "slug": "solvienne-layered-chain-necklace-gold",
+  "name": "Solvienne Layered Chain Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 27.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "Two graduated gold-tone strands in one layered necklace.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/solvienne-layered-chain-necklace-gold/front.webp",
+    "/products/solvienne-layered-chain-necklace-gold/back.webp",
+    "/products/solvienne-layered-chain-necklace-gold/left.webp",
+    "/products/solvienne-layered-chain-necklace-gold/right.webp"
+  ],
+  "stock": 1015,
+  "unitCostUsd": 9.27,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C25"
+},
+{
+  "slug": "eladine-station-drop-necklace-gold",
+  "name": "Eladine Station-Drop Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A slender gold-tone chain accented with small spaced drops.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/eladine-station-drop-necklace-gold/front.webp",
+    "/products/eladine-station-drop-necklace-gold/back.webp",
+    "/products/eladine-station-drop-necklace-gold/left.webp",
+    "/products/eladine-station-drop-necklace-gold/right.webp"
+  ],
+  "stock": 3971,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C28"
+},
+{
+  "slug": "rielle-single-station-necklace-gold",
+  "name": "Rielle Single-Station Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine gold-tone chain with a small central station.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/rielle-single-station-necklace-gold/front.webp",
+    "/products/rielle-single-station-necklace-gold/back.webp",
+    "/products/rielle-single-station-necklace-gold/left.webp",
+    "/products/rielle-single-station-necklace-gold/right.webp"
+  ],
+  "stock": 3749,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C39"
+},
+{
+  "slug": "valienne-layered-frame-necklace-gold",
+  "name": "Valienne Layered Frame Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "Two gold-tone layers with a small framed pendant on the longer strand.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/valienne-layered-frame-necklace-gold/front.webp",
+    "/products/valienne-layered-frame-necklace-gold/back.webp",
+    "/products/valienne-layered-frame-necklace-gold/left.webp",
+    "/products/valienne-layered-frame-necklace-gold/right.webp"
+  ],
+  "stock": 1010,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C5"
+},
+{
+  "slug": "melorine-two-tone-flat-necklace-two-tone",
+  "name": "Melorine Two-Tone Flat Necklace — Two-Tone",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#B4A97E"
+  ],
+  "colorNames": [
+    "Two-Tone"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A fine flat necklace that transitions from a silver tone to a gold tone.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/melorine-two-tone-flat-necklace-two-tone/front.webp",
+    "/products/melorine-two-tone-flat-necklace-two-tone/back.webp",
+    "/products/melorine-two-tone-flat-necklace-two-tone/left.webp",
+    "/products/melorine-two-tone-flat-necklace-two-tone/right.webp"
+  ],
+  "stock": 3417,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C56"
+},
+{
+  "slug": "tessaline-fine-flat-necklace-gold",
+  "name": "Tessaline Fine Flat Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 34.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A slender gold-tone necklace with a subtle flat profile.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/tessaline-fine-flat-necklace-gold/front.webp",
+    "/products/tessaline-fine-flat-necklace-gold/back.webp",
+    "/products/tessaline-fine-flat-necklace-gold/left.webp",
+    "/products/tessaline-fine-flat-necklace-gold/right.webp"
+  ],
+  "stock": 3990,
+  "unitCostUsd": 11.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C57"
+},
+{
+  "slug": "adeline-flex-mesh-necklace-silver",
+  "name": "Adeline Flex Mesh Necklace — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 29.9,
+  "colors": [
+    "#B6B7B9"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A flexible mesh necklace with a rounded profile and a discreet closure.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/adeline-flex-mesh-necklace-silver/front.webp",
+    "/products/adeline-flex-mesh-necklace-silver/back.webp",
+    "/products/adeline-flex-mesh-necklace-silver/left.webp",
+    "/products/adeline-flex-mesh-necklace-silver/right.webp"
+  ],
+  "stock": 3481,
+  "unitCostUsd": 9.72,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C7 Silver"
+},
+{
+  "slug": "selvienne-textured-chain-necklace-silver",
+  "name": "Selvienne Textured Chain Necklace — Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 27.9,
+  "colors": [
+    "#B6B7B9"
+  ],
+  "colorNames": [
+    "Silver"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A textured silver-tone chain with a simple, pendant-free silhouette.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/selvienne-textured-chain-necklace-silver/front.webp",
+    "/products/selvienne-textured-chain-necklace-silver/back.webp",
+    "/products/selvienne-textured-chain-necklace-silver/left.webp",
+    "/products/selvienne-textured-chain-necklace-silver/right.webp"
+  ],
+  "stock": 3679,
+  "unitCostUsd": 8.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C1 Silver"
+},
+{
+  "slug": "selvienne-textured-chain-necklace-gold",
+  "name": "Selvienne Textured Chain Necklace — Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 27.9,
+  "colors": [
+    "#C7A452"
+  ],
+  "colorNames": [
+    "Gold"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A textured gold-tone chain with a simple, pendant-free silhouette.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/selvienne-textured-chain-necklace-gold/front.webp",
+    "/products/selvienne-textured-chain-necklace-gold/back.webp",
+    "/products/selvienne-textured-chain-necklace-gold/left.webp",
+    "/products/selvienne-textured-chain-necklace-gold/right.webp"
+  ],
+  "stock": 3489,
+  "unitCostUsd": 8.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256807069277514",
+  "sourceColor": "C1 Gold"
+},
+{
+  "slug": "mariette-polka-dot-belt-black-and-white",
+  "name": "Mariette Polka-Dot Belt — Black and White",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 37.9,
+  "colors": [
+    "#D9D4C8"
+  ],
+  "colorNames": [
+    "Black and White"
+  ],
+  "sizes": [
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A white belt with black polka dots and a rounded silver-tone pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mariette-polka-dot-belt-black-and-white/front.webp",
+    "/products/mariette-polka-dot-belt-black-and-white/back.webp",
+    "/products/mariette-polka-dot-belt-black-and-white/left.webp",
+    "/products/mariette-polka-dot-belt-black-and-white/right.webp"
+  ],
+  "stock": 6,
+  "unitCostUsd": 12.44,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "BlackandWhite"
+},
+{
+  "slug": "fiorelle-flag-collage-belt-multicolor",
+  "name": "Fiorelle Flag Collage Belt — Multicolor",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 37.9,
+  "colors": [
+    "#AC6A59"
+  ],
+  "colorNames": [
+    "Multicolor"
+  ],
+  "sizes": [
+    "100",
+    "110"
+  ],
+  "description": "A belt with a red, white and navy flag collage and a rounded silver-tone pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/fiorelle-flag-collage-belt-multicolor/front.webp",
+    "/products/fiorelle-flag-collage-belt-multicolor/back.webp",
+    "/products/fiorelle-flag-collage-belt-multicolor/left.webp",
+    "/products/fiorelle-flag-collage-belt-multicolor/right.webp"
+  ],
+  "stock": 8,
+  "unitCostUsd": 12.54,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Multicolor"
+},
+{
+  "slug": "cordelie-floral-texture-belt-champagne-silver",
+  "name": "Cordelie Floral Texture Belt — Champagne Silver",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#DDD3B7"
+  ],
+  "colorNames": [
+    "Champagne Silver"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A light floral-textured belt with a silver-tone rectangular buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/cordelie-floral-texture-belt-champagne-silver/front.webp",
+    "/products/cordelie-floral-texture-belt-champagne-silver/back.webp",
+    "/products/cordelie-floral-texture-belt-champagne-silver/left.webp",
+    "/products/cordelie-floral-texture-belt-champagne-silver/right.webp"
+  ],
+  "stock": 80,
+  "unitCostUsd": 13.11,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Champagne"
+},
+{
+  "slug": "cordelie-western-floral-texture-belt-champagne",
+  "name": "Cordelie Western Floral Texture Belt — Champagne",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 40.9,
+  "colors": [
+    "#DDD3B7"
+  ],
+  "colorNames": [
+    "Champagne"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A light floral-textured belt with an ornate western-style buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/cordelie-western-floral-texture-belt-champagne/front.webp",
+    "/products/cordelie-western-floral-texture-belt-champagne/back.webp",
+    "/products/cordelie-western-floral-texture-belt-champagne/left.webp",
+    "/products/cordelie-western-floral-texture-belt-champagne/right.webp"
+  ],
+  "stock": 67,
+  "unitCostUsd": 13.41,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Champagne-2"
+},
+{
+  "slug": "cordelie-sculpted-floral-texture-belt-champagne-gold",
+  "name": "Cordelie Sculpted Floral Texture Belt — Champagne Gold",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 40.9,
+  "colors": [
+    "#DDD3B7"
+  ],
+  "colorNames": [
+    "Champagne Gold"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A light floral-textured belt with a sculptural gold-tone buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/cordelie-sculpted-floral-texture-belt-champagne-gold/front.webp",
+    "/products/cordelie-sculpted-floral-texture-belt-champagne-gold/back.webp",
+    "/products/cordelie-sculpted-floral-texture-belt-champagne-gold/left.webp",
+    "/products/cordelie-sculpted-floral-texture-belt-champagne-gold/right.webp"
+  ],
+  "stock": 80,
+  "unitCostUsd": 13.48,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Champagne-3"
+},
+{
+  "slug": "cordelie-slim-floral-texture-belt-ivory",
+  "name": "Cordelie Slim Floral Texture Belt — Ivory",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#DDD3B7"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "A pale lace-textured belt with a slim rectangular gold-tone pin buckle.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/cordelie-slim-floral-texture-belt-ivory/front.webp",
+    "/products/cordelie-slim-floral-texture-belt-ivory/back.webp",
+    "/products/cordelie-slim-floral-texture-belt-ivory/left.webp",
+    "/products/cordelie-slim-floral-texture-belt-ivory/right.webp"
+  ],
+  "stock": 52,
+  "unitCostUsd": 13.24,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "Champagne-4"
+},
+{
+  "slug": "cordelie-floral-texture-belt-duo-champagne",
+  "name": "Cordelie Floral Texture Belt Duo — Champagne",
+  "category": "Accessories",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 51.9,
+  "colors": [
+    "#DDD3B7"
+  ],
+  "colorNames": [
+    "Champagne"
+  ],
+  "sizes": [
+    "80",
+    "90",
+    "100",
+    "110"
+  ],
+  "description": "Two light floral-textured belts with gold-tone and silver-tone buckles.",
+  "materials": "See the product label for material details.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/cordelie-floral-texture-belt-duo-champagne/front.webp",
+    "/products/cordelie-floral-texture-belt-duo-champagne/back.webp",
+    "/products/cordelie-floral-texture-belt-duo-champagne/left.webp",
+    "/products/cordelie-floral-texture-belt-duo-champagne/right.webp"
+  ],
+  "stock": 78,
+  "unitCostUsd": 17.08,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812634194523",
+  "sourceColor": "2pcsChampagne"
 }
 ];
 
@@ -46640,6 +47384,29 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "clarielle-slim-oval-link-necklace-gold",
+  "elviere-fine-white-bead-necklace-ivory",
+  "nacrielle-oval-bead-necklace-ivory",
+  "iliore-single-drop-necklace-gold",
+  "aurielle-three-strand-necklace-gold",
+  "lyore-bar-fringe-necklace-gold",
+  "solvienne-layered-chain-necklace-gold",
+  "eladine-station-drop-necklace-gold",
+  "rielle-single-station-necklace-gold",
+  "valienne-layered-frame-necklace-gold",
+  "melorine-two-tone-flat-necklace-two-tone",
+  "tessaline-fine-flat-necklace-gold",
+  "adeline-flex-mesh-necklace-silver",
+  "selvienne-textured-chain-necklace-silver",
+  "selvienne-textured-chain-necklace-gold",
+  "mariette-polka-dot-belt-black-and-white",
+  "fiorelle-flag-collage-belt-multicolor",
+  "cordelie-floral-texture-belt-champagne-silver",
+  "cordelie-western-floral-texture-belt-champagne",
+  "cordelie-sculpted-floral-texture-belt-champagne-gold",
+  "cordelie-slim-floral-texture-belt-ivory",
+  "cordelie-floral-texture-belt-duo-champagne",
+
   "verelle-cuffed-relaxed-shorts-white",
   "verelle-cuffed-relaxed-shorts-khaki",
   "verelle-cuffed-relaxed-shorts-gray",

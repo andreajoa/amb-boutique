@@ -5,6 +5,10 @@
    "landedCostUsd": 9.72,
    "source": "catalog-20261123-batch76-bindings.json"
   },
+  "adeline-flex-mesh-necklace-silver": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "aleria-draped-cold-shoulder-midi-dress-black": {
    "landedCostUsd": 22.57,
    "source": "catalog-20261123-batch30-bindings.json"
@@ -320,6 +324,10 @@
   "aurevia-sequin-v-neck-slip-mini-dress-silver": {
    "landedCostUsd": 13.64,
    "source": "catalog-20261123-batch49-bindings.json"
+  },
+  "aurielle-three-strand-necklace-gold": {
+   "landedCostUsd": 9.61,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "aurora-galaxy-swing-dress": {
    "landedCostUsd": 28.98,
@@ -857,6 +865,10 @@
    "landedCostUsd": 28.51,
    "source": "catalog-20261123-batch07-bindings.json"
   },
+  "clarielle-slim-oval-link-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "clarrise-button-slit-chiffon-midi-skirt-black": {
    "landedCostUsd": 23.94,
    "source": "catalog-20261123-batch20-bindings.json"
@@ -917,9 +929,29 @@
    "landedCostUsd": 149.38,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-08-48.193261+00-00/analysis-2026-10-25T03-06-30.755854+00-00)"
   },
+  "cordelie-floral-texture-belt-champagne-silver": {
+   "landedCostUsd": 13.11,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
+  "cordelie-floral-texture-belt-duo-champagne": {
+   "landedCostUsd": 17.08,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "cordelie-floral-texture-belt-pink": {
    "landedCostUsd": 12.98,
    "source": "catalog-20261123-batch76-bindings.json"
+  },
+  "cordelie-sculpted-floral-texture-belt-champagne-gold": {
+   "landedCostUsd": 13.48,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
+  "cordelie-slim-floral-texture-belt-ivory": {
+   "landedCostUsd": 13.24,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
+  "cordelie-western-floral-texture-belt-champagne": {
+   "landedCostUsd": 13.41,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "cordelie-wide-neck-striped-sweater-army-green": {
    "landedCostUsd": 23.54,
@@ -1101,6 +1133,10 @@
    "landedCostUsd": 25.88,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
   },
+  "eladine-station-drop-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "elara-claret-print-maxi-dress": {
    "landedCostUsd": 38.4,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
@@ -1241,6 +1277,10 @@
    "landedCostUsd": 14.64,
    "source": "catalog-20261123-batch09-bindings.json"
   },
+  "elviere-fine-white-bead-necklace-ivory": {
+   "landedCostUsd": 9.27,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "ember-tribal-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -1380,6 +1420,10 @@
   "fiorelle-daisy-ribbon-scarf-multi": {
    "landedCostUsd": 11.89,
    "source": "catalog-20261123-batch74-bindings.json"
+  },
+  "fiorelle-flag-collage-belt-multicolor": {
+   "landedCostUsd": 12.54,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "fiorelle-flower-button-knit-cardigan-butter-yellow": {
    "landedCostUsd": 25.68,
@@ -1528,6 +1572,10 @@
   "ilaria-pink-sequin-halter-gown": {
    "landedCostUsd": 216.45,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-13-05.571633+00-00/analysis-2026-10-25T03-07-03.168855+00-00)"
+  },
+  "iliore-single-drop-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "indigo-brush-maxi-dress": {
    "landedCostUsd": 13.84,
@@ -2073,6 +2121,10 @@
    "landedCostUsd": 28.91,
    "source": "catalog-20261123-batch17-bindings.json"
   },
+  "lyore-bar-fringe-necklace-gold": {
+   "landedCostUsd": 8.79,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "maelle-champagne-satin-midi-dress": {
    "landedCostUsd": 21.84,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
@@ -2204,6 +2256,10 @@
   "marielle-diagonal-stripe-cover-up-set-mauve": {
    "landedCostUsd": 27.42,
    "source": "catalog-20261123-batch30-bindings.json"
+  },
+  "mariette-polka-dot-belt-black-and-white": {
+   "landedCostUsd": 12.44,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "marina-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
@@ -2348,6 +2404,10 @@
   "melisse-lapel-knit-midi-dress-light-grey": {
    "landedCostUsd": 46.06,
    "source": "catalog-20261123-batch28-bindings.json"
+  },
+  "melorine-two-tone-flat-necklace-two-tone": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "melrisa-ruched-high-neck-maxi-dress-black": {
    "landedCostUsd": 49,
@@ -2620,6 +2680,10 @@
   "mozision-draped-one-shoulder-maxi-dress-white": {
    "landedCostUsd": 27.54,
    "source": "catalog-20261123-batch78-bindings.json"
+  },
+  "nacrielle-oval-bead-necklace-ivory": {
+   "landedCostUsd": 12.31,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "nadia-wide-leg-trousers": {
    "landedCostUsd": 29.53,
@@ -3373,6 +3437,10 @@
    "landedCostUsd": 24.56,
    "source": "catalog-20261123-batch25-bindings.json"
   },
+  "rielle-single-station-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "rio-stripe-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -3605,6 +3673,14 @@
    "landedCostUsd": 42.19,
    "source": "catalog-20261123-batch39-bindings.json"
   },
+  "selvienne-textured-chain-necklace-gold": {
+   "landedCostUsd": 8.99,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
+  "selvienne-textured-chain-necklace-silver": {
+   "landedCostUsd": 8.99,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "seravelle-open-back-cowl-maxi-dress-black": {
    "landedCostUsd": 46.2,
    "source": "catalog-20261123-batch26-bindings.json"
@@ -3765,6 +3841,10 @@
    "landedCostUsd": 10.54,
    "source": "catalog-20261123-batch34-bindings.json"
   },
+  "solvienne-layered-chain-necklace-gold": {
+   "landedCostUsd": 9.27,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "soravia-abstract-one-shoulder-maxi-dress-fuchsia-multi": {
    "landedCostUsd": 26.01,
    "source": "catalog-20261123-batch22-bindings.json"
@@ -3885,6 +3965,10 @@
    "landedCostUsd": 13.14,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
   },
+  "tessaline-fine-flat-necklace-gold": {
+   "landedCostUsd": 11.61,
+   "source": "catalog-20261123-batch82-bindings.json"
+  },
   "tessaria-button-front-maxi-skirt-black": {
    "landedCostUsd": 23.46,
    "source": "catalog-20261123-batch19-bindings.json"
@@ -3960,6 +4044,10 @@
   "valerine-bow-cuff-satin-blouse-rose": {
    "landedCostUsd": 23.88,
    "source": "catalog-20261123-batch74-bindings.json"
+  },
+  "valienne-layered-frame-necklace-gold": {
+   "landedCostUsd": 9.72,
+   "source": "catalog-20261123-batch82-bindings.json"
   },
   "vela-ivory-tailored-set": {
    "landedCostUsd": 47.35,

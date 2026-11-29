@@ -1,0 +1,434 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "clarielle-slim-oval-link-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C15",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057187"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 1803
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "elviere-fine-white-bead-necklace-ivory",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C17",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057178"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.27
+      },
+      "stockBySize": {
+        "One Size": 3993
+      },
+      "retailPriceUsd": 27.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "nacrielle-oval-bead-necklace-ivory",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C17",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057179"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 12.31
+      },
+      "stockBySize": {
+        "One Size": 97
+      },
+      "retailPriceUsd": 37.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "iliore-single-drop-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C18",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057176"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3747
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "aurielle-three-strand-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C19",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057197"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.61
+      },
+      "stockBySize": {
+        "One Size": 34
+      },
+      "retailPriceUsd": 28.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "lyore-bar-fringe-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C2",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057199"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.79
+      },
+      "stockBySize": {
+        "One Size": 1843
+      },
+      "retailPriceUsd": 26.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "solvienne-layered-chain-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C25",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057191"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.27
+      },
+      "stockBySize": {
+        "One Size": 1015
+      },
+      "retailPriceUsd": 27.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "eladine-station-drop-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C28",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057188"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3971
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "rielle-single-station-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C39",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057198"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3749
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "valienne-layered-frame-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C5",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057189"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 1010
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "melorine-two-tone-flat-necklace-two-tone",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C56",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057204"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3417
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "tessaline-fine-flat-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C57",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057184"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 11.61
+      },
+      "stockBySize": {
+        "One Size": 3990
+      },
+      "retailPriceUsd": 34.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "adeline-flex-mesh-necklace-silver",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C7 Silver",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057181"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 9.72
+      },
+      "stockBySize": {
+        "One Size": 3481
+      },
+      "retailPriceUsd": 29.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "selvienne-textured-chain-necklace-silver",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C1 Silver",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057177"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.99
+      },
+      "stockBySize": {
+        "One Size": 3679
+      },
+      "retailPriceUsd": 27.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "selvienne-textured-chain-necklace-gold",
+      "sourceProductId": "3256807069277514",
+      "sourceColor": "C1 Gold",
+      "supplierId": "cmx0tmmtx02c11rqn5pj5qfsn",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000039965057173"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 8.99
+      },
+      "stockBySize": {
+        "One Size": 3489
+      },
+      "retailPriceUsd": 27.9,
+      "verifiedAtUtc": "2026-11-29T13:09:20.306Z"
+    },
+    {
+      "slug": "mariette-polka-dot-belt-black-and-white",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "BlackandWhite",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "90": "12000059429293964",
+        "100": "12000059429293966",
+        "110": "12000059429293965"
+      },
+      "landedCostUsdBySize": {
+        "90": 12.44,
+        "100": 12.44,
+        "110": 12.44
+      },
+      "stockBySize": {
+        "90": 1,
+        "100": 2,
+        "110": 3
+      },
+      "retailPriceUsd": 37.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    },
+    {
+      "slug": "fiorelle-flag-collage-belt-multicolor",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "Multicolor",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "100": "12000059429293967",
+        "110": "12000059429293968"
+      },
+      "landedCostUsdBySize": {
+        "100": 12.54,
+        "110": 12.54
+      },
+      "stockBySize": {
+        "100": 4,
+        "110": 4
+      },
+      "retailPriceUsd": 37.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    },
+    {
+      "slug": "cordelie-floral-texture-belt-champagne-silver",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "Champagne",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "80": "12000059429293946",
+        "90": "12000059429293945",
+        "100": "12000059429293944",
+        "110": "12000059429293947"
+      },
+      "landedCostUsdBySize": {
+        "80": 13.11,
+        "90": 13.11,
+        "100": 13.11,
+        "110": 13.11
+      },
+      "stockBySize": {
+        "80": 20,
+        "90": 20,
+        "100": 20,
+        "110": 20
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    },
+    {
+      "slug": "cordelie-western-floral-texture-belt-champagne",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "Champagne-2",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "80": "12000059429293942",
+        "90": "12000059429293941",
+        "100": "12000059429293940",
+        "110": "12000059429293943"
+      },
+      "landedCostUsdBySize": {
+        "80": 13.41,
+        "90": 13.41,
+        "100": 13.41,
+        "110": 13.41
+      },
+      "stockBySize": {
+        "80": 20,
+        "90": 20,
+        "100": 20,
+        "110": 7
+      },
+      "retailPriceUsd": 40.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    },
+    {
+      "slug": "cordelie-sculpted-floral-texture-belt-champagne-gold",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "Champagne-3",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "80": "12000059429293970",
+        "90": "12000059429293972",
+        "100": "12000059429293971",
+        "110": "12000059429293969"
+      },
+      "landedCostUsdBySize": {
+        "80": 13.48,
+        "90": 13.48,
+        "100": 13.48,
+        "110": 13.48
+      },
+      "stockBySize": {
+        "80": 20,
+        "90": 20,
+        "100": 20,
+        "110": 20
+      },
+      "retailPriceUsd": 40.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    },
+    {
+      "slug": "cordelie-slim-floral-texture-belt-ivory",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "Champagne-4",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "80": "12000059429293963",
+        "90": "12000059429293962",
+        "100": "12000059429293961",
+        "110": "12000059429293960"
+      },
+      "landedCostUsdBySize": {
+        "80": 13.24,
+        "90": 13.24,
+        "100": 13.24,
+        "110": 13.24
+      },
+      "stockBySize": {
+        "80": 20,
+        "90": 20,
+        "100": 4,
+        "110": 8
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    },
+    {
+      "slug": "cordelie-floral-texture-belt-duo-champagne",
+      "sourceProductId": "3256812634194523",
+      "sourceColor": "2pcsChampagne",
+      "supplierId": "cmx0kpw1f02261rqn74yddm6n",
+      "sourceSkuIdsBySize": {
+        "80": "12000059429293976",
+        "90": "12000059429293974",
+        "100": "12000059429293975",
+        "110": "12000059429293973"
+      },
+      "landedCostUsdBySize": {
+        "80": 17.08,
+        "90": 17.08,
+        "100": 17.08,
+        "110": 17.08
+      },
+      "stockBySize": {
+        "80": 19,
+        "90": 20,
+        "100": 20,
+        "110": 19
+      },
+      "retailPriceUsd": 51.9,
+      "verifiedAtUtc": "2026-11-29T13:09:31.791Z"
+    }
+  ]
+}
