@@ -6,6 +6,14 @@ import { storeManagerSyncToken } from "../../../store-manager-auth";
 
 export const runtime = "nodejs";
 
+// The Stripe account is shared by several projects (Trilha Aprova, FollowMe, FlowNexa, Atenza…) and every endpoint
+// receives every checkout event. Only sessions created by this store's checkout (metadata.store) are AMB orders;
+// anything else must be ignored, or other projects' buyers get AMB order e-mails and land in the AMB contact list.
+const AMB_STORE_TAG = "AMB BOUTIQUE";
+function isAmbSession(session: { metadata?: Record<string, string> | null } | null | undefined) {
+  return session?.metadata?.store === AMB_STORE_TAG;
+}
+
 async function forwardForFulfillment(session: Stripe.Checkout.Session, eventType: string) {
   const destination =
     process.env.ORDER_FULFILLMENT_WEBHOOK_URL?.trim() ||
@@ -56,6 +64,9 @@ export async function POST(request: NextRequest) {
   if (!stripe || !webhookSecret || !signature) return NextResponse.json({ error: "Webhook is not configured." }, { status: 503 });
   try {
     const event = stripe.webhooks.constructEvent(await request.text(), signature, webhookSecret);
+    if (event.type.startsWith("checkout.session.") && !isAmbSession(event.data.object as Stripe.Checkout.Session)) {
+      return NextResponse.json({ received: true, ignored: "other_store" });
+    }
     let fulfillmentResult: Record<string, unknown> | null = null;
     if (event.type === "checkout.session.completed" && event.data.object.payment_status === "paid") {
       await completeJourney(event.data.object);
