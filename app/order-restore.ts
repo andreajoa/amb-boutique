@@ -27,6 +27,7 @@ export async function findPaidStripeSessionsForEmail(email: string) {
   });
   return list.data
     .filter((session) => session.payment_status === "paid" &&
+      session.metadata?.store === "AMB BOUTIQUE" &&
       session.customer_details?.email?.trim().toLowerCase() === normalized)
     .sort((a, b) => b.created - a.created);
 }
@@ -41,7 +42,7 @@ export async function restoreCompletedJourneyFromStripe(session: Stripe.Checkout
   const sql = getAnalyticsSql();
   const stripe = getStripe();
   const email = session.customer_details?.email?.trim().toLowerCase();
-  if (!sql || !stripe || !email || session.payment_status !== "paid") return null;
+  if (!sql || !stripe || !email || session.payment_status !== "paid" || session.metadata?.store !== "AMB BOUTIQUE") return null;
 
   const lines = await stripe.checkout.sessions.listLineItems(session.id, {
     limit: 100,
