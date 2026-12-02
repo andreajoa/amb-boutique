@@ -2975,3 +2975,10 @@ button { cursor: pointer; }
     transition: none !important;
   }
 }
+
+/* AMB e-gift card na sacola e no carrinho (01/12/2026) */
+.gift-card-entry .gift-card-applied { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 0; padding: 10px 12px; border: 1px solid var(--line); background: var(--cream); font-size: 12px; }
+.gift-card-entry .gift-card-applied button { min-width: 0; padding: 6px 0; background: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-size: 10px; letter-spacing: .08em; }
+.gift-card-entry small { display: block; margin-top: 6px; color: var(--muted); font-size: 11px; }
+.gift-card-entry input { font-size: 16px; letter-spacing: .06em; }
+@media (min-width: 700px) { .gift-card-entry input { font-size: 13px; } }

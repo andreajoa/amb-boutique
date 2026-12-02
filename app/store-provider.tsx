@@ -59,6 +59,10 @@ type StoreContextValue = {
   preferredCategories: string[];
   setMarket: (market: MarketCode) => void;
   setPromoCode: (code: string) => void;
+  /** AMB e-gift card aplicado à sacola: validado no servidor; o valor é reservado ao abrir o checkout. */
+  giftCard: AppliedGiftCard | null;
+  applyGiftCard: (code: string) => Promise<{ ok: boolean; error?: string }>;
+  removeGiftCard: () => void;
   setOrderNote: (note: string) => void;
   formatMoney: (valueUsd: number) => string;
   discount: ReturnType<typeof getDiscountState>;
@@ -82,7 +86,10 @@ type StoreContextValue = {
   isProductUsWarehouse: (slug: string) => boolean;
 };
 
+export type AppliedGiftCard = { code: string; last4: string; balanceUsd: number };
+
 const StoreContext = createContext<StoreContextValue | null>(null);
+const giftCardStorageKey = "amb-boutique-gift-card-v1";
 const storageKey = "amb-boutique-cart-v2";
 const marketStorageKey = "amb-boutique-market-v1";
 const promoStorageKey = "amb-boutique-promo-v1";
@@ -110,6 +117,7 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
   const [cartOpen, setCartOpen] = useState(false);
   const [market, setMarket] = useState<MarketCode>("US");
   const [promoCode, setPromoCodeState] = useState("");
+  const [giftCard, setGiftCard] = useState<AppliedGiftCard | null>(null);
   const [orderNote, setOrderNote] = useState("");
   const [visitorId, setVisitorId] = useState("");
   const [preferredCategories, setPreferredCategories] = useState<string[]>([]);
@@ -135,6 +143,10 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
         const savedMarket = window.localStorage.getItem(marketStorageKey);
         if (savedMarket && savedMarket in markets) setMarket(savedMarket as MarketCode);
         setPromoCodeState(window.localStorage.getItem(promoStorageKey) || "");
+        try {
+          const savedGift = JSON.parse(window.localStorage.getItem(giftCardStorageKey) || "null") as AppliedGiftCard | null;
+          if (savedGift?.code && typeof savedGift.balanceUsd === "number") setGiftCard(savedGift);
+        } catch { /* cartão salvo inválido: ignora */ }
 
         const sessionId = window.sessionStorage.getItem("amb-session-id") || createVisitorId();
         window.sessionStorage.setItem("amb-session-id", sessionId);
@@ -316,6 +328,25 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
     if (normalized) window.localStorage.setItem(promoStorageKey, normalized); else window.localStorage.removeItem(promoStorageKey);
   };
 
+  const applyGiftCard: StoreContextValue["applyGiftCard"] = async (code) => {
+    try {
+      const response = await fetch("/api/gift-cards/balance", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code }) });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) return { ok: false, error: result.error || "We couldn't check that gift card." };
+      if (!(result.balanceUsd > 0)) return { ok: false, error: "This gift card has no remaining balance." };
+      const applied = { code: String(result.code), last4: String(result.last4), balanceUsd: Number(result.balanceUsd) };
+      setGiftCard(applied);
+      try { window.localStorage.setItem(giftCardStorageKey, JSON.stringify(applied)); } catch { /* sem storage */ }
+      return { ok: true };
+    } catch {
+      return { ok: false, error: "We couldn't check that gift card. Please try again." };
+    }
+  };
+  const removeGiftCard = () => {
+    setGiftCard(null);
+    try { window.localStorage.removeItem(giftCardStorageKey); } catch { /* sem storage */ }
+  };
+
   const addItems: StoreContextValue["addItems"] = (entries) => {
     if (!entries.length) return;
     setCart((current) => entries.reduce<CartLine[]>((next, { product, options }) => {
@@ -380,7 +411,7 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
       const response = await fetch("/api/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ items: lines, market, promotionCode: promoCode, orderNote, visitorId, parentSessionId }),
+        body: JSON.stringify({ items: lines, market, promotionCode: promoCode, giftCardCode: parentSessionId ? undefined : giftCard?.code, orderNote, visitorId, parentSessionId }),
       });
       const result = await response.json();
       if (!response.ok || !result.clientSecret) throw new Error(result.error || "Checkout is not available yet.");
@@ -403,13 +434,15 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
   const clearCart = useCallback(() => {
     setCart([]);
     setPromoCodeState("");
+    setGiftCard(null);
+    try { window.localStorage.removeItem(giftCardStorageKey); } catch { /* sem storage */ }
     setOrderNote("");
     setCartOpen(false);
     window.localStorage.removeItem(storageKey);
     window.localStorage.removeItem(promoStorageKey);
   }, []);
   const closeCart = useCallback(() => setCartOpen(false), []);
-  const value = { catalog, cart, cartCount, cartTotal, estimatedTotal, cartOpen: drawerOpen, market, promoCode, visitorId, preferredCategories, setMarket, setPromoCode, setOrderNote, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, addItem, addItems, updateQuantity, removeItem, clearCart, recordProductView, trackEvent, openCart: () => { setCartOpen(true); trackEvent("cart_open", { valueUsd: estimatedTotal }); }, closeCart, checkout, buyNow, checkoutError, getProductPreparationNotice, getProductDeliveryWindow, isProductUsWarehouse };
+  const value = { catalog, cart, cartCount, cartTotal, estimatedTotal, cartOpen: drawerOpen, market, promoCode, visitorId, preferredCategories, setMarket, setPromoCode, giftCard, applyGiftCard, removeGiftCard, setOrderNote, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, addItem, addItems, updateQuantity, removeItem, clearCart, recordProductView, trackEvent, openCart: () => { setCartOpen(true); trackEvent("cart_open", { valueUsd: estimatedTotal }); }, closeCart, checkout, buyNow, checkoutError, getProductPreparationNotice, getProductDeliveryWindow, isProductUsWarehouse };
   return <StoreContext.Provider value={value}>{children}<CartDrawer catalog={catalog} /></StoreContext.Provider>;
 }
 
@@ -524,8 +557,9 @@ function CartDrawer({ catalog }: { catalog: Product[] }) {
         {upsell && upsellPercent > 0 && <div className="cart-upsell"><p>ONE-TIME CART OFFER</p><strong>Complete the look and save {upsellPercent.toFixed(upsellPercent % 1 ? 1 : 0)}%</strong><div><div className={`upsell-thumb sheet-${upsell.sheet} q${upsell.quadrant}`} style={upsell.images?.[0] ? { backgroundImage: `url(${upsell.images[0]})`, backgroundSize: "contain", backgroundPosition: "center", backgroundRepeat: "no-repeat", backgroundColor: "#f5efe5" } : undefined}/><span><strong>{upsell.name}</strong><small><del>{formatMoney(upsell.price)}</del> {formatMoney(upsell.price * (1 - upsellPercent / 100))}</small></span><button type="button" onClick={() => addItem(upsell, { size: upsell.shoeVariants?.[0]?.sizes?.[0] || upsell.sizes?.[0] || "One Size", color: upsell.colorNames?.[0] || "Selected", heelHeightCm: upsell.shoeVariants?.[0]?.heelHeightCm || upsell.heelHeightCm, quantity: 1, offer: "cart-bump" })}>Add offer</button></div><small>Margin verified. Discounts never stack; the best eligible offer wins.</small></div>}
         <div className="shipping-progress"><span>{market === "US" ? (shippingGap ? `You’re ${formatMoney(shippingGap)} away from complimentary U.S. shipping.` : "You’ve unlocked complimentary U.S. shipping.") : `Tracked delivery to ${markets[market].country} is calculated at checkout.`}</span>{market === "US" && <i><b style={{ width: `${Math.min(100, (cartTotal / US_FREE_SHIPPING_THRESHOLD_USD) * 100)}%` }}/></i>}</div>
         <div className="promo-entry"><label htmlFor="cart-code">Offer code</label><div><input id="cart-code" value={promoCode} onChange={(event) => setPromoCode(event.target.value)} placeholder="Enter code"/><button type="button">{promoCode ? "Applied" : "Apply"}</button></div>{promoCode && <small>{promoCode} is ready. The single best eligible discount will be used.</small>}</div>
+        <GiftCardEntry idPrefix="drawer" />
         <label className="order-note">Add a note to your order<textarea rows={2} onChange={(event) => setOrderNote(event.target.value)}/></label>
-        <div className="cart-totals"><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><p><span>Shipping</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href="/holiday" onClick={closeCart}>Shop eligible {discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}</div>
+        <div className="cart-totals"><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><GiftCardTotals estimatedTotalUsd={estimatedTotal} /><p><span>Shipping</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href="/holiday" onClick={closeCart}>Shop eligible {discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}</div>
         <CartSaveBag />
         <Link className="view-bag" href="/cart" onClick={closeCart}>View Bag</Link>
         <button className="checkout-button" type="button" onClick={checkout}>Secure Checkout</button>
@@ -534,4 +568,41 @@ function CartDrawer({ catalog }: { catalog: Product[] }) {
       </> : <div className="empty-cart"><h2>Your bag is empty</h2><p>Discover something beautiful from the latest AMB edit.</p><Link className="button dark" href="/collections" onClick={closeCart}>Start Shopping</Link></div>}
     </aside>
   </div>;
+}
+
+/** Campo do e-gift card na sacola e no carrinho. O saldo é conferido no servidor; o valor só é reservado no checkout. */
+export function GiftCardEntry({ idPrefix }: { idPrefix: string }) {
+  const { giftCard, applyGiftCard, removeGiftCard, formatMoney } = useStore();
+  const [code, setCode] = useState("");
+  const [state, setState] = useState<"idle" | "checking">("idle");
+  const [error, setError] = useState("");
+  if (giftCard) return <div className="promo-entry gift-card-entry" data-gift-card>
+    <label>Gift card</label>
+    <p className="gift-card-applied"><span>Gift card ending <b>{giftCard.last4}</b> · balance {formatMoney(giftCard.balanceUsd)}</span><button type="button" onClick={removeGiftCard}>Remove</button></p>
+    <small>Applied to your pieces at secure checkout. Any remaining balance stays on the card.</small>
+  </div>;
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!code.trim()) return;
+    setState("checking"); setError("");
+    const result = await applyGiftCard(code);
+    setState("idle");
+    if (!result.ok) setError(result.error || "Please check the code.");
+    else setCode("");
+  }
+  return <form className="promo-entry gift-card-entry" onSubmit={submit} data-gift-card>
+    <label htmlFor={`${idPrefix}-gift-card`}>Gift card</label>
+    <div><input id={`${idPrefix}-gift-card`} value={code} onChange={(event) => setCode(event.target.value.toUpperCase())} placeholder="AMB-XXXX-XXXX-XXXX" autoComplete="off" autoCapitalize="characters" spellCheck={false} inputMode="text"/><button type="submit" disabled={state === "checking"}>{state === "checking" ? "Checking…" : "Apply"}</button></div>
+    {error && <p className="form-message error" role="alert">{error}</p>}
+  </form>;
+}
+
+export function GiftCardTotals({ estimatedTotalUsd }: { estimatedTotalUsd: number }) {
+  const { giftCard, formatMoney } = useStore();
+  if (!giftCard) return null;
+  const applied = Math.min(giftCard.balanceUsd, estimatedTotalUsd);
+  return <>
+    <p className="discount-line"><span>Gift card ending {giftCard.last4}</span><strong>−{formatMoney(applied)}</strong></p>
+    <p><span>To pay before shipping</span><strong>{formatMoney(Math.max(0, estimatedTotalUsd - applied))}</strong></p>
+  </>;
 }

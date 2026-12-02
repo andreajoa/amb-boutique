@@ -5,6 +5,7 @@ import { GA4Purchase, type GA4PurchasePayload } from "../../ga4-purchase";
 import { PostPurchaseOffer } from "../../post-purchase-offer";
 import { getStripe } from "../../stripe-server";
 import { OrderComplete } from "../order-complete";
+import { captureGiftCardHold } from "../../gift-cards/store";
 
 export const metadata: Metadata = { title: "Order Confirmed", robots: { index: false, follow: false } };
 
@@ -18,7 +19,10 @@ async function getConfirmation(sessionId?: string) {
       expand: ["line_items.data.price.product"],
     });
     if (session.metadata?.store !== "AMB BOUTIQUE") return null;
-    const confirmed = session.payment_status === "paid";
+    // no_payment_required = pedido pago inteiro com gift card.
+    const confirmed = session.payment_status === "paid" || session.payment_status === "no_payment_required";
+    // O webhook captura o gift card; aqui é a segunda garantia (idempotente).
+    if (confirmed && session.metadata?.gift_card_hold) await captureGiftCardHold(session.metadata.gift_card_hold).catch(() => undefined);
     const processing = session.status === "complete" && !confirmed;
 
     const purchaseItems = (session.line_items?.data || []).map((line) => {

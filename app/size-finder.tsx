@@ -19,6 +19,7 @@ import {
 } from "./fit-engine";
 import { useFitProfile } from "./fit-profile";
 import { useStore } from "./store-provider";
+import { useHolidayWindow } from "./holiday-window/holiday-menu";
 
 export type SizeFinderTab = "profile" | "proportion" | "mirror";
 
@@ -131,6 +132,7 @@ export function SizeFinder({
   // Local Color & Tone Mirror state (never uploaded anywhere!)
   const [mirrorUrl, setMirrorUrl] = useState<string | null>(null);
   const [lighting, setLighting] = useState<(typeof LIGHTING_PRESETS)[number]["key"]>("daylight");
+  const holidayWindow = useHolidayWindow();
   const mirrorUrlRef = useRef<string | null>(null);
 
   const openWithTab = (targetTab: SizeFinderTab) => {
@@ -604,7 +606,7 @@ export function SizeFinder({
                       className={lighting === preset.key ? "active" : ""}
                       onClick={() => setLighting(preset.key)}
                     >
-                      {preset.label}
+                      {holidayWindow && preset.key === "daylight" ? "Natural Daylight" : preset.label}
                     </button>
                   ))}
                 </div>

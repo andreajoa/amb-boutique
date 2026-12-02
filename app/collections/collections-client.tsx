@@ -6,6 +6,7 @@ import { Footer, Header, ProductCard, type ProductCardProduct } from "../compone
 import type { Product } from "../data";
 import { useStore } from "../store-provider";
 import { NewsletterForm } from "../newsletter-form";
+import { CollectionHero } from "../holiday-window/holiday-collection-hero";
 
 export type CollectionProduct = ProductCardProduct & {
   category: Product["category"];
@@ -124,7 +125,7 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
   return (
     <main>
       <Header />
-      <section className="collection-hero"><div><p>{eyebrow}</p><h1>{title}</h1><span>{subtitle}</span></div></section>
+      <CollectionHero eyebrow={eyebrow} title={title} subtitle={subtitle} />
       {notice && <p className="collection-notice shell" role="note">{notice}</p>}
       {signup && <section className="collection-signup shell" aria-label="Black Friday early access"><p>Early access on November 19: join the list and we email your code.</p><NewsletterForm /></section>}
       <nav className="collection-tabs" aria-label="Product categories">

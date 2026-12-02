@@ -10,6 +10,7 @@ import { useStore } from "./store-provider";
 import { useSavedItems } from "./saved-items";
 import { NewsletterForm } from "./newsletter-form";
 import { PaymentMarks } from "./payment-marks";
+import { HolidayDesktopNav, HolidayMobileTiles, useHolidayWindow } from "./holiday-window/holiday-menu";
 
 const SHOE_ATLAS_PRODUCT_COUNT = 27;
 
@@ -123,6 +124,8 @@ export function Header() {
   const { openCart, cartCount, market, setMarket, formatMoney } = useStore();
   const blackFriday = isBlackFriday();
   const holidayLabel = blackFriday ? "Black Friday" : "Holiday Edit";
+  // Layout de fim de ano até 01/01/2027; em 02/01 o menu atual (abaixo) volta sozinho.
+  const holidayWindow = useHolidayWindow();
   return (
     <>
       <div className="announcement">
@@ -141,11 +144,13 @@ export function Header() {
       </div>
       <header className="site-header">
         <div className="header-main shell">
-          <details className="mobile-menu">
+          <details className={`mobile-menu${holidayWindow ? " hw-holiday" : ""}`}>
             <summary aria-label="Open menu">☰</summary>
             <div>
+              {holidayWindow && <HolidayMobileTiles />}
               <Link href="/">Home</Link>
               <Link className="sale-nav" href="/holiday" suppressHydrationWarning>{holidayLabel}</Link>
+              {holidayWindow && <Link href="/gift-cards">E-Gift Cards</Link>}
               <Link href="/collections/new-in">New In</Link>
               <Link href="/fit-finder">Fit Studio</Link>
               <Link href="/collections/dresses">Dresses</Link>
@@ -170,7 +175,7 @@ export function Header() {
             <button aria-label="Shopping bag" className="bag-button" onClick={openCart}><Icon name="bag" /><span>{cartCount}</span></button>
           </div>
         </div>
-        <nav className="desktop-nav" aria-label="Main navigation">
+        {holidayWindow ? <HolidayDesktopNav /> : <nav className="desktop-nav" aria-label="Main navigation">
           <Link href="/">Home</Link>
           <Link className="sale-nav" href="/holiday" suppressHydrationWarning>{holidayLabel}</Link>
           <Link href="/collections/new-in">New In</Link>
@@ -188,7 +193,7 @@ export function Header() {
           <Link className="sale-nav" href="/sale">Sale</Link>
           <Link href="/fit-finder">Fit Studio</Link>
           <Link href="/about">Our Story</Link>
-        </nav>
+        </nav>}
       </header>
     </>
   );
@@ -222,14 +227,16 @@ export function ProductCard({ product, compact = false }: { product: ProductCard
 }
 
 export function Footer() {
+  // Layout de fim de ano (até 01/01/2027): sem menção à cidade, pedido do André. Em 02/01 o texto atual volta.
+  const holidayWindow = useHolidayWindow();
   return (
     <footer className="footer" id="about">
       <div className="footer-grid shell">
-        <div><Link className="footer-logo" href="/">AMB BOUTIQUE</Link><p>Contemporary women’s style, thoughtfully curated in San Diego by founder Ana Paula Maciel.</p><p className="location">San Diego, California</p></div>
+        <div><Link className="footer-logo" href="/">AMB BOUTIQUE</Link>{holidayWindow ? <p>Contemporary women’s style, thoughtfully curated by founder Ana Paula Maciel.</p> : <><p>Contemporary women’s style, thoughtfully curated in San Diego by founder Ana Paula Maciel.</p><p className="location">San Diego, California</p></>}</div>
         <div><h3>Shop</h3><Link href="/collections/new-in">New In</Link><Link href="/collections/dresses">Dresses</Link><Link href="/collections/tops-blouses">Tops & Blouses</Link><Link href="/collections/sets">Matching Sets</Link><Link href="/collections/rompers-playsuits">Rompers & Playsuits</Link><Link href="/collections/skirts">Skirts</Link><Link href="/collections/pants">Pants & Trousers</Link><Link href="/collections/shorts">Shorts</Link><Link href="/collections/bags">Bags</Link><Link href="/collections/shoes">Shoes</Link><Link href="/collections/heels">Heels</Link></div>
-        <div><h3>Customer Care</h3><Link href="/fit-finder">Fit Studio</Link><Link href="/contact">Contact Us</Link><Link href="/shipping">Shipping</Link><Link href="/returns">Returns</Link><Link href="/size-guide">Size Guide</Link><Link href="/faq">FAQ</Link><Link href="/track-order">Track an Order</Link></div>
+        <div><h3>Customer Care</h3><Link href="/fit-finder">Fit Studio</Link><Link href="/contact">Contact Us</Link><Link href="/shipping">Shipping</Link><Link href="/returns">Returns</Link><Link href="/size-guide">Size Guide</Link><Link href="/faq">FAQ</Link><Link href="/track-order">Track an Order</Link><Link href="/gift-cards">E-Gift Cards</Link></div>
         <div><h3>About & Legal</h3><Link href="/about">Our Story</Link><Link href="/journal">Journal</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/cookies">Cookie Preferences</Link><Link href="/accessibility">Accessibility</Link></div>
-        <div><h3>Stay in the know</h3><p>New arrivals, private offers and notes from San Diego.</p><NewsletterForm compact/><a href="mailto:info@ambboutique.online">info@ambboutique.online</a></div>
+        <div><h3>Stay in the know</h3><p>{holidayWindow ? "New arrivals, private offers and style notes." : "New arrivals, private offers and notes from San Diego."}</p><NewsletterForm compact/><a href="mailto:info@ambboutique.online">info@ambboutique.online</a></div>
       </div>
       <div className="footer-bottom shell"><span>© 2026 AMB BOUTIQUE</span><span>USD · CAD · GBP · AUD · NZD</span><span><PaymentMarks compact/></span></div>
     </footer>

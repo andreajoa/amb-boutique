@@ -6,12 +6,14 @@ import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
 import { FIRST_ORDER_CODE, markets } from "./commerce";
 import { useStore } from "./store-provider";
 import { isSocialInApp } from "./social-in-app";
+import { useHolidayWindow } from "./holiday-window/holiday-menu";
 
 const dismissedKey = "amb-welcome-offer-v1";
 const consentKey = "amb-cookie-consent-v1";
 
 export function MarketingPopup() {
   const { market, visitorId, setPromoCode } = useStore();
+  const holidayWindow = useHolidayWindow();
   const pathname = usePathname();
   const [visible, setVisible] = useState(false);
   const [pending, setPending] = useState(false);
@@ -115,10 +117,10 @@ export function MarketingPopup() {
     <button className="welcome-backdrop" onClick={close} aria-label="Close welcome offer"/>
     <section className="welcome-popup" ref={popupRef}>
       <button className="welcome-close" type="button" onClick={close} aria-label="Close welcome offer" ref={closeRef}>×</button>
-      <div className="welcome-image" role="img" aria-label="AMB BOUTIQUE coastal fashion editorial"/>
+      {holidayWindow ? <HolidayWelcomeVideo onShop={close}/> : <div className="welcome-image" role="img" aria-label="AMB BOUTIQUE coastal fashion editorial"/>}
       <div className="welcome-copy">
-        <p>WELCOME TO AMB</p>
-        <h2 id="welcome-title">Your first look deserves something special.</h2>
+        <p>{holidayWindow ? "THE HOLIDAY EDIT · WELCOME TO AMB" : "WELCOME TO AMB"}</p>
+        <h2 id="welcome-title">{holidayWindow ? "Your holiday look deserves something special." : "Your first look deserves something special."}</h2>
         <span>Enjoy 10% off your first full-price order, plus early access to new AMB edits.</span>
         {unlocked ? <div className="unlocked-code"><small>YOUR PRIVATE CODE</small><strong>{FIRST_ORDER_CODE}</strong><button type="button" onClick={() => { setPromoCode(FIRST_ORDER_CODE); close(); }}>Apply & Shop</button></div> : <form onSubmit={submit}>
           <label>Email address<input name="email" type="email" autoComplete="email" required placeholder="you@example.com"/></label>
@@ -131,5 +133,33 @@ export function MarketingPopup() {
         <small>One offer per customer. Best eligible discount applies; offers do not stack. See <Link href="/terms">terms</Link> and <Link href="/privacy">privacy</Link>.</small>
       </div>
     </section>
+  </div>;
+}
+
+/** Até 01/01/2027: no lugar da foto, a modelo de paetês em vídeo (loop mudo, toca inline no iPhone e no Android). Em 02/01 volta a foto padrão. */
+function HolidayWelcomeVideo({ onShop }: { onShop: () => void }) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true; video.defaultMuted = true;
+    video.setAttribute("muted", ""); video.setAttribute("playsinline", ""); video.setAttribute("webkit-playsinline", "");
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    const play = () => { void video.play().catch(() => undefined); };
+    play();
+    // Modo economia do iPhone bloqueia autoplay: o primeiro toque em qualquer lugar do pop-up já inicia o vídeo.
+    window.addEventListener("touchstart", play, { once: true, passive: true });
+    window.addEventListener("pointerdown", play, { once: true });
+    return () => { window.removeEventListener("touchstart", play); window.removeEventListener("pointerdown", play); };
+  }, []);
+  return <div className="welcome-media">
+    <video ref={videoRef} src="/holiday/auralie.mp4" poster="/holiday/poster-auralie.webp" muted loop playsInline autoPlay preload="auto" disablePictureInPicture disableRemotePlayback aria-hidden="true" tabIndex={-1}/>
+    <svg className="welcome-media-lights" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q100 34 200 10 T400 8"/>{[22, 64, 106, 150, 196, 240, 284, 326, 370].map((x, i) => <circle key={x} cx={x} cy={i % 2 ? 22 : 15} r="3"/>)}</svg>
+    <div className="welcome-media-tag">
+      <small>NEW YEAR&apos;S EVE</small>
+      <strong>Auralie Open-Back Sequin Mini</strong>
+      <Link href="/products/auralie-open-back-sequin-mini-dress-smoked-bronze" onClick={onShop}>Shop the dress</Link>
+    </div>
   </div>;
 }
