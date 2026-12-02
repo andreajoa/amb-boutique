@@ -103,8 +103,9 @@ export function isUsWarehouseProduct(windows?: ProductDeliveryWindows | null): b
 }
 
 /**
- * Converts a linked supplier transit estimate (calendar days) into a customer-safe window
- * with a realistic safety buffer so fast suppliers clearly stand out while packages still arrive early.
+ * Shows a linked supplier's transit estimate (calendar days) exactly as the supplier quotes it.
+ * (The extra 2–4 day safety margin was removed on Dec 2, 2026 at the owner's request: payouts now
+ * arrive the next day, so the order is paid to the supplier and dispatched right away.)
  * Falls back transparently to AMB's market business-day table when unlinked.
  */
 export function resolveCustomerDeliveryWindow(
@@ -115,8 +116,7 @@ export function resolveCustomerDeliveryWindow(
   const shipsFromUs = Boolean(market === "US" && clean?.usWarehouse);
   if (clean && clean.minDays >= 1 && clean.maxDays >= 1) {
     const transitMin = Math.max(2, Math.min(45, clean.minDays));
-    const safetyBuffer = transitMin <= 7 ? 2 : transitMin <= 15 ? 3 : 4;
-    const transitMax = Math.min(55, Math.max(clean.maxDays, transitMin + safetyBuffer));
+    const transitMax = Math.min(55, Math.max(clean.maxDays, transitMin));
     const prepMin = ORDER_PROCESSING_BUFFER_DAYS;
     const prepMax = ORDER_PROCESSING_BUFFER_DAYS;
     const totalMinDays = prepMin + transitMin;
@@ -134,7 +134,7 @@ export function resolveCustomerDeliveryWindow(
       isSupplierLinked: true,
       isFast,
       shipsFromUs,
-      windowLabel: `${totalMinDays}–${totalMaxDays} days`,
+      windowLabel: totalMinDays === totalMaxDays ? `${totalMinDays} days` : `${totalMinDays}–${totalMaxDays} days`,
     };
   }
 
