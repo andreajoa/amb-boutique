@@ -30,6 +30,8 @@ export type AmbOrderEmailDetails = {
   total: number;
   deliveryMinBusinessDays: number;
   deliveryMaxBusinessDays: number;
+  /** Arrival window fixed at checkout ("Dec 19 – 23"); preferred over the generic business-day table. */
+  deliveryRangeLabel?: string;
   preparationNotice?: string;
 };
 
@@ -484,7 +486,7 @@ function renderOrderConfirmationEmail(options: {
           <div style="background:#f5efe5;padding:22px 24px;margin-bottom:26px">
             <div style="font-size:10px;letter-spacing:.14em;font-weight:700;margin-bottom:8px">DELIVERY</div>
             ${details.preparationNotice && !details.items.some((item) => item.preparationNotice) ? `<p style="font-size:12px;line-height:1.7;color:#4e4943">${escapeHtml(details.preparationNotice)}</p>` : ""}
-            <div style="font-size:13px;line-height:1.7;color:#4e4943">${hasPreparation ? "Estimated transit after preparation and dispatch" : "Estimated delivery window"}: <strong>${details.deliveryMinBusinessDays}–${details.deliveryMaxBusinessDays} business days</strong>. Tracking will be sent separately when it becomes available.</div>
+            <div style="font-size:13px;line-height:1.7;color:#4e4943">${details.deliveryRangeLabel ? `Estimated arrival: <strong>${escapeHtml(details.deliveryRangeLabel)}</strong>` : `${hasPreparation ? "Estimated transit after preparation and dispatch" : "Estimated delivery window"}: <strong>${details.deliveryMinBusinessDays}–${details.deliveryMaxBusinessDays} business days</strong>`}. Tracking will be sent separately when it becomes available.</div>
           </div>
 
           <p style="margin:0;font-size:13px;line-height:1.75;color:#6b655e">Need help with your order? Email <a href="mailto:info@ambboutique.online" style="color:#171512">info@ambboutique.online</a>.</p>

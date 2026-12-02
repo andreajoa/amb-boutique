@@ -2,6 +2,7 @@ import "server-only";
 import type Stripe from "stripe";
 import { getAnalyticsSql, jsonForDatabase } from "../analytics/db";
 import { deliveryWindows, isMarketCode } from "../commerce";
+import { formatDeliveryRange } from "../fit-engine";
 import { checkoutRecoveryCampaigns, postPurchaseFollowUpCampaigns } from "./campaigns";
 import { cancelContactRecoveryEmails, cancelJourneyEmails, hasPurchased, scheduleEmailSequence, scheduleRecoverySequence, sendAmbEmail } from "./send";
 import { createJourneyToken } from "./journey-token";
@@ -260,6 +261,10 @@ export async function completeJourney(session: Stripe.Checkout.Session) {
       total: (session.amount_total || 0) / 100,
       deliveryMinBusinessDays: delivery.min,
       deliveryMaxBusinessDays: delivery.max,
+      // Dates fixed at checkout: the same window the product page, bag and Stripe showed.
+      ...(session.metadata?.delivery_min_date && session.metadata?.delivery_max_date
+        ? { deliveryRangeLabel: formatDeliveryRange(session.metadata.delivery_min_date, session.metadata.delivery_max_date) }
+        : {}),
       ...(session.metadata?.preparation_notice ? { preparationNotice: session.metadata.preparation_notice } : {}),
     };
 

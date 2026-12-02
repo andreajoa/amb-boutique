@@ -8,6 +8,7 @@ import {
   type AmbTrackingSnapshot,
 } from "./fulfillment-tracking";
 import { trackingEventIso, trackingEventTime } from "./tracking-time";
+import { formatDeliveryRange } from "./fit-engine";
 
 // One description of an order's delivery, rendered by both the tracking page
 // and the tracking e-mail, so the customer sees the same thing in both places.
@@ -51,6 +52,10 @@ export function buildTrackingView(snapshot: AmbTrackingSnapshot) {
     const tb = trackingEventTime(b.eventDate);
     return (Number.isFinite(tb) ? tb : 0) - (Number.isFinite(ta) ? ta : 0);
   });
+  // The window promised at checkout wins, so tracking never shows a date different from the order.
+  const promisedArrival = snapshot.promised_min_date && snapshot.promised_max_date
+    ? formatDeliveryRange(snapshot.promised_min_date, snapshot.promised_max_date)
+    : "";
   const dispatched = Boolean(snapshot.shipped_at ||
     ["SHIPPED", "DELIVERED"].includes(snapshot.fulfillment_status) ||
     ["SHIPPED", "IN_TRANSIT", "CUSTOMS", "OUT_FOR_DELIVERY", "DELIVERED"].includes(phase));
@@ -63,7 +68,8 @@ export function buildTrackingView(snapshot: AmbTrackingSnapshot) {
     headline,
     latestEvent,
     latestDetail,
-    estimatedDelivery: phase !== "DELIVERED" ? trackingEventIso(snapshot.estimated_delivery_at) : null,
+    estimatedArrivalLabel: phase !== "DELIVERED" && promisedArrival ? promisedArrival : null,
+    estimatedDelivery: phase !== "DELIVERED" && !promisedArrival ? trackingEventIso(snapshot.estimated_delivery_at) : null,
     orderReference: snapshot.session_id.slice(-10).toUpperCase(),
     trackingCode: snapshot.tracking_code,
     deliveryService: "AMB Boutique Delivery",

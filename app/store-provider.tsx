@@ -9,6 +9,7 @@ import { getPreparationNotice } from "./product-fulfillment";
 import { sanitizeDeliveryWindowsMap, type DeliveryWindowsMap, type SupplierDeliveryWindow } from "./product-delivery-shared";
 import { FIRST_ORDER_CODE, formatMarketPrice, getDiscountState, MarketCode, markets, US_FREE_SHIPPING_THRESHOLD_USD } from "./commerce";
 import { CartRewards } from "./cart-rewards";
+import { estimateOrderDelivery, type OrderDeliveryEstimate } from "./fit-engine";
 import { rankRecommendations } from "./recommendations";
 import { approvedOfferPercent } from "./offer-ceiling";
 
@@ -86,6 +87,8 @@ type StoreContextValue = {
   getProductPreparationNotice: (slug: string) => string | undefined;
   getProductDeliveryWindow: (slug: string, marketOverride?: MarketCode) => SupplierDeliveryWindow | undefined;
   isProductUsWarehouse: (slug: string) => boolean;
+  /** Arrival window for the whole bag: same calculation and dates as the product page and Stripe checkout. */
+  cartDelivery: OrderDeliveryEstimate | null;
 };
 
 export type AppliedGiftCard = { code: string; last4: string; balanceUsd: number };
@@ -146,6 +149,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [hydrated, setHydrated] = useState(false);
   const [serverQuote, setServerQuote] = useState<ServerCartQuote | null>(null);
   const [deliveryWindowsBySlug, setDeliveryWindowsBySlug] = useState<DeliveryWindowsMap>({});
+  const [deliveryWindowsReady, setDeliveryWindowsReady] = useState(false);
   const [renderNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -246,6 +250,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       .then((data: { ok?: boolean; windows?: unknown } | null) => {
         if (!data?.ok || !data.windows) return;
         setDeliveryWindowsBySlug(sanitizeDeliveryWindowsMap(data.windows));
+        setDeliveryWindowsReady(true);
       })
       .catch(() => undefined);
     return () => controller.abort();
@@ -464,7 +469,17 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     window.localStorage.removeItem(promoStorageKey);
   }, []);
   const closeCart = useCallback(() => setCartOpen(false), []);
-  const value = { catalog, catalogReady, cart, cartCount, cartTotal, estimatedTotal, cartOpen: drawerOpen, market, promoCode, visitorId, preferredCategories, setMarket, setPromoCode, giftCard, applyGiftCard, removeGiftCard, setOrderNote, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, addItem, addItems, updateQuantity, removeItem, clearCart, recordProductView, trackEvent, openCart: () => { setCartOpen(true); trackEvent("cart_open", { valueUsd: estimatedTotal }); }, closeCart, checkout, buyNow, checkoutError, getProductPreparationNotice, getProductDeliveryWindow, isProductUsWarehouse };
+  // Only shown once the supplier windows and the full catalogue are loaded, so it never differs from checkout.
+  const cartDelivery = useMemo(
+    () => (deliveryWindowsReady && catalogReady && cart.length
+      ? estimateOrderDelivery(market, cart.map((line) => ({
+        preparationNotice: getPreparationNotice(catalogBySlug.get(line.slug)),
+        supplierWindow: deliveryWindowsBySlug[line.slug]?.[market],
+      })))
+      : null),
+    [deliveryWindowsReady, catalogReady, cart, market, catalogBySlug, deliveryWindowsBySlug],
+  );
+  const value = { catalog, catalogReady, cart, cartCount, cartTotal, estimatedTotal, cartOpen: drawerOpen, market, promoCode, visitorId, preferredCategories, setMarket, setPromoCode, giftCard, applyGiftCard, removeGiftCard, setOrderNote, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, addItem, addItems, updateQuantity, removeItem, clearCart, recordProductView, trackEvent, openCart: () => { setCartOpen(true); trackEvent("cart_open", { valueUsd: estimatedTotal }); }, closeCart, checkout, buyNow, checkoutError, getProductPreparationNotice, getProductDeliveryWindow, isProductUsWarehouse, cartDelivery };
   return <StoreContext.Provider value={value}>{children}<CartDrawer catalog={catalog} /></StoreContext.Provider>;
 }
 
@@ -591,6 +606,7 @@ function CartDrawer({ catalog }: { catalog: Product[] }) {
         <div className="promo-entry"><label htmlFor="cart-code">Offer code</label><div><input id="cart-code" value={promoCode} onChange={(event) => setPromoCode(event.target.value)} placeholder="Enter code"/><button type="button">{promoCode ? "Applied" : "Apply"}</button></div>{promoCode && <small>{promoCode} is ready. The single best eligible discount will be used.</small>}</div>
         <GiftCardEntry idPrefix="drawer" />
         <label className="order-note">Add a note to your order<textarea rows={2} onChange={(event) => setOrderNote(event.target.value)}/></label>
+        <CartArrival />
         <div className="cart-totals"><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><GiftCardTotals estimatedTotalUsd={estimatedTotal} /><p><span>Shipping</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href="/holiday" onClick={closeCart}>Shop eligible {discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}</div>
         <CartSaveBag />
         <Link className="view-bag" href="/cart" onClick={closeCart}>View Bag</Link>
@@ -600,6 +616,13 @@ function CartDrawer({ catalog }: { catalog: Product[] }) {
       </> : <div className="empty-cart"><h2>Your bag is empty</h2><p>Discover something beautiful from the latest AMB edit.</p><Link className="button dark" href="/collections" onClick={closeCart}>Start Shopping</Link></div>}
     </aside>
   </div>;
+}
+
+/** Data estimada de chegada da sacola inteira — a mesma que o checkout da Stripe e o e-mail do pedido mostram. */
+export function CartArrival({ className = "cart-arrival" }: { className?: string }) {
+  const { cartDelivery } = useStore();
+  if (!cartDelivery) return null;
+  return <p className={className} data-cart-arrival suppressHydrationWarning>Estimated arrival <strong>{cartDelivery.rangeLabel}</strong></p>;
 }
 
 /** Campo do e-gift card na sacola e no carrinho. O saldo é conferido no servidor; o valor só é reservado no checkout. */

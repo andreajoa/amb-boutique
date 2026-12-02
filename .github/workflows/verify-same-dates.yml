@@ -1,0 +1,42 @@
+name: Verify same delivery dates everywhere (temporary)
+on:
+  push:
+    branches: [fix/same-delivery-dates-everywhere]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Lint changed files
+        run: npx eslint $(git diff --name-only origin/main...HEAD -- 'app/*.ts' 'app/*.tsx' 'app/**/*.ts' 'app/**/*.tsx')
+      - name: Unit checks (product = order = email = tracking)
+        run: node ci-tmp/units.mjs
+      - name: All store tests, main vs this branch
+        run: |
+          TESTS=$(ls scripts/test-*.mjs)
+          run_all() { for t in $TESTS; do if timeout 300 node "$t" > /tmp/out.txt 2>&1; then echo "PASS $t"; else echo "FAIL $t :: $(grep -m1 -E 'AssertionError|Error' /tmp/out.txt | cut -c1-200)"; fi; done; }
+          echo "### this branch"; run_all | tee branch.txt
+          git stash -u -q && git checkout -q origin/main
+          echo "### main"; run_all | tee main.txt
+          git checkout -q - && git stash pop -q
+          echo "### regressions (pass on main, fail on branch):"
+          REG=0; for t in $TESTS; do grep -q "PASS $t" main.txt && grep -q "FAIL $t" branch.txt && echo "REGRESSION $t" && REG=1; done
+          exit $REG
+      - run: npm run build
+        env: { NODE_OPTIONS: "--max-old-space-size=6144" }
+      - name: Browser check with Stripe answered locally (no real payment)
+        run: |
+          npm i --no-save nock@13.5.6 playwright@1.49.1 >/dev/null 2>&1
+          npx playwright install --with-deps chromium >/dev/null 2>&1
+          STRIPE_SECRET_KEY=sk_test_mock NODE_OPTIONS="--require ./ci-tmp/mock-stripe.cjs" npx next start -p 3100 > start.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3100/ && break; sleep 2; done
+          node ci-tmp/e2e.mjs
+      - if: always()
+        run: tail -40 start.log || true

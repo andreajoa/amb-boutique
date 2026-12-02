@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Footer, Header, ProductCard } from "../components";
 import { FIRST_ORDER_CODE, getDiscountState, markets, US_FREE_SHIPPING_THRESHOLD_USD } from "../commerce";
-import { getCartLineThumbnail, GiftCardEntry, GiftCardTotals, useStore } from "../store-provider";
+import { CartArrival, getCartLineThumbnail, GiftCardEntry, GiftCardTotals, useStore } from "../store-provider";
 import { useSavedItems } from "../saved-items";
 import { rankRecommendations } from "../recommendations";
 import { holidayFontClass } from "./fonts";
@@ -103,6 +103,7 @@ export default function HolidayCart() {
             <div><span>{market === "US" ? "US delivery" : "Delivery"}</span><span>{market === "US" ? (shippingGap > 0 ? "From $9.95" : "Free") : "At checkout"}</span></div>
             <div className="total"><span>Estimated total</span><span>{formatMoney(estimatedTotal)}</span></div>
           </div>
+          <CartArrival className="hw-small hw-cart-arrival"/>
           <GiftCardTotals estimatedTotalUsd={estimatedTotal}/>
           <form className="hw-promo-f" onSubmit={(e) => { e.preventDefault(); applyCode(); }}>
             <label htmlFor="hw-cart-code" className="sr-only">Promo code</label>

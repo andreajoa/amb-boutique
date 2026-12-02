@@ -627,6 +627,50 @@ function formatCalendarDate(date: Date, includeMonth = true): string {
   });
 }
 
+function deliveryRangeLabels(minDate: Date, maxDate: Date) {
+  const sameMonth = minDate.getUTCMonth() === maxDate.getUTCMonth();
+  return {
+    rangeLabel: `${formatCalendarDate(minDate, true)} – ${formatCalendarDate(maxDate, !sameMonth)}`,
+    shortRangeLabel: sameMonth
+      ? `${formatCalendarDate(minDate, true)}–${formatCalendarDate(maxDate, false)}`
+      : `${formatCalendarDate(minDate, true)} – ${formatCalendarDate(maxDate, true)}`,
+  };
+}
+
+/**
+ * The one label for a stored arrival window ("Dec 19 – 23"). Product page, bag, checkout,
+ * confirmation email, tracking and dashboard all print dates through this, so they read identically.
+ */
+export function formatDeliveryRange(minDateIso: string, maxDateIso: string): string {
+  const minDate = new Date(`${minDateIso}T12:00:00Z`);
+  const maxDate = new Date(`${maxDateIso}T12:00:00Z`);
+  if (Number.isNaN(minDate.getTime()) || Number.isNaN(maxDate.getTime())) return "";
+  return deliveryRangeLabels(minDate, maxDate).rangeLabel;
+}
+
+export type OrderDeliveryEstimate = { minDateIso: string; maxDateIso: string; rangeLabel: string };
+
+/**
+ * Arrival window for a whole order: the same per-piece calculation as the product page,
+ * combined so the order is complete when the last piece arrives. A single-piece order
+ * returns exactly the product page dates.
+ */
+export function estimateOrderDelivery(
+  market: MarketCode,
+  items: Array<{ preparationNotice?: string; supplierWindow?: SupplierDeliveryWindow | null }>,
+  nowMs: number = Date.now(),
+): OrderDeliveryEstimate | null {
+  if (!items.length) return null;
+  let minDateIso = "";
+  let maxDateIso = "";
+  for (const item of items) {
+    const piece = estimateDeliveryWindow(market, { nowMs, preparationNotice: item.preparationNotice || undefined, supplierWindow: item.supplierWindow });
+    if (piece.minDateIso > minDateIso) minDateIso = piece.minDateIso;
+    if (piece.maxDateIso > maxDateIso) maxDateIso = piece.maxDateIso;
+  }
+  return { minDateIso, maxDateIso, rangeLabel: formatDeliveryRange(minDateIso, maxDateIso) };
+}
+
 export function estimateDeliveryWindow(
   market: MarketCode,
   options?: {
@@ -660,12 +704,7 @@ export function estimateDeliveryWindow(
     maxDate = addBusinessDaysUtc(maxAfterPrep.getTime(), resolved.transitMax);
   }
 
-  const sameMonth = minDate.getUTCMonth() === maxDate.getUTCMonth();
-
-  const rangeLabel = `${formatCalendarDate(minDate, true)} – ${formatCalendarDate(maxDate, !sameMonth)}`;
-  const shortRangeLabel = sameMonth
-    ? `${formatCalendarDate(minDate, true)}–${formatCalendarDate(maxDate, false)}`
-    : `${formatCalendarDate(minDate, true)} – ${formatCalendarDate(maxDate, true)}`;
+  const { rangeLabel, shortRangeLabel } = deliveryRangeLabels(minDate, maxDate);
 
   const result: DeliveryDateEstimate = {
     market,

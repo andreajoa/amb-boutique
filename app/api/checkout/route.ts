@@ -4,6 +4,8 @@ import { products } from "../../data";
 import { productForSize } from "../../product-pricing";
 import { stockForSize } from "../../product-inventory";
 import { getPreparationNotice } from "../../product-fulfillment";
+import { getProductDeliveryWindows } from "../../product-delivery";
+import { estimateOrderDelivery } from "../../fit-engine";
 import { resolveShoeProductSlug } from "../../shoe-products";
 import { generatedProducts } from "../../generated-products";
 import { convertFromUsd, isMarketCode, markets } from "../../commerce";
@@ -81,6 +83,12 @@ export async function POST(request: NextRequest) {
     }
     const preparationNotices = [...new Set(normalized.flatMap((item) => item.preparationNotice ? [item.preparationNotice] : []))];
     const hasPreparation = preparationNotices.length > 0;
+    // Same per-piece calculation as the product page and the bag, so every place shows the same dates.
+    const supplierWindows = await Promise.all(normalized.map((item) => getProductDeliveryWindows(item.product.slug).catch(() => undefined)));
+    const orderDelivery = estimateOrderDelivery(market, normalized.map((item, index) => ({
+      preparationNotice: item.preparationNotice,
+      supplierWindow: supplierWindows[index]?.[market],
+    })));
     const pricing = calculateCartOfferPricing(
       normalized.map((item) => ({
         product: item.product,
@@ -158,8 +166,8 @@ export async function POST(request: NextRequest) {
       shipping_rate_data: {
         type: "fixed_amount",
         fixed_amount: { amount: Math.round(convertFromUsd(quote.amountUsd, market) * 100), currency: markets[market].currency.toLowerCase() },
-        display_name: quote.label,
-        ...(!hasPreparation ? { delivery_estimate: { minimum: { unit: "business_day" as const, value: quote.minBusinessDays }, maximum: { unit: "business_day" as const, value: quote.maxBusinessDays } } } : {}),
+        display_name: orderDelivery ? `${quote.label} · Estimated arrival ${orderDelivery.rangeLabel}` : quote.label,
+        ...(!orderDelivery && !hasPreparation ? { delivery_estimate: { minimum: { unit: "business_day" as const, value: quote.minBusinessDays }, maximum: { unit: "business_day" as const, value: quote.maxBusinessDays } } } : {}),
         metadata: { quote_id: quote.id, source: quote.source },
       },
     }));
@@ -185,9 +193,11 @@ export async function POST(request: NextRequest) {
       // 17/11/2026: link nativo de recuperação (recria o carrinho por 30 dias) para a sequência de abandono.
       after_expiration: { recovery: { enabled: true } },
       custom_text: {
-        shipping_address: { message: hasPreparation
-          ? "This order includes items with additional preparation time before dispatch. Check each item's preparation notice. Delivery time is additional."
-          : "Delivery estimates and duties vary by destination. Review the shipping details before completing your order." },
+        shipping_address: { message: orderDelivery
+          ? `Estimated arrival for this order: ${orderDelivery.rangeLabel}.${hasPreparation ? " Includes the extra preparation time shown on made-to-order pieces." : ""}`
+          : hasPreparation
+            ? "This order includes items with additional preparation time before dispatch. Check each item's preparation notice. Delivery time is additional."
+            : "Delivery estimates and duties vary by destination. Review the shipping details before completing your order." },
         submit: { message: "Your payment is encrypted and processed securely by Stripe." },
       },
       metadata: {
@@ -203,6 +213,7 @@ export async function POST(request: NextRequest) {
         visitor_id: (body.visitorId || "").slice(0, 100),
         order_note: (body.orderNote || "").slice(0, 450),
         ...(hasPreparation ? { preparation_notice: preparationNotices.join(" ").slice(0, 500) } : {}),
+        ...(orderDelivery ? { delivery_min_date: orderDelivery.minDateIso, delivery_max_date: orderDelivery.maxDateIso } : {}),
       },
     };
     // 17/11/2026: quem já deu o e-mail (pop-up, newsletter ou "salvar sacola") chega com ele preenchido no checkout.
@@ -279,7 +290,7 @@ export async function POST(request: NextRequest) {
           ...(item.preparationNotice ? { preparationNotice: item.preparationNotice } : {}),
         };
       }),
-      metadata: { orderType, requestedDiscountPercent: globalOffer.percent, ...(giftHold ? { giftCardAppliedUsd: giftHold.amountUsd, giftCardLast4: giftHold.last4 } : {}) },
+      metadata: { orderType, requestedDiscountPercent: globalOffer.percent, ...(orderDelivery ? { deliveryMinDate: orderDelivery.minDateIso, deliveryMaxDate: orderDelivery.maxDateIso } : {}), ...(giftHold ? { giftCardAppliedUsd: giftHold.amountUsd, giftCardLast4: giftHold.last4 } : {}) },
     }).catch((error) => console.error("AMB checkout journey persistence failed", {
       sessionId: session.id,
       error: error instanceof Error ? error.message : "unknown",

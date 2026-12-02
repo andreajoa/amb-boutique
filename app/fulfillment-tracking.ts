@@ -52,6 +52,9 @@ export type AmbTrackingSnapshot = {
   delivered_at: string | null;
   estimated_delivery_at: string | null;
   updated_at: string;
+  /** Arrival window fixed at checkout (YYYY-MM-DD), the same dates the product page, bag and Stripe showed. */
+  promised_min_date?: string | null;
+  promised_max_date?: string | null;
 };
 
 function trackingSecret() {
@@ -397,7 +400,9 @@ async function findTrackingSnapshot(email: string, reference: string) {
       t.shipped_at,
       t.delivered_at,
       t.estimated_delivery_at,
-      COALESCE(t.updated_at, j.updated_at) AS updated_at
+      COALESCE(t.updated_at, j.updated_at) AS updated_at,
+      j.metadata->>'deliveryMinDate' AS promised_min_date,
+      j.metadata->>'deliveryMaxDate' AS promised_max_date
     FROM amb_commerce_journeys j
     LEFT JOIN amb_fulfillment_tracking t ON t.session_id = j.stripe_session_id
     WHERE lower(j.email) = ${email}
@@ -563,7 +568,9 @@ export async function trackingLookupByEmailAndReference(email: string, reference
       `SELECT ${SNAPSHOT_COLUMNS_SQL} FROM amb_fulfillment_tracking WHERE session_id = $1 LIMIT 1`,
       [snapshot.session_id],
     ) as AmbTrackingSnapshot[];
-    return refreshed[0] ? { ...refreshed[0], purchasedItems } : enriched;
+    return refreshed[0]
+      ? { ...refreshed[0], promised_min_date: snapshot.promised_min_date, promised_max_date: snapshot.promised_max_date, purchasedItems }
+      : enriched;
   } catch (error) {
     console.error("AMB tracking sync failed", {
       orderReference: snapshot.session_id.slice(-10),

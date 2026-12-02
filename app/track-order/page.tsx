@@ -138,6 +138,11 @@ export default async function TrackOrderPage({ searchParams }: PageProps) {
                     {view.latestEvent.eventDate && <span style={{ color: "#756d65", fontSize: 13 }}><EventTime value={view.latestEvent.eventDate} /></span>}
                   </p>
                 )}
+                {view.estimatedArrivalLabel && (
+                  <p style={{ margin: "0 0 16px", fontSize: 14, color: "#171512" }}>
+                    Estimated arrival: <strong>{view.estimatedArrivalLabel}</strong>
+                  </p>
+                )}
                 {view.estimatedDelivery && (
                   <p style={{ margin: "0 0 16px", fontSize: 14, color: "#171512" }}>
                     Estimated delivery: <strong>by <LocalTime iso={view.estimatedDelivery} dateOnly /></strong>

@@ -116,6 +116,7 @@ export function renderAmbTrackingUpdateEmail(input: {
         <div style="font-size:11px;letter-spacing:.16em;font-weight:700;color:#9a755c">${escapeHtml(view.statusLabel)}</div>
         <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:32px;line-height:1.15;font-weight:500;margin:10px 0 12px;color:#171512">${escapeHtml(view.headline)}</h2>
         ${view.latestDetail || latestWhen ? `<p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#3f3a35">${escapeHtml(view.latestDetail)}${view.latestDetail && latestWhen ? " · " : ""}${latestWhen ? `<span style="color:#756d65;font-size:13px">${escapeHtml(latestWhen)}</span>` : ""}</p>` : ""}
+        ${view.estimatedArrivalLabel ? `<p style="margin:0 0 16px;font-size:14px;color:#171512">Estimated arrival: <strong>${escapeHtml(view.estimatedArrivalLabel)}</strong></p>` : ""}
         ${estimatedDelivery ? `<p style="margin:0 0 16px;font-size:14px;color:#171512">Estimated delivery: <strong>by ${escapeHtml(estimatedDelivery)}</strong></p>` : ""}
         <div style="font-size:13px;line-height:1.9;color:#5c554e">
           Order reference: <strong>${escapeHtml(view.orderReference)}</strong><br>
@@ -176,7 +177,7 @@ export function renderAmbTrackingUpdateEmail(input: {
   ${gmailAnnotations}
 </head>
 <body style="margin:0;padding:0;background-color:#f5efe5;color:#171512;font-family:Arial,Helvetica,sans-serif">
-  <div style="display:none;max-height:0;overflow:hidden;opacity:0">${escapeHtml(`${view.headline}${view.latestDetail ? ` · ${view.latestDetail}` : ""}${estimatedDelivery ? ` · Estimated delivery by ${estimatedDelivery}` : ""}`)}</div>
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0">${escapeHtml(`${view.headline}${view.latestDetail ? ` · ${view.latestDetail}` : ""}${view.estimatedArrivalLabel ? ` · Estimated arrival ${view.estimatedArrivalLabel}` : ""}${estimatedDelivery ? ` · Estimated delivery by ${estimatedDelivery}` : ""}`)}</div>
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" bgcolor="#f5efe5" style="width:100%;background-color:#f5efe5">
     <tr><td align="center" style="padding:32px 12px 44px">
       <table role="presentation" width="640" cellspacing="0" cellpadding="0" style="width:100%;max-width:640px">
@@ -229,6 +230,7 @@ export function renderAmbTrackingUpdateEmail(input: {
     view.statusLabel,
     view.headline,
     [view.latestDetail, latestWhen].filter(Boolean).join(" · "),
+    view.estimatedArrivalLabel ? `Estimated arrival: ${view.estimatedArrivalLabel}` : "",
     estimatedDelivery ? `Estimated delivery: by ${estimatedDelivery}` : "",
     `Order reference: ${view.orderReference}`,
     view.trackingCode ? `Tracking code: ${view.trackingCode}` : "",
