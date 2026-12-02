@@ -46,7 +46,7 @@ const COLOR_OPTIONS: ReadonlyArray<{ key: ColorPreference; label: string; swatch
 ];
 
 export function FitFinderClient() {
-  const { catalog, market, formatMoney, addItem, trackEvent, getProductDeliveryWindow } = useStore();
+  const { catalog, catalogReady, market, formatMoney, addItem, trackEvent, getProductDeliveryWindow } = useStore();
   const { profile: savedProfile, saveProfile } = useFitProfile();
 
   const [heightCm, setHeightCm] = useState<number>(() => savedProfile?.heightCm ?? DEFAULT_FIT_PROFILE.heightCm);
@@ -252,12 +252,12 @@ export function FitFinderClient() {
         <div className="section-heading">
           <div>
             <p>PERSONALIZED EDIT · {BODY_SHAPE_META[bodyShape].label.toUpperCase()} · {formatHeightImperial(heightCm)}</p>
-            <h2 id="fit-results-title">{matches.length} Flattering Matches Ready Now</h2>
+            <h2 id="fit-results-title">{catalogReady ? `${matches.length} Flattering Matches Ready Now` : "Finding your matches…"}</h2>
           </div>
           <span className="fit-best-cuts-note">Best cuts for you: {BODY_SHAPE_META[bodyShape].bestCuts}</span>
         </div>
 
-        {matches.length === 0 ? (
+        {!catalogReady ? null : matches.length === 0 ? (
           <div className="fit-empty-results">
             <p>No pieces matched all active filters together. Broaden color or length to see your strongest silhouette matches.</p>
             <button type="button" className="button dark" onClick={() => { setOccasion("all"); setLengthPref("any"); setColorPref("any"); }}>

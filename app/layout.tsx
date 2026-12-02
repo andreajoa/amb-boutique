@@ -13,30 +13,12 @@ import { StoryBubble } from "./story-bubble";
 import { AnalyticsTracker } from "./analytics-tracker";
 import { GA4EcommerceTracker } from "./ga4-ecommerce-tracker";
 import { AhrefsAnalytics } from "./ahrefs-analytics";
-import { products, type Product } from "./data";
-import { offerCeilingsFor } from "./profitability";
 import { PremiumInteractions } from "./premium-interactions";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://ambboutique.online";
 const googleAnalyticsId = "G-DWG9XEX8VS";
 const defaultTitle = "AMB BOUTIQUE | Women’s Dresses, Rompers & Fashion";
 const defaultDescription = "Shop women’s dresses, rompers, skirts, tops, knitwear, bags and heels curated in San Diego. Delivery to the US, Canada, UK, Australia & New Zealand.";
-
-function getStoreCatalog(): Product[] {
-  return products.map((product) => {
-    const storeProduct = { ...product };
-    delete storeProduct.description;
-    delete storeProduct.materials;
-    delete storeProduct.care;
-    delete storeProduct.garmentMeasurements;
-    delete storeProduct.stripePriceId;
-    delete storeProduct.vendor;
-    delete storeProduct.weightOz;
-    // The cart applies offers from these ceilings; costs never leave the server.
-    storeProduct.offerCeilingByPrice = offerCeilingsFor(product);
-    return storeProduct;
-  });
-}
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -109,8 +91,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const catalog = getStoreCatalog();
-
   return (
     <html lang="en" className={holidayWindowActive() ? `hw-season ${holidayFontClass}` : holidayFontClass}>
       <body>
@@ -141,10 +121,10 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
         <StructuredData />
-        <StoreProvider catalog={catalog}>
+        <StoreProvider>
           {children}
           <AnalyticsTracker />
-          <GA4EcommerceTracker catalog={catalog} />
+          <GA4EcommerceTracker />
           <AhrefsAnalytics />
           <ScrollReveal />
           <PremiumInteractions />

@@ -31,7 +31,7 @@ export function rankRecommendations(catalog: Product[], excludedSlugs: string[],
         + (complementaryCategories.includes(product.category) ? 30 : 0)
         + (preferredCategories.includes(product.category) ? 12 : 0)
         + (product.rating ? 4 : 0)
-        - index / 100,
+        - (product.catalogOrder ?? index) / 100,
     }))
     .sort((a, b) => b.score - a.score)
     .map((entry) => entry.product);

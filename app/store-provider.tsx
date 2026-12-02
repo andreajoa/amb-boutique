@@ -46,8 +46,10 @@ type AddEntry = { product: Product; options: AddOptions };
 type BehaviorEvent = "product_view" | "size_guide_open" | "add_to_cart" | "cart_open" | "style_look_add" | "checkout_start" | "checkout_error" | "save_item";
 
 type StoreContextValue = {
-  /** Browser-safe catalogue from the layout: no costs or supplier identity. */
+  /** Browser-safe catalogue (no costs or supplier identity), loaded from /api/store-catalog after the page renders. */
   catalog: Product[];
+  /** False until the full catalogue has arrived; lists built from it should wait instead of showing "empty". */
+  catalogReady: boolean;
   cart: CartLine[];
   cartCount: number;
   cartTotal: number;
@@ -110,8 +112,27 @@ export function useStore() {
   return value;
 }
 
-export function StoreProvider({ children, catalog }: { children: React.ReactNode; catalog: Product[] }) {
+const EMPTY_CATALOG: Product[] = [];
+
+export function StoreProvider({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const [catalog, setCatalog] = useState<Product[]>(EMPTY_CATALOG);
+  const [catalogReady, setCatalogReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    const load = (attempt: number) => {
+      fetch("/api/store-catalog")
+        .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
+        .then((data: unknown) => {
+          if (cancelled || !Array.isArray(data)) return;
+          setCatalog(data as Product[]);
+          setCatalogReady(true);
+        })
+        .catch(() => { if (!cancelled && attempt < 3) window.setTimeout(() => load(attempt + 1), 1500 * attempt); });
+    };
+    load(1);
+    return () => { cancelled = true; };
+  }, []);
   const router = useRouter();
   const [cart, setCart] = useState<CartLine[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
@@ -283,7 +304,8 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
         }
       }
       const discountedLineUsd = line.price * line.quantity * (1 - approvedPercent / 100);
-      const excluded = requestedPercent > 0 && approvedPercent === 0;
+      // Catalogue still loading: do not flag the line as excluded (the server quote decides).
+      const excluded = Boolean(product) && requestedPercent > 0 && approvedPercent === 0;
       if (excluded) hasIneligible = true;
       lines[line.id] = { approvedPercent, discountedLineUsd, excluded };
       total += discountedLineUsd;
@@ -442,8 +464,18 @@ export function StoreProvider({ children, catalog }: { children: React.ReactNode
     window.localStorage.removeItem(promoStorageKey);
   }, []);
   const closeCart = useCallback(() => setCartOpen(false), []);
-  const value = { catalog, cart, cartCount, cartTotal, estimatedTotal, cartOpen: drawerOpen, market, promoCode, visitorId, preferredCategories, setMarket, setPromoCode, giftCard, applyGiftCard, removeGiftCard, setOrderNote, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, addItem, addItems, updateQuantity, removeItem, clearCart, recordProductView, trackEvent, openCart: () => { setCartOpen(true); trackEvent("cart_open", { valueUsd: estimatedTotal }); }, closeCart, checkout, buyNow, checkoutError, getProductPreparationNotice, getProductDeliveryWindow, isProductUsWarehouse };
+  const value = { catalog, catalogReady, cart, cartCount, cartTotal, estimatedTotal, cartOpen: drawerOpen, market, promoCode, visitorId, preferredCategories, setMarket, setPromoCode, giftCard, applyGiftCard, removeGiftCard, setOrderNote, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, addItem, addItems, updateQuantity, removeItem, clearCart, recordProductView, trackEvent, openCart: () => { setCartOpen(true); trackEvent("cart_open", { valueUsd: estimatedTotal }); }, closeCart, checkout, buyNow, checkoutError, getProductPreparationNotice, getProductDeliveryWindow, isProductUsWarehouse };
   return <StoreContext.Provider value={value}>{children}<CartDrawer catalog={catalog} /></StoreContext.Provider>;
+}
+
+/**
+ * Product pages render recommendations on the server. Until the full catalogue
+ * arrives, children see only the server-picked items (same picks as the full list).
+ */
+export function CatalogSeed({ products, children }: { products: Product[]; children: React.ReactNode }) {
+  const parent = useStore();
+  const value = useMemo(() => (parent.catalogReady ? parent : { ...parent, catalog: products }), [parent, products]);
+  return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
 }
 
 export function getCartLineThumbnail(line: CartLine, product?: Product): { style?: CSSProperties; isSprite: boolean; hasImage: boolean } {
