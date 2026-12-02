@@ -9,9 +9,12 @@ import { resolveShoeProductSlug } from "../../shoe-products";
 import { getShippingQuotes } from "../../commerce";
 import { getMerchantAdditionalImages, getMerchantImage } from "../../merchant";
 import ProductDetail from "./product-detail";
+import HolidayProductDetail from "../../holiday-window/holiday-product";
+import { holidayWindowActive } from "../../holiday/window";
 import type { Metadata } from "next";
 
-export const revalidate = 1800;
+// 10 min: a página de fim de ano troca sozinha pela atual em 02/01/2027 sem novo deploy.
+export const revalidate = 600;
 
 const siteUrl = "https://ambboutique.online";
 const servedMarkets = ["US", "CA", "GB", "AU", "NZ"];
@@ -130,12 +133,17 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}/>
-    <ProductDetail
+    {holidayWindowActive() ? <HolidayProductDetail
       product={product}
       initialSize={query.size}
       initialHeelHeightCm={initialHeelHeightCm}
       initialDeliveryWindows={initialDeliveryWindows}
-    />
+    /> : <ProductDetail
+      product={product}
+      initialSize={query.size}
+      initialHeelHeightCm={initialHeelHeightCm}
+      initialDeliveryWindows={initialDeliveryWindows}
+    />}
   </>;
 }
 

@@ -3,6 +3,8 @@ import Script from "next/script";
 import "./globals.css";
 import "./heels.css";
 import { StoreProvider } from "./store-provider";
+import { holidayWindowActive } from "./holiday/window";
+import { holidayFontClass } from "./holiday-window/fonts";
 import { CookieConsent } from "./cookie-consent";
 import { StructuredData } from "./structured-data";
 import { ScrollReveal } from "./scroll-reveal";
@@ -110,7 +112,7 @@ export default function RootLayout({
   const catalog = getStoreCatalog();
 
   return (
-    <html lang="en">
+    <html lang="en" className={holidayWindowActive() ? `hw-season ${holidayFontClass}` : holidayFontClass}>
       <body>
         <Script id="google-analytics-bootstrap" strategy="afterInteractive">
           {`

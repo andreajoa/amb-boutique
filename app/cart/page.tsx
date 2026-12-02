@@ -4,9 +4,14 @@ import Link from "next/link";
 import { Footer, Header } from "../components";
 import { CartRewards } from "../cart-rewards";
 import { getCartLineThumbnail, GiftCardEntry, GiftCardTotals, useStore } from "../store-provider";
+import { useHolidayWindow } from "../holiday-window/holiday-menu";
+import HolidayCart from "../holiday-window/holiday-cart";
 
 export default function CartPage() {
   const { cart, cartTotal, estimatedTotal, effectiveDiscountUsd, discount, lineOffers, hasIneligibleOfferItems, market, promoCode, formatMoney, updateQuantity, removeItem, checkout, checkoutError, getProductPreparationNotice } = useStore();
+  const holidayWindow = useHolidayWindow();
+  // Até 01/01/2027: carrinho de fim de ano (prévia aprovada). Em 02/01 volta este carrinho.
+  if (holidayWindow) return <HolidayCart/>;
 
   return <main>
     <Header/>

@@ -1,6 +1,6 @@
 "use client";
 
-import type { CSSProperties } from "react";
+import { useEffect, type CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Product } from "./data";
@@ -126,6 +126,8 @@ export function Header() {
   const holidayLabel = blackFriday ? "Black Friday" : "Holiday Edit";
   // Layout de fim de ano até 01/01/2027; em 02/01 o menu atual (abaixo) volta sozinho.
   const holidayWindow = useHolidayWindow();
+  // Mantém a classe do layout de fim de ano no <html> certa mesmo em abas abertas na virada de 02/01/2027.
+  useEffect(() => { document.documentElement.classList.toggle("hw-season", holidayWindow); }, [holidayWindow]);
   return (
     <>
       <div className="announcement">

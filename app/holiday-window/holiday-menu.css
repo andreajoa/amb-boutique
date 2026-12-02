@@ -92,3 +92,78 @@
 }
 @media (max-width: 560px) and (max-height: 700px) { .welcome-media { height: 34vh; } }
 @media (prefers-reduced-motion: reduce) { .welcome-media-lights circle { animation: none; } }
+
+/* ===== Layout de fim de ano em toda a loja (classe hw-season no <html> até 01/01/2027) ===== */
+.hw-season {
+  --hw-night: #0c1d17; --hw-night-2: #13291f; --hw-glow: #f6dfae; --hw-gold: #c9a35d; --hw-gold-2: #e4c98f; --hw-berry: #821a2a;
+  --hw-cream: #faf6ef; --hw-stone: #f3efe8; --hw-ink: #15130f; --hw-soft: #6a645c; --hw-rule: #e7e1d7;
+}
+/* Cartões de produto (coleções, sugestões, carrinho) no formato da prévia */
+.hw-season .product-card { display: flex; flex-direction: column; font-family: var(--font-holiday-sans), "Helvetica Neue", Arial, sans-serif; }
+.hw-season .product-photo, .hw-season .product-card.compact .product-photo { height: auto; aspect-ratio: 3 / 4; background-color: var(--hw-stone); }
+.hw-season .product-card-image { object-fit: cover; object-position: center 18%; background: var(--hw-stone); transition: transform 1.2s cubic-bezier(.2,.6,.2,1); }
+.hw-season .product-photo:hover .product-card-image { transform: scale(1.03); }
+.hw-season :is([data-product-slug*="bag"], [data-product-slug*="heel"], [data-product-slug*="sandal"], [data-product-slug*="pump"], [data-product-slug*="mule"], [data-product-slug*="shoe"], [data-product-slug*="clutch"]) .product-card-image { object-fit: contain; padding: 10%; mix-blend-mode: multiply; }
+.hw-season .product-badge { left: 12px; top: 12px; background: #fff; color: var(--hw-ink); padding: 5px 9px; font-size: 10px; letter-spacing: .16em; }
+.hw-season .product-badge.dark { background: var(--hw-night); color: var(--hw-glow); }
+.hw-season .quick-shop { left: 10px; right: 10px; height: 44px; background: rgba(255,255,255,.95); font-size: 11px; letter-spacing: .18em; font-weight: 500; color: var(--hw-ink); }
+.hw-season .product-photo:hover .quick-shop { bottom: 10px; }
+.hw-season .product-meta { text-align: left; padding: 12px 0 8px; min-height: 0; display: grid; gap: 6px; }
+.hw-season .product-meta > a { font-size: 14px; line-height: 1.4; color: var(--hw-ink); }
+.hw-season .product-meta .price-row { justify-content: flex-start; gap: 8px; font-size: 14px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.hw-season .product-meta .sale-price { color: var(--hw-berry); }
+.hw-season .product-meta del { color: var(--hw-soft); font-weight: 400; }
+.hw-season .product-meta .swatches { justify-content: flex-start; gap: 6px; }
+.hw-season .product-meta .swatches span { width: 14px; height: 14px; border: 1px solid var(--hw-rule); box-shadow: inset 0 0 0 2px #fff; }
+.hw-season .product-meta .stars { text-align: left; color: var(--hw-gold); }
+.hw-season .product-origin-tag { text-align: left; }
+.hw-season .product-grid { gap: 40px 18px; }
+
+/* Página de coleção */
+.hw-season .collection-notice { background: var(--hw-cream); border-color: var(--hw-rule); color: var(--hw-ink); font-family: var(--font-holiday-sans), sans-serif; }
+.hw-season .collection-tabs { height: auto; min-height: 64px; gap: 8px; padding: 12px max(16px, env(safe-area-inset-left, 0px)); background: #fff; border-bottom: 1px solid var(--hw-rule); justify-content: safe center; scrollbar-width: none; font-family: var(--font-holiday-sans), sans-serif; }
+.hw-season .collection-tabs::-webkit-scrollbar { display: none; }
+.hw-season .collection-tabs button { flex: none; border: 1px solid var(--hw-rule); border-radius: 999px; padding: 10px 18px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--hw-ink); transition: background .2s, color .2s, border-color .2s; }
+.hw-season .collection-tabs button:hover { border-color: var(--hw-ink); }
+.hw-season .collection-tabs button.active { border: 1px solid var(--hw-ink); background: var(--hw-ink); color: #fff; }
+.hw-season .collection-shell { font-family: var(--font-holiday-sans), sans-serif; }
+.hw-season .collection-toolbar { border-color: var(--hw-rule); }
+.hw-season .collection-toolbar p { font-size: 13px; letter-spacing: .04em; }
+.hw-season .filter-button, .hw-season .sort-select select, .hw-season .us-filter-button { height: 46px; border-color: var(--hw-rule); font: inherit; font-size: 13px; color: var(--hw-ink); }
+.hw-season .filter-button.active, .hw-season .us-filter-button.active { background: var(--hw-night); color: var(--hw-glow); border-color: var(--hw-night); }
+.hw-season .filter-panel { background: var(--hw-cream); border-color: var(--hw-rule); }
+.hw-season .filter-panel input { accent-color: var(--hw-ink); }
+.hw-season .load-more-button { height: 50px; font-family: var(--font-holiday-sans), sans-serif; font-size: 12px; letter-spacing: .18em; font-weight: 500; }
+.hw-season .results-count { color: var(--hw-soft); font-family: var(--font-holiday-sans), sans-serif; }
+.hw-season .collection-explore > p { color: var(--hw-berry); font-family: var(--font-holiday-sans), sans-serif; letter-spacing: .24em; font-size: 11px; }
+.hw-season .collection-explore h2 { font-family: var(--font-holiday-display), Georgia, serif; font-weight: 400; }
+.hw-season .collection-explore a > span { font-family: var(--font-holiday-display), Georgia, serif; font-weight: 400; }
+.hw-season .collection-empty h2 { font-family: var(--font-holiday-display), Georgia, serif; font-weight: 400; }
+.hw-coll-band { margin: 56px auto 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; font-family: var(--font-holiday-sans), sans-serif; }
+.hw-coll-band a { position: relative; overflow: hidden; display: grid; gap: 6px; align-content: center; min-height: 170px; padding: 28px; color: #f7f0e2; background: radial-gradient(100% 90% at 20% 0%, #13291f, #0c1d17 70%); }
+.hw-coll-band a:nth-child(2) { background: radial-gradient(100% 90% at 20% 0%, #9a2536, #821a2a 70%); }
+.hw-coll-band small { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: #e4c98f; font-weight: 600; }
+.hw-coll-band strong { font-family: var(--font-holiday-display), Georgia, serif; font-weight: 400; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; }
+.hw-coll-band span { font-size: 14px; color: #e6dcc8; }
+.hw-coll-band em { justify-self: start; margin-top: 8px; font-style: normal; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; border-bottom: 1px solid currentColor; padding-bottom: 2px; color: #f6dfae; }
+
+/* Gaveta do carrinho */
+.hw-season .cart-drawer { font-family: var(--font-holiday-sans), sans-serif; }
+.hw-season .cart-head strong { font-family: var(--font-holiday-display), Georgia, serif; font-weight: 400; font-size: 24px; }
+.hw-season .cart-rewards { background: var(--hw-night); color: #f7f0e2; border: 0; }
+.hw-season .cart-rewards > p { color: var(--hw-gold-2); }
+.hw-season .cart-rewards strong { color: var(--hw-glow); }
+.hw-season .cart-rewards small, .hw-season .cart-rewards .reward-labels { color: #c9c0ad; }
+.hw-season .cart-rewards .reward-track { background: rgba(255,255,255,.14); }
+.hw-season .cart-rewards .reward-track i { background: linear-gradient(90deg, var(--hw-gold), var(--hw-glow)); }
+.hw-season .checkout-button { background: var(--hw-ink); }
+.hw-season .view-bag { border-color: var(--hw-ink); }
+
+@media (max-width: 720px) {
+  .hw-season .collection-tabs { justify-content: flex-start; }
+  .hw-season .product-grid { gap: 30px 10px; }
+  .hw-season .product-meta > a { font-size: 13px; }
+  .hw-season .quick-shop { display: none; }
+  .hw-coll-band { grid-template-columns: 1fr; margin-top: 40px; }
+  .hw-coll-band a { min-height: 140px; padding: 22px; }
+}

@@ -6,7 +6,7 @@ import { Footer, Header, ProductCard, type ProductCardProduct } from "../compone
 import type { Product } from "../data";
 import { useStore } from "../store-provider";
 import { NewsletterForm } from "../newsletter-form";
-import { CollectionHero } from "../holiday-window/holiday-collection-hero";
+import { CollectionHero, HolidayCollectionBand } from "../holiday-window/holiday-collection-hero";
 
 export type CollectionProduct = ProductCardProduct & {
   category: Product["category"];
@@ -157,6 +157,7 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
         {visibleProducts.length ? <div className="product-grid filterable-grid" ref={gridRef}>{visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}</div> : <div className="collection-empty" role="status"><h2>No pieces match these filters.</h2><p>Clear the filters to return to the complete AMB edit.</p><button type="button" className="button dark" onClick={clearFilters}>Clear filters</button></div>}
         <p className="results-count">Showing {visibleProducts.length} of {filtered.length} matching pieces.</p>
         {visibleProducts.length < filtered.length && <button type="button" className="load-more-button" onClick={() => setVisibleCount((count) => Math.min(count + PAGE_SIZE, filtered.length))} data-track="collection-load-more">Load more</button>}
+      <HolidayCollectionBand />
       </section>
 
       <section className="collection-explore shell" data-reveal><p>SHOP BY MOOD</p><h2>Explore the Collections</h2><div><Link href="/collections/tops-blouses" className="category-one q2"><span>Tops & Blouses<small>Everyday, elevated</small></span></Link><Link href="/collections/dresses" className="category-one q1"><span>Dresses<small>Made for the moment</small></span></Link><Link href="/collections/heels" className="category-one q3"><span>Heels<small>The finishing touch</small></span></Link></div></section>
