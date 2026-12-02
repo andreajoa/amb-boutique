@@ -124,7 +124,8 @@ for (const [slug,color,size,amount] of [
 ]) {
   cases.push({name:slug+' preserves the confirmed 3x price despite client tampering',items:[{slug,size,color,quantity:1,price:0.01}],expected:200,expectedUnitAmount:amount});
 }
-for (const [slug,color] of [['sorelia-draped-halter-mini-dress-red','Red'],['cerelia-lace-corset-mini-dress-white','White'],['cerelia-lace-corset-mini-dress-black','Black'],['cerelia-lace-corset-mini-dress-red','Red']]) {
+// Cerelia White/Black/Red were published with proven costs in #105.
+for (const [slug,color] of [['sorelia-draped-halter-mini-dress-red','Red']]) {
   cases.push({name:slug+' remains held and cannot be purchased',items:[{slug,size:'S',color,quantity:1}],expected:400});
 }
 cases.push({name:'Cerelia literal native XS old is not plain XS',items:[{slug:'cerelia-lace-corset-mini-dress-gray',size:'XS',color:'Gray',quantity:1}],expected:400});
