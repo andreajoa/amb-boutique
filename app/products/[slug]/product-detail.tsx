@@ -91,9 +91,11 @@ export default function ProductDetail({
   const deliveryLine = `Order today → estimated arrival ${deliveryEstimate.rangeLabel}`;
   const prepSummary = preparationNotice
     ? "Extended preparation applies · "
-    : deliveryEstimate.isSupplierLinked
-      ? `Includes ${deliveryEstimate.prepMinDays}-day order preparation · Estimate, not a guarantee · `
-      : `Prepared within ${deliveryEstimate.prepMinDays} days · Estimate after dispatch, not a guarantee · `;
+    : deliveryEstimate.prepMinDays <= 0
+      ? "Estimate, not a guarantee · "
+      : deliveryEstimate.isSupplierLinked
+        ? `Includes ${deliveryEstimate.prepMinDays}-day order preparation · Estimate, not a guarantee · `
+        : `Prepared within ${deliveryEstimate.prepMinDays} days · Estimate after dispatch, not a guarantee · `;
   const completeLook = useMemo(() => createCompleteLook(product, products, preferredCategories), [product, products, preferredCategories]);
 
   const spriteCount = product.gallerySprite ? product.gallerySprite.columns * product.gallerySprite.rows : 0;
@@ -298,7 +300,7 @@ export default function ProductDetail({
             <details open><summary>Details</summary><p>{product.materials || "Designed for repeat wear with a timeless silhouette, thoughtful seaming and an easy feel."}</p></details>
             <details><summary>Size & Fit</summary>{isShoe ? <ShoeSizeGuide compact/> : <p>Use the available sizes and garment measurements shown for this product. Our size guide includes US, CA, UK, AU and NZ conversions.</p>}</details>
             <details><summary>Product Care</summary><p>{product.care || "Follow the care label attached to the item to preserve color, shape and finish."}</p></details>
-            <details><summary>Shipping & Returns</summary>{preparationNotice && <p>{preparationNotice}</p>}<p>{deliveryEstimate.isSupplierLinked ? `Estimated total delivery for this piece to ${marketCountry}: ${deliveryEstimate.windowLabel} (includes ${deliveryEstimate.prepMinDays}-day order preparation before dispatch). ` : `Orders are prepared within ${deliveryEstimate.prepMinDays} days before dispatch. `}Standard regional transit estimates: United States and Canada 12–18 business days · United Kingdom 10–21 · Australia and New Zealand 12–21. Estimates, not guarantees. <Link href="/shipping">Shipping details</Link> · <Link href="/returns">Return policy</Link></p></details>
+            <details><summary>Shipping & Returns</summary>{preparationNotice && <p>{preparationNotice}</p>}<p>{deliveryEstimate.isSupplierLinked ? `Estimated total delivery for this piece to ${marketCountry}: ${deliveryEstimate.windowLabel}${deliveryEstimate.prepMinDays > 0 ? ` (includes ${deliveryEstimate.prepMinDays}-day order preparation before dispatch)` : ""}. ` : deliveryEstimate.prepMinDays > 0 ? `Orders are prepared within ${deliveryEstimate.prepMinDays} days before dispatch. ` : ""}Standard regional transit estimates: United States and Canada 12–18 business days · United Kingdom 10–21 · Australia and New Zealand 12–21. Estimates, not guarantees. <Link href="/shipping">Shipping details</Link> · <Link href="/returns">Return policy</Link></p></details>
           </div>
           <p className="trust-line" data-ask-us>Questions about fit or shipping? DM us on Instagram <a href="https://www.instagram.com/ambb.outique/" target="_blank" rel="noopener noreferrer">@ambb.outique</a> or email <a href="mailto:info@ambboutique.online">info@ambboutique.online</a></p>
           <div className="product-help"><Link href="/contact">Contact us</Link><HolidayAwareLocation /></div>

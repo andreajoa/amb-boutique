@@ -640,7 +640,7 @@ export function estimateDeliveryWindow(
   const resolved = resolveCustomerDeliveryWindow(market, options?.supplierWindow);
   const country = markets[market]?.country || "United States";
 
-  // Standard order preparation includes the 5-day processing buffer; extended prep overrides if longer
+  // Standard orders carry no extra processing buffer; an extended preparation notice (made to order) adds its own days
   const prepText = options?.preparationNotice || "";
   const extraPrepMatch = prepText.match(/(\d+)\s*(?:to|–|-)\s*(\d+)\s*business days/i);
   const prepMin = extraPrepMatch ? Math.max(resolved.prepMin, Number(extraPrepMatch[1])) : prepText ? Math.max(resolved.prepMin, 5) : resolved.prepMin;
