@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Footer, Header } from "../components";
 import { CartRewards } from "../cart-rewards";
-import { getCartLineThumbnail, GiftCardEntry, GiftCardTotals, useStore } from "../store-provider";
+import { CartArrival, getCartLineThumbnail, GiftCardEntry, GiftCardTotals, useStore } from "../store-provider";
 import { useHolidayWindow } from "../holiday-window/holiday-menu";
 import HolidayCart from "../holiday-window/holiday-cart";
 
@@ -28,7 +28,7 @@ export default function CartPage() {
             <strong>{formatMoney(line.price * line.quantity)}</strong>
           </article>;
         })}</div>
-        <aside className="order-summary"><h2>Order Summary</h2><CartRewards subtotalUsd={cartTotal} market={market} promoCode={promoCode}/><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p className="summary-total"><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><GiftCardTotals estimatedTotalUsd={estimatedTotal}/><GiftCardEntry idPrefix="cart"/><p><span>Shipping</span><span>Calculated at checkout</span></p><p><span>Estimated taxes</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href="/holiday">Shop eligible {discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}<button type="button" className="checkout-button" onClick={checkout}>Secure Checkout</button>{checkoutError && <p className="form-message error" role="alert">{checkoutError}</p>}<small>Secure payments · 30-day return requests</small></aside>
+        <aside className="order-summary"><h2>Order Summary</h2><CartRewards subtotalUsd={cartTotal} market={market} promoCode={promoCode}/><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p className="summary-total"><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><GiftCardTotals estimatedTotalUsd={estimatedTotal}/><GiftCardEntry idPrefix="cart"/><p><span>Shipping</span><span>Calculated at checkout</span></p><CartArrival/><p><span>Estimated taxes</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href="/holiday">Shop eligible {discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}<button type="button" className="checkout-button" onClick={checkout}>Secure Checkout</button>{checkoutError && <p className="form-message error" role="alert">{checkoutError}</p>}<small>Secure payments · 30-day return requests</small></aside>
       </div> : <div className="empty-cart page-empty"><h2>Your bag is waiting.</h2><p>Explore the newest AMB silhouettes and finishing touches.</p><Link href="/collections" className="button dark">Shop New Arrivals</Link></div>}
     </section>
     <Footer/>

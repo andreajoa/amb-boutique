@@ -2982,3 +2982,8 @@ button { cursor: pointer; }
 .gift-card-entry small { display: block; margin-top: 6px; color: var(--muted); font-size: 11px; }
 .gift-card-entry input { font-size: 16px; letter-spacing: .06em; }
 @media (min-width: 700px) { .gift-card-entry input { font-size: 13px; } }
+
+/* Bag arrival window: same dates as the product page, checkout and order email (02/12/2026). */
+.cart-arrival { margin: 10px 0 14px; font-size: 13px; line-height: 1.5; }
+.order-summary .cart-arrival { margin: 8px 0; }
+.hw-cart-arrival { margin: 10px 0 0; }
