@@ -41,6 +41,7 @@ export type Product = {
   packagingUsd?: number;
   minimumMarginPercent?: number;
   /** Optional sale-price floor, expressed as a multiple of confirmed landed cost. */
+  /** List price must be at least this × landed cost (checked at build). Not a floor for discounts. */
   minimumCostMultiplier?: number;
   sourceProductId?: string;
   sourceColor?: string;

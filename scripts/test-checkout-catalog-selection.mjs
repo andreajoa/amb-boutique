@@ -103,7 +103,7 @@ for (const [slug,color,size,amount] of [
 }
 cases.push({name:'Arlena omits non-native XL',items:[{slug:'arlena-cutout-halter-maxi-dress-black',size:'XL',color:'Black',quantity:1}],expected:400});
 cases.push({name:'Verdelle Green omits non-native XL',items:[{slug:'verdelle-lace-bodice-pleated-gown-green',size:'XL',color:'Green',quantity:1}],expected:400});
-cases.push({name:'Held Arlena Red cannot be purchased',items:[{slug:'arlena-cutout-halter-maxi-dress-red',size:'S',color:'Red',quantity:1}],expected:400});
+// Arlena Red was released for sale in #88 (covered by test-arlena-red-catalog-selection.mjs).
 cases.push({name:'Held Khaki gown cannot be purchased',items:[{slug:'verdelle-lace-bodice-pleated-gown-khaki',size:'S',color:'Khaki',quantity:1}],expected:400});
 cases.push({name:'Coffee XS cannot exceed its thirty-three unit cap',items:[{slug:'arlena-cutout-halter-maxi-dress-coffee',size:'XS',color:'Coffee',quantity:34}],expected:400});
 cases.push({name:'Verdelle welcome offer discounts 3x cost pricing',items:[{slug:'verdelle-lace-bodice-pleated-gown-green',size:'S',color:'Green',quantity:1}],promotionCode:'AMBWELCOME10',expected:200,listUnitAmount:18890});
@@ -124,7 +124,8 @@ for (const [slug,color,size,amount] of [
 ]) {
   cases.push({name:slug+' preserves the confirmed 3x price despite client tampering',items:[{slug,size,color,quantity:1,price:0.01}],expected:200,expectedUnitAmount:amount});
 }
-for (const [slug,color] of [['sorelia-draped-halter-mini-dress-red','Red'],['cerelia-lace-corset-mini-dress-white','White'],['cerelia-lace-corset-mini-dress-black','Black'],['cerelia-lace-corset-mini-dress-red','Red']]) {
+// Cerelia White/Black/Red were published with proven costs in #105.
+for (const [slug,color] of [['sorelia-draped-halter-mini-dress-red','Red']]) {
   cases.push({name:slug+' remains held and cannot be purchased',items:[{slug,size:'S',color,quantity:1}],expected:400});
 }
 cases.push({name:'Cerelia literal native XS old is not plain XS',items:[{slug:'cerelia-lace-corset-mini-dress-gray',size:'XS',color:'Gray',quantity:1}],expected:400});

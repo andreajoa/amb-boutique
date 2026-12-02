@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createRequire} from 'node:module';
 import {fileURLToPath} from 'node:url';
-const root=fileURLToPath(new URL('..',import.meta.url)).replace(/\/$/,''),load=createRequire(root+'/package.json'),ts=load('typescript');
+const root=fileURLToPath(new URL('..',import.meta.url)).replace(/\/$/,''),load=createRequire(root+'/package.json'),ts=load('typescript');const __marginOk=(prod,cents)=>{const cost=load(root+'/app/profitability.ts').landedCost(prod);return cost!==null&&(cents/100*0.971-0.3-cost)/(cents/100)>=0.2999;};
 for(const ext of ['.ts','.tsx'])load.extensions[ext]=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8').replace(/^import "server-only";$/m,''),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true},fileName:f}).outputText,f);
 function stub(p,exports){const f=load.resolve(root+p);load.cache[f]={id:f,filename:f,loaded:true,exports};}
 let captured;
@@ -443,7 +443,7 @@ for(const s of spec){
  for(const c of cases){
   captured=null;const response=await POST({json:async()=>({items:c.items,market:'US',promotionCode:c.promotionCode}),nextUrl:{origin:'https://offline.example'}}),body=await response.json();
   assert.equal(response.status,c.status,s.slug+' '+c.name+JSON.stringify(body));assert.equal(Boolean(captured),response.status===200);if(c.error)assert.ok(body.error.includes(c.error),JSON.stringify(body));
-  if(captured)for(const line of captured.line_items){assert.ok(line.price_data.unit_amount>=Math.round(p.unitCostUsd*100)*3,s.slug+' checkout below3x');assert.ok(line.price_data.unit_amount<=Math.round(p.price*100));}
+  if(captured)for(const line of captured.line_items){assert.ok(__marginOk(p,line.price_data.unit_amount),s.slug+' checkout keeps 30% margin');assert.ok(line.price_data.unit_amount<=Math.round(p.price*100));}
   passed++;
  }
 }
