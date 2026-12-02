@@ -10,8 +10,9 @@ export type SupplierDeliveryWindow = {
 export type ProductDeliveryWindows = Partial<Record<MarketCode, SupplierDeliveryWindow>>;
 export type DeliveryWindowsMap = Record<string, ProductDeliveryWindows>;
 
-// Includes the 5-day order processing and settlement cycle before supplier dispatch.
-export const ORDER_PROCESSING_BUFFER_DAYS = 5;
+// No extra processing buffer: customer dates are the supplier transit estimate (+ safety margin) counted from today.
+// (The 5-day payout buffer from #112 was removed on Dec 2, 2026 at the owner's request.)
+export const ORDER_PROCESSING_BUFFER_DAYS = 0;
 
 export type ResolvedCustomerDeliveryWindow = {
   transitMin: number;
