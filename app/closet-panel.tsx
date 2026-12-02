@@ -11,7 +11,7 @@ import { useStore } from "./store-provider";
 export function ClosetPanel() {
   const { profile, clearProfile } = useFitProfile();
   const { saved } = useSavedItems();
-  const { catalog, cartCount, openCart, formatMoney } = useStore();
+  const { catalog, catalogReady, cartCount, openCart, formatMoney } = useStore();
 
   const savedProducts = saved
     .map((slug) => catalog.find((item) => item.slug === slug))
@@ -79,14 +79,16 @@ export function ClosetPanel() {
         <div className="closet-card-head">
           <div>
             <p className="eyebrow">SAVED WARDROBE</p>
-            <h2>Saved Pieces ({savedProducts.length})</h2>
+            <h2>Saved Pieces ({catalogReady ? savedProducts.length : saved.length})</h2>
           </div>
           <Link className="button outline" href="/saved">
             {savedProducts.length >= 2 ? "Compare Side by Side" : "Open Saved"}
           </Link>
         </div>
 
-        {savedProducts.length > 0 ? (
+        {!catalogReady && saved.length ? (
+          <p className="closet-loading" aria-live="polite">Loading your saved pieces…</p>
+        ) : savedProducts.length > 0 ? (
           <div className="closet-saved-strip">
             {savedProducts.slice(0, 4).map((item) => {
               const img = getDirectProductImage(item, 0);

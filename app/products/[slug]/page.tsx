@@ -11,6 +11,8 @@ import { getMerchantAdditionalImages, getMerchantImage } from "../../merchant";
 import ProductDetail from "./product-detail";
 import HolidayProductDetail from "../../holiday-window/holiday-product";
 import { holidayWindowActive } from "../../holiday/window";
+import { CatalogSeed } from "../../store-provider";
+import { getProductPageSeed } from "../../store-catalog";
 import type { Metadata } from "next";
 
 // 10 min: a página de fim de ano troca sozinha pela atual em 02/01/2027 sem novo deploy.
@@ -133,6 +135,7 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}/>
+    <CatalogSeed products={getProductPageSeed(product.slug)}>
     {holidayWindowActive() ? <HolidayProductDetail
       product={product}
       initialSize={query.size}
@@ -144,6 +147,7 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
       initialHeelHeightCm={initialHeelHeightCm}
       initialDeliveryWindows={initialDeliveryWindows}
     />}
+    </CatalogSeed>
   </>;
 }
 

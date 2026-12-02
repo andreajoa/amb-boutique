@@ -108,6 +108,19 @@ export default function Home() {
   const newInCarouselProducts = selectNewInCarouselProducts();
   const finishingTouches = products.filter((product) => product.category === "Bags" || product.category === "Shoes").slice(0, 4);
   const bySlug = (slug: string) => storefrontReadyProducts.find((product) => product.slug === slug);
+  // "Your AMB Edit" shows the top 4 for the shopper's favourite categories. The
+  // top 4 of each category is enough to rank them exactly, without sending the
+  // whole catalogue in the HTML.
+  // Same score as rankRecommendations without preferences: rating bonus minus position.
+  const baseScore = (product: Product) => (product.rating ? 4 : 0) - (product.catalogOrder ?? 0) / 100;
+  const personalizedCandidates = Object.values(storefrontReadyProducts
+    .map((product, index) => ({ ...product, catalogOrder: index }))
+    .reduce<Record<string, Product[]>>((groups, product) => {
+      (groups[product.category] ||= []).push(product);
+      return groups;
+    }, {}))
+    .flatMap((group) => group.sort((a, b) => baseScore(b) - baseScore(a)).slice(0, 4))
+    .sort((a, b) => (a.catalogOrder ?? 0) - (b.catalogOrder ?? 0));
   const editorialLooks: EditorialLook[] = editorialFourLooks.looks.flatMap((entry) => {
     const product = bySlug(entry.slug) || products.find((item) => item.slug === entry.slug);
     const image = product?.images?.[0] || entry.image;
@@ -140,7 +153,7 @@ export default function Home() {
 
       <section className="section shell" data-reveal>
         <div className="section-heading"><div><p>CURATED FOR YOU</p><h2>Your AMB Edit</h2></div><Link href="/collections">View all</Link></div>
-        <PersonalizedProducts catalog={storefrontReadyProducts}/>
+        <PersonalizedProducts catalog={personalizedCandidates}/>
       </section>
 
       <section className="collection-tiles shell" data-reveal>

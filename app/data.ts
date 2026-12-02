@@ -24,6 +24,8 @@ export type Product = {
   quadrant: 1 | 2 | 3 | 4;
   colors: string[];
   rating?: number;
+  /** Position in the full store catalogue; set only on partial lists so recommendation ranking matches the full list. */
+  catalogOrder?: number;
   description?: string;
   materials?: string;
   care?: string;

@@ -51,9 +51,9 @@ function storedCartSnapshot() {
   }
 }
 
-export function GA4EcommerceTracker({ catalog }: { catalog: Product[] }) {
+export function GA4EcommerceTracker() {
   const pathname = usePathname();
-  const { cart, cartOpen, market, estimatedTotal, promoCode } = useStore();
+  const { cart, cartOpen, market, estimatedTotal, promoCode, catalog } = useStore();
   const [analyticsEnabled, setAnalyticsEnabled] = useState(false);
   const previousCart = useRef<Map<string, CartLine> | null>(null);
   const previousCartOpen = useRef(false);

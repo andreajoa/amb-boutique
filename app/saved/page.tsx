@@ -13,7 +13,7 @@ import { useStore } from "../store-provider";
 
 export default function SavedPage() {
   const { saved, toggle } = useSavedItems();
-  const { catalog: products, market, formatMoney, addItem, getProductDeliveryWindow } = useStore();
+  const { catalog: products, catalogReady, market, formatMoney, addItem, getProductDeliveryWindow } = useStore();
   const { profile } = useFitProfile();
 
   const items = useMemo(
@@ -165,7 +165,9 @@ export default function SavedPage() {
           </section>
         )}
 
-        {items.length ? (
+        {!catalogReady && saved.length ? (
+          <p className="saved-loading" aria-live="polite">Loading your saved pieces…</p>
+        ) : items.length ? (
           <div className="product-row">
             {items.map((product) => <ProductCard key={product.slug} product={product} compact />)}
           </div>
