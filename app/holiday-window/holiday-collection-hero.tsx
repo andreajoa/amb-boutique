@@ -47,3 +47,13 @@ export function CollectionHero({ eyebrow, title, subtitle }: { eyebrow: string; 
     </nav>
   </section>;
 }
+
+/** Faixa de promos reais de fim de ano no fim das coleções (some em 02/01/2027). */
+export function HolidayCollectionBand() {
+  const holidayWindow = useHolidayWindow();
+  if (!holidayWindow) return null;
+  return <div className="hw-coll-band shell">
+    <Link href="/gift-cards"><small>Last-minute gifting</small><strong>The AMB e-gift card</strong><span>From $25, delivered by email in minutes with your note.</span><em>Send a gift card</em></Link>
+    <Link href="/holiday"><small>Spend &amp; Save</small><strong>Up to 25% off</strong><span>5% from $100 up to 25% from $500, applied automatically at checkout.</span><em>Shop the holiday edit</em></Link>
+  </div>;
+}

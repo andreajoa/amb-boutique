@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Footer, Header, ProductCard } from "../../components";
 import { categoryPages, products } from "../../data";
-import { CollectionHero } from "../../holiday-window/holiday-collection-hero";
+import { CollectionHero, HolidayCollectionBand } from "../../holiday-window/holiday-collection-hero";
 
 // Layout de fim de ano até 01/01/2027: regenera de hora em hora para a troca de layout acontecer sozinha.
 export const revalidate = 3600;
@@ -87,7 +87,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
     <CollectionHero eyebrow="THE AMB EDIT" title={entry.title} subtitle={entry.description} />
     <section className="collection-shell shell">
       <div className="collection-toolbar"><p><strong>{selected.length}</strong> {selected.length === 1 ? "piece" : "pieces"}</p></div>
-      <div className="product-grid">{selected.map((product) => <ProductCard product={product} key={product.slug}/>)}</div>
+      <div className="product-grid">{selected.map((product) => <ProductCard product={product} key={product.slug}/>)}</div><HolidayCollectionBand />
     </section>
     <Footer/>
   </main>;
