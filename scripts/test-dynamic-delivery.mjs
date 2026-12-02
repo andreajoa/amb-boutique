@@ -41,7 +41,7 @@ const seed = JSON.parse(fs.readFileSync(path.resolve("imports/product-delivery-s
 
 const nov23 = Date.UTC(2026, 10, 23, 12); // Mon Nov 23, 2026
 
-// 1. Fast supplier (5 days), no buffer or margin -> exactly 5 days, Faster Delivery = true
+// 1. Fast supplier (5 days) -> range ending on the supplier date: 3-5 days, Faster Delivery = true
 const fast5 = fit.estimateDeliveryWindow("US", {
   nowMs: nov23,
   supplierWindow: { minDays: 5, maxDays: 5, source: "supplier-quote" },
@@ -51,10 +51,10 @@ assert.equal(fast5.isSupplierLinked, true);
 assert.equal(fast5.isFast, true);
 assert.equal(fast5.unit, "calendar");
 assert.equal(fast5.prepMinDays, 0);
-assert.equal(fast5.windowLabel, "5 days");
-assert.equal(fast5.minDateIso, "2026-11-28"); // Nov 23 + 5 transit
-assert.equal(fast5.maxDateIso, "2026-11-28"); // exactly the supplier quote
-assert.equal(fast5.rangeLabel, "Nov 28");
+assert.equal(fast5.windowLabel, "3–5 days");
+assert.equal(fast5.minDateIso, "2026-11-26"); // Nov 23 + 3
+assert.equal(fast5.maxDateIso, "2026-11-28"); // Nov 23 + 5 = supplier date, nothing added after it
+assert.equal(fast5.rangeLabel, "Nov 26 – 28");
 assert.equal(fast5.eventStatus, "on-time");
 assert.match(fast5.eventLabel, /10 days before Dec 8/);
 
@@ -72,15 +72,16 @@ assert.equal(med10.minDateIso, "2026-12-03"); // Nov 23 + 10
 assert.equal(med10.maxDateIso, "2026-12-06"); // Nov 23 + 13
 assert.equal(med10.eventStatus, "tight");
 
-// 3. Slow supplier (28 days) -> honestly shows exactly 28 days
+// 3. Slow supplier (28 days) -> 24-28 days, ending on the supplier date
 const slow28 = fit.estimateDeliveryWindow("US", {
   nowMs: nov23,
   supplierWindow: { minDays: 28, maxDays: 28, source: "supplier-quote" },
-  eventDateIso: "2026-12-20",
+  eventDateIso: "2026-12-16",
 });
 assert.equal(slow28.isSupplierLinked, true);
 assert.equal(slow28.isFast, false);
-assert.equal(slow28.windowLabel, "28 days");
+assert.equal(slow28.windowLabel, "24–28 days");
+assert.equal(slow28.maxDateIso, "2026-12-21"); // Nov 23 + 28
 assert.equal(slow28.eventStatus, "too-soon");
 
 // 4. Missing supplier window (null/undefined) -> seamless fallback to market business-day default
