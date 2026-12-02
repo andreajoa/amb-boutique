@@ -12,11 +12,12 @@ import { rankRecommendations } from "../../recommendations";
 import { getStripe } from "../../stripe-server";
 import { recordCheckoutJourney } from "../../email/commerce-lifecycle";
 import { getAnalyticsSql } from "../../analytics/db";
+import { attachHoldToSession, holdGiftCard, looksLikeGiftCardCode, releaseGiftCardHold, type GiftCardHold } from "../../gift-cards/store";
 
 export const runtime = "nodejs";
 
 type RequestedLine = { slug?: string; quantity?: number; size?: string; color?: string; heelHeightCm?: number; offer?: "cart-bump" | "post-purchase" };
-type CheckoutBody = { items?: RequestedLine[]; market?: unknown; promotionCode?: string; orderNote?: string; visitorId?: string; parentSessionId?: string };
+type CheckoutBody = { items?: RequestedLine[]; market?: unknown; promotionCode?: string; giftCardCode?: string; orderNote?: string; visitorId?: string; parentSessionId?: string };
 
 const stripeCountry = { US: "US", CA: "CA", UK: "GB", AU: "AU", NZ: "NZ" } as const;
 
@@ -28,6 +29,8 @@ export async function POST(request: NextRequest) {
   const body = await request.json().catch(() => null) as CheckoutBody | null;
   if (!body?.items?.length || body.items.length > 20) return NextResponse.json({ error: "Your bag is empty or contains too many separate items." }, { status: 400 });
 
+  let giftHold: GiftCardHold | null = null;
+  let giftCouponId: string | null = null;
   try {
     const market = isMarketCode(body.market) ? body.market : "US";
     const normalized = body.items.map((line) => {
@@ -213,8 +216,46 @@ export async function POST(request: NextRequest) {
       const knownEmail = known[0]?.email?.trim().toLowerCase();
       if (knownEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(knownEmail)) sessionParams.customer_email = knownEmail;
     }
+    // 01/12/2026: AMB e-gift card. Reserva o saldo antes de abrir o pagamento e aplica como desconto em valor
+    // (cupom único da sessão). Vale só para as peças; o frete continua no cartão. Sobra de saldo fica no gift card.
+    const giftCardCode = typeof body.giftCardCode === "string" ? body.giftCardCode.trim() : "";
+    if (giftCardCode) {
+      if (!looksLikeGiftCardCode(giftCardCode)) throw new Error("That gift card code doesn't look right. It should be like AMB-XXXX-XXXX-XXXX.");
+      const rate = markets[market].rate;
+      const itemsMinor = lineItems.reduce((sum, line) => sum + (line.price_data?.unit_amount || 0) * (line.quantity || 1), 0);
+      const toUsd = (minor: number) => Math.floor(minor / rate) / 100;
+      giftHold = await holdGiftCard(giftCardCode, toUsd(itemsMinor));
+      if (!giftHold) throw new Error("This gift card has no remaining balance or the code is not valid.");
+      const fullCover = giftHold.amountUsd >= toUsd(itemsMinor);
+      let amountOff = fullCover ? itemsMinor : Math.min(itemsMinor, Math.round(giftHold.amountUsd * rate * 100));
+      // A Stripe não cobra menos de 50 centavos: ou a peça sai de graça, ou sobram pelo menos 50 centavos para o cartão.
+      if (!fullCover && itemsMinor - amountOff < 50) {
+        await releaseGiftCardHold(giftHold.holdId);
+        giftHold = itemsMinor > 50 ? await holdGiftCard(giftCardCode, toUsd(itemsMinor - 50)) : null;
+        if (!giftHold) throw new Error("This gift card can't be applied to this order. Please contact us.");
+        amountOff = Math.min(itemsMinor - 50, Math.round(giftHold.amountUsd * rate * 100));
+      }
+      const coupon = await stripe.coupons.create({
+        amount_off: amountOff,
+        currency: markets[market].currency.toLowerCase(),
+        duration: "once",
+        max_redemptions: 1,
+        redeem_by: Math.floor(Date.now() / 1000) + 2 * 60 * 60,
+        name: `Gift card ending ${giftHold.last4}`,
+        metadata: { store: "AMB BOUTIQUE", kind: "gift-card", hold_id: giftHold.holdId },
+      });
+      giftCouponId = coupon.id;
+      sessionParams.discounts = [{ coupon: coupon.id }];
+      sessionParams.metadata = {
+        ...sessionParams.metadata,
+        gift_card_hold: giftHold.holdId,
+        gift_card_last4: giftHold.last4,
+        gift_card_applied_usd: giftHold.amountUsd.toFixed(2),
+      };
+    }
     const session = await stripe.checkout.sessions.create(sessionParams);
     if (!session.client_secret) throw new Error("Secure checkout could not be initialized.");
+    if (giftHold) await attachHoldToSession(giftHold.holdId, session.id, giftCouponId).catch((error) => console.error("AMB gift card hold link failed", { sessionId: session.id, error: error instanceof Error ? error.message : "unknown" }));
     await recordCheckoutJourney({
       sessionId: session.id,
       visitorId: body.visitorId,
@@ -238,13 +279,15 @@ export async function POST(request: NextRequest) {
           ...(item.preparationNotice ? { preparationNotice: item.preparationNotice } : {}),
         };
       }),
-      metadata: { orderType, requestedDiscountPercent: globalOffer.percent },
+      metadata: { orderType, requestedDiscountPercent: globalOffer.percent, ...(giftHold ? { giftCardAppliedUsd: giftHold.amountUsd, giftCardLast4: giftHold.last4 } : {}) },
     }).catch((error) => console.error("AMB checkout journey persistence failed", {
       sessionId: session.id,
       error: error instanceof Error ? error.message : "unknown",
     }));
     return NextResponse.json({ clientSecret: session.client_secret, sessionId: session.id });
   } catch (error) {
+    if (giftHold) await releaseGiftCardHold(giftHold.holdId).catch(() => undefined);
+    if (giftCouponId) await stripe.coupons.del(giftCouponId).catch(() => undefined);
     return NextResponse.json({ error: error instanceof Error ? error.message : "Checkout could not be started." }, { status: 400 });
   }
 }

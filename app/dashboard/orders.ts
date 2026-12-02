@@ -124,7 +124,7 @@ export async function getDashboardOrders(days: number): Promise<DashboardOrdersR
     });
 
     const paidSessions = sessions.data.filter((session) =>
-      session.payment_status === "paid" && session.metadata?.store === "AMB BOUTIQUE"
+      (session.payment_status === "paid" || session.payment_status === "no_payment_required") && session.metadata?.store === "AMB BOUTIQUE" && session.metadata?.order_type !== "gift-card"
     );
 
     const sql = getAnalyticsSql();

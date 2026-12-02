@@ -13,6 +13,12 @@ import { arrivalRank, storefrontNewArrivals, storefrontReadyProducts } from "./s
 import editorialFourLooks from "../imports/editorial-four-looks.json";
 import newInCarouselManifest from "../imports/new-in-carousel.json";
 import editorialModelOverrides from "../imports/editorial-model-overrides.json";
+import { HolidayHome } from "./holiday-window/holiday-home";
+import { holidayWindowActive } from "./holiday/window";
+
+// 01/12/2026: layout de fim de ano até 01/01/2027. A home atual (abaixo) fica em stand-by, intacta, e volta
+// sozinha em 02/01/2027 — a página se regenera a cada 10 minutos, sem novo deploy.
+export const revalidate = 600;
 
 const NEW_IN_CAROUSEL_LIMIT = 16;
 const APPAREL_CATEGORIES = new Set([
@@ -98,6 +104,7 @@ const collections = [
 ];
 
 export default function Home() {
+  if (holidayWindowActive()) return <HolidayHome />;
   const newInCarouselProducts = selectNewInCarouselProducts();
   const finishingTouches = products.filter((product) => product.category === "Bags" || product.category === "Shoes").slice(0, 4);
   const bySlug = (slug: string) => storefrontReadyProducts.find((product) => product.slug === slug);

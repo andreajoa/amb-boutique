@@ -3,6 +3,27 @@ import Stripe from "stripe";
 import { getStripe } from "../../../stripe-server";
 import { abandonCheckout, completeJourney, failJourney } from "../../../email/commerce-lifecycle";
 import { storeManagerSyncToken } from "../../../store-manager-auth";
+import { fulfillGiftCardSession, isGiftCardSession, sessionIsPaid } from "../../../gift-cards/fulfill";
+import { captureGiftCardHold, extendGiftCardHold, releaseGiftCardHold } from "../../../gift-cards/store";
+
+// Gift card usado como pagamento: a reserva feita no checkout vira gasto quando o pedido é pago
+// e volta ao saldo quando o checkout expira ou o pagamento assíncrono falha.
+async function settleGiftCard(session: Stripe.Checkout.Session, outcome: "capture" | "release") {
+  const holdId = session.metadata?.gift_card_hold;
+  if (!holdId) return;
+  try {
+    if (outcome === "capture") await captureGiftCardHold(holdId);
+    else await releaseGiftCardHold(holdId);
+  } catch (error) {
+    console.error("AMB gift card settlement failed", { sessionId: session.id, outcome, error: error instanceof Error ? error.message : "unknown" });
+    throw error;
+  }
+  if (outcome === "release") {
+    const coupon = session.discounts?.[0]?.coupon;
+    const couponId = typeof coupon === "string" ? coupon : coupon?.id;
+    if (couponId) await getStripe()?.coupons.del(couponId).catch(() => undefined);
+  }
+}
 
 export const runtime = "nodejs";
 
@@ -67,8 +88,21 @@ export async function POST(request: NextRequest) {
     if (event.type.startsWith("checkout.session.") && !isAmbSession(event.data.object as Stripe.Checkout.Session)) {
       return NextResponse.json({ received: true, ignored: "other_store" });
     }
+    // Compra de e-gift card: produto digital. Emite o código e envia por e-mail; nada vai para o fornecedor.
+    if (event.type.startsWith("checkout.session.") && isGiftCardSession(event.data.object as Stripe.Checkout.Session)) {
+      const session = event.data.object as Stripe.Checkout.Session;
+      if ((event.type === "checkout.session.completed" || event.type === "checkout.session.async_payment_succeeded") && sessionIsPaid(session)) {
+        const issued = await fulfillGiftCardSession(session);
+        return NextResponse.json({ received: true, giftCard: issued ? { created: issued.created, last4: issued.last4 } : null });
+      }
+      return NextResponse.json({ received: true, giftCard: null });
+    }
     let fulfillmentResult: Record<string, unknown> | null = null;
-    if (event.type === "checkout.session.completed" && event.data.object.payment_status === "paid") {
+    if (event.type === "checkout.session.completed" && !sessionIsPaid(event.data.object) && event.data.object.metadata?.gift_card_hold) {
+      await extendGiftCardHold(event.data.object.metadata.gift_card_hold);
+    }
+    if (event.type === "checkout.session.completed" && sessionIsPaid(event.data.object)) {
+      await settleGiftCard(event.data.object, "capture");
       await completeJourney(event.data.object);
       fulfillmentResult = await forwardForFulfillment(event.data.object, event.type).catch((error) => {
         const message = error instanceof Error ? error.message : "unknown";
@@ -80,6 +114,7 @@ export async function POST(request: NextRequest) {
       });
     }
     if (event.type === "checkout.session.async_payment_succeeded") {
+      await settleGiftCard(event.data.object, "capture");
       await completeJourney(event.data.object);
       fulfillmentResult = await forwardForFulfillment(event.data.object, event.type).catch((error) => {
         const message = error instanceof Error ? error.message : "unknown";
@@ -92,9 +127,11 @@ export async function POST(request: NextRequest) {
     }
     if (event.type === "checkout.session.async_payment_failed") {
       console.warn("AMB asynchronous payment failed", { sessionId: event.data.object.id });
+      await settleGiftCard(event.data.object, "release");
       await failJourney(event.data.object);
     }
     if (event.type === "checkout.session.expired") {
+      await settleGiftCard(event.data.object, "release");
       await abandonCheckout(event.data.object);
     }
     return NextResponse.json({ received: true, fulfillment: fulfillmentResult });

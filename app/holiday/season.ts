@@ -1,13 +1,16 @@
 import type { Product } from "../data";
 import { BLACK_FRIDAY, BLACK_FRIDAY_INTL_FREE_SHIPPING, blackFridayTiers, christmasOrderCutoff, discountTiers, FIRST_ORDER_CODE, FIRST_ORDER_DISCOUNT_PERCENT } from "../commerce";
 import { protectMargin } from "../profitability";
+import { HOLIDAY_WINDOW_END, NEW_YEAR_ORDER_CUTOFF_END } from "./window";
+
+export { HOLIDAY_WINDOW_END, NEW_YEAR_ORDER_CUTOFF_END, holidayWindowActive } from "./window";
 
 export type HolidayPhase = "preview" | "black-friday" | "gifts" | "new-year" | "after";
 
 // Datas em Nova York (a loja vende para os EUA). Black Friday 27/11, Cyber Monday 30/11.
 const GIFTS_START = BLACK_FRIDAY.end;
 const NEW_YEAR_START = Date.UTC(2026, 11, 9, 5);
-const AFTER = Date.UTC(2027, 0, 1, 5);
+const AFTER = HOLIDAY_WINDOW_END;
 
 // Prazo de Natal nos EUA: entrega em dias úteis (12–18), por isso o corte cai antes de dezembro.
 const cutoff = christmasOrderCutoff("US");
@@ -35,7 +38,9 @@ const RETURNS = "30-day returns";
 export function holidayCopy(phase: HolidayPhase, now = Date.now()) {
   const christmas = christmasDeliveryOpen(now)
     ? `US orders placed by ${cutoffLabel} arrive before Christmas, or we refund your order.`
-    : "The Christmas delivery cut-off has passed; pieces ordered now arrive for New Year's.";
+    : now < NEW_YEAR_ORDER_CUTOFF_END
+      ? "The Christmas delivery cut-off has passed. US orders placed by December 3 arrive by New Year's Eve."
+      : "Holiday delivery cut-offs have passed; new orders ship in the new year. An AMB e-gift card arrives by email in minutes.";
   switch (phase) {
     case "preview":
       return { eyebrow: "THE HOLIDAY EDIT", title: "Holiday Season", subtitle: `Black Friday opens November 20: ${bfOffer}. Join the list for 24-hour early access on November 19.`, notice: `${christmas} ${RETURNS}. New here? Use ${FIRST_ORDER_CODE} for ${FIRST_ORDER_DISCOUNT_PERCENT}% off your first order.`, signup: true };

@@ -20,6 +20,7 @@ import { ProductReviews } from "../../product-reviews";
 import { PaymentMarks } from "../../payment-marks";
 import { markets } from "../../commerce";
 import { SaveButton } from "../../saved-items";
+import { useHolidayWindow } from "../../holiday-window/holiday-menu";
 
 const defaultSizes = ["2", "4", "6", "8", "10", "12"];
 const defaultColors = [
@@ -300,7 +301,7 @@ export default function ProductDetail({
             <details><summary>Shipping & Returns</summary>{preparationNotice && <p>{preparationNotice}</p>}<p>{deliveryEstimate.isSupplierLinked ? `Estimated total delivery for this piece to ${marketCountry}: ${deliveryEstimate.windowLabel} (includes ${deliveryEstimate.prepMinDays}-day order preparation before dispatch). ` : `Orders are prepared within ${deliveryEstimate.prepMinDays} days before dispatch. `}Standard regional transit estimates: United States and Canada 12–18 business days · United Kingdom 10–21 · Australia and New Zealand 12–21. Estimates, not guarantees. <Link href="/shipping">Shipping details</Link> · <Link href="/returns">Return policy</Link></p></details>
           </div>
           <p className="trust-line" data-ask-us>Questions about fit or shipping? DM us on Instagram <a href="https://www.instagram.com/ambb.outique/" target="_blank" rel="noopener noreferrer">@ambb.outique</a> or email <a href="mailto:info@ambboutique.online">info@ambboutique.online</a></p>
-          <div className="product-help"><Link href="/contact">Contact us</Link><span>San Diego, California</span></div>
+          <div className="product-help"><Link href="/contact">Contact us</Link><HolidayAwareLocation /></div>
         </section>
       </div>
 
@@ -313,4 +314,10 @@ export default function ProductDetail({
       <Footer />
     </main>
   );
+}
+
+/** Até 01/01/2027 (layout de fim de ano) não mostra a cidade; em 02/01 volta "San Diego, California". */
+function HolidayAwareLocation() {
+  const holidayWindow = useHolidayWindow();
+  return <span suppressHydrationWarning>{holidayWindow ? "Ships to the US, CA, UK, AU & NZ" : "San Diego, California"}</span>;
 }

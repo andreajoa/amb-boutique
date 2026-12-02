@@ -46,8 +46,10 @@ export async function GET(request: NextRequest) {
     ]);
 
     if (
-      session.payment_status !== "paid" ||
-      session.metadata?.store !== "AMB BOUTIQUE"
+      // no_payment_required = pedido pago inteiro com e-gift card. A compra do próprio gift card é digital: não vai ao fornecedor.
+      (session.payment_status !== "paid" && session.payment_status !== "no_payment_required") ||
+      session.metadata?.store !== "AMB BOUTIQUE" ||
+      session.metadata?.order_type === "gift-card"
     ) {
       return NextResponse.json(
         { ok: false, error: "Order is not a paid AMB BOUTIQUE order." },
@@ -101,7 +103,8 @@ export async function GET(request: NextRequest) {
         ok: true,
         session: {
           id: session.id,
-          paymentStatus: session.payment_status,
+          // Pedido pago inteiro com e-gift card chega como no_payment_required; para o fornecedor é um pedido pago.
+          paymentStatus: session.payment_status === "no_payment_required" ? "paid" : session.payment_status,
           currency: (session.currency || "usd").toUpperCase(),
           amountSubtotal: session.amount_subtotal || 0,
           amountTotal: session.amount_total || 0,

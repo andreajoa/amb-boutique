@@ -8,6 +8,7 @@ import { stockForSize } from "./product-inventory";
 import { getProductImageStyle } from "./components";
 import { createStyleLooks } from "./recommendations";
 import { useStore } from "./store-provider";
+import { useHolidayWindow } from "./holiday-window/holiday-menu";
 
 const apparelSizes = ["2", "4", "6", "8", "10", "12"];
 const shoeSizes = ["6", "7", "8", "9", "10"];
@@ -22,6 +23,7 @@ function sizesFor(product: Product) {
 export function StyleMatches({ product, catalog }: { product: Product; catalog: Product[] }) {
   const { addItems, formatMoney, preferredCategories, trackEvent } = useStore();
   const looks = useMemo(() => createStyleLooks(product, catalog, preferredCategories), [catalog, product, preferredCategories]);
+  const holidayWindow = useHolidayWindow();
   const [active, setActive] = useState(0);
   const [selections, setSelections] = useState<Record<string, string>>({});
   const look = looks[active];
@@ -50,7 +52,7 @@ export function StyleMatches({ product, catalog }: { product: Product; catalog: 
     <div className="style-title"><span/><div><p>STYLED BY AMB</p><h2>How to Style It</h2></div><span/></div>
     <div className="style-look-card">
       {looks.length > 1 && <button className="style-arrow previous" type="button" onClick={() => setActive((active + looks.length - 1) % looks.length)} aria-label="Previous look">‹</button>}
-      <div className="style-look-copy"><p>LOOK {active + 1} OF {looks.length}</p><h3>{look.title}</h3><span>{look.description}</span></div>
+      <div className="style-look-copy"><p>LOOK {active + 1} OF {looks.length}</p><h3>{look.title}</h3><span suppressHydrationWarning>{holidayWindow ? look.description.replace(" an effortless San Diego finish", " an effortless, polished finish") : look.description}</span></div>
       <div className={`style-board items-${look.products.length}`}>
         {look.products.map((item, index) => {
           const isSprite = Boolean(item.gallerySprite && item.images?.length === 1);
