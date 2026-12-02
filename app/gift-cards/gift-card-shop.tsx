@@ -149,7 +149,7 @@ export function GiftCardShop({ publishableKey, amounts, min, max }: Props) {
           <button type="submit" disabled={checking}>{checking ? "Checking…" : "Check"}</button>
         </form>
         {balance && <p className={balance.ok ? "gc-balance-ok" : "form-message error"} role="status">{balance.text}{balance.ok && !giftCard && <> <button type="button" className="gc-link" onClick={async () => { const result = await applyGiftCard(balanceCode); setBalance({ ok: result.ok, text: result.ok ? "Added to your bag. It will be applied at checkout." : result.error || "Please try again." }); }}>Use it in my bag</button></>}</p>}
-        <p className="gc-fine">Questions? <Link href="/contact">Contact us</Link> or email info@ambboutique.online.</p>
+        <p className="gc-fine">Questions? <Link href="/contact">Contact us</Link> or email <a href="mailto:info@ambboutique.online" suppressHydrationWarning>info@ambboutique.online</a>.</p>
       </div>
     </section>
   </>;
