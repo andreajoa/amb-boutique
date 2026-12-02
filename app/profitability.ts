@@ -54,10 +54,12 @@ export function protectMargin(product: Product, requestedPercent: number, shippi
   if (cost === null) return { costKnown: false, requestedPercent: requested, approvedPercent: 0, landedCostUsd: null, floorPriceUsd: null, contributionUsd: null, marginPercent: null };
 
   const minimumMargin = Math.max(0, Math.min(70, economicsField(product, "minimumMarginPercent") ?? DEFAULT_MINIMUM_MARGIN_PERCENT)) / 100;
-  const marginFloor = (cost + shippingSubsidyUsd + PAYMENT_FIXED_FEE_USD) / (1 - PAYMENT_FEE_RATE - minimumMargin);
-  const multiplier = economicsField(product, "minimumCostMultiplier");
-  const costFloor = typeof multiplier === "number" && Number.isFinite(multiplier) && multiplier >= 1 ? cost * multiplier : 0;
-  const floorPrice = Math.max(marginFloor, costFloor);
+  // The 3× rule (minimumCostMultiplier) is for the LIST price and is enforced at
+  // build by scripts/verify-cost-evidence.mjs. It must not floor the sale price:
+  // list prices sit at exactly 3× cost, so a 3× sale floor cancelled every
+  // advertised offer (AMBWELCOME10 gave 0.14%). Offers are bounded by the
+  // minimum contribution margin below and the 25% cap.
+  const floorPrice = (cost + shippingSubsidyUsd + PAYMENT_FIXED_FEE_USD) / (1 - PAYMENT_FEE_RATE - minimumMargin);
   const maximumPercent = Math.max(0, Math.min(25, (1 - floorPrice / product.price) * 100));
   const approved = Math.min(requested, Math.floor(maximumPercent * 100) / 100);
   const salePrice = product.price * (1 - approved / 100);
