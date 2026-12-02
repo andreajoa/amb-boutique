@@ -103,8 +103,10 @@ export function isUsWarehouseProduct(windows?: ProductDeliveryWindows | null): b
 }
 
 /**
- * Converts a linked supplier transit estimate (calendar days) into a customer-safe window
- * with a realistic safety buffer so fast suppliers clearly stand out while packages still arrive early.
+ * Shows a linked supplier's transit estimate (calendar days) as an arrival range that ENDS on the
+ * supplier's date. Since Dec 2, 2026 (owner's request) the 2–4 extra days are no longer added after the
+ * supplier date: payouts arrive the next day, so the order is paid and dispatched right away. A single
+ * supplier figure becomes a range ending on it (17 days -> 13–17), never one bare date.
  * Falls back transparently to AMB's market business-day table when unlinked.
  */
 export function resolveCustomerDeliveryWindow(
@@ -114,9 +116,11 @@ export function resolveCustomerDeliveryWindow(
   const clean = sanitizeDeliveryWindow(supplierWindow);
   const shipsFromUs = Boolean(market === "US" && clean?.usWarehouse);
   if (clean && clean.minDays >= 1 && clean.maxDays >= 1) {
-    const transitMin = Math.max(2, Math.min(45, clean.minDays));
-    const safetyBuffer = transitMin <= 7 ? 2 : transitMin <= 15 ? 3 : 4;
-    const transitMax = Math.min(55, Math.max(clean.maxDays, transitMin + safetyBuffer));
+    const quotedMax = Math.min(55, Math.max(clean.maxDays, clean.minDays));
+    const quotedMin = Math.min(45, clean.minDays);
+    const rangeLead = quotedMax <= 7 ? 2 : quotedMax <= 15 ? 3 : 4;
+    const transitMin = quotedMin < quotedMax ? Math.max(1, quotedMin) : Math.max(1, quotedMax - rangeLead);
+    const transitMax = Math.max(quotedMax, transitMin + 1);
     const prepMin = ORDER_PROCESSING_BUFFER_DAYS;
     const prepMax = ORDER_PROCESSING_BUFFER_DAYS;
     const totalMinDays = prepMin + transitMin;

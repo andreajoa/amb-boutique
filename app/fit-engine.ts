@@ -628,6 +628,11 @@ function formatCalendarDate(date: Date, includeMonth = true): string {
 }
 
 function deliveryRangeLabels(minDate: Date, maxDate: Date) {
+  // A supplier quoting an exact number of days gives one arrival date ("Dec 19"), not "Dec 19 – 19".
+  if (minDate.toISOString().slice(0, 10) === maxDate.toISOString().slice(0, 10)) {
+    const single = formatCalendarDate(minDate, true);
+    return { rangeLabel: single, shortRangeLabel: single };
+  }
   const sameMonth = minDate.getUTCMonth() === maxDate.getUTCMonth();
   return {
     rangeLabel: `${formatCalendarDate(minDate, true)} – ${formatCalendarDate(maxDate, !sameMonth)}`,
