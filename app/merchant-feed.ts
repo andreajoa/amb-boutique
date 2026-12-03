@@ -44,16 +44,20 @@ function variantOption(name: string, value: string | number) {
   return `<g:variant_option><g:name>${xml(name)}</g:name><g:value>${xml(value)}</g:value></g:variant_option>`;
 }
 
+/** Linhas g:shipping (mesma tabela do checkout). EUA: os 5 países em USD; país: só ele, na moeda dele. */
+export function merchantShippingXml(product: Product, market: MarketCode = "US") {
+  const currency = markets[market].currency;
+  return (market === "US" ? [...marketCodes] : [market]).map((destination) => {
+    const quote = getShippingQuotes(destination, product.price, product.weightOz || 12)[0];
+    const amount = convertFromUsd(quote.amountUsd, market);
+    return `<g:shipping><g:country>${isoCountry[destination]}</g:country><g:service>${xml(quote.label)}</g:service><g:price>${amount.toFixed(2)} ${currency}</g:price><g:min_handling_time>${HANDLING_DAYS.min}</g:min_handling_time><g:max_handling_time>${HANDLING_DAYS.max}</g:max_handling_time><g:min_transit_time>${deliveryWindows[destination].min}</g:min_transit_time><g:max_transit_time>${deliveryWindows[destination].max}</g:max_transit_time></g:shipping>`;
+  });
+}
+
 function commonFields(product: Product, title: string, link: string, image: string, availability: "in_stock" | "out_of_stock", market: MarketCode) {
   const description = clean(product.description, `${product.name} from AMB BOUTIQUE, an online women’s fashion boutique.`).slice(0, 5000);
   const color = product.colorNames?.filter(Boolean).slice(0, 3).join("/");
-  // Frete dos 5 países com a mesma tabela do checkout: sem isso a peça não entra no Shopping de CA/UK/AU/NZ.
-  // Feed dos EUA: frete dos 5 países em USD. Feed de um país: só aquele país, na moeda dele.
   const currency = markets[market].currency;
-  const shipping = (market === "US" ? [...marketCodes] : [market]).map((destination) => {
-    const quote = getShippingQuotes(destination, product.price, product.weightOz || 12)[0];
-    return { country: isoCountry[destination], service: quote.label, amount: convertFromUsd(quote.amountUsd, market), min: deliveryWindows[destination].min, max: deliveryWindows[destination].max };
-  });
   const additionalImages = getMerchantAdditionalImages(product);
 
   return [
@@ -72,7 +76,7 @@ function commonFields(product: Product, title: string, link: string, image: stri
     `<g:google_product_category>${xml(getGoogleProductCategory(product))}</g:google_product_category>`,
     `<g:product_type>${xml(`Women > ${product.category}${product.subcategory ? ` > ${product.subcategory}` : ""}`)}</g:product_type>`,
     product.weightOz ? `<g:shipping_weight>${product.weightOz.toFixed(2)} oz</g:shipping_weight>` : "",
-    ...shipping.map((item) => `<g:shipping><g:country>${item.country}</g:country><g:service>${xml(item.service)}</g:service><g:price>${item.amount.toFixed(2)} ${currency}</g:price><g:min_handling_time>${HANDLING_DAYS.min}</g:min_handling_time><g:max_handling_time>${HANDLING_DAYS.max}</g:max_handling_time><g:min_transit_time>${item.min}</g:min_transit_time><g:max_transit_time>${item.max}</g:max_transit_time></g:shipping>`),
+    ...merchantShippingXml(product, market),
     product.materials ? `<g:material>${xml(clean(product.materials, "").slice(0, 200))}</g:material>` : "",
     `<g:identifier_exists>no</g:identifier_exists>`,
   ].filter(Boolean).join("\n");

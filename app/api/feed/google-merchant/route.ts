@@ -3,7 +3,8 @@ import { products } from "../../../data";
 import { productPrice } from "../../../product-pricing";
 import { createHash } from "node:crypto";
 import { SITE_URL } from "../../../site";
-import { merchantImageOverrides } from "../../../merchant";
+import { getGoogleProductCategory, merchantImageOverrides } from "../../../merchant";
+import { merchantShippingXml } from "../../../merchant-feed";
 
 /** O Merchant recusa id/item_group_id com mais de 50 caracteres (133 peças caíam por isso).
  * Ids até 50 ficam iguais (não perdem a aprovação); os longos viram prefixo + hash estável e único. */
@@ -19,18 +20,6 @@ const BASE = SITE_URL;
 const BRAND = "AMB BOUTIQUE";
 const CURRENCY = "USD";
 
-const googleCategory: Record<string, string> = {
-  Dresses: "Apparel & Accessories > Clothing > Dresses",
-  Tops: "Apparel & Accessories > Clothing > Shirts & Tops",
-  Playsuits: "Apparel & Accessories > Clothing > Jumpsuits & Rompers",
-  Skirts: "Apparel & Accessories > Clothing > Skirts",
-  Pants: "Apparel & Accessories > Clothing > Pants",
-  Shorts: "Apparel & Accessories > Clothing > Shorts",
-  Knitwear: "Apparel & Accessories > Clothing > Sweaters",
-  Bags: "Apparel & Accessories > Handbags, Wallets & Cases > Handbags",
-  Shoes: "Apparel & Accessories > Shoes > High Heels",
-  Accessories: "Apparel & Accessories > Jewelry",
-};
 
 function esc(value: string) {
   return value
@@ -77,7 +66,9 @@ export async function GET() {
 
     const id = `amb-${product.slug}`;
     const link = `${BASE}/products/${product.slug}`;
-    const category = googleCategory[product.category] || "Apparel & Accessories";
+    // Categoria específica (a mesma dos feeds por país) + frete dos 5 países: sem eles o Merchant classificava mal e não via frete.
+    const category = getGoogleProductCategory(product);
+    const shipping = merchantShippingXml(product, "US").map((line) => `    ${line}\n`).join("");
     const description =
       product.description ||
       `${product.name}, a contemporary women's ${product.category.toLowerCase()} style curated by ${BRAND}.`;
@@ -113,6 +104,7 @@ export async function GET() {
         items += xml("g:condition", "new");
         items += xml("g:brand", product.vendor || BRAND);
         items += xml("g:google_product_category", category);
+        items += shipping;
         items += xml("g:product_type", `Women's ${product.category}`);
         items += xml("g:identifier_exists", "false");
         items += xml("g:gender", "Female");
@@ -142,6 +134,7 @@ export async function GET() {
     items += xml("g:condition", "new");
     items += xml("g:brand", product.vendor || BRAND);
     items += xml("g:google_product_category", category);
+    items += shipping;
     items += xml("g:product_type", `Women's ${product.category}`);
     items += xml("g:identifier_exists", "false");
     items += xml("g:gender", "Female");
