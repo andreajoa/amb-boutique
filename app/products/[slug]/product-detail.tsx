@@ -20,7 +20,6 @@ import { ProductReviews } from "../../product-reviews";
 import { PaymentMarks } from "../../payment-marks";
 import { markets } from "../../commerce";
 import { SaveButton } from "../../saved-items";
-import { useHolidayWindow } from "../../holiday-window/holiday-menu";
 
 const defaultSizes = ["2", "4", "6", "8", "10", "12"];
 const defaultColors = [
@@ -311,15 +310,14 @@ export default function ProductDetail({
       <StyleMatches product={product} catalog={products}/>
 
       {completeLook.length > 0 && <section className="section shell product-recommendations" data-reveal><div className="section-heading centered"><div><p>SELECTED FOR THIS LOOK</p><h2>Complete the Look</h2></div></div><div className="product-row">{completeLook.map((item) => <ProductCard key={item.slug} product={item} compact />)}</div></section>}
-      <section className="product-campaign" data-reveal><div><p>THE SAN DIEGO EDIT</p><h2>More to discover</h2><span>New silhouettes and finishing touches, curated for warm days and easy nights.</span><Link className="button light" href="/collections">Explore the Collection</Link></div></section>
+      <section className="product-campaign" data-reveal><div><p>THE AMB EDIT</p><h2>More to discover</h2><span>New silhouettes and finishing touches, curated for warm days and easy nights.</span><Link className="button light" href="/collections">Explore the Collection</Link></div></section>
       <section className="collection-explore shell product-explore" data-reveal><p>SHOP BY CATEGORY</p><h2>More to Explore</h2><div><Link href="/collections/dresses" className="category-one q1"><span>Dresses<small>Effortless silhouettes</small></span></Link><Link href="/collections/rompers-playsuits" className="category-one q3"><span>Playsuits<small>One-and-done style</small></span></Link><Link href="/collections/heels" className="category-one q2"><span>Heels<small>Polished finishing touch</small></span></Link></div></section>
       <Footer />
     </main>
   );
 }
 
-/** Até 01/01/2027 (layout de fim de ano) não mostra a cidade; em 02/01 volta "San Diego, California". */
+/** A cidade não aparece em nenhum lugar da loja (pedido do André, 03/12/2026). */
 function HolidayAwareLocation() {
-  const holidayWindow = useHolidayWindow();
-  return <span suppressHydrationWarning>{holidayWindow ? "Ships to the US, CA, UK, AU & NZ" : "San Diego, California"}</span>;
+  return <span suppressHydrationWarning>Ships to the US, CA, UK, AU & NZ</span>;
 }

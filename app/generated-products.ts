@@ -27,7 +27,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Maris Belted Romper is the AMB take on the belted utility romper. A polished collared silhouette, practical patch pockets and a removable waist tie make this an effortless one-piece for city days and warm evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Maris Belted Romper is the AMB take on the belted utility romper. A polished collared silhouette, practical patch pockets and a removable waist tie make this an effortless one-piece for city days and warm evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -63,7 +63,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Vesper Belted Romper is the AMB take on the belted utility romper. A polished collared silhouette, practical patch pockets and a removable waist tie make this an effortless one-piece for city days and warm evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Vesper Belted Romper is the AMB take on the belted utility romper. A polished collared silhouette, practical patch pockets and a removable waist tie make this an effortless one-piece for city days and warm evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -98,7 +98,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Capri Utility Romper is the AMB take on the belted utility romper. Clean utility details meet an easy short silhouette for a confident one-and-done look from brunch to weekend escapes. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Capri Utility Romper is the AMB take on the belted utility romper. Clean utility details meet an easy short silhouette for a confident one-and-done look from brunch to weekend escapes. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with an easy, softly structured drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -133,7 +133,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Luma Utility Romper is the AMB take on the belted utility romper. Clean utility details meet an easy short silhouette for a confident one-and-done look from brunch to weekend escapes. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Luma Utility Romper is the AMB take on the belted utility romper. Clean utility details meet an easy short silhouette for a confident one-and-done look from brunch to weekend escapes. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with an easy, softly structured drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -168,7 +168,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Arden Utility Romper is the AMB take on the belted utility romper. Clean utility details meet an easy short silhouette for a confident one-and-done look from brunch to weekend escapes. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Arden Utility Romper is the AMB take on the belted utility romper. Clean utility details meet an easy short silhouette for a confident one-and-done look from brunch to weekend escapes. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with an easy, softly structured drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -204,7 +204,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Cove Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Cove Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for comfortable movement and an elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -240,7 +240,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Siena Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Siena Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for comfortable movement and an elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -276,7 +276,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Noa Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Noa Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for comfortable movement and an elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -312,7 +312,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Alba Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Alba Wide-Leg Jumpsuit is the AMB take on the wide-leg jumpsuit. A fluid wide-leg line creates elegant movement while the streamlined bodice keeps the look modern, effortless and occasion ready. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for comfortable movement and an elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -349,7 +349,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Celeste Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Celeste Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -386,7 +386,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Sloane Print Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Sloane Print Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -423,7 +423,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Marina Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Marina Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -460,7 +460,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Bordeaux Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Bordeaux Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -497,7 +497,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Riviera Stripe Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Riviera Stripe Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -534,7 +534,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Aster Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Aster Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -571,7 +571,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Greer Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Greer Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -608,7 +608,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Rosalie Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Rosalie Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -645,7 +645,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Skye Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Skye Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -682,7 +682,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Hudson Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Hudson Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -719,7 +719,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Onyx Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Onyx Utility Jumpsuit is the AMB take on the utility jumpsuit. Refined utility styling, a defined waist and a full-length silhouette deliver an elevated answer to everyday dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a polished, softly structured hand.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -754,7 +754,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Nera Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nera Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable linen-look woven fabric with a softly textured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -789,7 +789,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Palma Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Palma Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable linen-look woven fabric with a softly textured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -824,7 +824,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Dune Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Dune Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable linen-look woven fabric with a softly textured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -859,7 +859,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Fleur Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Fleur Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable linen-look woven fabric with a softly textured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -894,7 +894,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Solana Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Solana Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable linen-look woven fabric with a softly textured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -929,7 +929,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Isla Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Isla Linen Romper is the AMB take on the linen-look romper. Breezy texture and an easy belted shape bring relaxed polish to warm days, vacations and unhurried weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable linen-look woven fabric with a softly textured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1001,7 +1001,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Monaco Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Monaco Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated for a polished, feminine wardrobe.",
     "materials": "Tailored woven fabric with a smooth finish and comfortable structure.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1037,7 +1037,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Vera Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Vera Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated for a polished, feminine wardrobe.",
     "materials": "Tailored woven fabric with a smooth finish and comfortable structure.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1073,7 +1073,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Camille Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Camille Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated for a polished, feminine wardrobe.",
     "materials": "Tailored woven fabric with a smooth finish and comfortable structure.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1109,7 +1109,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Valencia Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Valencia Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated for a polished, feminine wardrobe.",
     "materials": "Tailored woven fabric with a smooth finish and comfortable structure.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1145,7 +1145,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Bianca Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Bianca Tailored Romper is the AMB take on the tailored romper. Crisp tailoring and a waist-defining silhouette balance structure with comfort for an instantly pulled-together look. Curated for a polished, feminine wardrobe.",
     "materials": "Tailored woven fabric with a smooth finish and comfortable structure.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1180,7 +1180,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Sable Stripe Romper is the AMB take on the striped romper. Fresh stripes and an easy warm-weather cut create a playful polished piece made for sunlit plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Sable Stripe Romper is the AMB take on the striped romper. Fresh stripes and an easy warm-weather cut create a playful polished piece made for sunlit plans. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight striped woven fabric with an airy warm-weather feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1215,7 +1215,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Azure Stripe Romper is the AMB take on the striped romper. Fresh stripes and an easy warm-weather cut create a playful polished piece made for sunlit plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Azure Stripe Romper is the AMB take on the striped romper. Fresh stripes and an easy warm-weather cut create a playful polished piece made for sunlit plans. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight striped woven fabric with an airy warm-weather feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1323,7 +1323,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Celine Pleat Romper is the AMB take on the pleated romper. Soft pleating and a flattering waist give this lightweight one-piece graceful movement from daytime plans to dinner. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Celine Pleat Romper is the AMB take on the pleated romper. Soft pleating and a flattering waist give this lightweight one-piece graceful movement from daytime plans to dinner. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with polished pleating and an easy drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1358,7 +1358,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Indigo Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Indigo Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch rib knit with a close, comfortable fit.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1390,7 +1390,7 @@ const allGeneratedProducts: Product[] = [
     "sizes": [
       "XS"
     ],
-    "description": "Elle Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Elle Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch rib knit with a close, comfortable fit.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1425,7 +1425,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Rue Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Rue Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch rib knit with a close, comfortable fit.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1460,7 +1460,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Maren Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Maren Ribbed Tank is the AMB take on the ribbed tank. A refined ribbed essential designed to layer beautifully, tuck cleanly and anchor countless everyday looks. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch rib knit with a close, comfortable fit.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1496,7 +1496,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Tess Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Tess Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated for a polished, feminine wardrobe.",
     "materials": "Soft knit with a refined texture and comfortable stretch.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1532,7 +1532,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Ada Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ada Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated for a polished, feminine wardrobe.",
     "materials": "Soft knit with a refined texture and comfortable stretch.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1568,7 +1568,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Nola Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nola Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated for a polished, feminine wardrobe.",
     "materials": "Soft knit with a refined texture and comfortable stretch.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1604,7 +1604,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Livia Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Livia Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated for a polished, feminine wardrobe.",
     "materials": "Soft knit with a refined texture and comfortable stretch.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1640,7 +1640,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Maeve Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Maeve Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated for a polished, feminine wardrobe.",
     "materials": "Soft knit with a refined texture and comfortable stretch.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1676,7 +1676,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Elodie Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Elodie Knit Vest is the AMB take on the knit vest. A modern knit layer with clean lines and polished texture, designed to wear solo or styled over a favourite shirt. Curated for a polished, feminine wardrobe.",
     "materials": "Soft knit with a refined texture and comfortable stretch.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1711,7 +1711,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Nora Rib Tank is the AMB take on the ribbed tank. An elevated ribbed staple with a comfortable close fit that moves seamlessly from weekday layers to weekend styling. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nora Rib Tank is the AMB take on the ribbed tank. An elevated ribbed staple with a comfortable close fit that moves seamlessly from weekday layers to weekend styling. Curated for a polished, feminine wardrobe.",
     "materials": "Soft rib knit designed for comfortable layering and repeat wear.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1746,7 +1746,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Etta Rib Tank is the AMB take on the ribbed tank. An elevated ribbed staple with a comfortable close fit that moves seamlessly from weekday layers to weekend styling. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Etta Rib Tank is the AMB take on the ribbed tank. An elevated ribbed staple with a comfortable close fit that moves seamlessly from weekday layers to weekend styling. Curated for a polished, feminine wardrobe.",
     "materials": "Soft rib knit designed for comfortable layering and repeat wear.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1781,7 +1781,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Nia Rib Tank is the AMB take on the ribbed tank. An elevated ribbed staple with a comfortable close fit that moves seamlessly from weekday layers to weekend styling. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nia Rib Tank is the AMB take on the ribbed tank. An elevated ribbed staple with a comfortable close fit that moves seamlessly from weekday layers to weekend styling. Curated for a polished, feminine wardrobe.",
     "materials": "Soft rib knit designed for comfortable layering and repeat wear.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1816,7 +1816,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Kaia Halter Top is the AMB take on the halter top. A sleek halter neckline brings modern definition to a versatile fitted top made for high-waisted separates. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Kaia Halter Top is the AMB take on the halter top. A sleek halter neckline brings modern definition to a versatile fitted top made for high-waisted separates. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth stretch knit with a sleek, softly fitted finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1850,7 +1850,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Mila Halter Top is the AMB take on the halter top. A sleek halter neckline brings modern definition to a versatile fitted top made for high-waisted separates. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Mila Halter Top is the AMB take on the halter top. A sleek halter neckline brings modern definition to a versatile fitted top made for high-waisted separates. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth stretch knit with a sleek, softly fitted finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1884,7 +1884,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Leni Cami is the AMB take on the minimal camisole. Minimal, fluid and endlessly versatile, this refined camisole brings quiet polish to tailoring, denim and evening layers. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Leni Cami is the AMB take on the minimal camisole. Minimal, fluid and endlessly versatile, this refined camisole brings quiet polish to tailoring, denim and evening layers. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with a smooth, refined drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1918,7 +1918,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Ava Cami is the AMB take on the minimal camisole. Minimal, fluid and endlessly versatile, this refined camisole brings quiet polish to tailoring, denim and evening layers. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ava Cami is the AMB take on the minimal camisole. Minimal, fluid and endlessly versatile, this refined camisole brings quiet polish to tailoring, denim and evening layers. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with a smooth, refined drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1953,7 +1953,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XS（old）"
     ],
-    "description": "Zoe Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Zoe Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch knit with a polished square neckline.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -1988,7 +1988,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XS（old）"
     ],
-    "description": "Sienna Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Sienna Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch knit with a polished square neckline.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2023,7 +2023,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XS（old）"
     ],
-    "description": "Romy Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Romy Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch knit with a polished square neckline.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2058,7 +2058,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XS（old）"
     ],
-    "description": "Ivy Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ivy Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch knit with a polished square neckline.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2093,7 +2093,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XS（old）"
     ],
-    "description": "Cora Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Cora Square-Neck Top is the AMB take on the square-neck top. A clean square neckline frames the collarbone while the softly fitted silhouette keeps every look feminine and modern. Curated for a polished, feminine wardrobe.",
     "materials": "Soft stretch knit with a polished square neckline.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2127,7 +2127,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Noemi Midi Dress is the AMB take on the wrap midi dress. A feminine wrap front, statement sleeves and a waist-defining tie create graceful movement and effortless occasion polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Noemi Midi Dress is the AMB take on the wrap midi dress. A feminine wrap front, statement sleeves and a waist-defining tie create graceful movement and effortless occasion polish. Curated for a polished, feminine wardrobe.",
     "materials": "Airy woven fabric with a softly textured, elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2229,7 +2229,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Juliette Midi Dress is the AMB take on the wrap midi dress. A feminine wrap front, statement sleeves and a waist-defining tie create graceful movement and effortless occasion polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Juliette Midi Dress is the AMB take on the wrap midi dress. A feminine wrap front, statement sleeves and a waist-defining tie create graceful movement and effortless occasion polish. Curated for a polished, feminine wardrobe.",
     "materials": "Airy woven fabric with a softly textured, elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2263,7 +2263,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Aurelia Midi Dress is the AMB take on the wrap midi dress. A feminine wrap front, statement sleeves and a waist-defining tie create graceful movement and effortless occasion polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Aurelia Midi Dress is the AMB take on the wrap midi dress. A feminine wrap front, statement sleeves and a waist-defining tie create graceful movement and effortless occasion polish. Curated for a polished, feminine wardrobe.",
     "materials": "Airy woven fabric with a softly textured, elegant drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2297,7 +2297,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Margaux Shirt Dress is the AMB take on the shirt dress. Crisp shirting details meet a sweeping midi length and removable waist tie for timeless warm-weather sophistication. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Margaux Shirt Dress is the AMB take on the shirt dress. Crisp shirting details meet a sweeping midi length and removable waist tie for timeless warm-weather sophistication. Curated for a polished, feminine wardrobe.",
     "materials": "Crisp lightweight woven fabric with an elevated, breathable feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2331,7 +2331,7 @@ const allGeneratedProducts: Product[] = [
       "4XL",
       "5XL"
     ],
-    "description": "Sahara Relaxed Dress is the AMB take on the relaxed midi dress. A relaxed V-neck, softly gathered waist and flowing midi skirt deliver comfort without sacrificing polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Sahara Relaxed Dress is the AMB take on the relaxed midi dress. A relaxed V-neck, softly gathered waist and flowing midi skirt deliver comfort without sacrificing polish. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with a fluid, relaxed drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2364,7 +2364,7 @@ const allGeneratedProducts: Product[] = [
       "3XL",
       "4XL"
     ],
-    "description": "Aline Relaxed Dress is the AMB take on the relaxed midi dress. A relaxed V-neck, softly gathered waist and flowing midi skirt deliver comfort without sacrificing polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Aline Relaxed Dress is the AMB take on the relaxed midi dress. A relaxed V-neck, softly gathered waist and flowing midi skirt deliver comfort without sacrificing polish. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight woven fabric with a fluid, relaxed drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2400,7 +2400,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Raven Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Raven Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for an airy resort-ready drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2436,7 +2436,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Opal Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Opal Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for an airy resort-ready drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2472,7 +2472,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Azalea Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Azalea Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for an airy resort-ready drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2508,7 +2508,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Sandrine Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Sandrine Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for an airy resort-ready drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2544,7 +2544,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Clementine Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Clementine Wrap Romper is the AMB take on the wrap romper. A fluid wrap front, dramatic sleeves and a self-tie waist make this resort-ready one-piece feel instantly special. Curated for a polished, feminine wardrobe.",
     "materials": "Fluid woven fabric selected for an airy resort-ready drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2579,7 +2579,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Palais Flare Trousers is the AMB take on the flared trousers. A high-rise waist and long subtle flare create a clean, lengthening line made for refined day-to-evening dressing. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Palais Flare Trousers is the AMB take on the flared trousers. A high-rise waist and long subtle flare create a clean, lengthening line made for refined day-to-evening dressing. Curated for a polished, feminine wardrobe.",
     "materials": "Tailored woven fabric with clean structure and comfortable movement.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2616,7 +2616,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Selene Satin Maxi Dress is the AMB take on the satin maxi dress. A softly draped neckline, defined waist and floor-skimming satin silhouette bring luminous elegance to every entrance. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Selene Satin Maxi Dress is the AMB take on the satin maxi dress. A softly draped neckline, defined waist and floor-skimming satin silhouette bring luminous elegance to every entrance. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth satin-look woven fabric with an elegant liquid sheen.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2727,7 +2727,7 @@ const allGeneratedProducts: Product[] = [
       "XXL",
       "XXXL"
     ],
-    "description": "Solea Satin Maxi Dress is the AMB take on the satin maxi dress. A softly draped neckline, defined waist and floor-skimming satin silhouette bring luminous elegance to every entrance. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Solea Satin Maxi Dress is the AMB take on the satin maxi dress. A softly draped neckline, defined waist and floor-skimming satin silhouette bring luminous elegance to every entrance. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth satin-look woven fabric with an elegant liquid sheen.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2878,7 +2878,7 @@ const allGeneratedProducts: Product[] = [
       "14",
       "16"
     ],
-    "description": "Seraphina Tulle Bridal Dress is the AMB take on the modern bohemian bridal gown. A deep V-neckline with gathered tulle straps, a gracefully open back and a flowing floor-length skirt create a silhouette that moves beautifully on a beach, in a garden or down a candlelit aisle. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Seraphina Tulle Bridal Dress is the AMB take on the modern bohemian bridal gown. A deep V-neckline with gathered tulle straps, a gracefully open back and a flowing floor-length skirt create a silhouette that moves beautifully on a beach, in a garden or down a candlelit aisle. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight tulle overlaying a soft lining with a smooth satin waistband.",
     "care": "Professional dry clean only. Store in a breathable garment bag away from direct sunlight.",
     "images": [
@@ -2913,7 +2913,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Calla Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Calla Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2949,7 +2949,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated for a polished, feminine wardrobe.",
     "materials": "Soft tailored fabric. Exact fibre composition follows the garment label.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -2985,7 +2985,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated for a polished, feminine wardrobe.",
     "materials": "Soft tailored fabric. Exact fibre composition follows the garment label.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3021,7 +3021,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated for a polished, feminine wardrobe.",
     "materials": "Soft tailored fabric. Exact fibre composition follows the garment label.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3057,7 +3057,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated for a polished, feminine wardrobe.",
     "materials": "Soft tailored fabric. Exact fibre composition follows the garment label.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3093,7 +3093,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A polished two-piece set pairing a fitted sleeveless waistcoat with fluid high-rise wide-leg trousers. Wear it together for modern tailoring or style each piece separately. Curated for a polished, feminine wardrobe.",
     "materials": "Soft tailored fabric. Exact fibre composition follows the garment label.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3377,7 +3377,7 @@ const allGeneratedProducts: Product[] = [
       "2XL",
       "3XL"
     ],
-    "description": "Tamsin Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Tamsin Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3414,7 +3414,7 @@ const allGeneratedProducts: Product[] = [
       "2XL",
       "3XL"
     ],
-    "description": "Petra Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Petra Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3452,7 +3452,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Harlow Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Harlow Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3489,7 +3489,7 @@ const allGeneratedProducts: Product[] = [
       "2XL",
       "3XL"
     ],
-    "description": "Flor Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Flor Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3526,7 +3526,7 @@ const allGeneratedProducts: Product[] = [
       "2XL",
       "3XL"
     ],
-    "description": "Thea Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Thea Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3563,7 +3563,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Reina Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Reina Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Lightweight chiffon with a fluid, airy drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3600,7 +3600,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Fleur Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Fleur Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable cotton-blend fabric with a relaxed, natural texture.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3636,7 +3636,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Ulla Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ulla Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable cotton-blend fabric with a relaxed, natural texture.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3673,7 +3673,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Zelda Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Zelda Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable cotton-blend fabric with a relaxed, natural texture.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3709,7 +3709,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Ximena Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ximena Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Breathable cotton-blend fabric with a relaxed, natural texture.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3745,7 +3745,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Elise Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Elise Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3781,7 +3781,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Eden Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Eden Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3817,7 +3817,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Vita Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Vita Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3887,7 +3887,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Dalia Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Dalia Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "All-over sequin embellishment on a stretch-lined base.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3922,7 +3922,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Vega Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Vega Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "All-over sequin embellishment on a stretch-lined base.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3957,7 +3957,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Odette Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Odette Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "All-over sequin embellishment on a stretch-lined base.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -3992,7 +3992,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Lana Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Lana Mini Dress is the AMB take on the modern mini dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "All-over sequin embellishment on a stretch-lined base.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4065,7 +4065,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Gaia Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Gaia Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4102,7 +4102,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Fia Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Fia Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4138,7 +4138,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Zinnia Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Zinnia Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4175,7 +4175,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Ines Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ines Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4212,7 +4212,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Aria Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Aria Midi Dress is the AMB take on the modern midi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4543,7 +4543,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Demi Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Demi Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4579,7 +4579,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Rae Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Rae Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4613,7 +4613,7 @@ const allGeneratedProducts: Product[] = [
       "S",
       "M"
     ],
-    "description": "Kai Tank Top is the AMB take on the modern tank top. A refined silhouette with thoughtful details that moves effortlessly for layering, lounging and everyday polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Kai Tank Top is the AMB take on the modern tank top. A refined silhouette with thoughtful details that moves effortlessly for layering, lounging and everyday polish. Curated for a polished, feminine wardrobe.",
     "materials": "Soft ribbed knit with gentle stretch for all-day comfort.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4647,7 +4647,7 @@ const allGeneratedProducts: Product[] = [
       "S",
       "M"
     ],
-    "description": "Hope Tank Top is the AMB take on the modern tank top. A refined silhouette with thoughtful details that moves effortlessly for layering, lounging and everyday polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Hope Tank Top is the AMB take on the modern tank top. A refined silhouette with thoughtful details that moves effortlessly for layering, lounging and everyday polish. Curated for a polished, feminine wardrobe.",
     "materials": "Soft ribbed knit with gentle stretch for all-day comfort.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4681,7 +4681,7 @@ const allGeneratedProducts: Product[] = [
       "S",
       "M"
     ],
-    "description": "Britt Tank Top is the AMB take on the modern tank top. A refined silhouette with thoughtful details that moves effortlessly for layering, lounging and everyday polish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Britt Tank Top is the AMB take on the modern tank top. A refined silhouette with thoughtful details that moves effortlessly for layering, lounging and everyday polish. Curated for a polished, feminine wardrobe.",
     "materials": "Soft ribbed knit with gentle stretch for all-day comfort.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4900,7 +4900,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Remi Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Remi Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -4937,7 +4937,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Honor Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Honor Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5008,7 +5008,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Wisteria Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Wisteria Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5044,7 +5044,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Bonnie Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Bonnie Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5081,7 +5081,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Pearl Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Pearl Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5154,7 +5154,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Sol Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Sol Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5190,7 +5190,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Elara Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Elara Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5226,7 +5226,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Daria Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Daria Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5264,7 +5264,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Jaya Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Jaya Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5376,7 +5376,7 @@ const allGeneratedProducts: Product[] = [
       "L",
       "XL"
     ],
-    "description": "Livia Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Livia Denim Shorts is the AMB take on the modern denim shorts. A refined silhouette with thoughtful details that moves effortlessly for warm days, beach walks and effortless weekends. Curated for a polished, feminine wardrobe.",
     "materials": "Premium stretch denim with a soft, lived-in hand feel.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5411,7 +5411,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Tallulah Halter Mini Dress pairs a softly draped halter neckline with an open back, tie-neck bow, ruched bodice and double-layer flared skirt. The fluid black silhouette is made for dinners, parties and polished evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Tallulah Halter Mini Dress pairs a softly draped halter neckline with an open back, tie-neck bow, ruched bodice and double-layer flared skirt. The fluid black silhouette is made for dinners, parties and polished evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth lightweight fabric with a softly fluid drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5619,7 +5619,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Aster Eyelet Two-Piece Set pairs a sleeveless collared button-front top with matching wide-leg trousers in blush floral eyelet lace. Scalloped edges and airy cutwork give the coordinated silhouette a polished warm-weather finish. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Aster Eyelet Two-Piece Set pairs a sleeveless collared button-front top with matching wide-leg trousers in blush floral eyelet lace. Scalloped edges and airy cutwork give the coordinated silhouette a polished warm-weather finish. Curated for a polished, feminine wardrobe.",
     "materials": "Floral eyelet lace with softly scalloped edges.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5853,7 +5853,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A coordinated eyelet set with a sleeveless round-neck top, adjustable side tie and relaxed wide-leg trousers. Wear the pieces together for an effortless statement or style them separately throughout the season. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A coordinated eyelet set with a sleeveless round-neck top, adjustable side tie and relaxed wide-leg trousers. Wear the pieces together for an effortless statement or style them separately throughout the season. Curated for a polished, feminine wardrobe.",
     "materials": "Eyelet-embroidered fabric. Exact fibre composition follows the garment label.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5888,7 +5888,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "A coordinated beige satin camisole and floor-length skirt set finished in an oversized leopard spot print, with a matching sash that ties low at the hip. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A coordinated beige satin camisole and floor-length skirt set finished in an oversized leopard spot print, with a matching sash that ties low at the hip. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth satin-look woven fabric with a fluid drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -5923,7 +5923,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "A coordinated ruby-red satin camisole and floor-length skirt set finished in an ivory-and-charcoal leopard spot print, with a matching sash that ties low at the hip. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A coordinated ruby-red satin camisole and floor-length skirt set finished in an ivory-and-charcoal leopard spot print, with a matching sash that ties low at the hip. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth satin-look woven fabric with a fluid drape.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6064,7 +6064,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Nyx Slip Dress is the AMB take on the modern slip dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nyx Slip Dress is the AMB take on the modern slip dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6097,7 +6097,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Nell Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nell Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6169,7 +6169,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Ilaria Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ilaria Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6206,7 +6206,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Zara Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Zara Dress is the AMB take on the modern dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6243,7 +6243,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Greer Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Greer Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6280,7 +6280,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "An ivory-khaki midi dress with oversized green and taupe tropical leaves, a softly crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "An ivory-khaki midi dress with oversized green and taupe tropical leaves, a softly crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6317,7 +6317,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A silver-white midi dress patterned with charcoal florals and muted amber paisley accents, finished with a crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A silver-white midi dress patterned with charcoal florals and muted amber paisley accents, finished with a crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6353,7 +6353,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A deep green midi dress alive with tropical leaves and pink florals, finished with a crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A deep green midi dress alive with tropical leaves and pink florals, finished with a crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6389,7 +6389,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "An ivory midi dress scattered with painterly lavender roses, finished with a crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "An ivory midi dress scattered with painterly lavender roses, finished with a crossed V neckline, flutter sleeves, removable waist tie and curved wrap-effect hem. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6569,7 +6569,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Winter Print Dress is the AMB take on the modern print dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Winter Print Dress is the AMB take on the modern print dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6606,7 +6606,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A loose blush, peach and ivory mosaic-print mini dress with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A loose blush, peach and ivory mosaic-print mini dress with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6643,7 +6643,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A loose mini dress in fluid bright-yellow, hot-pink, purple and orange stripes, with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A loose mini dress in fluid bright-yellow, hot-pink, purple and orange stripes, with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6680,7 +6680,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A loose mint, sage, yellow, coral and ivory mosaic-print mini dress with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A loose mint, sage, yellow, coral and ivory mosaic-print mini dress with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -6717,7 +6717,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "A loose neon-yellow, hot-pink, navy, green and ivory mosaic-print mini dress with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "A loose neon-yellow, hot-pink, navy, green and ivory mosaic-print mini dress with a deep V neckline, button front, dramatic batwing sleeves and adjustable drawstring waist. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7092,7 +7092,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Ursa Print Dress is the AMB take on the modern print dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ursa Print Dress is the AMB take on the modern print dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7128,7 +7128,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Lux Print Dress is the AMB take on the modern print dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Lux Print Dress is the AMB take on the modern print dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7164,7 +7164,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Olive Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Olive Maxi Skirt is the AMB take on the modern maxi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7196,7 +7196,7 @@ const allGeneratedProducts: Product[] = [
     "sizes": [
       "One Size"
     ],
-    "description": "Ondine Midi Skirt is the AMB take on the modern midi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Ondine Midi Skirt is the AMB take on the modern midi skirt. A refined silhouette with thoughtful details that moves effortlessly for polished everyday styling and weekend plans. Curated for a polished, feminine wardrobe.",
     "materials": "Soft mesh fabric with a smooth stretch lining.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7271,7 +7271,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Clara Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Clara Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7309,7 +7309,7 @@ const allGeneratedProducts: Product[] = [
       "XL",
       "XXL"
     ],
-    "description": "Xiomara Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Xiomara Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a vibrant, fade-resistant print.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7343,7 +7343,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Nico Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Nico Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7377,7 +7377,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Noemi Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Noemi Maxi Dress is the AMB take on the modern maxi dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7446,7 +7446,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Haven Backless Dress is the AMB take on the modern backless dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Haven Backless Dress is the AMB take on the modern backless dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7481,7 +7481,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Pippa Backless Dress is the AMB take on the modern backless dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Pippa Backless Dress is the AMB take on the modern backless dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7515,7 +7515,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Kali Backless Dress is the AMB take on the modern backless dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Kali Backless Dress is the AMB take on the modern backless dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7692,7 +7692,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Cosima Bodycon Dress is the AMB take on the modern bodycon dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Cosima Bodycon Dress is the AMB take on the modern bodycon dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7727,7 +7727,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Celeste Bodycon Dress is the AMB take on the modern bodycon dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Celeste Bodycon Dress is the AMB take on the modern bodycon dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [
@@ -7762,7 +7762,7 @@ const allGeneratedProducts: Product[] = [
       "M",
       "L"
     ],
-    "description": "Xara Bodycon Dress is the AMB take on the modern bodycon dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated in San Diego for a polished, feminine wardrobe.",
+    "description": "Xara Bodycon Dress is the AMB take on the modern bodycon dress. A refined silhouette with thoughtful details that moves effortlessly from daytime brunches to candlelit evenings. Curated for a polished, feminine wardrobe.",
     "materials": "Smooth woven fabric with a softly structured finish.",
     "care": "Follow the care label attached to the garment. To preserve color and shape, use a cold gentle cycle when permitted and air dry.",
     "images": [

@@ -21,7 +21,7 @@ export function GET() {
 
   const text = `# AMB BOUTIQUE
 
-> AMB BOUTIQUE is an English-language online women’s fashion boutique founded and curated by Ana Paula Maciel, based in San Diego, California. It sells dresses (mini, midi, maxi, occasion and wedding-guest), matching sets, rompers and playsuits, tops, skirts, trousers, knitwear, bags and heels, and delivers with tracking to the United States, Canada, the United Kingdom, Australia and New Zealand.
+> AMB BOUTIQUE is an English-language online women’s fashion boutique founded and curated by Ana Paula Maciel. It sells dresses (mini, midi, maxi, occasion and wedding-guest), matching sets, rompers and playsuits, tops, skirts, trousers, knitwear, bags and heels, and delivers with tracking to the United States, Canada, the United Kingdom, Australia and New Zealand.
 
 ## Key facts
 - Website: ${SITE_URL}

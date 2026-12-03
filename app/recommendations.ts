@@ -66,7 +66,7 @@ export function createStyleLooks(anchor: Product, catalog: Product[], preferredC
   const visualKey = (product: Product) => product.images?.[0] || `${product.sheet}:${product.quadrant}`;
   const usedVisuals = new Set([visualKey(anchor)]);
   const names = [
-    { title: "Coastal Polished", description: "Clean lines, refined contrast and an effortless San Diego finish." },
+    { title: "Coastal Polished", description: "Clean lines, refined contrast and an effortless, polished finish." },
     { title: "Golden Hour", description: "A softer styling direction with warm, feminine finishing touches." },
   ];
   return styleBlueprints[anchor.category].map((slots, lookIndex) => {

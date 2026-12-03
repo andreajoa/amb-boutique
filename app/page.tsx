@@ -130,7 +130,7 @@ export default function Home() {
   });
   const featureProduct = bySlug("calla-maxi-dress");
   const dressingRoomSpec = [
-    ["prado-vneck-print-midi-dress", "01", "Morning Light", "9:30 AM · SAN DIEGO", "Airy white meadow botanical midi with a flattering V-neckline and breezy three-quarter sleeves.", "/editorial/dressing-room/look-01.webp"],
+    ["prado-vneck-print-midi-dress", "01", "Morning Light", "9:30 AM · MORNING", "Airy white meadow botanical midi with a flattering V-neckline and breezy three-quarter sleeves.", "/editorial/dressing-room/look-01.webp"],
     ["evelisse-cowl-neck-velvet-mini-dress-emerald-style-07", "02", "Holiday Afternoon", "3:00 PM · LA JOLLA", "Plush emerald velvet with a softly draped cowl neckline and effortless movement above the knee.", "/editorial/dressing-room/look-02.webp"],
     ["evelisse-cowl-neck-velvet-mini-dress-burgundy-style-23", "03", "Golden Hour", "6:30 PM · COCKTAIL", "Deep burgundy velvet cut to catch warm evening light with understated seasonal polish.", "/editorial/dressing-room/look-03.webp"],
     ["fio-dourado-swing-midi-dress", "04", "After Dark", "8:30 PM · EVENING", "Architectural black-and-gold sleeveless midi with a fluid flared skirt made for dinner plans.", "/editorial/dressing-room/look-04.webp"],
@@ -147,7 +147,7 @@ export default function Home() {
 
       <NewInCarousel products={newInCarouselProducts} />
 
-      <section className="statement-strip" data-reveal><p className="rotating-copy" aria-label="New season, new perspective, confidence and expression"><span>New season, new</span><span className="rotating-window" aria-hidden="true"><span className="rotating-track"><span>perspective.</span><span>confidence.</span><span>expression.</span><span>perspective.</span></span></span></p><span>Curated in San Diego · Designed for wherever life takes you.</span><Link href="/collections">Discover the Edit</Link></section>
+      <section className="statement-strip" data-reveal><p className="rotating-copy" aria-label="New season, new perspective, confidence and expression"><span>New season, new</span><span className="rotating-window" aria-hidden="true"><span className="rotating-track"><span>perspective.</span><span>confidence.</span><span>expression.</span><span>perspective.</span></span></span></p><span>Thoughtfully curated · Designed for wherever life takes you.</span><Link href="/collections">Discover the Edit</Link></section>
 
       {dressingRoomLooks.length > 0 && <DressingRoom looks={dressingRoomLooks} />}
 
@@ -161,7 +161,7 @@ export default function Home() {
       </section>
 
       <section className="editorial-banner" data-reveal>
-        <div><p>THE COASTAL WARDROBE</p><h2>Sunlit in San Diego</h2><span>Soft tailoring, fluid dresses and understated accessories inspired by golden-hour days.</span><Link className="button dark" href="/collections">Shop the Story</Link></div>
+        <div><p>THE COASTAL WARDROBE</p><h2>Made for Golden Hour</h2><span>Soft tailoring, fluid dresses and understated accessories inspired by golden-hour days.</span><Link className="button dark" href="/collections">Shop the Story</Link></div>
       </section>
 
       <EditorialHorizontal looks={editorialLooks} />
@@ -171,7 +171,7 @@ export default function Home() {
         <div className="product-row">{finishingTouches.map((p) => <ProductCard key={p.slug} product={p} compact />)}</div>
       </section>}
 
-      <section className="values-band" data-reveal><div><strong>San Diego Born</strong><span>California ease, thoughtfully curated</span></div><div><strong>Easy Returns</strong><span>Simple returns within 30 days</span></div><div><strong>Worldwide Delivery</strong><span>US, Canada, UK, Australia & New Zealand</span></div><div><strong>Personal Service</strong><span>We’re here at info@ambboutique.online</span></div></section>
+      <section className="values-band" data-reveal><div><strong>California Ease</strong><span>Thoughtfully curated, easy to wear</span></div><div><strong>Easy Returns</strong><span>Simple returns within 30 days</span></div><div><strong>Worldwide Delivery</strong><span>US, Canada, UK, Australia & New Zealand</span></div><div><strong>Personal Service</strong><span>We’re here at info@ambboutique.online</span></div></section>
 
       <section className="explore section shell" data-reveal>
         <div className="section-heading centered"><div><p>FIND YOUR FAVORITES</p><h2>Explore the Collections</h2></div></div>
@@ -192,7 +192,7 @@ export default function Home() {
         <div className="stack-panel founder-panel">
           <section className="founder section shell">
             <div className="founder-image story-editorial" role="img" aria-label="AMB Boutique new arrivals editorial" />
-            <div className="founder-copy"><p>OUR STORY</p><h2>A boutique with a<br/>California state of mind.</h2><blockquote>“I created AMB BOUTIQUE for women who want getting dressed to feel easy, polished and personal.”</blockquote><span>— Ana Paula Maciel, Founder</span><p>From our home in San Diego, every piece is selected for its versatility, confidence and effortless femininity.</p><Link href="/about">Meet AMB Boutique</Link></div>
+            <div className="founder-copy"><p>OUR STORY</p><h2>A boutique with a<br/>California state of mind.</h2><blockquote>“I created AMB BOUTIQUE for women who want getting dressed to feel easy, polished and personal.”</blockquote><span>— Ana Paula Maciel, Founder</span><p>Every piece is selected for its versatility, confidence and effortless femininity.</p><Link href="/about">Meet AMB Boutique</Link></div>
           </section>
         </div>
 
@@ -208,7 +208,7 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="newsletter" data-reveal><div className="newsletter-photo" role="img" aria-label="AMB Boutique San Diego fashion editorial"/><div><p>JOIN THE AMB LIST</p><h2>A little something<br/>beautiful, in your inbox.</h2><span>Be first to discover new arrivals, private offers and style notes from San Diego.</span><NewsletterForm/><small>By subscribing, you agree to receive AMB BOUTIQUE news and offers. Unsubscribe anytime.</small></div></section>
+      <section className="newsletter" data-reveal><div className="newsletter-photo" role="img" aria-label="AMB Boutique fashion editorial"/><div><p>JOIN THE AMB LIST</p><h2>A little something<br/>beautiful, in your inbox.</h2><span>Be first to discover new arrivals, private offers and style notes.</span><NewsletterForm/><small>By subscribing, you agree to receive AMB BOUTIQUE news and offers. Unsubscribe anytime.</small></div></section>
       <Footer />
     </main>
   );

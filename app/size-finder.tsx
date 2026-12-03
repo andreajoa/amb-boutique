@@ -31,7 +31,7 @@ const USUAL_SIZE_OPTIONS: Record<SizeSystem, string[]> = {
 };
 
 const LIGHTING_PRESETS = [
-  { key: "daylight", label: "San Diego Daylight", filter: "brightness(1.03) contrast(1.02) saturate(1.02)" },
+  { key: "daylight", label: "Natural Daylight", filter: "brightness(1.03) contrast(1.02) saturate(1.02)" },
   { key: "indoor", label: "Warm Indoor", filter: "brightness(0.99) sepia(0.11) saturate(1.06)" },
   { key: "evening", label: "Candlelight Evening", filter: "brightness(0.92) contrast(1.08) sepia(0.16) saturate(0.98)" },
 ] as const;

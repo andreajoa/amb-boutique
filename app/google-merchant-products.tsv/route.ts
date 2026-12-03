@@ -95,7 +95,7 @@ function baseRow(product: Product, size?: string, heelHeightCm?: number, inStock
   return {
     id: variantId(product, size, heelHeightCm),
     title: variantTitle(product, size, heelHeightCm),
-    description: (product.description || `${product.name} from AMB BOUTIQUE, a women’s fashion boutique based in San Diego, California.`).slice(0, 5000),
+    description: (product.description || `${product.name} from AMB BOUTIQUE, an online women’s fashion boutique.`).slice(0, 5000),
     link: merchantVariantLink(product, size, heelHeightCm),
     image_link: image,
     availability: inStock && (stockForSize(product, size || product.sizes?.[0] || "") ?? 0) > 0 ? "in_stock" : "out_of_stock",

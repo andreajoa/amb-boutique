@@ -20,15 +20,8 @@ export function StructuredData() {
     url: siteUrl,
     email: "info@ambboutique.online",
     image: `${siteUrl}/images/hero-01.webp`,
-    description: "AMB BOUTIQUE is a San Diego women’s fashion boutique offering dresses, rompers, playsuits, skirts, tops, knitwear, bags, heels, shoes and accessories with international delivery.",
+    description: "AMB BOUTIQUE is an online women’s fashion boutique offering dresses, rompers, playsuits, skirts, tops, knitwear, bags, heels, shoes and accessories with international delivery.",
     founder: { "@type": "Person", name: "Ana Paula Maciel" },
-    foundingLocation: { "@type": "Place", name: "San Diego, California, United States" },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "San Diego",
-      addressRegion: "CA",
-      addressCountry: "US",
-    },
     areaServed: servedCountries,
     currenciesAccepted: ["USD", "CAD", "GBP", "AUD", "NZD"],
     contactPoint: {
@@ -68,7 +61,7 @@ export function StructuredData() {
     name: "AMB BOUTIQUE",
     alternateName: "AMB Boutique",
     url: siteUrl,
-    description: "Shop women’s fashion online from AMB BOUTIQUE, curated in San Diego and delivered to the US, Canada, UK, Australia and New Zealand.",
+    description: "Shop women’s fashion online from AMB BOUTIQUE, delivered to the US, Canada, UK, Australia and New Zealand.",
     publisher: { "@id": `${siteUrl}/#store` },
     inLanguage: "en",
     potentialAction: {

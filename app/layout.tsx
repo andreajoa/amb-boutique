@@ -18,7 +18,7 @@ import { PremiumInteractions } from "./premium-interactions";
 import { SITE_URL as siteUrl } from "./site";
 const googleAnalyticsId = "G-DWG9XEX8VS";
 const defaultTitle = "AMB BOUTIQUE | Women’s Dresses, Rompers & Fashion";
-const defaultDescription = "Shop women’s dresses, rompers, skirts, tops, knitwear, bags and heels curated in San Diego. Delivery to the US, Canada, UK, Australia & New Zealand.";
+const defaultDescription = "Shop women’s dresses, rompers, skirts, tops, knitwear, bags and heels. Tracked delivery to the US, Canada, UK, Australia & New Zealand.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -36,7 +36,6 @@ export const metadata: Metadata = {
     "women's knitwear",
     "women's bags",
     "women's heels",
-    "San Diego fashion boutique",
     "AMB Boutique",
   ],
   authors: [{ name: "AMB BOUTIQUE", url: siteUrl }],
@@ -74,7 +73,7 @@ export const metadata: Metadata = {
         url: "/images/hero-01.webp",
         width: 1774,
         height: 887,
-        alt: "AMB BOUTIQUE women’s fashion edit curated in San Diego",
+        alt: "AMB BOUTIQUE women’s fashion edit",
       },
     ],
   },

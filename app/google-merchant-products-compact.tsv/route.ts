@@ -99,7 +99,7 @@ function productRow(product: Product): FeedRow | null {
   return {
     id: `amb-${safePart(product.slug)}`.slice(0, 50),
     title: titleParts.join(" - ").slice(0, 150),
-    description: (product.description || `${product.name} from AMB BOUTIQUE, a women’s fashion boutique based in San Diego, California.`).slice(0, 5000),
+    description: (product.description || `${product.name} from AMB BOUTIQUE, an online women’s fashion boutique.`).slice(0, 5000),
     link: merchantVariantLink(product, selected.size, selected.heelHeightCm),
     image_link: image,
     availability: selected.inStock && (stockForSize(product, selected.size || product.sizes?.[0] || "") ?? 0) > 0 ? "in_stock" : "out_of_stock",

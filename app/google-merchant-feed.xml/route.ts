@@ -41,7 +41,7 @@ function variantOption(name: string, value: string | number) {
 }
 
 function commonFields(product: Product, title: string, link: string, image: string, availability: "in_stock" | "out_of_stock") {
-  const description = clean(product.description, `${product.name} from AMB BOUTIQUE, a women’s fashion boutique based in San Diego, California.`).slice(0, 5000);
+  const description = clean(product.description, `${product.name} from AMB BOUTIQUE, an online women’s fashion boutique.`).slice(0, 5000);
   const color = product.colorNames?.filter(Boolean).slice(0, 3).join("/");
   // Frete dos 5 países com a mesma tabela do checkout: sem isso a peça não entra no Shopping de CA/UK/AU/NZ.
   const shipping = marketCodes.map((market) => {
@@ -125,7 +125,7 @@ export async function GET() {
 <channel>
 <title>AMB BOUTIQUE Product Feed</title>
 <link>${merchantSiteUrl}</link>
-<description>Women’s fashion products available from AMB BOUTIQUE in San Diego, California.</description>
+<description>Women’s fashion products available from AMB BOUTIQUE.</description>
 ${items.join("\n")}
 </channel>
 </rss>`;

@@ -11,7 +11,7 @@ const slides = [
     alt: "AMB BOUTIQUE women’s fashion editorial with polished warm-weather styling",
     eyebrow: "THE AMB EDIT",
     title: <>Women’s fashion,<br />a new point of view.</>,
-    copy: "Modern femininity, warm-weather ease and polished silhouettes curated in San Diego.",
+    copy: "Modern femininity, warm-weather ease and polished silhouettes, thoughtfully curated.",
     align: "center",
     position: "center center",
   },

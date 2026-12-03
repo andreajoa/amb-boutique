@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Pick<ProductPageProps, "param
   const product = products.find((item) => item.slug === slug);
   if (!product) return {};
 
-  const description = product.description || `${product.name} by AMB BOUTIQUE. Shop contemporary women’s ${product.category.toLowerCase()} curated in San Diego with delivery to the US, Canada, UK, Australia and New Zealand.`;
+  const description = product.description || `${product.name} by AMB BOUTIQUE. Shop contemporary women’s ${product.category.toLowerCase()} with tracked delivery to the US, Canada, UK, Australia and New Zealand.`;
   const socialImage = getMerchantImage(product) || "/images/product-gallery.webp";
 
   return {
@@ -89,7 +89,7 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
     "@id": `${pageUrl}#product`,
     url: pageUrl,
     name: product.name,
-    description: product.description || `${product.name}, a contemporary women’s ${product.category.toLowerCase()} style curated by AMB BOUTIQUE in San Diego.`,
+    description: product.description || `${product.name}, a contemporary women’s ${product.category.toLowerCase()} style curated by AMB BOUTIQUE.`,
     sku: `AMB-${product.slug.toUpperCase()}`,
     brand: { "@type": "Brand", name: product.vendor || "AMB BOUTIQUE" },
     category: `Women’s ${product.category}`,

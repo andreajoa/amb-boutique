@@ -221,7 +221,7 @@ export const august2026Products: Product[] = dressFamilies.flatMap((family, fami
     colors: [variant.colorHex],
     colorNames: [variant.colorName],
     sizes: family.sizes,
-    description: `${variant.name} is ${family.silhouette}. The ${variant.colorName.toLowerCase()} colorway is curated in San Diego for a polished, feminine wardrobe.`,
+    description: `${variant.name} is ${family.silhouette}. The ${variant.colorName.toLowerCase()} colorway is curated for a polished, feminine wardrobe.`,
     materials: family.materials,
     care,
     images: ["01", "02", "03", "04"].map((view) => `/products/${variant.slug}/${view}.webp`),
