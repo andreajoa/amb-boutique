@@ -17,7 +17,6 @@ export const dynamic = "force-dynamic";
 const BASE = SITE_URL;
 const BRAND = "AMB BOUTIQUE";
 const CURRENCY = "USD";
-const XENIA_SLUG = "xenia-navy-tiered-mermaid-gown";
 
 const googleCategory: Record<string, string> = {
   Dresses: "Apparel & Accessories > Clothing > Dresses",
@@ -84,9 +83,9 @@ export async function GET() {
     const basePrice = product.compareAt && product.compareAt > product.price ? product.compareAt : product.price;
     const salePrice = product.compareAt && product.compareAt > product.price ? product.price : undefined;
 
-    // Google Merchant Center rejected only Xenia for a missing size value.
-    // Keep the existing feed behavior untouched for every other approved product.
-    if ((product.slug === XENIA_SLUG || product.sizePrices) && product.sizes?.length) {
+    // Um item por tamanho: o Merchant marcava 1,15 mil peças com "Missing size". O primeiro tamanho
+    // mantém o id antigo (não perde a aprovação); os outros entram como itens novos do mesmo grupo.
+    if (product.sizes?.length) {
       const groupId = `${id}-group`;
 
       for (const size of product.sizes) {
