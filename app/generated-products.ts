@@ -28824,7 +28824,7 @@ const allGeneratedProducts: Product[] = [
 },
 {
   "slug": "renova-notched-denim-cutoffs-hot-pink",
-  "name": "Renova Notched Denim Cutoffs — Hot Pink",
+  "name": "Rivelle Notched Denim Cutoffs — Hot Pink",
   "category": "Pants",
   "vendor": "AMB BOUTIQUE",
   "badge": "Just In",
@@ -28861,7 +28861,7 @@ const allGeneratedProducts: Product[] = [
 },
 {
   "slug": "renova-notched-denim-cutoffs-lemon",
-  "name": "Renova Notched Denim Cutoffs — Lemon",
+  "name": "Rivelle Notched Denim Cutoffs — Lemon",
   "category": "Pants",
   "vendor": "AMB BOUTIQUE",
   "badge": "Just In",
@@ -28898,7 +28898,7 @@ const allGeneratedProducts: Product[] = [
 },
 {
   "slug": "renova-notched-denim-cutoffs-aqua",
-  "name": "Renova Notched Denim Cutoffs — Aqua",
+  "name": "Rivelle Notched Denim Cutoffs — Aqua",
   "category": "Pants",
   "vendor": "AMB BOUTIQUE",
   "badge": "Just In",
@@ -29260,7 +29260,7 @@ const allGeneratedProducts: Product[] = [
 },
 {
   "slug": "renova-notched-denim-cutoffs-white",
-  "name": "Renova Notched Denim Cutoffs — White",
+  "name": "Rivelle Notched Denim Cutoffs — White",
   "category": "Shorts",
   "vendor": "AMB BOUTIQUE",
   "badge": "Just In",
@@ -29518,7 +29518,7 @@ const allGeneratedProducts: Product[] = [
 },
 {
   "slug": "renova-notched-denim-cutoffs-black",
-  "name": "Renova Notched Denim Cutoffs — Black",
+  "name": "Rivelle Notched Denim Cutoffs — Black",
   "category": "Shorts",
   "vendor": "AMB BOUTIQUE",
   "badge": "Just In",
