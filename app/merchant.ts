@@ -7,10 +7,21 @@ export const merchantSiteUrl = SITE_URL;
 
 // Some shoe products use a 1x3 vertical editorial sprite in the storefront gallery.
 // Merchant Center must receive one clean standalone AMB product image, never a sprite or external supplier CDN.
-const merchantImageOverrides: Record<string, string> = {
-  "solene-woven-slingback": "/products/solene-woven-slingback/merchant-primary.webp",
+// 836x836 (quadro de cima da tira, ampliado com Lanczos): o Google exige >= 500x500 a partir de 31/01/2027.
+export const merchantImageOverrides: Record<string, string> = {
+  "bianca-buckle-slingback": "/products/bianca-buckle-slingback/merchant-primary.webp",
+  "celeste-buckle-slingback": "/products/celeste-buckle-slingback/merchant-primary.webp",
+  "cognac-buckle-pump": "/products/cognac-buckle-pump/merchant-primary.webp",
+  "elodie-crystal-slingback": "/products/elodie-crystal-slingback/merchant-primary.webp",
+  "luna-crystal-sandal": "/products/luna-crystal-sandal/merchant-primary.webp",
   "monaco-buckle-slingback": "/products/monaco-buckle-slingback/merchant-primary.webp",
+  "mosaic-buckle-pump": "/products/mosaic-buckle-pump/merchant-primary.webp",
+  "noir-crystal-sandal": "/products/noir-crystal-sandal/merchant-primary.webp",
   "onyx-buckle-pump": "/products/onyx-buckle-pump/merchant-primary.webp",
+  "rouge-buckle-pump": "/products/rouge-buckle-pump/merchant-primary.webp",
+  "sable-buckle-pump": "/products/sable-buckle-pump/merchant-primary.webp",
+  "solene-woven-slingback": "/products/solene-woven-slingback/merchant-primary.webp",
+  "valentina-crystal-sandal": "/products/valentina-crystal-sandal/merchant-primary.webp",
 };
 
 const supportedRaster = /\.(?:jpe?g|png|webp|gif|bmp|tiff?)(?:\?.*)?$/i;
