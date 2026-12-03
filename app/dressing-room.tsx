@@ -197,7 +197,7 @@ export function DressingRoom({ looks }: { looks: DressingRoomLook[] }) {
                 >
                   <Image
                     src={look.bedroomImage}
-                    alt={`${look.product.name} tried on in the AMB San Diego dressing room — ${look.moment}`}
+                    alt={`${look.product.name} tried on in the AMB dressing room — ${look.moment}`}
                     fill
                     unoptimized
                     priority={index === 0}
@@ -231,7 +231,7 @@ export function DressingRoom({ looks }: { looks: DressingRoomLook[] }) {
 
           <div className="dressing-room-rail">
             <header className="dressing-room-head">
-              <p className="eyebrow">THE AMB DRESSING ROOM · SAN DIEGO</p>
+              <p className="eyebrow">THE AMB DRESSING ROOM</p>
               <h2 id="dressing-room-title">Four outfits. One sunlit room.</h2>
               <span className="dressing-room-hint">
                 {isDesktopInteractive

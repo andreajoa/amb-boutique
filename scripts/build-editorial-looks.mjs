@@ -117,13 +117,13 @@ function deriveEyebrow(product, index) {
   if (/\b(eyelet|linen|cotton|resort|cover-up|beach|coastal)\b/.test(text)) return "SUNLIT EASE";
   if (/\b(set|two-piece|trouser|tailored|blazer)\b/.test(text)) return "MODERN TAILORING";
   if (/\b(floral|print|abstract|polka|botanical)\b/.test(text)) return "THE PRINT EDIT";
-  const fallbacks = ["NEW ARRIVAL", "THE SOFT STATEMENT", "CONFIDENT COLOR", "SAN DIEGO EDIT"];
+  const fallbacks = ["NEW ARRIVAL", "THE SOFT STATEMENT", "CONFIDENT COLOR", "THE AMB EDIT"];
   return fallbacks[index % fallbacks.length];
 }
 
 function deriveCopy(product) {
   const raw = (product.description || "").trim();
-  if (!raw) return "Thoughtfully curated in San Diego for effortless movement and modern polish.";
+  if (!raw) return "Thoughtfully curated for effortless movement and modern polish.";
   const firstSentence = raw.split(/(?<=[.!?])\s+/)[0] || raw;
   return firstSentence.length > 135 ? `${firstSentence.slice(0, 132).trim()}…` : firstSentence;
 }

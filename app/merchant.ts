@@ -43,11 +43,23 @@ export function getMerchantAdditionalImages(product: Product): string[] {
   return [...unique];
 }
 
+// Categoria específica do Google (taxonomia oficial): categoria genérica "Clothing" tira a peça de buscas como "velvet midi dress".
+const googleCategoryByStoreCategory: Record<Product["category"], string> = {
+  Dresses: "Apparel & Accessories > Clothing > Dresses",
+  Tops: "Apparel & Accessories > Clothing > Shirts & Tops",
+  Sets: "Apparel & Accessories > Clothing > Outfit Sets",
+  Playsuits: "Apparel & Accessories > Clothing > One-Pieces > Jumpsuits & Rompers",
+  Skirts: "Apparel & Accessories > Clothing > Skirts",
+  Pants: "Apparel & Accessories > Clothing > Pants",
+  Shorts: "Apparel & Accessories > Clothing > Shorts",
+  Knitwear: "Apparel & Accessories > Clothing > Shirts & Tops",
+  Bags: "Apparel & Accessories > Handbags, Wallets & Cases > Handbags",
+  Shoes: "Apparel & Accessories > Shoes",
+  Accessories: "Apparel & Accessories > Clothing Accessories",
+};
+
 export function getGoogleProductCategory(product: Product) {
-  if (product.category === "Shoes") return "Apparel & Accessories > Shoes";
-  if (product.category === "Bags") return "Apparel & Accessories > Handbags, Wallets & Cases > Handbags";
-  if (product.category === "Accessories") return "Apparel & Accessories > Clothing Accessories";
-  return "Apparel & Accessories > Clothing";
+  return googleCategoryByStoreCategory[product.category] || "Apparel & Accessories > Clothing";
 }
 
 export function merchantVariantLink(product: Product, size?: string, heelHeightCm?: number) {

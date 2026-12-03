@@ -68,7 +68,7 @@ export async function GET() {
     const category = googleCategory[product.category] || "Apparel & Accessories";
     const description =
       product.description ||
-      `${product.name}, a contemporary women's ${product.category.toLowerCase()} style curated by ${BRAND} in San Diego.`;
+      `${product.name}, a contemporary women's ${product.category.toLowerCase()} style curated by ${BRAND}.`;
     const availability = product.stock === 0 ? "out_of_stock" : "in_stock";
     const color = product.colorNames?.[0];
     const material = product.materials;
@@ -148,7 +148,7 @@ export async function GET() {
   <channel>
     <title>${BRAND}</title>
     <link>${BASE}</link>
-    <description>Contemporary women's fashion curated in San Diego, California.</description>
+    <description>Contemporary women's fashion, thoughtfully curated.</description>
 ${items}  </channel>
 </rss>
 `;

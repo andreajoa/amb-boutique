@@ -7,7 +7,7 @@ import { CollectionHero, HolidayCollectionBand } from "../../holiday-window/holi
 // Layout de fim de ano até 01/01/2027: regenera de hora em hora para a troca de layout acontecer sozinha.
 export const revalidate = 3600;
 
-const siteUrl = "https://ambboutique.online";
+import { SITE_URL as siteUrl } from "../../site";
 
 export function generateStaticParams() {
   return categoryPages.map((category) => ({ category: category.slug }));

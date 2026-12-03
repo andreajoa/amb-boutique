@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { productForSize } from "../product-pricing";
 import { products, type Product } from "../data";
-import { getShippingQuotes } from "../commerce";
+import { deliveryWindows, getShippingQuotes, marketCodes } from "../commerce";
+import { HANDLING_DAYS, isoCountry } from "../seo-policies";
 import {
   getGoogleProductCategory,
   getMerchantAdditionalImages,
@@ -40,9 +41,13 @@ function variantOption(name: string, value: string | number) {
 }
 
 function commonFields(product: Product, title: string, link: string, image: string, availability: "in_stock" | "out_of_stock") {
-  const description = clean(product.description, `${product.name} from AMB BOUTIQUE, a women’s fashion boutique based in San Diego, California.`).slice(0, 5000);
+  const description = clean(product.description, `${product.name} from AMB BOUTIQUE, an online women’s fashion boutique.`).slice(0, 5000);
   const color = product.colorNames?.filter(Boolean).slice(0, 3).join("/");
-  const shipping = getShippingQuotes("US", product.price, product.weightOz || 12)[0];
+  // Frete dos 5 países com a mesma tabela do checkout: sem isso a peça não entra no Shopping de CA/UK/AU/NZ.
+  const shipping = marketCodes.map((market) => {
+    const quote = getShippingQuotes(market, product.price, product.weightOz || 12)[0];
+    return { country: isoCountry[market], service: quote.label, amountUsd: quote.amountUsd, min: deliveryWindows[market].min, max: deliveryWindows[market].max };
+  });
   const additionalImages = getMerchantAdditionalImages(product);
 
   return [
@@ -61,7 +66,9 @@ function commonFields(product: Product, title: string, link: string, image: stri
     `<g:google_product_category>${xml(getGoogleProductCategory(product))}</g:google_product_category>`,
     `<g:product_type>${xml(`Women > ${product.category}${product.subcategory ? ` > ${product.subcategory}` : ""}`)}</g:product_type>`,
     product.weightOz ? `<g:shipping_weight>${product.weightOz.toFixed(2)} oz</g:shipping_weight>` : "",
-    `<g:shipping><g:country>US</g:country><g:service>Standard</g:service><g:price>${shipping.amountUsd.toFixed(2)} USD</g:price></g:shipping>`,
+    ...shipping.map((item) => `<g:shipping><g:country>${item.country}</g:country><g:service>${xml(item.service)}</g:service><g:price>${item.amountUsd.toFixed(2)} USD</g:price><g:min_handling_time>${HANDLING_DAYS.min}</g:min_handling_time><g:max_handling_time>${HANDLING_DAYS.max}</g:max_handling_time><g:min_transit_time>${item.min}</g:min_transit_time><g:max_transit_time>${item.max}</g:max_transit_time></g:shipping>`),
+    product.materials ? `<g:material>${xml(clean(product.materials, "").slice(0, 200))}</g:material>` : "",
+    `<g:identifier_exists>no</g:identifier_exists>`,
   ].filter(Boolean).join("\n");
 }
 
@@ -97,7 +104,7 @@ ${variantOption("heel height", `${variant.heelHeightCm} cm`)}
 ${commonFields(productForSize(product, size), title, link, image, product.stock! > 0 ? "in_stock" : "out_of_stock")}
 <g:size>${xml(size)}</g:size>
 <g:size_system>${product.category === "Shoes" ? "EU" : "US"}</g:size_system>
-<g:size_type>regular</g:size_type>
+<g:size_type>${/\d\s?W$/i.test(size.trim()) ? "plus" : "regular"}</g:size_type>
 <g:item_group_id>${xml(product.slug.slice(0, 50))}</g:item_group_id>
 <g:item_group_title>${xml(product.name.slice(0, 150))}</g:item_group_title>
 ${variantOption("size", size)}
@@ -118,7 +125,7 @@ export async function GET() {
 <channel>
 <title>AMB BOUTIQUE Product Feed</title>
 <link>${merchantSiteUrl}</link>
-<description>Women’s fashion products available from AMB BOUTIQUE in San Diego, California.</description>
+<description>Women’s fashion products available from AMB BOUTIQUE.</description>
 ${items.join("\n")}
 </channel>
 </rss>`;

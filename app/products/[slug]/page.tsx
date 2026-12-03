@@ -1,12 +1,12 @@
 import { notFound, redirect } from "next/navigation";
-import { products } from "../../data";
+import { categoryPages, products } from "../../data";
 import { productPrice } from "../../product-pricing";
 import { stockForSize } from "../../product-inventory";
 import { getPreparationNotice } from "../../product-fulfillment";
 import { getProductDeliveryWindows } from "../../product-delivery";
 import { resolveCustomerDeliveryWindow } from "../../product-delivery-shared";
 import { resolveShoeProductSlug } from "../../shoe-products";
-import { getShippingQuotes } from "../../commerce";
+import { merchantReturnPolicy, offerShippingDetails, servedIsoCountries } from "../../seo-policies";
 import { getMerchantAdditionalImages, getMerchantImage } from "../../merchant";
 import ProductDetail from "./product-detail";
 import HolidayProductDetail from "../../holiday-window/holiday-product";
@@ -18,8 +18,7 @@ import type { Metadata } from "next";
 // 10 min: a página de fim de ano troca sozinha pela atual em 02/01/2027 sem novo deploy.
 export const revalidate = 600;
 
-const siteUrl = "https://ambboutique.online";
-const servedMarkets = ["US", "CA", "GB", "AU", "NZ"];
+import { SITE_URL as siteUrl } from "../../site";
 
 type ProductPageProps = {
   params: Promise<{ slug: string }>;
@@ -31,7 +30,7 @@ export async function generateMetadata({ params }: Pick<ProductPageProps, "param
   const product = products.find((item) => item.slug === slug);
   if (!product) return {};
 
-  const description = product.description || `${product.name} by AMB BOUTIQUE. Shop contemporary women’s ${product.category.toLowerCase()} curated in San Diego with delivery to the US, Canada, UK, Australia and New Zealand.`;
+  const description = product.description || `${product.name} by AMB BOUTIQUE. Shop contemporary women’s ${product.category.toLowerCase()} with tracked delivery to the US, Canada, UK, Australia and New Zealand.`;
   const socialImage = getMerchantImage(product) || "/images/product-gallery.webp";
 
   return {
@@ -80,7 +79,6 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
   const productImages = merchantPrimary
     ? [merchantPrimary, ...getMerchantAdditionalImages(product)]
     : [`${siteUrl}/images/product-gallery.webp`];
-  const usShipping = getShippingQuotes("US", selectedPrice, product.weightOz || 12)[0];
   const preparationNotice = getPreparationNotice(product);
   const initialDeliveryWindows = await getProductDeliveryWindows(product.slug);
   const usResolvedDelivery = resolveCustomerDeliveryWindow("US", initialDeliveryWindows?.US);
@@ -91,7 +89,7 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
     "@id": `${pageUrl}#product`,
     url: pageUrl,
     name: product.name,
-    description: product.description || `${product.name}, a contemporary women’s ${product.category.toLowerCase()} style curated by AMB BOUTIQUE in San Diego.`,
+    description: product.description || `${product.name}, a contemporary women’s ${product.category.toLowerCase()} style curated by AMB BOUTIQUE.`,
     sku: `AMB-${product.slug.toUpperCase()}`,
     brand: { "@type": "Brand", name: product.vendor || "AMB BOUTIQUE" },
     category: `Women’s ${product.category}`,
@@ -107,27 +105,25 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
       price: selectedPrice.toFixed(2),
       availability: activeStock === 0 ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
-      eligibleRegion: servedMarkets,
+      eligibleRegion: servedIsoCountries,
       seller: { "@id": `${siteUrl}/#store` },
-      shippingDetails: {
-        "@type": "OfferShippingDetails",
-        shippingDestination: { "@type": "DefinedRegion", addressCountry: "US" },
-        shippingRate: { "@type": "MonetaryAmount", value: usShipping.amountUsd.toFixed(2), currency: "USD" },
-        ...(!preparationNotice ? { deliveryTime: {
-          "@type": "ShippingDeliveryTime",
-          handlingTime: { "@type": "QuantitativeValue", minValue: usResolvedDelivery.prepMin, maxValue: usResolvedDelivery.prepMax, unitCode: "DAY" },
-          transitTime: { "@type": "QuantitativeValue", minValue: usResolvedDelivery.transitMin, maxValue: usResolvedDelivery.transitMax, unitCode: "DAY" },
-        } } : {}),
-      },
+      hasMerchantReturnPolicy: merchantReturnPolicy,
+      shippingDetails: offerShippingDetails(
+        selectedPrice,
+        product.weightOz || 12,
+        !preparationNotice ? { min: usResolvedDelivery.transitMin, max: usResolvedDelivery.transitMax } : undefined,
+      ),
     },
   };
 
+  const categoryPage = categoryPages.find((page) => page.name === product.category && page.subcategory === product.subcategory)
+    || categoryPages.find((page) => page.name === product.category && !page.subcategory);
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-      { "@type": "ListItem", position: 2, name: product.category, item: `${siteUrl}/collections` },
+      { "@type": "ListItem", position: 2, name: categoryPage?.title || product.category, item: `${siteUrl}/collections${categoryPage ? `/${categoryPage.slug}` : ""}` },
       { "@type": "ListItem", position: 3, name: product.name, item: pageUrl },
     ],
   };

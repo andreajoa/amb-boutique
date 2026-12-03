@@ -106,7 +106,7 @@ export function FitFinderClient() {
   return (
     <div className="fit-studio-page">
       <section className="info-hero fit-studio-hero">
-        <p>AMB PERSONAL FIT STUDIO · SAN DIEGO</p>
+        <p>AMB PERSONAL FIT STUDIO</p>
         <h1>Find silhouettes made for your frame.</h1>
         <span>
           Answer once in 20 seconds — no measuring tape needed. We match your height, proportions and event date across our live in-stock edit.
