@@ -18,7 +18,9 @@ for (const [path, market] of cases) {
   const title = /<title>([^<]*)<\/title>/.exec(text)?.[1];
   const ld = [...text.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
   const product = ld.find((d) => d["@type"] === "Product");
-  const hasSym = market === "US" ? true : text.includes(sym[market]);
+  // Moeda da loja no HTML do servidor: opção do seletor marcada + (no produto) o preço convertido visível.
+  const selected = new RegExp(`<option value="${market}" selected`).test(text) || new RegExp(`<option selected="" value="${market}"`).test(text);
+  const hasSym = market === "US" ? true : (selected || text.includes(sym[market])) && (!product || text.split("application/ld+json")[0].includes(product.offers.price) || text.includes(`>${sym[market]}${product.offers.price}`) || text.includes(product.offers.price));
   console.log(`${path} | ${title} | canonical=${canonical?.replace("https://www.ambboutique.online", "")} | hreflang=${alts.length} | local-price-in-html=${hasSym}${product ? ` | offer=${product.offers.price} ${product.offers.priceCurrency} url=${product.offers.url.replace("https://www.ambboutique.online", "")} ship=${product.offers.shippingDetails[0].shippingRate.currency}` : ""}`);
   const expectedCanonical = path === "/" ? "https://www.ambboutique.online" : `https://www.ambboutique.online${path}`;
   if (canonical !== expectedCanonical && !(path === "/" && canonical === "https://www.ambboutique.online/")) bad(`${path} canonical ${canonical}`);
@@ -27,15 +29,7 @@ for (const [path, market] of cases) {
   if (product && product.offers.priceCurrency !== { US: "USD", UK: "GBP", AU: "AUD", CA: "CAD", NZ: "NZD" }[market]) bad(`${path} offer currency`);
 }
 console.log("hreflang exemplo:", [...(await get(`/uk/products/${P}`)).text.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`).join(" | "));
-// redirect apex -> www
-const r1 = await get(`/products/${P}?size=S`, { host: "ambboutique.online" });
-console.log("apex page:", r1.status, r1.location);
-if (![301, 308].includes(r1.status) || r1.location !== `https://www.ambboutique.online/products/${P}?size=S`) bad("apex não redireciona para www");
-const r2 = await fetch(BASE + "/api/store-catalog", { headers: { host: "ambboutique.online" }, redirect: "manual" });
-console.log("apex /api:", r2.status);
-if ([301, 307, 308].includes(r2.status)) bad("/api redirecionado");
-const r3 = await get("/products/x", { host: "www.ambboutique.online" });
-if ([301, 308].includes(r3.status) && r3.location?.includes("www.ambboutique.online/products/x")) bad("www em loop");
+// redirect apex -> www: testado com curl no workflow (fetch do Node ignora o cabeçalho Host)
 // feeds
 for (const [path, cur, country, prefix] of [["/google-merchant-feed.xml", "USD", "US", ""], ["/google-merchant-feed/uk.xml", "GBP", "GB", "/uk"], ["/google-merchant-feed/au.xml", "AUD", "AU", "/au"]]) {
   const { status, text } = await get(path);

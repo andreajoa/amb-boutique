@@ -30,6 +30,13 @@ jobs:
           npm run start > server.log 2>&1 &
           for i in $(seq 1 60); do curl -s -o /dev/null http://localhost:3000/robots.txt && break; sleep 2; done
           node ci-tmp/check.mjs
+          echo "--- apex -> www"
+          curl -s -o /dev/null -w "page %{http_code} %{redirect_url}\n" -H "Host: ambboutique.online" "http://localhost:3000/products/marlow-suede-bucket-small-black?size=S" | tee r1.txt
+          curl -s -o /dev/null -w "api %{http_code} %{redirect_url}\n" -H "Host: ambboutique.online" "http://localhost:3000/api/store-catalog" | tee r2.txt
+          curl -s -o /dev/null -w "www %{http_code} %{redirect_url}\n" -H "Host: www.ambboutique.online" "http://localhost:3000/products/marlow-suede-bucket-small-black" | tee r3.txt
+          grep -qE "page 30[18] https://www.ambboutique.online/products/marlow-suede-bucket-small-black\?size=S" r1.txt
+          grep -q "api 200" r2.txt
+          grep -q "www 200" r3.txt
       - name: Browser
         run: |
           npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
