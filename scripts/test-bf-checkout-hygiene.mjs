@@ -68,7 +68,7 @@ for (const slug of ["solene-woven-slingback", "monaco-buckle-slingback", "onyx-b
   const product = products.find((item) => item.slug === slug);
   assert.ok(product, `Expected shoe product ${slug}`);
   const img = getMerchantImage(product);
-  assert.equal(img, `https://ambboutique.online/products/${slug}/merchant-primary.webp`);
+  assert.equal(img, `https://www.ambboutique.online/products/${slug}/merchant-primary.webp`);
   assert.ok(fs.existsSync(`${root}/public/products/${slug}/merchant-primary.webp`));
 }
 
