@@ -3,6 +3,7 @@ import { products } from "../../../data";
 import { productPrice } from "../../../product-pricing";
 import { createHash } from "node:crypto";
 import { SITE_URL } from "../../../site";
+import { merchantImageOverrides } from "../../../merchant";
 
 /** O Merchant recusa id/item_group_id com mais de 50 caracteres (133 peças caíam por isso).
  * Ids até 50 ficam iguais (não perdem a aprovação); os longos viram prefixo + hash estável e único. */
@@ -45,6 +46,9 @@ function xml(tag: string, value: string | number | undefined | null) {
 }
 
 function resolveImage(product: (typeof products)[number]): string | null {
+  // Sapatos com tira de 3 vistas: usar a foto avulsa de 836x836 feita para o Merchant.
+  const override = merchantImageOverrides[product.slug];
+  if (override) return `${BASE}${override}`;
   const images = product.images;
   if (!images?.length) return null;
 
