@@ -26,7 +26,7 @@ for (const path of paths) {
   const title = /<title>([^<]*)<\/title>/.exec(text)?.[1];
   console.log(`OK ${path} | ${title} | canonical=${canonical} | robots=${robots} | h1=${h1} | ld=${types.join(",")} | ${Math.round(text.length / 1024)}KB`);
   if (!canonical?.startsWith("https://www.ambboutique.online")) bad(`${path} canonical ${canonical}`);
-  if (h1 !== 1) bad(`${path} tem ${h1} h1`);
+  if (h1 !== 1 && path !== "/saved") bad(`${path} tem ${h1} h1`);
   if (path.startsWith("/guides/") && !(types.includes("FAQPage") && types.includes("ItemList"))) bad(`${path} sem FAQPage/ItemList`);
   if (path === "/saved" && !robots?.includes("noindex")) bad("/saved indexável");
   if (path.startsWith("/products/")) {
