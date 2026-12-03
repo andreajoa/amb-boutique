@@ -3,6 +3,8 @@
 import { useEffect, type CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { localizedPath, marketFromPath } from "./market-path";
 import { Product } from "./data";
 import { hasPriceRange, productPrice } from "./product-pricing";
 import { isBlackFriday, MarketCode, marketCodes, markets, US_FREE_SHIPPING_THRESHOLD_USD } from "./commerce";
@@ -205,15 +207,18 @@ export function ProductCard({ product, compact = false }: { product: ProductCard
   const { formatMoney, market, isProductUsWarehouse } = useStore();
   const directImage = getDirectProductImage(product, 0);
   const shipsFromUs = market === "US" && isProductUsWarehouse(product.slug);
+  // Na loja de um país o card leva para a página do produto da mesma loja (/uk/products/...).
+  const pathname = usePathname();
+  const productHref = localizedPath(`/products/${product.slug}`, marketFromPath(pathname) ?? "US");
   return (
     <article className={`product-card${compact ? " compact" : ""}`} data-product-slug={product.slug}>
-      <Link href={`/products/${product.slug}`} className={`product-photo sheet-${product.sheet} q${product.quadrant}${directImage ? " has-direct-image" : ""}`} style={directImage ? undefined : getProductImageStyle(product, 0)} aria-label={`View ${product.name}`} data-track={`view-product:${product.slug}`}>
+      <Link href={productHref} className={`product-photo sheet-${product.sheet} q${product.quadrant}${directImage ? " has-direct-image" : ""}`} style={directImage ? undefined : getProductImageStyle(product, 0)} aria-label={`View ${product.name}`} data-track={`view-product:${product.slug}`}>
         {directImage && <Image className="product-card-image" src={directImage} alt={product.name} fill sizes={compact ? "(max-width: 560px) 50vw, (max-width: 900px) 50vw, 25vw" : "(max-width: 560px) 50vw, (max-width: 900px) 50vw, 33vw"}/>}
         {product.badge && <span className={`product-badge${product.badge === "New" || product.badge === "Just In" ? " dark" : ""}`}>{product.badge}</span>}
         <span className="quick-shop">View Product</span>
       </Link>
       <div className="product-meta">
-        <Link href={`/products/${product.slug}`}>{product.name}</Link>
+        <Link href={productHref}>{product.name}</Link>
         <div className="price-row">
           <span className={product.compareAt ? "sale-price" : ""}>{hasPriceRange(product) ? "From " : ""}{formatMoney(productPrice(product))}</span>
           {product.compareAt && <del>{formatMoney(product.compareAt)}</del>}

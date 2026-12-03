@@ -6,6 +6,7 @@ import { guideProducts } from "./guides/select";
 import { holidayEditProducts, holidayEdits } from "./holiday/edits";
 import { shipToPages } from "./ship-to/data";
 import { SITE_URL as base, absoluteUrl } from "./site";
+import { countryMarkets, localizedPath } from "./market-path";
 
 // lastmod só com data verdadeira: o Google ignora lastmod que muda sem a página mudar.
 const policiesModified = new Date("2026-10-01T00:00:00.000Z");
@@ -31,13 +32,28 @@ function productModified(product: Product) {
 
 const latest = (dates: Date[]) => new Date(Math.max(catalogueFallback.getTime(), ...dates.map((date) => date.getTime())));
 
+/** Páginas que existem também em /ca, /uk, /au, /nz (o hreflang fica no HTML de cada uma). */
+function countryEntries(entries: MetadataRoute.Sitemap): MetadataRoute.Sitemap {
+  const localizable = /^\/(?:$|collections(?:\/[^/]+)?$|products\/[^/]+$|guides(?:\/[^/]+)?$)/;
+  return entries.flatMap((entry) => {
+    const path = entry.url.slice(base.length) || "/";
+    if (!localizable.test(path) || path === "/collections/new-in") return [];
+    return countryMarkets.map((market) => ({
+      url: `${base}${localizedPath(path, market)}`,
+      lastModified: entry.lastModified,
+      changeFrequency: entry.changeFrequency,
+      priority: typeof entry.priority === "number" ? Math.max(.4, entry.priority - .1) : .6,
+    }));
+  });
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const live = products.filter((product) => typeof product.stock === "number" && product.stock > 0);
   const catalogueModified = latest(live.map(productModified));
   const policyPages = ["/about", "/contact", "/faq", "/shipping", "/returns", "/privacy", "/terms", "/cookies", "/accessibility", "/size-guide"];
   const shopPages = ["", "/collections", "/sale", "/holiday", "/fit-finder", "/gift-cards", "/journal", "/guides"];
 
-  return [
+  const entries: MetadataRoute.Sitemap = [
     ...shopPages.map((path) => ({
       url: `${base}${path}`,
       lastModified: path === "/guides" ? latest(guides.map((guide) => new Date(`${guide.reviewed}T00:00:00Z`))) : catalogueModified,
@@ -88,4 +104,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: .5,
     })),
   ];
+  return [...entries, ...countryEntries(entries)];
 }

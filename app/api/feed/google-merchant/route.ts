@@ -1,11 +1,12 @@
 import { NextResponse } from "next/server";
 import { products } from "../../../data";
 import { productPrice } from "../../../product-pricing";
+import { SITE_URL } from "../../../site";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const BASE = "https://ambboutique.online";
+const BASE = SITE_URL;
 const BRAND = "AMB BOUTIQUE";
 const CURRENCY = "USD";
 const XENIA_SLUG = "xenia-navy-tiered-mermaid-gown";

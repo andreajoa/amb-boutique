@@ -28,11 +28,22 @@ const nextConfig: NextConfig = {
     }];
   },
   async redirects() {
-    return Object.entries(retiredProducts).map(([from, to]) => ({
-      source: `/products/${from}`,
-      destination: `/products/${to}`,
-      permanent: true,
-    }));
+    const retiredRedirects = Object.entries(retiredProducts).flatMap(([from, to]) => [
+      { source: `/products/${from}`, destination: `/products/${to}`, permanent: true },
+      // Mesma regra nas lojas por país (/ca, /uk, /au, /nz).
+      { source: `/:country(ca|uk|au|nz)/products/${from}`, destination: `/:country/products/${to}`, permanent: true },
+    ]);
+    return [
+      // Um host só para o Google: ambboutique.online → www (301). /api fica de fora (webhooks do Stripe,
+      // Store Manager e e-mail fazem POST no apex e um redirect quebraria a chamada).
+      {
+        source: "/:path((?!api/).*)",
+        has: [{ type: "host" as const, value: "ambboutique.online" }],
+        destination: "https://www.ambboutique.online/:path",
+        permanent: true,
+      },
+      ...retiredRedirects,
+    ];
   },
 };
 

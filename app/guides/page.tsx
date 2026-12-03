@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { guidesIndexMetadata } from "../country-metadata";
 import Link from "next/link";
 import { Footer, Header } from "../components";
 import { SITE_URL } from "../site";
@@ -8,12 +8,7 @@ import { guideProducts } from "./select";
 
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: "Style Guides: What to Wear, Fabrics & Fit",
-  description: "AMB BOUTIQUE style guides for wedding guests, Christmas and New Year’s Eve parties, summer holidays, formalwear, bags and heels — with delivery to the US, Canada, UK, Australia and New Zealand.",
-  alternates: { canonical: "/guides" },
-  robots: { index: true, follow: true },
-};
+export const metadata = guidesIndexMetadata("US");
 
 export default function GuidesIndex() {
   const cards = guides.map((guide) => ({ guide, count: guideProducts(guide, 0).total })).filter((item) => item.count > 0);
