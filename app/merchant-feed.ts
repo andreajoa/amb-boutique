@@ -3,6 +3,7 @@ import { productForSize } from "./product-pricing";
 import { products, type Product } from "./data";
 import { convertFromUsd, deliveryWindows, getShippingQuotes, marketCodes, markets, type MarketCode } from "./commerce";
 import { localizedPath } from "./market-path";
+import { createHash } from "node:crypto";
 import { HANDLING_DAYS, isoCountry } from "./seo-policies";
 import {
   getGoogleProductCategory,
@@ -32,8 +33,11 @@ function safePart(value: string | number) {
 
 function variantId(product: Product, size?: string, heelHeightCm?: number) {
   const suffix = [size ? `s-${safePart(size)}` : "", heelHeightCm !== undefined ? `h-${safePart(heelHeightCm)}` : ""].filter(Boolean).join("-");
-  const maxSlug = Math.max(8, 46 - suffix.length);
-  return `amb-${safePart(product.slug).slice(0, maxSlug)}${suffix ? `-${suffix}` : ""}`.slice(0, 50);
+  const full = `amb-${safePart(product.slug)}${suffix ? `-${suffix}` : ""}`;
+  if (full.length <= 50) return full;
+  // Cortar em 50 juntava peças/tamanhos diferentes no mesmo id (759 itens descartados pelo Merchant).
+  // Prefixo legível + hash do id completo: até 50 caracteres e único.
+  return `${full.slice(0, 41).replace(/-+$/, "")}-${createHash("sha1").update(full).digest("hex").slice(0, 8)}`;
 }
 
 function variantOption(name: string, value: string | number) {

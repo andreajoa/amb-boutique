@@ -1,7 +1,15 @@
 import { NextResponse } from "next/server";
 import { products } from "../../../data";
 import { productPrice } from "../../../product-pricing";
+import { createHash } from "node:crypto";
 import { SITE_URL } from "../../../site";
+
+/** O Merchant recusa id/item_group_id com mais de 50 caracteres (133 peças caíam por isso).
+ * Ids até 50 ficam iguais (não perdem a aprovação); os longos viram prefixo + hash estável e único. */
+function merchantId(raw: string) {
+  if (raw.length <= 50) return raw;
+  return `${raw.slice(0, 41).replace(/-+$/, "")}-${createHash("sha1").update(raw).digest("hex").slice(0, 8)}`;
+}
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -89,7 +97,7 @@ export async function GET() {
         const variantLink = `${link}?size=${encodeURIComponent(size)}`;
 
         items += "  <item>\n";
-        items += xml("g:id", variantId);
+        items += xml("g:id", merchantId(variantId));
         items += xml("g:title", product.name);
         items += xml("g:description", description);
         items += xml("g:link", variantLink);
@@ -111,14 +119,14 @@ export async function GET() {
         items += xml("g:size", size);
         items += xml("g:size_system", "US");
         items += xml("g:size_type", /w$/i.test(size) ? "plus" : "regular");
-        items += xml("g:item_group_id", groupId);
+        items += xml("g:item_group_id", merchantId(groupId));
         items += "  </item>\n";
       }
       continue;
     }
 
     items += "  <item>\n";
-    items += xml("g:id", id);
+    items += xml("g:id", merchantId(id));
     items += xml("g:title", product.name);
     items += xml("g:description", description);
     items += xml("g:link", link);
@@ -140,7 +148,7 @@ export async function GET() {
     if (product.sizes?.length === 1) {
       items += xml("g:size", product.sizes[0]);
     }
-    items += xml("g:item_group_id", id);
+    items += xml("g:item_group_id", merchantId(id));
     items += "  </item>\n";
   }
 
