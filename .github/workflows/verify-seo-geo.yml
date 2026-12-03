@@ -1,0 +1,33 @@
+name: Verify SEO/GEO pages (temporary)
+on:
+  push:
+    branches: [seo/geo-cauda-longa-5-paises]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npx eslint app/guides app/ship-to app/site.ts app/seo-policies.ts app/sitemap.ts app/robots.ts app/structured-data.tsx app/llms.txt app/llms-full.txt app/saved/layout.tsx "app/products/[slug]/page.tsx" app/merchant.ts app/google-merchant-feed.xml app/components.tsx
+      - run: npm run build
+        env: { NODE_OPTIONS: "--max-old-space-size=6144", NEXT_PUBLIC_SITE_URL: "https://www.ambboutique.online" }
+      - name: Start and check pages
+        run: |
+          npm run start > server.log 2>&1 &
+          for i in $(seq 1 60); do curl -s -o /dev/null http://localhost:3000/robots.txt && break; sleep 2; done
+          node ci-tmp/check.mjs
+      - name: Mobile layout
+        run: |
+          npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+          mkdir -p shots && node ci-tmp/mobile.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shots
+          path: |
+            shots/
+            server.log

@@ -1,4 +1,6 @@
-const siteUrl = "https://ambboutique.online";
+import { SITE_URL as siteUrl } from "./site";
+import { marketList, merchantReturnPolicy } from "./seo-policies";
+import { shipToSlug } from "./ship-to/data";
 
 export function StructuredData() {
   const servedCountries = [
@@ -36,10 +38,14 @@ export function StructuredData() {
       availableLanguage: "English",
       areaServed: servedCountries,
     },
-    hasMerchantReturnPolicy: {
-      "@type": "MerchantReturnPolicy",
-      merchantReturnLink: `${siteUrl}/returns`,
-    },
+    hasMerchantReturnPolicy: merchantReturnPolicy,
+    hasShippingService: marketList().map((market) => ({
+      "@type": "ShippingService",
+      name: `Tracked delivery to ${market.country}`,
+      url: `${siteUrl}/ship-to/${shipToSlug[market.code]}`,
+    })),
+    knowsAbout: ["Women’s dresses", "Wedding guest dresses", "Occasion dresses", "Women’s bags", "Women’s heels", "Women’s matching sets"],
+    sameAs: ["https://www.instagram.com/ambb.outique/"],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "AMB BOUTIQUE Women’s Fashion",
