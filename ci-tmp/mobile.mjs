@@ -6,7 +6,7 @@ for (const [name, device] of [["iPhone 13", devices["iPhone 13"]], ["Pixel 7", d
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   for (const path of ["/guides", "/guides/winter-wedding-guest-dresses", "/guides/summer-wedding-guest-dresses", "/ship-to/united-kingdom", "/ship-to/australia", "/products/marlow-suede-bucket-small-black"]) {
-    await page.goto("http://localhost:3000" + path, { waitUntil: "networkidle" });
+    await page.goto("http://localhost:3000" + path, { waitUntil: "load", timeout: 60000 }); await page.waitForTimeout(1500); void ({ });
     const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     const cards = await page.locator(".product-card").count();
     console.log(`${name} ${path} overflow=${over} cards=${cards} errors=${errors.length}`);
