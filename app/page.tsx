@@ -1,3 +1,4 @@
+import { homeMetadata } from "./country-metadata";
 import Link from "next/link";
 import Image from "next/image";
 import { Footer, Header, ProductCard, type ProductCardProduct } from "./components";
@@ -19,6 +20,9 @@ import { holidayWindowActive } from "./holiday/window";
 // 01/12/2026: layout de fim de ano até 01/01/2027. A home atual (abaixo) fica em stand-by, intacta, e volta
 // sozinha em 02/01/2027 — a página se regenera a cada 10 minutos, sem novo deploy.
 export const revalidate = 600;
+
+// hreflang recíproco com as lojas /ca, /uk, /au, /nz.
+export const metadata = homeMetadata("US");
 
 const NEW_IN_CAROUSEL_LIMIT = 16;
 const APPAREL_CATEGORIES = new Set([

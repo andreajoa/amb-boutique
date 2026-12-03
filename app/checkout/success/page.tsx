@@ -6,6 +6,17 @@ import { PostPurchaseOffer } from "../../post-purchase-offer";
 import { getStripe } from "../../stripe-server";
 import { OrderComplete } from "../order-complete";
 import { captureGiftCardHold } from "../../gift-cards/store";
+import { GoogleCustomerReviews, type ReviewOptIn } from "../../google-customer-reviews";
+import { deliveryWindows, isMarketCode } from "../../commerce";
+import { isoCountry } from "../../seo-policies";
+
+/** Dados do convite do Google Customer Reviews; a data é o fim do prazo prometido no checkout. */
+function reviewOptIn(orderId: string, email: string, market: string | undefined, deliveryMax: string | undefined): ReviewOptIn {
+  const code = isMarketCode(market) ? market : "US";
+  const fallbackDays = Math.ceil((deliveryWindows[code].max + 3) * 7 / 5);
+  const date = /^\d{4}-\d{2}-\d{2}/.test(deliveryMax || "") ? deliveryMax!.slice(0, 10) : new Date(Date.now() + fallbackDays * 86400000).toISOString().slice(0, 10);
+  return { orderId, email, country: isoCountry[code], deliveryDate: date };
+}
 
 export const metadata: Metadata = { title: "Order Confirmed", robots: { index: false, follow: false } };
 
@@ -71,6 +82,7 @@ async function getConfirmation(sessionId?: string) {
       purchasedSlugs: (session.metadata?.purchased_slugs || "").split("|").filter(Boolean),
       allowPrivateOffer: confirmed && session.metadata?.order_type !== "post-purchase",
       purchase,
+      reviewOptIn: confirmed && session.customer_details?.email ? reviewOptIn(session.id, session.customer_details.email, session.metadata?.market, session.metadata?.delivery_max_date) : null,
     };
   } catch {
     return null;
@@ -82,5 +94,5 @@ export default async function SuccessPage({ searchParams }: PageProps) {
   const confirmation = await getConfirmation(sessionId);
   if (!confirmation) return <main><Header/><section className="checkout-status"><p>SECURE CHECKOUT</p><h1>We couldn’t verify this order.</h1><span>Please return to your bag or contact info@ambboutique.online if you completed a payment.</span><Link className="button dark" href="/cart">Return to your bag</Link></section><Footer/></main>;
 
-  return <main><Header/>{confirmation.purchase && <GA4Purchase purchase={confirmation.purchase}/>}<OrderComplete confirmed={confirmation.confirmed}/><section className="checkout-status"><p>{confirmation.processing ? "PAYMENT PROCESSING" : "THANK YOU"}</p><h1>{confirmation.processing ? "Your payment is being confirmed." : "Your order is confirmed."}</h1><span>{confirmation.processing ? "We’ll email you as soon as your payment is complete." : `Order ${confirmation.orderNumber} is safely recorded. A confirmation will arrive at the email used during checkout, followed by tracking as soon as your order enters the delivery network.`}</span><Link className="button dark" href="/collections">Continue Shopping</Link></section>{confirmation.allowPrivateOffer && <PostPurchaseOffer sessionId={confirmation.sessionId} purchasedSlugs={confirmation.purchasedSlugs}/>}<Footer/></main>;
+  return <main><Header/>{confirmation.purchase && <GA4Purchase purchase={confirmation.purchase}/>}<OrderComplete confirmed={confirmation.confirmed}/><section className="checkout-status"><p>{confirmation.processing ? "PAYMENT PROCESSING" : "THANK YOU"}</p><h1>{confirmation.processing ? "Your payment is being confirmed." : "Your order is confirmed."}</h1><span>{confirmation.processing ? "We’ll email you as soon as your payment is complete." : `Order ${confirmation.orderNumber} is safely recorded. A confirmation will arrive at the email used during checkout, followed by tracking as soon as your order enters the delivery network.`}</span><Link className="button dark" href="/collections">Continue Shopping</Link></section>{confirmation.reviewOptIn && <GoogleCustomerReviews optIn={confirmation.reviewOptIn}/>}{confirmation.allowPrivateOffer && <PostPurchaseOffer sessionId={confirmation.sessionId} purchasedSlugs={confirmation.purchasedSlugs}/>}<Footer/></main>;
 }

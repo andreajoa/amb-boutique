@@ -1,6 +1,9 @@
 import type { Product } from "./data";
 
-export const merchantSiteUrl = "https://ambboutique.online";
+import { SITE_URL } from "./site";
+
+// Mesmo host canônico do site (www): o apex agora redireciona com 301.
+export const merchantSiteUrl = SITE_URL;
 
 // Some shoe products use a 1x3 vertical editorial sprite in the storefront gallery.
 // Merchant Center must receive one clean standalone AMB product image, never a sprite or external supplier CDN.

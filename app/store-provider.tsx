@@ -12,6 +12,7 @@ import { CartRewards } from "./cart-rewards";
 import { estimateOrderDelivery, type OrderDeliveryEstimate } from "./fit-engine";
 import { rankRecommendations } from "./recommendations";
 import { approvedOfferPercent } from "./offer-ceiling";
+import { localizedPath, marketFromPath } from "./market-path";
 
 type OfferType = "cart-bump" | "post-purchase";
 export type CartLineOffer = { approvedPercent: number; discountedLineUsd: number; excluded: boolean };
@@ -136,10 +137,18 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     load(1);
     return () => { cancelled = true; };
   }, []);
-  const router = useRouter();
   const [cart, setCart] = useState<CartLine[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
-  const [market, setMarket] = useState<MarketCode>("US");
+  const router = useRouter();
+  // Loja do país pelo endereço (/uk, /au...): preço local já no HTML que o Google lê.
+  const pathMarket = marketFromPath(pathname);
+  const [storedMarket, setStoredMarket] = useState<MarketCode>("US");
+  const market: MarketCode = pathMarket ?? storedMarket;
+  const setMarket = useCallback((next: MarketCode) => {
+    setStoredMarket(next);
+    // Na loja de um país, trocar a moeda leva para a mesma página na loja do outro país.
+    if (pathMarket && next !== pathMarket) router.push(localizedPath(pathname, next));
+  }, [pathMarket, pathname, router]);
   const [promoCode, setPromoCodeState] = useState("");
   const [giftCard, setGiftCard] = useState<AppliedGiftCard | null>(null);
   const [orderNote, setOrderNote] = useState("");
@@ -166,7 +175,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
           }));
         }
         const savedMarket = window.localStorage.getItem(marketStorageKey);
-        if (savedMarket && savedMarket in markets) setMarket(savedMarket as MarketCode);
+        if (savedMarket && savedMarket in markets) setStoredMarket(savedMarket as MarketCode);
         setPromoCodeState(window.localStorage.getItem(promoStorageKey) || "");
         try {
           const savedGift = JSON.parse(window.localStorage.getItem(giftCardStorageKey) || "null") as AppliedGiftCard | null;
@@ -205,6 +214,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => { if (hydrated) window.localStorage.setItem(storageKey, JSON.stringify(cart)); }, [cart, hydrated]);
   useEffect(() => { if (hydrated) window.localStorage.setItem(marketStorageKey, market); }, [market, hydrated]);
+  useEffect(() => { if (pathMarket) queueMicrotask(() => setStoredMarket(pathMarket)); }, [pathMarket]);
   useEffect(() => {
     if (!hydrated || !cart.length) return;
     if (new URLSearchParams(window.location.search).get("open_cart") === "1") queueMicrotask(() => setCartOpen(true));
