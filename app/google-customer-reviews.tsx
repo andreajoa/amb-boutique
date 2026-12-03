@@ -5,7 +5,8 @@ import { useEffect } from "react";
 // Google Customer Reviews: depois da compra o Google oferece à cliente uma pesquisa por e-mail na data
 // de entrega. As notas viram a "store rating" (estrelas) da AMB no Google Search e no Shopping.
 // Só liga quando NEXT_PUBLIC_GOOGLE_MERCHANT_ID existir (programa ativado no Merchant Center).
-const merchantId = Number(process.env.NEXT_PUBLIC_GOOGLE_MERCHANT_ID || 0);
+// ID da conta AMB BOUTIQUE no Merchant Center (público: vai no script do Google). A env sobrescreve.
+const merchantId = Number(process.env.NEXT_PUBLIC_GOOGLE_MERCHANT_ID || 530262922);
 
 export type ReviewOptIn = { orderId: string; email: string; country: string; deliveryDate: string };
 
