@@ -135,7 +135,7 @@ ${commonFields(product, product.name, link(), image, product.stock > 0 ? "in_sto
 }
 
 export function buildMerchantFeed(market: MarketCode = "US") {
-  const items = products.flatMap((product) => productItems(product, market));
+  const items = products.flatMap((product) => product.price > 0 ? productItems(product, market) : []);
   const where = market === "US" ? "" : ` · ${markets[market].country} (${markets[market].currency})`;
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">

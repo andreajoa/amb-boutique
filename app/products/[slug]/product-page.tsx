@@ -104,7 +104,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
     ...(product.materials ? { material: product.materials } : {}),
     ...(query.size ? { size: query.size } : {}),
     audience: { "@type": "PeopleAudience", suggestedGender: "female", suggestedMinAge: 18 },
-    offers: {
+    offers: selectedPrice > 0 ? {
       "@type": "Offer",
       url: pageUrl,
       // Na loja do país, o preço na moeda local é o mesmo que o checkout cobra (convertFromUsd).
@@ -121,7 +121,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
         !preparationNotice ? { min: usResolvedDelivery.transitMin, max: usResolvedDelivery.transitMax } : undefined,
         market,
       ).filter((details) => !product.shipsToUsOnly || details.shippingDestination.addressCountry === "US"),
-    },
+    } : undefined,
   };
 
   const categoryPage = categoryPages.find((page) => page.name === product.category && page.subcategory === product.subcategory)

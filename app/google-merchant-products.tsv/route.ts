@@ -119,7 +119,7 @@ function baseRow(product: Product, size?: string, heelHeightCm?: number, inStock
 }
 
 function productRows(product: Product): FeedRow[] {
-  if (typeof product.stock !== "number") return [];
+  if (typeof product.stock !== "number" || product.price <= 0) return [];
 
   if (product.shoeVariants?.length) {
     return product.shoeVariants.flatMap((variant) =>
