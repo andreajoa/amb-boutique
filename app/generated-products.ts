@@ -51421,6 +51421,321 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "grey"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-big-red",
+  "name": "Lanyi Structured Three-Compartment Satchel — Red",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#9D2737"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-big-red/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/inside.webp"
+  ],
+  "stock": 836,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Big Red"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-blue",
+  "name": "Lanyi Structured Three-Compartment Satchel — Slate Blue",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#405C73"
+  ],
+  "colorNames": [
+    "Slate Blue"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-blue/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/inside.webp"
+  ],
+  "stock": 880,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Blue"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-green",
+  "name": "Lanyi Structured Three-Compartment Satchel — Muted Green",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#537A72"
+  ],
+  "colorNames": [
+    "Muted Green"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-green/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/inside.webp"
+  ],
+  "stock": 894,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Green"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-khaki",
+  "name": "Lanyi Structured Three-Compartment Satchel — Sand",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#CE9D85"
+  ],
+  "colorNames": [
+    "Sand"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-khaki/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/inside.webp"
+  ],
+  "stock": 922,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-off-white",
+  "name": "Lanyi Structured Three-Compartment Satchel — Ivory",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#E9DDC5"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-off-white/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/inside.webp"
+  ],
+  "stock": 469,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Off White"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-purple",
+  "name": "Lanyi Structured Three-Compartment Satchel — Dusty Mauve",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#A17B91"
+  ],
+  "colorNames": [
+    "Dusty Mauve"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-purple/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/inside.webp"
+  ],
+  "stock": 944,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Purple"
+},
+{
+  "slug": "veyra-top-handle-tote-black-2",
+  "name": "Veyra Top-Handle Tote — Black",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#211F20"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veyra-top-handle-tote-black-2/front.webp",
+    "/products/veyra-top-handle-tote-black-2/back.webp",
+    "/products/veyra-top-handle-tote-black-2/left.webp",
+    "/products/veyra-top-handle-tote-black-2/right.webp",
+    "/products/veyra-top-handle-tote-black-2/inside.webp"
+  ],
+  "stock": 12,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.78,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012574020961",
+  "sourceColor": "Black-2"
+},
+{
+  "slug": "veyra-top-handle-tote-brown-2",
+  "name": "Veyra Top-Handle Tote — Caramel",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#966223"
+  ],
+  "colorNames": [
+    "Caramel"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veyra-top-handle-tote-brown-2/front.webp",
+    "/products/veyra-top-handle-tote-brown-2/back.webp",
+    "/products/veyra-top-handle-tote-brown-2/left.webp",
+    "/products/veyra-top-handle-tote-brown-2/right.webp",
+    "/products/veyra-top-handle-tote-brown-2/inside.webp"
+  ],
+  "stock": 12,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012574020961",
+  "sourceColor": "Brown-2"
+},
+{
+  "slug": "veyra-top-handle-tote-crimson-2",
+  "name": "Veyra Top-Handle Tote — Crimson",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 95.9,
+  "colors": [
+    "#78313A"
+  ],
+  "colorNames": [
+    "Crimson"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veyra-top-handle-tote-crimson-2/front.webp",
+    "/products/veyra-top-handle-tote-crimson-2/back.webp",
+    "/products/veyra-top-handle-tote-crimson-2/left.webp",
+    "/products/veyra-top-handle-tote-crimson-2/right.webp",
+    "/products/veyra-top-handle-tote-crimson-2/inside.webp"
+  ],
+  "stock": 12,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012574020961",
+  "sourceColor": "crimson-2"
 }
 ];
 
@@ -51430,6 +51745,15 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "lanyi-structured-three-compartment-satchel-big-red",
+  "lanyi-structured-three-compartment-satchel-blue",
+  "lanyi-structured-three-compartment-satchel-green",
+  "lanyi-structured-three-compartment-satchel-khaki",
+  "lanyi-structured-three-compartment-satchel-off-white",
+  "lanyi-structured-three-compartment-satchel-purple",
+  "veyra-top-handle-tote-black-2",
+  "veyra-top-handle-tote-brown-2",
+  "veyra-top-handle-tote-crimson-2",
   "corvaline-fringed-skirt-set-light-gray",
   "lanyi-structured-three-compartment-satchel-wine-red",
   "veyra-top-handle-tote-taupe-gray",

@@ -1901,9 +1901,33 @@
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
   },
+  "lanyi-structured-three-compartment-satchel-big-red": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
   "lanyi-structured-three-compartment-satchel-black": {
    "landedCostUsd": 43.53,
    "source": "catalog-20261204-batch95-bindings.json"
+  },
+  "lanyi-structured-three-compartment-satchel-blue": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
+  "lanyi-structured-three-compartment-satchel-green": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
+  "lanyi-structured-three-compartment-satchel-khaki": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
+  "lanyi-structured-three-compartment-satchel-off-white": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
+  "lanyi-structured-three-compartment-satchel-purple": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch99-bindings.json"
   },
   "lanyi-structured-three-compartment-satchel-wine-red": {
    "landedCostUsd": 43.53,
@@ -4624,6 +4648,18 @@
   "vespera-tailored-vest-trouser-set-sky-blue": {
    "landedCostUsd": 33.12,
    "source": "catalog-20261123-batch02-bindings.json"
+  },
+  "veyra-top-handle-tote-black-2": {
+   "landedCostUsd": 31.78,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
+  "veyra-top-handle-tote-brown-2": {
+   "landedCostUsd": 31.88,
+   "source": "catalog-20261204-batch99-bindings.json"
+  },
+  "veyra-top-handle-tote-crimson-2": {
+   "landedCostUsd": 31.88,
+   "source": "catalog-20261204-batch99-bindings.json"
   },
   "veyra-top-handle-tote-taupe-gray": {
    "landedCostUsd": 25.78,

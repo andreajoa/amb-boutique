@@ -1,6 +1,15 @@
 {
   "note": "Verified human-model vs mannequin overrides for the homepage 'Four looks. One point of view.' section. New future products not listed here are automatically classified by scripts/build-editorial-looks.mjs using sharp facial-head contrast detection (excluding headless mannequins).",
   "mannequin": [
+    "lanyi-structured-three-compartment-satchel-big-red",
+    "lanyi-structured-three-compartment-satchel-blue",
+    "lanyi-structured-three-compartment-satchel-green",
+    "lanyi-structured-three-compartment-satchel-khaki",
+    "lanyi-structured-three-compartment-satchel-off-white",
+    "lanyi-structured-three-compartment-satchel-purple",
+    "veyra-top-handle-tote-black-2",
+    "veyra-top-handle-tote-brown-2",
+    "veyra-top-handle-tote-crimson-2",
     "lanyi-structured-three-compartment-satchel-wine-red",
     "veyra-top-handle-tote-taupe-gray",
     "lanyi-structured-three-compartment-satchel-black",
