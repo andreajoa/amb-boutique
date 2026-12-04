@@ -92,6 +92,9 @@ function verifyGallery(product) {
   if (insideRequired && (!/^https:\/\//.test(proof.interiorSource || "") || proof.interiorVerified !== true)) {
     return [`${product.slug}: an authentic interior reference for the exact bag variant is required`];
   }
+  if (product.gallerySprite || product.galleryAtlasIndex !== undefined || product.heelAtlasIndex !== undefined) {
+    return [`${product.slug}: reviewed galleries must display individual images`];
+  }
   const images = product.images || [];
   if (images.length !== views.length) return [`${product.slug}: expected ${views.join(", ")}`];
   const imageHashes = new Set();
