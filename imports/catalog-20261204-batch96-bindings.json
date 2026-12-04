@@ -1,0 +1,244 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-black",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "BLACK",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589377"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:43.962Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-white",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "WHITE",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589383"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 48
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:37.803Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-beige",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "beige",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589387"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:43.962Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-chestnut",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "Brown",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589389"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:43.962Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-camel",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "Camel",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589390"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:43.962Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-gray",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "gray",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589380"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 49
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:37.803Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-powder-blue",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "blue",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589386"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 49
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:43.962Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-deep-teal",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "green",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589381"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:37.803Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-royal-blue",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "Dark Blue",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589378"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 49
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:37.803Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-sky-blue",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "Sky Blue",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589379"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 49
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:37.803Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-fuchsia",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "rose",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589388"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:43.962Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-orange",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "orange",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589382"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 49
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:37.803Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-marigold",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "yellow",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589384"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 50
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:47.646Z"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-wine",
+      "sourceProductId": "3256805804428397",
+      "sourceColor": "wine",
+      "supplierId": "cmwtp1pty00xj0jlns3ey8qw5",
+      "sourceSkuIdsBySize": {
+        "Asian One-size": "12000060751589385"
+      },
+      "landedCostUsdBySize": {
+        "Asian One-size": 36.29
+      },
+      "stockBySize": {
+        "Asian One-size": 49
+      },
+      "retailPriceUsd": 108.9,
+      "verifiedAtUtc": "2026-12-04T19:03:47.646Z"
+    }
+  ]
+}

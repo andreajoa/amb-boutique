@@ -2,6 +2,26 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "corvaline-fringed-skirt-set-light-gray",
+      "name": "Corvaline Fringed Skirt Set — Light Gray",
+      "image": "/products/corvaline-fringed-skirt-set-light-gray/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A light gray zip-front collared jacket with gathered cuffs and a matching fitted skirt with a long fringe hem.",
+      "category": "Sets",
+      "arrivalRank": 1666,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-black",
+      "name": "Veradis Belted Ribbed Turtleneck Dress — Black",
+      "image": "/products/veradis-belted-ribbed-turtleneck-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt.",
+      "category": "Dresses",
+      "arrivalRank": 1663,
+      "classification": "verified-model"
+    },
+    {
       "slug": "maroven-quarter-zip-lounge-set-coffee-brown",
       "name": "Maroven Quarter-Zip Lounge Set — Coffee Brown",
       "image": "/products/maroven-quarter-zip-lounge-set-coffee-brown/front.webp",
@@ -15,30 +35,10 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "orlaine-contrast-knit-skirt-set-black",
-      "name": "Orlaine Contrast-Knit Skirt Set — Black",
-      "image": "/products/orlaine-contrast-knit-skirt-set-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A V-neck button cardigan paired with a coordinating ribbed long skirt.",
-      "category": "Sets",
-      "arrivalRank": 1640,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "seravelle-hooded-zip-skirt-set-apricot",
-      "name": "Seravelle Hooded Zip Skirt Set — Apricot",
-      "image": "/products/seravelle-hooded-zip-skirt-set-apricot/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A cropped hooded zip cardigan paired with a matching ribbed long skirt.",
-      "category": "Sets",
-      "arrivalRank": 1637,
       "classification": "verified-model"
     }
   ]

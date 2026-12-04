@@ -8455,5 +8455,94 @@
   "stockBySize": {
    "One Size": 13
   }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-black": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-white": {
+  "stockBySize": {
+   "Asian One-size": 48
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-beige": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-chestnut": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-camel": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-gray": {
+  "stockBySize": {
+   "Asian One-size": 49
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-powder-blue": {
+  "stockBySize": {
+   "Asian One-size": 49
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-deep-teal": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-royal-blue": {
+  "stockBySize": {
+   "Asian One-size": 49
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-sky-blue": {
+  "stockBySize": {
+   "Asian One-size": 49
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-fuchsia": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-orange": {
+  "stockBySize": {
+   "Asian One-size": 49
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-marigold": {
+  "stockBySize": {
+   "Asian One-size": 50
+  }
+ },
+ "veradis-belted-ribbed-turtleneck-dress-wine": {
+  "stockBySize": {
+   "Asian One-size": 49
+  }
+ },
+ "corvaline-fringed-skirt-set-light-gray": {
+  "stockBySize": {
+   "S": 300,
+   "M": 299,
+   "L": 300,
+   "XL": 300,
+   "XXL": 297
+  }
+ },
+ "lanyi-structured-three-compartment-satchel-wine-red": {
+  "stockBySize": {
+   "One Size": 834
+  }
+ },
+ "veyra-top-handle-tote-taupe-gray": {
+  "stockBySize": {
+   "One Size": 4
+  }
  }
 }

@@ -2,6 +2,26 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "corvaline-fringed-skirt-set-light-gray",
+      "name": "Corvaline Fringed Skirt Set — Light Gray",
+      "image": "/products/corvaline-fringed-skirt-set-light-gray/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A light gray zip-front collared jacket with gathered cuffs and a matching fitted skirt with a long fringe hem.",
+      "category": "Sets",
+      "arrivalRank": 1666,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "veradis-belted-ribbed-turtleneck-dress-black",
+      "name": "Veradis Belted Ribbed Turtleneck Dress — Black",
+      "image": "/products/veradis-belted-ribbed-turtleneck-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt.",
+      "category": "Dresses",
+      "arrivalRank": 1663,
+      "classification": "verified-model"
+    },
+    {
       "slug": "maroven-quarter-zip-lounge-set-coffee-brown",
       "name": "Maroven Quarter-Zip Lounge Set — Coffee Brown",
       "image": "/products/maroven-quarter-zip-lounge-set-coffee-brown/front.webp",
@@ -15,7 +35,7 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
@@ -85,7 +105,7 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
@@ -135,30 +155,10 @@
       "slug": "clerelle-chevron-knit-cardigan-cream",
       "name": "Clerelle Chevron-Knit Cardigan — Cream",
       "image": "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1591,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "maevin-marl-crewneck-sweater-blue",
-      "name": "Maevin Marl Crewneck Sweater — Blue",
-      "image": "/products/maevin-marl-crewneck-sweater-blue/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem.",
-      "category": "Knitwear",
-      "arrivalRank": 1590,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "harlowe-tartan-blazer-dress-red",
-      "name": "Harlowe Tartan Blazer Dress — Red",
-      "image": "/products/harlowe-tartan-blazer-dress-red/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A fitted long-sleeve mini blazer dress in navy and red tartan, finished with notched lapels and double-breasted gold-tone buttons.",
-      "category": "Dresses",
-      "arrivalRank": 1589,
       "classification": "verified-model"
     }
   ]

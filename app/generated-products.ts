@@ -50831,6 +50831,590 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005003930294336",
   "sourceColor": "Black"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-black",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#232226"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "BLACK"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-white",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — White",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#F1EEE9"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/right.webp"
+  ],
+  "stock": 48,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-beige",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Beige",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#D7C8B2"
+  ],
+  "colorNames": [
+    "Beige"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "beige"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-chestnut",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Chestnut",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#723F37"
+  ],
+  "colorNames": [
+    "Chestnut"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "Brown"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-camel",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Camel",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#A58B77"
+  ],
+  "colorNames": [
+    "Camel"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "Camel"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-gray",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Gray",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#8B8886"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/right.webp"
+  ],
+  "stock": 49,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "gray"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-powder-blue",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Powder Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#A6AFD1"
+  ],
+  "colorNames": [
+    "Powder Blue"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/right.webp"
+  ],
+  "stock": 49,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "blue"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-deep-teal",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Deep Teal",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#244B4F"
+  ],
+  "colorNames": [
+    "Deep Teal"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "green"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-royal-blue",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Royal Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#2856AD"
+  ],
+  "colorNames": [
+    "Royal Blue"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/right.webp"
+  ],
+  "stock": 49,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "Dark Blue"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-sky-blue",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Sky Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#48BDD2"
+  ],
+  "colorNames": [
+    "Sky Blue"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/right.webp"
+  ],
+  "stock": 49,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "Sky Blue"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-fuchsia",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Fuchsia",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#DE4196"
+  ],
+  "colorNames": [
+    "Fuchsia"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "rose"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-orange",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Orange",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#DC681D"
+  ],
+  "colorNames": [
+    "Orange"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/right.webp"
+  ],
+  "stock": 49,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "orange"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-marigold",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Marigold",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#DBAB25"
+  ],
+  "colorNames": [
+    "Marigold"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/right.webp"
+  ],
+  "stock": 50,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "yellow"
+},
+{
+  "slug": "veradis-belted-ribbed-turtleneck-dress-wine",
+  "name": "Veradis Belted Ribbed Turtleneck Dress — Wine",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 108.9,
+  "colors": [
+    "#7B2639"
+  ],
+  "colorNames": [
+    "Wine"
+  ],
+  "sizes": [
+    "Asian One-size"
+  ],
+  "description": "A fitted rib-knit dress with a turtleneck, long sleeves and a waist belt. Asian One Size. The supplier specifies a bust range of 78–94 cm, waist 60–86 cm, hips 80–96 cm, sleeve length 58 cm and a dress length of 114–119 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/front.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/back.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/left.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/right.webp"
+  ],
+  "stock": 49,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 36.29,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256805804428397",
+  "sourceColor": "wine"
+},
+{
+  "slug": "corvaline-fringed-skirt-set-light-gray",
+  "name": "Corvaline Fringed Skirt Set — Light Gray",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 191.9,
+  "colors": [
+    "#BCBDC0"
+  ],
+  "colorNames": [
+    "Light Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A light gray zip-front collared jacket with gathered cuffs and a matching fitted skirt with a long fringe hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/corvaline-fringed-skirt-set-light-gray/front.webp",
+    "/products/corvaline-fringed-skirt-set-light-gray/back.webp",
+    "/products/corvaline-fringed-skirt-set-light-gray/left.webp",
+    "/products/corvaline-fringed-skirt-set-light-gray/right.webp"
+  ],
+  "stock": 1496,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 63.67,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813204280975",
+  "sourceColor": "03 Light Gray"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-wine-red",
+  "name": "Lanyi Structured Three-Compartment Satchel — Wine Red",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#7B233F"
+  ],
+  "colorNames": [
+    "Wine Red"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior includes a zipped center compartment. The interior image is a still from the supplier’s video. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-wine-red/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-wine-red/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-wine-red/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-wine-red/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-wine-red/inside.webp"
+  ],
+  "stock": 834,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Wine Red"
+},
+{
+  "slug": "veyra-top-handle-tote-taupe-gray",
+  "name": "Veyra Top-Handle Tote — Taupe Gray",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 77.9,
+  "colors": [
+    "#78716C"
+  ],
+  "colorNames": [
+    "Taupe Gray"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured wide-mouth tote with two flat shoulder straps and a slim gold-tone clasp. The interior image is a still from the supplier’s video. In the video, the tote is shown with personal items for scale. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/veyra-top-handle-tote-taupe-gray/front.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/back.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/left.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/right.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/inside.webp"
+  ],
+  "stock": 4,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 25.78,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012574020961",
+  "sourceColor": "grey"
 }
 ];
 
@@ -50840,6 +51424,23 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "corvaline-fringed-skirt-set-light-gray",
+  "lanyi-structured-three-compartment-satchel-wine-red",
+  "veyra-top-handle-tote-taupe-gray",
+  "veradis-belted-ribbed-turtleneck-dress-black",
+  "veradis-belted-ribbed-turtleneck-dress-white",
+  "veradis-belted-ribbed-turtleneck-dress-beige",
+  "veradis-belted-ribbed-turtleneck-dress-chestnut",
+  "veradis-belted-ribbed-turtleneck-dress-camel",
+  "veradis-belted-ribbed-turtleneck-dress-gray",
+  "veradis-belted-ribbed-turtleneck-dress-powder-blue",
+  "veradis-belted-ribbed-turtleneck-dress-deep-teal",
+  "veradis-belted-ribbed-turtleneck-dress-royal-blue",
+  "veradis-belted-ribbed-turtleneck-dress-sky-blue",
+  "veradis-belted-ribbed-turtleneck-dress-fuchsia",
+  "veradis-belted-ribbed-turtleneck-dress-orange",
+  "veradis-belted-ribbed-turtleneck-dress-marigold",
+  "veradis-belted-ribbed-turtleneck-dress-wine",
   "lanyi-structured-three-compartment-satchel-black",
   "maroven-quarter-zip-lounge-set-coffee-brown",
   "maroven-quarter-zip-lounge-set-dark-gray",

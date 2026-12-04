@@ -1,0 +1,69 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "corvaline-fringed-skirt-set-light-gray",
+      "sourceProductId": "3256813204280975",
+      "sourceColor": "03 Light Gray",
+      "supplierId": "cmx6bu7uj00cj1qkkksjlowkc",
+      "sourceSkuIdsBySize": {
+        "S": "12000061344143681",
+        "M": "12000061344143682",
+        "L": "12000061344143683",
+        "XL": "12000061344143684",
+        "XXL": "12000061344143685"
+      },
+      "landedCostUsdBySize": {
+        "S": 63.67,
+        "M": 63.67,
+        "L": 63.67,
+        "XL": 63.67,
+        "XXL": 63.67
+      },
+      "stockBySize": {
+        "S": 300,
+        "M": 299,
+        "L": 300,
+        "XL": 300,
+        "XXL": 297
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-04T19:00:33.814Z"
+    },
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-wine-red",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Wine Red",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027496432992"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 834
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T19:03:52.631Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-taupe-gray",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "grey",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000058753584031"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.78
+      },
+      "stockBySize": {
+        "One Size": 4
+      },
+      "retailPriceUsd": 77.9,
+      "verifiedAtUtc": "2026-12-04T19:04:16.918Z"
+    }
+  ]
+}
