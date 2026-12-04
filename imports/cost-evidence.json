@@ -4153,6 +4153,10 @@
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
   },
+  "sienna-square-neck-top": {
+   "landedCostUsd": 6.32,
+   "source": "catalog-20261204-batch98-bindings.json"
+  },
   "slate-block-maxi-dress": {
    "landedCostUsd": 13.14,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -4840,6 +4844,10 @@
   "zmbird-coil-handle-satchel-beige": {
    "landedCostUsd": 37.48,
    "source": "catalog-20261123-batch64-bindings.json"
+  },
+  "zoe-square-neck-top": {
+   "landedCostUsd": 6.44,
+   "source": "catalog-20261204-batch98-bindings.json"
   },
   "zosia-green-pleated-midi-dress": {
    "landedCostUsd": 36.16,

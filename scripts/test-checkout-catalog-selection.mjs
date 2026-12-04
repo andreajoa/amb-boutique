@@ -22,7 +22,7 @@ cases.push({name:'Reviewed SKU size stock cap',items:[{slug:'ada-knit-vest',size
 cases.push({name:'Reviewed SKU duplicate lines cap',items:[{slug:'ada-knit-vest',size:'L',color:'Khaki',quantity:2},{slug:'ada-knit-vest',size:'L',color:'Khaki',quantity:2}],expected:400});
 cases.push({name:'Different sizes use separate stock',items:[{slug:'ada-knit-vest',size:'L',color:'Khaki',quantity:2},{slug:'ada-knit-vest',size:'M',color:'Khaki',quantity:2}],expected:200});
 cases.push({name:'Piping color has only verified XS',items:[{slug:'elle-ribbed-tank',size:'M',color:'White',quantity:1}],expected:400});
-cases.push({name:'Unavailable supplier color blocked',items:[{slug:'zoe-square-neck-top',size:'S',color:'Blue',quantity:1}],expected:400});
+cases.push({name:'Restocked Zoe accepts its verified blue SKU',items:[{slug:'zoe-square-neck-top',size:'S',color:'Blue',quantity:1}],expected:200});
 cases.push({name:'Unconfirmed freight blocks a stocked SKU',items:[{slug:'elle-ribbed-tank',size:'XS',color:'White',quantity:1}],expected:400});
 cases.push({name:'New Fiorenza valid exact size and color',items:[{slug:'fiorenza-sequin-bodice-maxi-dress-green',size:'S',color:'Green',quantity:1,price:0.01}],expected:200});
 cases.push({name:'New Fiorenza S cannot exceed its six units',items:[{slug:'fiorenza-sequin-bodice-maxi-dress-green',size:'S',color:'Green',quantity:7}],expected:400});

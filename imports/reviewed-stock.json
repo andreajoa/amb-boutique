@@ -50,18 +50,18 @@
  },
  "zoe-square-neck-top": {
   "stockBySize": {
-   "M": 0,
-   "L": 0,
-   "XS（old）": 0,
-   "S": 0
+   "L": 49,
+   "S": 51,
+   "M": 54,
+   "XS（old）": 58
   }
  },
  "sienna-square-neck-top": {
   "stockBySize": {
-   "M": 0,
-   "L": 0,
-   "XS（old）": 0,
-   "S": 0
+   "L": 51,
+   "S": 50,
+   "M": 54,
+   "XS（old）": 56
   }
  },
  "indigo-ribbed-tank": {
