@@ -72,14 +72,14 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
       const matchesUs = !usOnly || isProductUsWarehouse(product.slug);
       const matchesNew = !newOnly || (product.newArrival ?? /^(new|just in)$/i.test(product.badge || ""));
       const matchesSale = !saleOnly || Boolean(product.compareAt && product.compareAt > product.price);
-      return matchesCategory && matchesStock && matchesUs && matchesNew && matchesSale && product.price <= maxPrice;
+      return (!product.shipsToUsOnly || market === "US") && matchesCategory && matchesStock && matchesUs && matchesNew && matchesSale && product.price <= maxPrice;
     });
     if (sort === "newest") selected.sort((a, b) => (b.arrivalRank ?? 0) - (a.arrivalRank ?? 0));
     if (sort === "low") selected.sort((a, b) => a.price - b.price);
     if (sort === "high") selected.sort((a, b) => b.price - a.price);
     if (sort === "name") selected.sort((a, b) => a.name.localeCompare(b.name));
     return selected;
-  }, [category, inStockOnly, isProductUsWarehouse, maxPrice, newOnly, products, saleOnly, sort, usOnly]);
+  }, [category, inStockOnly, isProductUsWarehouse, market, maxPrice, newOnly, products, saleOnly, sort, usOnly]);
 
   const visibleProducts = useMemo(() => filtered.slice(0, visibleCount), [filtered, visibleCount]);
   const activeFilterCount = Number(inStockOnly) + Number(usOnly) + Number(newOnly && !initialNewOnly) + Number(saleOnly) + Number(maxPrice < highestPrice);

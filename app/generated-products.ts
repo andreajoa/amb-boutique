@@ -48550,6 +48550,84 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256812658840320",
   "sourceColor": "Multicolor"
+},
+{
+  "slug": "maevin-marl-crewneck-sweater-blue",
+  "name": "Maevin Marl Crewneck Sweater — Blue",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 75.9,
+  "colors": [
+    "#3A6394"
+  ],
+  "colorNames": [
+    "Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem. Supplier garment bust measurements from S to XXL are 85, 89, 93, 97 and 101 cm. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maevin-marl-crewneck-sweater-blue/front.webp",
+    "/products/maevin-marl-crewneck-sweater-blue/back.webp",
+    "/products/maevin-marl-crewneck-sweater-blue/left.webp",
+    "/products/maevin-marl-crewneck-sweater-blue/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 24.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813327485633",
+  "sourceColor": "Blue"
+},
+{
+  "slug": "harlowe-tartan-blazer-dress-red",
+  "name": "Harlowe Tartan Blazer Dress — Red",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 94.9,
+  "colors": [
+    "#902D3D"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL",
+    "XXXXL"
+  ],
+  "description": "A fitted long-sleeve mini blazer dress in navy and red tartan, finished with notched lapels and double-breasted gold-tone buttons. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "Polyester.",
+  "care": "Hand wash cold and hang or line dry.",
+  "images": [
+    "/products/harlowe-tartan-blazer-dress-red/front.webp",
+    "/products/harlowe-tartan-blazer-dress-red/back.webp",
+    "/products/harlowe-tartan-blazer-dress-red/left.webp",
+    "/products/harlowe-tartan-blazer-dress-red/right.webp"
+  ],
+  "stock": 1531,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.41,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256806680953258",
+  "sourceColor": "Red"
 }
 ];
 
@@ -48559,6 +48637,8 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "maevin-marl-crewneck-sweater-blue",
+  "harlowe-tartan-blazer-dress-red",
   "aurelle-sheer-wrap-scarf-blue",
   "aurelle-sheer-wrap-scarf-camel",
   "aurelle-sheer-wrap-scarf-khaki",

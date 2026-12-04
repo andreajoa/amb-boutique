@@ -35,9 +35,10 @@ const latest = (dates: Date[]) => new Date(Math.max(catalogueFallback.getTime(),
 /** Páginas que existem também em /ca, /uk, /au, /nz (o hreflang fica no HTML de cada uma). */
 function countryEntries(entries: MetadataRoute.Sitemap): MetadataRoute.Sitemap {
   const localizable = /^\/(?:$|collections(?:\/[^/]+)?$|products\/[^/]+$|guides(?:\/[^/]+)?$)/;
+  const usOnlyPaths = new Set(products.filter((product) => product.shipsToUsOnly).map(({ slug }) => `/products/${slug}`));
   return entries.flatMap((entry) => {
     const path = entry.url.slice(base.length) || "/";
-    if (!localizable.test(path) || path === "/collections/new-in") return [];
+    if (!localizable.test(path) || path === "/collections/new-in" || usOnlyPaths.has(path)) return [];
     return countryMarkets.map((market) => ({
       url: `${base}${localizedPath(path, market)}`,
       lastModified: entry.lastModified,

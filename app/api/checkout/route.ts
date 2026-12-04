@@ -41,6 +41,7 @@ export async function POST(request: NextRequest) {
       const product = products.find((item) => item.slug === resolvedSlug);
       const quantity = line.quantity === undefined ? 1 : Number(line.quantity);
       if (!product) throw new Error("One of the selected products is no longer available.");
+      if (product.shipsToUsOnly && market !== "US") throw new Error(`${product.name} ships only to addresses in the United States.`);
       if (!Number.isInteger(quantity) || quantity < 1 || quantity > 10) throw new Error(`Choose a quantity between 1 and 10 for ${product.name}.`);
       if (product.stock !== undefined && product.stock <= 0) throw new Error(`${product.name} is currently unavailable.`);
       const size = typeof line.size === "string" ? line.size.trim() : "";

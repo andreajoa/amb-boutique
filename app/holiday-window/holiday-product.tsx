@@ -81,7 +81,9 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
   const preparationNotice = getPreparationNotice(product);
   const pricingSize = size || sizes[Math.min(1, sizes.length - 1)];
   const price = productPrice(product, pricingSize);
+  const deliveryRestricted = product.shipsToUsOnly && market !== "US";
   const allSoldOut = !firstAvailable;
+  const unavailable = deliveryRestricted || allSoldOut;
   const supplierWindow = getProductDeliveryWindow(product.slug) ?? initialDeliveryWindows?.[market];
   const delivery = useMemo(() => estimateDeliveryWindow(market, { nowMs, preparationNotice, supplierWindow }), [market, nowMs, preparationNotice, supplierWindow]);
   const fitRec = useMemo(() => (!isShoe && fitProfile ? recommendSizeForProduct({ ...product, sizes }, fitProfile) : null), [isShoe, fitProfile, product, sizes]);
@@ -120,7 +122,7 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
   }, []);
 
   const add = () => {
-    if (allSoldOut) return;
+    if (unavailable) return;
     if (!size) { setSizeMsg("Please choose a size."); buyRef.current?.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
     setSizeMsg("");
     addItem(product, { size, color: color.name, quantity: 1, heelHeightCm: isShoe ? (heelHeightCm ?? product.heelHeightCm) : undefined });
@@ -201,7 +203,7 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
           </div>
 
           <div className="hw-buy">
-            <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={allSoldOut}>{allSoldOut ? "Sold out" : "Add to bag"}</button>
+            <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? "Sold out" : "Add to bag"}</button>
             <Heart slug={product.slug} name={product.name} category={product.category} className="hw-heart"/>
           </div>
 
@@ -240,7 +242,7 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
 
     <div className={`hw-sticky-buy${stickyOn ? " show" : ""}`} aria-hidden={!stickyOn}>
       <span>{product.name} · {formatMoney(price)}</span>
-      <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={allSoldOut} tabIndex={stickyOn ? 0 : -1}>{allSoldOut ? "Sold out" : size ? "Add to bag" : "Choose size"}</button>
+      <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable} tabIndex={stickyOn ? 0 : -1}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? "Sold out" : size ? "Add to bag" : "Choose size"}</button>
     </div>
     <Footer />
   </main>;
