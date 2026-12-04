@@ -1101,6 +1101,10 @@
    "landedCostUsd": 23.54,
    "source": "catalog-20261123-batch58-bindings.json"
   },
+  "corvaline-fringed-skirt-set-light-gray": {
+   "landedCostUsd": 63.67,
+   "source": "catalog-20261204-batch97-bindings.json"
+  },
   "corvaline-zip-front-skirt-set-black": {
    "landedCostUsd": 68.09,
    "source": "catalog-20261204-batch93-bindings.json"
@@ -1900,6 +1904,10 @@
   "lanyi-structured-three-compartment-satchel-black": {
    "landedCostUsd": 43.53,
    "source": "catalog-20261204-batch95-bindings.json"
+  },
+  "lanyi-structured-three-compartment-satchel-wine-red": {
+   "landedCostUsd": 43.53,
+   "source": "catalog-20261204-batch97-bindings.json"
   },
   "lavanda-plaid-maxi-dress": {
    "landedCostUsd": 13.14,
@@ -4469,6 +4477,62 @@
    "landedCostUsd": 35.13,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
   },
+  "veradis-belted-ribbed-turtleneck-dress-beige": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-black": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-camel": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-chestnut": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-deep-teal": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-fuchsia": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-gray": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-marigold": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-orange": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-powder-blue": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-royal-blue": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-sky-blue": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-white": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
+  "veradis-belted-ribbed-turtleneck-dress-wine": {
+   "landedCostUsd": 36.29,
+   "source": "catalog-20261204-batch96-bindings.json"
+  },
   "verde-block-maxi-dress": {
    "landedCostUsd": 13.14,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
@@ -4556,6 +4620,10 @@
   "vespera-tailored-vest-trouser-set-sky-blue": {
    "landedCostUsd": 33.12,
    "source": "catalog-20261123-batch02-bindings.json"
+  },
+  "veyra-top-handle-tote-taupe-gray": {
+   "landedCostUsd": 25.78,
+   "source": "catalog-20261204-batch97-bindings.json"
   },
   "viana-button-fly-denim-maxi-skirt-light-wash": {
    "landedCostUsd": 25.38,

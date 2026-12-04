@@ -1,6 +1,8 @@
 {
   "note": "Verified human-model vs mannequin overrides for the homepage 'Four looks. One point of view.' section. New future products not listed here are automatically classified by scripts/build-editorial-looks.mjs using sharp facial-head contrast detection (excluding headless mannequins).",
   "mannequin": [
+    "lanyi-structured-three-compartment-satchel-wine-red",
+    "veyra-top-handle-tote-taupe-gray",
     "lanyi-structured-three-compartment-satchel-black",
     "noel-print-crewneck-sweatshirt-gray",
     "noel-print-crewneck-sweatshirt-forest-green",
@@ -183,6 +185,21 @@
     "vilora-ribbed-camisole-four-pack-multi"
   ],
   "model": [
+    "corvaline-fringed-skirt-set-light-gray",
+    "veradis-belted-ribbed-turtleneck-dress-black",
+    "veradis-belted-ribbed-turtleneck-dress-white",
+    "veradis-belted-ribbed-turtleneck-dress-beige",
+    "veradis-belted-ribbed-turtleneck-dress-chestnut",
+    "veradis-belted-ribbed-turtleneck-dress-camel",
+    "veradis-belted-ribbed-turtleneck-dress-gray",
+    "veradis-belted-ribbed-turtleneck-dress-powder-blue",
+    "veradis-belted-ribbed-turtleneck-dress-deep-teal",
+    "veradis-belted-ribbed-turtleneck-dress-royal-blue",
+    "veradis-belted-ribbed-turtleneck-dress-sky-blue",
+    "veradis-belted-ribbed-turtleneck-dress-fuchsia",
+    "veradis-belted-ribbed-turtleneck-dress-orange",
+    "veradis-belted-ribbed-turtleneck-dress-marigold",
+    "veradis-belted-ribbed-turtleneck-dress-wine",
     "maroven-quarter-zip-lounge-set-coffee-brown",
     "maroven-quarter-zip-lounge-set-dark-gray",
     "maroven-quarter-zip-lounge-set-ivory",
