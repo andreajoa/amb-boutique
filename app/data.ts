@@ -1,3 +1,4 @@
+import { held } from "../imports/gallery-audit.json";
 import { generatedProducts } from "./generated-products";
 import { shoeProducts } from "./shoe-products";
 import { supplementalProducts } from "./generated-supplemental-products";
@@ -87,12 +88,13 @@ const catalogueProducts = (generatedProducts.length ? generatedProducts : placeh
 );
 // Preserve the established page when supplemental imports repeat its slug.
 const establishedSlugs = new Set(catalogueProducts.map((product) => product.slug));
+const heldGalleries = new Set(Object.keys(held));
 export const products: Product[] = [
   ...catalogueProducts,
   ...shoeProducts,
   ...supplementalProducts.filter((product) => !establishedSlugs.has(product.slug)),
   ...octoberColorProducts,
-];
+].filter((product) => !heldGalleries.has(product.slug));
 
 // Supplier identity and product economics are internal. They stay readable on
 // the server (checkout margin guard, Store Manager catalog route, catalogue

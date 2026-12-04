@@ -1,5 +1,4 @@
 import type { Product } from "./data";
-import galleryAudit from "../imports/bag-gallery-audit.json";
 import { august2026Products, august2026ProductSlugs } from "./generated-august-2026-products";
 import { september2026Products, september2026ProductSlugs } from "./generated-september-2026-products";
 
@@ -53516,8 +53515,6 @@ export const approvedNewProductSlugs = new Set<string>([
   "mocha-brush-swing-midi-dress",
 ]);
 
-const heldBagGalleries = new Set(Object.keys(galleryAudit.held));
-
 export const generatedProducts: Product[] = allGeneratedProducts.filter(
-  (product, index) => !heldBagGalleries.has(product.slug) && (index < ESTABLISHED_CATALOGUE_COUNT || approvedNewProductSlugs.has(product.slug)),
+  (product, index) => index < ESTABLISHED_CATALOGUE_COUNT || approvedNewProductSlugs.has(product.slug),
 );
