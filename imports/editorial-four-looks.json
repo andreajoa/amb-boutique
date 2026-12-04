@@ -2,6 +2,16 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "calverin-cable-knit-sweater-dress-black",
+      "name": "Calverin Cable-Knit Sweater Dress — Black",
+      "image": "/products/calverin-cable-knit-sweater-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem.",
+      "category": "Dresses",
+      "arrivalRank": 1620,
+      "classification": "verified-model"
+    },
+    {
       "slug": "aurevyn-ruffle-hem-sweater-dress-black",
       "name": "Aurevyn Ruffle-Hem Sweater Dress — Black",
       "image": "/products/aurevyn-ruffle-hem-sweater-dress-black/front.webp",
@@ -25,20 +35,10 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "evienne-lace-keyhole-mini-dress-black",
-      "name": "Evienne Lace Keyhole Mini Dress — Black",
-      "image": "/products/evienne-lace-keyhole-mini-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A black A-line mini dress with a fitted waist and lace detailing at the keyhole neckline and short sleeves.",
-      "category": "Dresses",
-      "arrivalRank": 1600,
       "classification": "verified-model"
     }
   ]

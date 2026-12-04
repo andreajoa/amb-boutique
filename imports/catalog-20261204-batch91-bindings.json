@@ -1,0 +1,390 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "calverin-cable-knit-sweater-dress-black",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "black",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276227",
+        "M": "12000061183276239",
+        "L": "12000061183276251",
+        "XL": "12000061183276263",
+        "XXL": "12000061183276275",
+        "XXXL": "12000061183276287"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:30.774Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-burgundy",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "Burgundy",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276233",
+        "M": "12000061183276245",
+        "L": "12000061183276257",
+        "XL": "12000061183276269",
+        "XXL": "12000061183276281",
+        "XXXL": "12000061183276293"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:19.563Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-cream",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "creamy-white",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276237",
+        "M": "12000061183276249",
+        "L": "12000061183276261",
+        "XL": "12000061183276273",
+        "XXL": "12000061183276285",
+        "XXXL": "12000061183276297"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:41.651Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-gray",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "GRAY",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276229",
+        "M": "12000061183276241",
+        "L": "12000061183276253",
+        "XL": "12000061183276265",
+        "XXL": "12000061183276277",
+        "XXXL": "12000061183276289"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T19:00:05.190Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-forest-green",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "green",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276226",
+        "M": "12000061183276238",
+        "L": "12000061183276250",
+        "XL": "12000061183276262",
+        "XXL": "12000061183276274",
+        "XXXL": "12000061183276286"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:36.481Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-mint-green",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "Light Green",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276236",
+        "M": "12000061183276248",
+        "L": "12000061183276260",
+        "XL": "12000061183276272",
+        "XXL": "12000061183276284",
+        "XXXL": "12000061183276296"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:46.782Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-cocoa-brown",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "MULTI",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276230",
+        "M": "12000061183276242",
+        "L": "12000061183276254",
+        "XL": "12000061183276266",
+        "XXL": "12000061183276278",
+        "XXXL": "12000061183276290"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:58.562Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-navy-blue",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "Navy Blue",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276231",
+        "M": "12000061183276243",
+        "L": "12000061183276255",
+        "XL": "12000061183276267",
+        "XXL": "12000061183276279",
+        "XXXL": "12000061183276291"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:52.640Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-pale-blush",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "Pale pinkish gray",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276235",
+        "M": "12000061183276247",
+        "L": "12000061183276259",
+        "XL": "12000061183276271",
+        "XXL": "12000061183276283",
+        "XXXL": "12000061183276295"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:08.788Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-mauve-pink",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "Pink",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276228",
+        "M": "12000061183276240",
+        "L": "12000061183276252",
+        "XL": "12000061183276264",
+        "XXL": "12000061183276276",
+        "XXXL": "12000061183276288"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T19:00:11.312Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-rust-red",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "Red",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276232",
+        "M": "12000061183276244",
+        "L": "12000061183276256",
+        "XL": "12000061183276268",
+        "XXL": "12000061183276280",
+        "XXXL": "12000061183276292"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:24.653Z"
+    },
+    {
+      "slug": "calverin-cable-knit-sweater-dress-white",
+      "sourceProductId": "3256813251588589",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx84lnkq00kl1qkkp9fjmzp1",
+      "sourceSkuIdsBySize": {
+        "S": "12000061183276234",
+        "M": "12000061183276246",
+        "L": "12000061183276258",
+        "XL": "12000061183276270",
+        "XXL": "12000061183276282",
+        "XXXL": "12000061183276294"
+      },
+      "landedCostUsdBySize": {
+        "S": 26.59,
+        "M": 26.59,
+        "L": 26.59,
+        "XL": 26.59,
+        "XXL": 26.59,
+        "XXXL": 26.59
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:59:14.552Z"
+    }
+  ]
+}
