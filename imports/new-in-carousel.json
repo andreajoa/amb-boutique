@@ -2,6 +2,56 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "maroven-quarter-zip-lounge-set-coffee-brown",
+      "name": "Maroven Quarter-Zip Lounge Set — Coffee Brown",
+      "image": "/products/maroven-quarter-zip-lounge-set-coffee-brown/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A quarter-zip top and relaxed wide-leg pants with contrast detailing.",
+      "category": "Sets",
+      "arrivalRank": 1648,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "neravyn-contrast-rib-jumpsuit-pink",
+      "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
+      "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
+      "category": "Playsuits",
+      "arrivalRank": 1643,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "orlaine-contrast-knit-skirt-set-black",
+      "name": "Orlaine Contrast-Knit Skirt Set — Black",
+      "image": "/products/orlaine-contrast-knit-skirt-set-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A V-neck button cardigan paired with a coordinating ribbed long skirt.",
+      "category": "Sets",
+      "arrivalRank": 1640,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "seravelle-hooded-zip-skirt-set-apricot",
+      "name": "Seravelle Hooded Zip Skirt Set — Apricot",
+      "image": "/products/seravelle-hooded-zip-skirt-set-apricot/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A cropped hooded zip cardigan paired with a matching ribbed long skirt.",
+      "category": "Sets",
+      "arrivalRank": 1637,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "corvaline-zip-front-skirt-set-white",
+      "name": "Corvaline Zip-Front Skirt Set — White",
+      "image": "/products/corvaline-zip-front-skirt-set-white/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A two-piece collar-and-zip top with its coordinating skirt.",
+      "category": "Sets",
+      "arrivalRank": 1632,
+      "classification": "verified-model"
+    },
+    {
       "slug": "calverin-cable-knit-sweater-dress-black",
       "name": "Calverin Cable-Knit Sweater Dress — Black",
       "image": "/products/calverin-cable-knit-sweater-dress-black/front.webp",
@@ -35,7 +85,7 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "NEW ARRIVAL",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
@@ -85,7 +135,7 @@
       "slug": "clerelle-chevron-knit-cardigan-cream",
       "name": "Clerelle Chevron-Knit Cardigan — Cream",
       "image": "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1591,
@@ -95,7 +145,7 @@
       "slug": "maevin-marl-crewneck-sweater-blue",
       "name": "Maevin Marl Crewneck Sweater — Blue",
       "image": "/products/maevin-marl-crewneck-sweater-blue/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem.",
       "category": "Knitwear",
       "arrivalRank": 1590,
@@ -109,56 +159,6 @@
       "copy": "A fitted long-sleeve mini blazer dress in navy and red tartan, finished with notched lapels and double-breasted gold-tone buttons.",
       "category": "Dresses",
       "arrivalRank": 1589,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
-      "name": "Dorella Tiered Denim Shirt Dress — Sea Blue",
-      "image": "/products/dorella-tiered-denim-shirt-dress-sea-blue/front.webp",
-      "eyebrow": "THE AMB EDIT",
-      "copy": "A short-sleeve denim shirt dress with a button front, waist seam and gathered back tiers.",
-      "category": "Dresses",
-      "arrivalRank": 1583,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "lorette-medallion-crochet-cardigan-white",
-      "name": "Lorette Medallion Crochet Cardigan — White",
-      "image": "/products/lorette-medallion-crochet-cardigan-white/front.webp",
-      "eyebrow": "NEW ARRIVAL",
-      "copy": "An openwork crochet cardigan with round medallions and a button front.",
-      "category": "Knitwear",
-      "arrivalRank": 1582,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "selienne-tie-halter-skirt-set-sage",
-      "name": "Selienne Beaded Halter Skirt Set — Sage",
-      "image": "/products/selienne-tie-halter-skirt-set-sage/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A ruched halter top and a draped maxi skirt finished with bead trim.",
-      "category": "Sets",
-      "arrivalRank": 1580,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "auralie-open-back-sequin-mini-dress-smoked-bronze",
-      "name": "Auralie Open-Back Sequin Mini Dress — Smoked Bronze",
-      "image": "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "An open-back halter mini dress with oversized, overlapping dark sequins that pick up bronze tones in the light.",
-      "category": "Dresses",
-      "arrivalRank": 1579,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "celianne-lace-trim-sequin-slip-mini-dress-lime-lace",
-      "name": "Celianne Lace-Trim Sequin Slip Mini Dress — Lime Lace",
-      "image": "/products/celianne-lace-trim-sequin-slip-mini-dress-lime-lace/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A slim lime sequin slip dress with contrasting pale floral lace and slender shoulder straps.",
-      "category": "Dresses",
-      "arrivalRank": 1578,
       "classification": "verified-model"
     }
   ]

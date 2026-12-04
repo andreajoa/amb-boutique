@@ -50142,6 +50142,695 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813466646163",
   "sourceColor": "WHITE"
+},
+{
+  "slug": "orlaine-contrast-knit-skirt-set-black",
+  "name": "Orlaine Contrast-Knit Skirt Set — Black",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 150.9,
+  "colors": [
+    "#222124"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A V-neck button cardigan paired with a coordinating ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orlaine-contrast-knit-skirt-set-black/front.webp",
+    "/products/orlaine-contrast-knit-skirt-set-black/back.webp",
+    "/products/orlaine-contrast-knit-skirt-set-black/left.webp",
+    "/products/orlaine-contrast-knit-skirt-set-black/right.webp"
+  ],
+  "stock": 993,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 50.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256809743992673",
+  "sourceColor": "black"
+},
+{
+  "slug": "orlaine-contrast-knit-skirt-set-claret",
+  "name": "Orlaine Contrast-Knit Skirt Set — Claret",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 150.9,
+  "colors": [
+    "#752739"
+  ],
+  "colorNames": [
+    "Claret"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A V-neck button cardigan paired with a coordinating ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orlaine-contrast-knit-skirt-set-claret/front.webp",
+    "/products/orlaine-contrast-knit-skirt-set-claret/back.webp",
+    "/products/orlaine-contrast-knit-skirt-set-claret/left.webp",
+    "/products/orlaine-contrast-knit-skirt-set-claret/right.webp"
+  ],
+  "stock": 998,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 50.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256809743992673",
+  "sourceColor": "Claret"
+},
+{
+  "slug": "orlaine-contrast-knit-skirt-set-white",
+  "name": "Orlaine Contrast-Knit Skirt Set — White",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 150.9,
+  "colors": [
+    "#EFE8DC"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A V-neck button cardigan paired with a coordinating ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orlaine-contrast-knit-skirt-set-white/front.webp",
+    "/products/orlaine-contrast-knit-skirt-set-white/back.webp",
+    "/products/orlaine-contrast-knit-skirt-set-white/left.webp",
+    "/products/orlaine-contrast-knit-skirt-set-white/right.webp"
+  ],
+  "stock": 991,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 50.16,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256809743992673",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "seravelle-hooded-zip-skirt-set-apricot",
+  "name": "Seravelle Hooded Zip Skirt Set — Apricot",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 154.9,
+  "colors": [
+    "#DDCAA9"
+  ],
+  "colorNames": [
+    "Apricot"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A cropped hooded zip cardigan paired with a matching ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/seravelle-hooded-zip-skirt-set-apricot/front.webp",
+    "/products/seravelle-hooded-zip-skirt-set-apricot/back.webp",
+    "/products/seravelle-hooded-zip-skirt-set-apricot/left.webp",
+    "/products/seravelle-hooded-zip-skirt-set-apricot/right.webp"
+  ],
+  "stock": 2980,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 51.35,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810263613758",
+  "sourceColor": "Apricot"
+},
+{
+  "slug": "seravelle-hooded-zip-skirt-set-black",
+  "name": "Seravelle Hooded Zip Skirt Set — Black",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 154.9,
+  "colors": [
+    "#252326"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A cropped hooded zip cardigan paired with a matching ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/seravelle-hooded-zip-skirt-set-black/front.webp",
+    "/products/seravelle-hooded-zip-skirt-set-black/back.webp",
+    "/products/seravelle-hooded-zip-skirt-set-black/left.webp",
+    "/products/seravelle-hooded-zip-skirt-set-black/right.webp"
+  ],
+  "stock": 2749,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 51.35,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810263613758",
+  "sourceColor": "black"
+},
+{
+  "slug": "seravelle-hooded-zip-skirt-set-sand",
+  "name": "Seravelle Hooded Zip Skirt Set — Sand",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 154.9,
+  "colors": [
+    "#B8A68D"
+  ],
+  "colorNames": [
+    "Sand"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A cropped hooded zip cardigan paired with a matching ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/seravelle-hooded-zip-skirt-set-sand/front.webp",
+    "/products/seravelle-hooded-zip-skirt-set-sand/back.webp",
+    "/products/seravelle-hooded-zip-skirt-set-sand/left.webp",
+    "/products/seravelle-hooded-zip-skirt-set-sand/right.webp"
+  ],
+  "stock": 2863,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 51.35,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810263613758",
+  "sourceColor": "khaki"
+},
+{
+  "slug": "seravelle-hooded-zip-skirt-set-rose-pink",
+  "name": "Seravelle Hooded Zip Skirt Set — Rose Pink",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 154.9,
+  "colors": [
+    "#E5488D"
+  ],
+  "colorNames": [
+    "Rose Pink"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A cropped hooded zip cardigan paired with a matching ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/front.webp",
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/back.webp",
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/left.webp",
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/right.webp"
+  ],
+  "stock": 2996,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 51.35,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810263613758",
+  "sourceColor": "rose"
+},
+{
+  "slug": "seravelle-hooded-zip-skirt-set-white",
+  "name": "Seravelle Hooded Zip Skirt Set — White",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 154.9,
+  "colors": [
+    "#EFEDE9"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A cropped hooded zip cardigan paired with a matching ribbed long skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/seravelle-hooded-zip-skirt-set-white/front.webp",
+    "/products/seravelle-hooded-zip-skirt-set-white/back.webp",
+    "/products/seravelle-hooded-zip-skirt-set-white/left.webp",
+    "/products/seravelle-hooded-zip-skirt-set-white/right.webp"
+  ],
+  "stock": 2938,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 51.35,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810263613758",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "corvaline-zip-front-skirt-set-white",
+  "name": "Corvaline Zip-Front Skirt Set — White",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 204.9,
+  "colors": [
+    "#EFE8D6"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A two-piece collar-and-zip top with its coordinating skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/corvaline-zip-front-skirt-set-white/front.webp",
+    "/products/corvaline-zip-front-skirt-set-white/back.webp",
+    "/products/corvaline-zip-front-skirt-set-white/left.webp",
+    "/products/corvaline-zip-front-skirt-set-white/right.webp"
+  ],
+  "stock": 1497,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 68.09,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813204280975",
+  "sourceColor": "01 White"
+},
+{
+  "slug": "corvaline-zip-front-skirt-set-black",
+  "name": "Corvaline Zip-Front Skirt Set — Black",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 204.9,
+  "colors": [
+    "#292428"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A two-piece collar-and-zip top with its coordinating skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/corvaline-zip-front-skirt-set-black/front.webp",
+    "/products/corvaline-zip-front-skirt-set-black/back.webp",
+    "/products/corvaline-zip-front-skirt-set-black/left.webp",
+    "/products/corvaline-zip-front-skirt-set-black/right.webp"
+  ],
+  "stock": 1497,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 68.09,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813204280975",
+  "sourceColor": "02 Black"
+},
+{
+  "slug": "maroven-quarter-zip-lounge-set-coffee-brown",
+  "name": "Maroven Quarter-Zip Lounge Set — Coffee Brown",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 114.9,
+  "colors": [
+    "#55372E"
+  ],
+  "colorNames": [
+    "Coffee Brown"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A quarter-zip top and relaxed wide-leg pants with contrast detailing. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/front.webp",
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/back.webp",
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/left.webp",
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/right.webp"
+  ],
+  "stock": 657,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 38.17,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812985977242",
+  "sourceColor": "Coffee-colored"
+},
+{
+  "slug": "maroven-quarter-zip-lounge-set-dark-gray",
+  "name": "Maroven Quarter-Zip Lounge Set — Dark Gray",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 114.9,
+  "colors": [
+    "#464546"
+  ],
+  "colorNames": [
+    "Dark Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A quarter-zip top and relaxed wide-leg pants with contrast detailing. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/front.webp",
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/back.webp",
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/left.webp",
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/right.webp"
+  ],
+  "stock": 653,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 38.17,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812985977242",
+  "sourceColor": "Dark grey"
+},
+{
+  "slug": "maroven-quarter-zip-lounge-set-ivory",
+  "name": "Maroven Quarter-Zip Lounge Set — Ivory",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 114.9,
+  "colors": [
+    "#EEEAE0"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A quarter-zip top and relaxed wide-leg pants with contrast detailing. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maroven-quarter-zip-lounge-set-ivory/front.webp",
+    "/products/maroven-quarter-zip-lounge-set-ivory/back.webp",
+    "/products/maroven-quarter-zip-lounge-set-ivory/left.webp",
+    "/products/maroven-quarter-zip-lounge-set-ivory/right.webp"
+  ],
+  "stock": 633,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 38.17,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812985977242",
+  "sourceColor": "white"
+},
+{
+  "slug": "maroven-quarter-zip-lounge-set-plum",
+  "name": "Maroven Quarter-Zip Lounge Set — Plum",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 114.9,
+  "colors": [
+    "#562947"
+  ],
+  "colorNames": [
+    "Plum"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A quarter-zip top and relaxed wide-leg pants with contrast detailing. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maroven-quarter-zip-lounge-set-plum/front.webp",
+    "/products/maroven-quarter-zip-lounge-set-plum/back.webp",
+    "/products/maroven-quarter-zip-lounge-set-plum/left.webp",
+    "/products/maroven-quarter-zip-lounge-set-plum/right.webp"
+  ],
+  "stock": 660,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 38.17,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812985977242",
+  "sourceColor": "purple"
+},
+{
+  "slug": "maroven-quarter-zip-lounge-set-black",
+  "name": "Maroven Quarter-Zip Lounge Set — Black",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 114.9,
+  "colors": [
+    "#242325"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A quarter-zip top and relaxed wide-leg pants with contrast detailing. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/maroven-quarter-zip-lounge-set-black/front.webp",
+    "/products/maroven-quarter-zip-lounge-set-black/back.webp",
+    "/products/maroven-quarter-zip-lounge-set-black/left.webp",
+    "/products/maroven-quarter-zip-lounge-set-black/right.webp"
+  ],
+  "stock": 647,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 38.17,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812985977242",
+  "sourceColor": "black"
+},
+{
+  "slug": "neravyn-contrast-rib-jumpsuit-pink",
+  "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
+  "category": "Playsuits",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#DCA9B9"
+  ],
+  "colorNames": [
+    "Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/neravyn-contrast-rib-jumpsuit-pink/front.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-pink/back.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-pink/left.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-pink/right.webp"
+  ],
+  "stock": 3987,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.4,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810447478317",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "neravyn-contrast-rib-jumpsuit-black",
+  "name": "Neravyn Contrast-Rib Jumpsuit — Black",
+  "category": "Playsuits",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#262426"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/neravyn-contrast-rib-jumpsuit-black/front.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-black/back.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-black/left.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-black/right.webp"
+  ],
+  "stock": 3973,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.4,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810447478317",
+  "sourceColor": "black"
+},
+{
+  "slug": "neravyn-contrast-rib-jumpsuit-beige",
+  "name": "Neravyn Contrast-Rib Jumpsuit — Beige",
+  "category": "Playsuits",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#DCCCB6"
+  ],
+  "colorNames": [
+    "Beige"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/neravyn-contrast-rib-jumpsuit-beige/front.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-beige/back.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-beige/left.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-beige/right.webp"
+  ],
+  "stock": 3988,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.4,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256810447478317",
+  "sourceColor": "Beige"
+},
+{
+  "slug": "lanyi-structured-three-compartment-satchel-black",
+  "name": "Lanyi Structured Three-Compartment Satchel — Black",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 130.9,
+  "colors": [
+    "#1D1C20"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A structured black pebbled satchel with gold-tone hardware and a removable shoulder strap. The interior has three sections, including a zipped center compartment. Front, back, one side and interior photographs are from the supplier. The opposite side is an illustration based on the supplier’s photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lanyi-structured-three-compartment-satchel-black/front.webp",
+    "/products/lanyi-structured-three-compartment-satchel-black/back.webp",
+    "/products/lanyi-structured-three-compartment-satchel-black/left.webp",
+    "/products/lanyi-structured-three-compartment-satchel-black/right.webp",
+    "/products/lanyi-structured-three-compartment-satchel-black/inside.webp"
+  ],
+  "stock": 13,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 43.53,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005003930294336",
+  "sourceColor": "Black"
 }
 ];
 
@@ -50151,6 +50840,25 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "lanyi-structured-three-compartment-satchel-black",
+  "maroven-quarter-zip-lounge-set-coffee-brown",
+  "maroven-quarter-zip-lounge-set-dark-gray",
+  "maroven-quarter-zip-lounge-set-ivory",
+  "maroven-quarter-zip-lounge-set-plum",
+  "maroven-quarter-zip-lounge-set-black",
+  "neravyn-contrast-rib-jumpsuit-pink",
+  "neravyn-contrast-rib-jumpsuit-black",
+  "neravyn-contrast-rib-jumpsuit-beige",
+  "orlaine-contrast-knit-skirt-set-black",
+  "orlaine-contrast-knit-skirt-set-claret",
+  "orlaine-contrast-knit-skirt-set-white",
+  "seravelle-hooded-zip-skirt-set-apricot",
+  "seravelle-hooded-zip-skirt-set-black",
+  "seravelle-hooded-zip-skirt-set-sand",
+  "seravelle-hooded-zip-skirt-set-rose-pink",
+  "seravelle-hooded-zip-skirt-set-white",
+  "corvaline-zip-front-skirt-set-white",
+  "corvaline-zip-front-skirt-set-black",
   "noel-print-crewneck-sweatshirt-gray",
   "noel-print-crewneck-sweatshirt-forest-green",
   "noel-print-crewneck-sweatshirt-red",

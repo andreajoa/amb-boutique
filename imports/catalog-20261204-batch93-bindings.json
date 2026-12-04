@@ -1,0 +1,200 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "orlaine-contrast-knit-skirt-set-black",
+      "sourceProductId": "3256809743992673",
+      "sourceColor": "black",
+      "supplierId": "cmx6bzchl00eb1qkksc1cakkf",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000050606946236"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 50.16
+      },
+      "stockBySize": {
+        "One Size": 993
+      },
+      "retailPriceUsd": 150.9,
+      "verifiedAtUtc": "2026-12-04T19:00:23.249Z"
+    },
+    {
+      "slug": "orlaine-contrast-knit-skirt-set-claret",
+      "sourceProductId": "3256809743992673",
+      "sourceColor": "Claret",
+      "supplierId": "cmx6bzchl00eb1qkksc1cakkf",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000050606946237"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 50.16
+      },
+      "stockBySize": {
+        "One Size": 998
+      },
+      "retailPriceUsd": 150.9,
+      "verifiedAtUtc": "2026-12-04T19:00:23.249Z"
+    },
+    {
+      "slug": "orlaine-contrast-knit-skirt-set-white",
+      "sourceProductId": "3256809743992673",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx6bzchl00eb1qkksc1cakkf",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000050606946235"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 50.16
+      },
+      "stockBySize": {
+        "One Size": 991
+      },
+      "retailPriceUsd": 150.9,
+      "verifiedAtUtc": "2026-12-04T19:00:23.249Z"
+    },
+    {
+      "slug": "seravelle-hooded-zip-skirt-set-apricot",
+      "sourceProductId": "3256810263613758",
+      "sourceColor": "Apricot",
+      "supplierId": "cmx6bxeh900dq1qkk47dqcfij",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052450355253"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 51.35
+      },
+      "stockBySize": {
+        "One Size": 2980
+      },
+      "retailPriceUsd": 154.9,
+      "verifiedAtUtc": "2026-12-04T19:00:28.523Z"
+    },
+    {
+      "slug": "seravelle-hooded-zip-skirt-set-black",
+      "sourceProductId": "3256810263613758",
+      "sourceColor": "black",
+      "supplierId": "cmx6bxeh900dq1qkk47dqcfij",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052450355249"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 51.35
+      },
+      "stockBySize": {
+        "One Size": 2749
+      },
+      "retailPriceUsd": 154.9,
+      "verifiedAtUtc": "2026-12-04T19:00:28.523Z"
+    },
+    {
+      "slug": "seravelle-hooded-zip-skirt-set-sand",
+      "sourceProductId": "3256810263613758",
+      "sourceColor": "khaki",
+      "supplierId": "cmx6bxeh900dq1qkk47dqcfij",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052450355250"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 51.35
+      },
+      "stockBySize": {
+        "One Size": 2863
+      },
+      "retailPriceUsd": 154.9,
+      "verifiedAtUtc": "2026-12-04T19:00:28.523Z"
+    },
+    {
+      "slug": "seravelle-hooded-zip-skirt-set-rose-pink",
+      "sourceProductId": "3256810263613758",
+      "sourceColor": "rose",
+      "supplierId": "cmx6bxeh900dq1qkk47dqcfij",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052450355251"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 51.35
+      },
+      "stockBySize": {
+        "One Size": 2996
+      },
+      "retailPriceUsd": 154.9,
+      "verifiedAtUtc": "2026-12-04T19:00:28.523Z"
+    },
+    {
+      "slug": "seravelle-hooded-zip-skirt-set-white",
+      "sourceProductId": "3256810263613758",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx6bxeh900dq1qkk47dqcfij",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000052450355252"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 51.35
+      },
+      "stockBySize": {
+        "One Size": 2938
+      },
+      "retailPriceUsd": 154.9,
+      "verifiedAtUtc": "2026-12-04T19:00:28.523Z"
+    },
+    {
+      "slug": "corvaline-zip-front-skirt-set-white",
+      "sourceProductId": "3256813204280975",
+      "sourceColor": "01 White",
+      "supplierId": "cmx6bu7uj00cj1qkkksjlowkc",
+      "sourceSkuIdsBySize": {
+        "S": "12000061066996009",
+        "M": "12000061066996010",
+        "L": "12000061066996011",
+        "XL": "12000061066996012",
+        "XXL": "12000061066996013"
+      },
+      "landedCostUsdBySize": {
+        "S": 68.09,
+        "M": 68.09,
+        "L": 68.09,
+        "XL": 68.09,
+        "XXL": 68.09
+      },
+      "stockBySize": {
+        "S": 298,
+        "M": 299,
+        "L": 300,
+        "XL": 300,
+        "XXL": 300
+      },
+      "retailPriceUsd": 204.9,
+      "verifiedAtUtc": "2026-12-04T19:00:39.525Z"
+    },
+    {
+      "slug": "corvaline-zip-front-skirt-set-black",
+      "sourceProductId": "3256813204280975",
+      "sourceColor": "02 Black",
+      "supplierId": "cmx6bu7uj00cj1qkkksjlowkc",
+      "sourceSkuIdsBySize": {
+        "S": "12000061066996014",
+        "M": "12000061066996015",
+        "L": "12000061066996016",
+        "XL": "12000061066996017",
+        "XXL": "12000061066996018"
+      },
+      "landedCostUsdBySize": {
+        "S": 68.09,
+        "M": 68.09,
+        "L": 68.09,
+        "XL": 68.09,
+        "XXL": 68.09
+      },
+      "stockBySize": {
+        "S": 300,
+        "M": 298,
+        "L": 300,
+        "XL": 300,
+        "XXL": 299
+      },
+      "retailPriceUsd": 204.9,
+      "verifiedAtUtc": "2026-12-04T19:00:33.814Z"
+    }
+  ]
+}
