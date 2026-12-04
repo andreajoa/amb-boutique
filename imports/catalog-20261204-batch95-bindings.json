@@ -1,0 +1,23 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-black",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Black",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027496432989"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 13
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T19:03:52.631Z"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
   "note": "Verified human-model vs mannequin overrides for the homepage 'Four looks. One point of view.' section. New future products not listed here are automatically classified by scripts/build-editorial-looks.mjs using sharp facial-head contrast detection (excluding headless mannequins).",
   "mannequin": [
+    "lanyi-structured-three-compartment-satchel-black",
     "noel-print-crewneck-sweatshirt-gray",
     "noel-print-crewneck-sweatshirt-forest-green",
     "noel-print-crewneck-sweatshirt-red",
@@ -182,6 +183,24 @@
     "vilora-ribbed-camisole-four-pack-multi"
   ],
   "model": [
+    "maroven-quarter-zip-lounge-set-coffee-brown",
+    "maroven-quarter-zip-lounge-set-dark-gray",
+    "maroven-quarter-zip-lounge-set-ivory",
+    "maroven-quarter-zip-lounge-set-plum",
+    "maroven-quarter-zip-lounge-set-black",
+    "neravyn-contrast-rib-jumpsuit-pink",
+    "neravyn-contrast-rib-jumpsuit-black",
+    "neravyn-contrast-rib-jumpsuit-beige",
+    "orlaine-contrast-knit-skirt-set-black",
+    "orlaine-contrast-knit-skirt-set-claret",
+    "orlaine-contrast-knit-skirt-set-white",
+    "seravelle-hooded-zip-skirt-set-apricot",
+    "seravelle-hooded-zip-skirt-set-black",
+    "seravelle-hooded-zip-skirt-set-sand",
+    "seravelle-hooded-zip-skirt-set-rose-pink",
+    "seravelle-hooded-zip-skirt-set-white",
+    "corvaline-zip-front-skirt-set-white",
+    "corvaline-zip-front-skirt-set-black",
     "calverin-cable-knit-sweater-dress-black",
     "calverin-cable-knit-sweater-dress-burgundy",
     "calverin-cable-knit-sweater-dress-cream",

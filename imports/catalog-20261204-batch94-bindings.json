@@ -1,0 +1,244 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "maroven-quarter-zip-lounge-set-coffee-brown",
+      "sourceProductId": "3256812985977242",
+      "sourceColor": "Coffee-colored",
+      "supplierId": "cmx6bs2kl00a81qkkuy314b69",
+      "sourceSkuIdsBySize": {
+        "S": "12000060485698362",
+        "M": "12000060485698363",
+        "L": "12000060485698364",
+        "XL": "12000060485698365",
+        "XXL": "12000060485698366",
+        "XXXL": "12000060485698367"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.17,
+        "M": 38.17,
+        "L": 38.17,
+        "XL": 38.17,
+        "XXL": 38.17,
+        "XXXL": 38.17
+      },
+      "stockBySize": {
+        "S": 111,
+        "M": 107,
+        "L": 108,
+        "XL": 111,
+        "XXL": 110,
+        "XXXL": 110
+      },
+      "retailPriceUsd": 114.9,
+      "verifiedAtUtc": "2026-12-04T19:00:49.082Z"
+    },
+    {
+      "slug": "maroven-quarter-zip-lounge-set-dark-gray",
+      "sourceProductId": "3256812985977242",
+      "sourceColor": "Dark grey",
+      "supplierId": "cmx6bs2kl00a81qkkuy314b69",
+      "sourceSkuIdsBySize": {
+        "S": "12000060485698356",
+        "M": "12000060485698357",
+        "L": "12000060485698358",
+        "XL": "12000060485698359",
+        "XXL": "12000060485698360",
+        "XXXL": "12000060485698361"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.17,
+        "M": 38.17,
+        "L": 38.17,
+        "XL": 38.17,
+        "XXL": 38.17,
+        "XXXL": 38.17
+      },
+      "stockBySize": {
+        "S": 110,
+        "M": 110,
+        "L": 104,
+        "XL": 109,
+        "XXL": 110,
+        "XXXL": 110
+      },
+      "retailPriceUsd": 114.9,
+      "verifiedAtUtc": "2026-12-04T19:00:55.735Z"
+    },
+    {
+      "slug": "maroven-quarter-zip-lounge-set-ivory",
+      "sourceProductId": "3256812985977242",
+      "sourceColor": "white",
+      "supplierId": "cmx6bs2kl00a81qkkuy314b69",
+      "sourceSkuIdsBySize": {
+        "S": "12000060485698350",
+        "M": "12000060485698351",
+        "L": "12000060485698352",
+        "XL": "12000060485698353",
+        "XXL": "12000060485698354",
+        "XXXL": "12000060485698355"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.17,
+        "M": 38.17,
+        "L": 38.17,
+        "XL": 38.17,
+        "XXL": 38.17,
+        "XXXL": 38.17
+      },
+      "stockBySize": {
+        "S": 104,
+        "M": 100,
+        "L": 101,
+        "XL": 110,
+        "XXL": 110,
+        "XXXL": 108
+      },
+      "retailPriceUsd": 114.9,
+      "verifiedAtUtc": "2026-12-04T19:04:22.523Z"
+    },
+    {
+      "slug": "maroven-quarter-zip-lounge-set-plum",
+      "sourceProductId": "3256812985977242",
+      "sourceColor": "purple",
+      "supplierId": "cmx6bs2kl00a81qkkuy314b69",
+      "sourceSkuIdsBySize": {
+        "S": "12000060485698344",
+        "M": "12000060485698345",
+        "L": "12000060485698346",
+        "XL": "12000060485698347",
+        "XXL": "12000060485698348",
+        "XXXL": "12000060485698349"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.17,
+        "M": 38.17,
+        "L": 38.17,
+        "XL": 38.17,
+        "XXL": 38.17,
+        "XXXL": 38.17
+      },
+      "stockBySize": {
+        "S": 111,
+        "M": 109,
+        "L": 111,
+        "XL": 110,
+        "XXL": 110,
+        "XXXL": 109
+      },
+      "retailPriceUsd": 114.9,
+      "verifiedAtUtc": "2026-12-04T19:04:28.462Z"
+    },
+    {
+      "slug": "maroven-quarter-zip-lounge-set-black",
+      "sourceProductId": "3256812985977242",
+      "sourceColor": "black",
+      "supplierId": "cmx6bs2kl00a81qkkuy314b69",
+      "sourceSkuIdsBySize": {
+        "S": "12000060485698338",
+        "M": "12000060485698339",
+        "L": "12000060485698340",
+        "XL": "12000060485698341",
+        "XXL": "12000060485698342",
+        "XXXL": "12000060485698343"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.17,
+        "M": 38.17,
+        "L": 38.17,
+        "XL": 38.17,
+        "XXL": 38.17,
+        "XXXL": 38.17
+      },
+      "stockBySize": {
+        "S": 105,
+        "M": 109,
+        "L": 107,
+        "XL": 108,
+        "XXL": 108,
+        "XXXL": 110
+      },
+      "retailPriceUsd": 114.9,
+      "verifiedAtUtc": "2026-12-04T19:04:34.456Z"
+    },
+    {
+      "slug": "neravyn-contrast-rib-jumpsuit-pink",
+      "sourceProductId": "3256810447478317",
+      "sourceColor": "Pink",
+      "supplierId": "cmx6bo3nv008j1qkk54g8ue0v",
+      "sourceSkuIdsBySize": {
+        "S": "12000053034974455",
+        "M": "12000053034974456",
+        "L": "12000053034974457",
+        "XL": "12000053034974458"
+      },
+      "landedCostUsdBySize": {
+        "S": 43.4,
+        "M": 43.4,
+        "L": 43.4,
+        "XL": 43.4
+      },
+      "stockBySize": {
+        "S": 997,
+        "M": 996,
+        "L": 997,
+        "XL": 997
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T19:03:27.002Z"
+    },
+    {
+      "slug": "neravyn-contrast-rib-jumpsuit-black",
+      "sourceProductId": "3256810447478317",
+      "sourceColor": "black",
+      "supplierId": "cmx6bo3nv008j1qkk54g8ue0v",
+      "sourceSkuIdsBySize": {
+        "S": "12000053034974447",
+        "M": "12000053034974448",
+        "L": "12000053034974449",
+        "XL": "12000053034974450"
+      },
+      "landedCostUsdBySize": {
+        "S": 41.18,
+        "M": 43.4,
+        "L": 43.4,
+        "XL": 43.4
+      },
+      "stockBySize": {
+        "S": 994,
+        "M": 993,
+        "L": 991,
+        "XL": 995
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T19:03:27.002Z"
+    },
+    {
+      "slug": "neravyn-contrast-rib-jumpsuit-beige",
+      "sourceProductId": "3256810447478317",
+      "sourceColor": "Beige",
+      "supplierId": "cmx6bo3nv008j1qkk54g8ue0v",
+      "sourceSkuIdsBySize": {
+        "S": "12000053034974451",
+        "M": "12000053034974452",
+        "L": "12000053034974453",
+        "XL": "12000053034974454"
+      },
+      "landedCostUsdBySize": {
+        "S": 43.4,
+        "M": 43.4,
+        "L": 43.4,
+        "XL": 43.4
+      },
+      "stockBySize": {
+        "S": 996,
+        "M": 995,
+        "L": 999,
+        "XL": 998
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T19:03:32.360Z"
+    }
+  ]
+}
