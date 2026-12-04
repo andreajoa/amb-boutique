@@ -7964,5 +7964,38 @@
    "XXXL": 219,
    "XXXXL": 219
   }
+ },
+ "ravelyn-brushed-longline-cardigan-black": {
+  "stockBySize": {
+   "One Size": 1000
+  }
+ },
+ "ravelyn-brushed-longline-cardigan-pink": {
+  "stockBySize": {
+   "One Size": 1000
+  }
+ },
+ "ravelyn-brushed-longline-cardigan-white": {
+  "stockBySize": {
+   "One Size": 1000
+  }
+ },
+ "ravelyn-brushed-longline-cardigan-gray": {
+  "stockBySize": {
+   "One Size": 1000
+  }
+ },
+ "ravelyn-brushed-longline-cardigan-sand": {
+  "stockBySize": {
+   "One Size": 1000
+  }
+ },
+ "clerelle-chevron-knit-cardigan-cream": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000
+  }
  }
 }
