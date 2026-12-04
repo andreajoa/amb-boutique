@@ -86,7 +86,8 @@ function verifyGallery(product) {
   if (!proof?.reviewedAt || !proof.reviewedBy || proof.fingerprint !== galleryFingerprint(product)) {
     return [`${product.slug}: gallery is new or changed, and requires independent visual approval`];
   }
-  if (proof.sourceProductId !== product.sourceProductId || proof.sourceColor !== product.sourceColor) {
+  if (!proof.sourceProductId || !proof.sourceColor || proof.sourceProductId !== product.sourceProductId ||
+      proof.sourceColor !== product.sourceColor) {
     return [`${product.slug}: audited supplier and color must match the listed variant`];
   }
   if (insideRequired && (!/^https:\/\//.test(proof.interiorSource || "") || proof.interiorVerified !== true)) {
@@ -120,7 +121,7 @@ function verifyGallery(product) {
 const { products } = loadTsModule("app/data.ts");
 const bags = products.filter((product) => product.category === "Bags");
 if (process.argv.includes("--catalog-baseline")) {
-  console.log(JSON.stringify(Object.fromEntries(products.map((product) => [product.slug, galleryFingerprint(product)]).sort()), null, 2));
+  fs.writeFileSync(1, JSON.stringify(Object.fromEntries(products.map((product) => [product.slug, galleryFingerprint(product)]).sort()), null, 2));
   process.exit(0);
 }
 const reviewedProducts = products.filter((product) => galleryAudit.approved[product.slug] ||

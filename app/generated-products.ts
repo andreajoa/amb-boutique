@@ -48867,10 +48867,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
-    "/products/norvella-pocket-cardigan-burnt-orange/back.webp",
-    "/products/norvella-pocket-cardigan-burnt-orange/left.webp",
-    "/products/norvella-pocket-cardigan-burnt-orange/right.webp"
+    "/products/norvella-pocket-cardigan-burnt-orange/front-reviewed.webp",
+    "/products/norvella-pocket-cardigan-burnt-orange/back-reviewed.webp",
+    "/products/norvella-pocket-cardigan-burnt-orange/left-reviewed.webp",
+    "/products/norvella-pocket-cardigan-burnt-orange/right-reviewed.webp"
   ],
   "stock": 3866,
   "shipsToUsOnly": true,
@@ -48903,10 +48903,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/evienne-lace-keyhole-mini-dress-black/front.webp",
-    "/products/evienne-lace-keyhole-mini-dress-black/back.webp",
-    "/products/evienne-lace-keyhole-mini-dress-black/left.webp",
-    "/products/evienne-lace-keyhole-mini-dress-black/right.webp"
+    "/products/evienne-lace-keyhole-mini-dress-black/front-reviewed.webp",
+    "/products/evienne-lace-keyhole-mini-dress-black/back-reviewed.webp",
+    "/products/evienne-lace-keyhole-mini-dress-black/left-reviewed.webp",
+    "/products/evienne-lace-keyhole-mini-dress-black/right-reviewed.webp"
   ],
   "stock": 600,
   "shipsToUsOnly": true,
@@ -48941,10 +48941,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lysette-contrast-trim-dress-set-burgundy/front.webp",
-    "/products/lysette-contrast-trim-dress-set-burgundy/back.webp",
-    "/products/lysette-contrast-trim-dress-set-burgundy/left.webp",
-    "/products/lysette-contrast-trim-dress-set-burgundy/right.webp"
+    "/products/lysette-contrast-trim-dress-set-burgundy/front-reviewed.webp",
+    "/products/lysette-contrast-trim-dress-set-burgundy/back-reviewed.webp",
+    "/products/lysette-contrast-trim-dress-set-burgundy/left-reviewed.webp",
+    "/products/lysette-contrast-trim-dress-set-burgundy/right-reviewed.webp"
   ],
   "stock": 250,
   "shipsToUsOnly": true,
@@ -48979,10 +48979,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/mavelle-drawstring-maxi-skirt-set-gray/front.webp",
-    "/products/mavelle-drawstring-maxi-skirt-set-gray/back.webp",
-    "/products/mavelle-drawstring-maxi-skirt-set-gray/left.webp",
-    "/products/mavelle-drawstring-maxi-skirt-set-gray/right.webp"
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/front-reviewed.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/back-reviewed.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/left-reviewed.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/right-reviewed.webp"
   ],
   "stock": 80,
   "shipsToUsOnly": true,
@@ -49017,10 +49017,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/mavelle-drawstring-maxi-skirt-set-camel/front.webp",
-    "/products/mavelle-drawstring-maxi-skirt-set-camel/back.webp",
-    "/products/mavelle-drawstring-maxi-skirt-set-camel/left.webp",
-    "/products/mavelle-drawstring-maxi-skirt-set-camel/right.webp"
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/front-reviewed.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/back-reviewed.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/left-reviewed.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/right-reviewed.webp"
   ],
   "stock": 70,
   "shipsToUsOnly": true,
@@ -49057,10 +49057,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/aurevyn-ruffle-hem-sweater-dress-black/front.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-black/back.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-black/left.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-black/right.webp"
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/front-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/back-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/left-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/right-reviewed.webp"
   ],
   "stock": 6999,
   "shipsToUsOnly": true,
@@ -49097,10 +49097,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/front.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/back.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/left.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/right.webp"
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/front-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/back-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/left-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/right-reviewed.webp"
   ],
   "stock": 7000,
   "shipsToUsOnly": true,
@@ -49137,10 +49137,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/front.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/back.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/left.webp",
-    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/right.webp"
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/front-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/back-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/left-reviewed.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/right-reviewed.webp"
   ],
   "stock": 7000,
   "shipsToUsOnly": true,
@@ -49175,10 +49175,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orevelle-side-slit-longline-hoodie-black/front.webp",
-    "/products/orevelle-side-slit-longline-hoodie-black/back.webp",
-    "/products/orevelle-side-slit-longline-hoodie-black/left.webp",
-    "/products/orevelle-side-slit-longline-hoodie-black/right.webp"
+    "/products/orevelle-side-slit-longline-hoodie-black/front-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-black/back-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-black/left-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-black/right-reviewed.webp"
   ],
   "stock": 100,
   "shipsToUsOnly": true,
@@ -49213,10 +49213,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orevelle-side-slit-longline-hoodie-red/front.webp",
-    "/products/orevelle-side-slit-longline-hoodie-red/back.webp",
-    "/products/orevelle-side-slit-longline-hoodie-red/left.webp",
-    "/products/orevelle-side-slit-longline-hoodie-red/right.webp"
+    "/products/orevelle-side-slit-longline-hoodie-red/front-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-red/back-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-red/left-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-red/right-reviewed.webp"
   ],
   "stock": 98,
   "shipsToUsOnly": true,
@@ -49251,10 +49251,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orevelle-side-slit-longline-hoodie-purple/front.webp",
-    "/products/orevelle-side-slit-longline-hoodie-purple/back.webp",
-    "/products/orevelle-side-slit-longline-hoodie-purple/left.webp",
-    "/products/orevelle-side-slit-longline-hoodie-purple/right.webp"
+    "/products/orevelle-side-slit-longline-hoodie-purple/front-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-purple/back-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-purple/left-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-purple/right-reviewed.webp"
   ],
   "stock": 97,
   "shipsToUsOnly": true,
@@ -49289,10 +49289,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orevelle-side-slit-longline-hoodie-ice-blue/front.webp",
-    "/products/orevelle-side-slit-longline-hoodie-ice-blue/back.webp",
-    "/products/orevelle-side-slit-longline-hoodie-ice-blue/left.webp",
-    "/products/orevelle-side-slit-longline-hoodie-ice-blue/right.webp"
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/front-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/back-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/left-reviewed.webp",
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/right-reviewed.webp"
   ],
   "stock": 100,
   "shipsToUsOnly": true,
@@ -49328,10 +49328,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-black/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-black/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-black/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-black/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-black/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-black/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-black/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-black/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49367,10 +49367,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-burgundy/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-burgundy/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-burgundy/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-burgundy/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-burgundy/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-burgundy/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-burgundy/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-burgundy/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49406,10 +49406,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-cream/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-cream/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-cream/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-cream/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-cream/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-cream/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-cream/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-cream/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49445,10 +49445,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-gray/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-gray/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-gray/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-gray/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-gray/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-gray/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-gray/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-gray/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49484,10 +49484,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-forest-green/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-forest-green/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-forest-green/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-forest-green/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-forest-green/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-forest-green/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-forest-green/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-forest-green/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49523,10 +49523,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-mint-green/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-mint-green/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-mint-green/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-mint-green/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-mint-green/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-mint-green/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-mint-green/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-mint-green/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49562,10 +49562,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49601,10 +49601,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-navy-blue/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-navy-blue/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-navy-blue/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-navy-blue/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49640,10 +49640,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-pale-blush/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-pale-blush/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-pale-blush/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-pale-blush/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49679,10 +49679,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-mauve-pink/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-mauve-pink/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-mauve-pink/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-mauve-pink/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49718,10 +49718,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-rust-red/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-rust-red/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-rust-red/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-rust-red/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-rust-red/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-rust-red/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-rust-red/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-rust-red/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49757,10 +49757,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/calverin-cable-knit-sweater-dress-white/front.webp",
-    "/products/calverin-cable-knit-sweater-dress-white/back.webp",
-    "/products/calverin-cable-knit-sweater-dress-white/left.webp",
-    "/products/calverin-cable-knit-sweater-dress-white/right.webp"
+    "/products/calverin-cable-knit-sweater-dress-white/front-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-white/back-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-white/left-reviewed.webp",
+    "/products/calverin-cable-knit-sweater-dress-white/right-reviewed.webp"
   ],
   "stock": 6000,
   "shipsToUsOnly": true,
@@ -49791,14 +49791,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/noel-print-crewneck-sweatshirt-gray/front.webp",
-    "/products/noel-print-crewneck-sweatshirt-gray/back.webp",
-    "/products/noel-print-crewneck-sweatshirt-gray/left.webp",
-    "/products/noel-print-crewneck-sweatshirt-gray/right.webp"
+    "/products/noel-print-crewneck-sweatshirt-gray/front-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-gray/back-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-gray/left-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-gray/right-reviewed.webp"
   ],
   "stock": 500,
   "shipsToUsOnly": true,
@@ -49829,14 +49829,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/noel-print-crewneck-sweatshirt-forest-green/front.webp",
-    "/products/noel-print-crewneck-sweatshirt-forest-green/back.webp",
-    "/products/noel-print-crewneck-sweatshirt-forest-green/left.webp",
-    "/products/noel-print-crewneck-sweatshirt-forest-green/right.webp"
+    "/products/noel-print-crewneck-sweatshirt-forest-green/front-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-forest-green/back-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-forest-green/left-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-forest-green/right-reviewed.webp"
   ],
   "stock": 500,
   "shipsToUsOnly": true,
@@ -49867,14 +49867,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/noel-print-crewneck-sweatshirt-red/front.webp",
-    "/products/noel-print-crewneck-sweatshirt-red/back.webp",
-    "/products/noel-print-crewneck-sweatshirt-red/left.webp",
-    "/products/noel-print-crewneck-sweatshirt-red/right.webp"
+    "/products/noel-print-crewneck-sweatshirt-red/front-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-red/back-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-red/left-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-red/right-reviewed.webp"
   ],
   "stock": 500,
   "shipsToUsOnly": true,
@@ -49905,14 +49905,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/noel-print-crewneck-sweatshirt-white/front.webp",
-    "/products/noel-print-crewneck-sweatshirt-white/back.webp",
-    "/products/noel-print-crewneck-sweatshirt-white/left.webp",
-    "/products/noel-print-crewneck-sweatshirt-white/right.webp"
+    "/products/noel-print-crewneck-sweatshirt-white/front-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-white/back-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-white/left-reviewed.webp",
+    "/products/noel-print-crewneck-sweatshirt-white/right-reviewed.webp"
   ],
   "stock": 499,
   "shipsToUsOnly": true,
@@ -49943,14 +49943,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/merry-plaid-print-sweatshirt-black/front.webp",
-    "/products/merry-plaid-print-sweatshirt-black/back.webp",
-    "/products/merry-plaid-print-sweatshirt-black/left.webp",
-    "/products/merry-plaid-print-sweatshirt-black/right.webp"
+    "/products/merry-plaid-print-sweatshirt-black/front-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-black/back-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-black/left-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-black/right-reviewed.webp"
   ],
   "stock": 500,
   "shipsToUsOnly": true,
@@ -49981,14 +49981,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/merry-plaid-print-sweatshirt-gray/front.webp",
-    "/products/merry-plaid-print-sweatshirt-gray/back.webp",
-    "/products/merry-plaid-print-sweatshirt-gray/left.webp",
-    "/products/merry-plaid-print-sweatshirt-gray/right.webp"
+    "/products/merry-plaid-print-sweatshirt-gray/front-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-gray/back-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-gray/left-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-gray/right-reviewed.webp"
   ],
   "stock": 499,
   "shipsToUsOnly": true,
@@ -50019,14 +50019,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/merry-plaid-print-sweatshirt-forest-green/front.webp",
-    "/products/merry-plaid-print-sweatshirt-forest-green/back.webp",
-    "/products/merry-plaid-print-sweatshirt-forest-green/left.webp",
-    "/products/merry-plaid-print-sweatshirt-forest-green/right.webp"
+    "/products/merry-plaid-print-sweatshirt-forest-green/front-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-forest-green/back-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-forest-green/left-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-forest-green/right-reviewed.webp"
   ],
   "stock": 499,
   "shipsToUsOnly": true,
@@ -50057,14 +50057,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/merry-plaid-print-sweatshirt-red/front.webp",
-    "/products/merry-plaid-print-sweatshirt-red/back.webp",
-    "/products/merry-plaid-print-sweatshirt-red/left.webp",
-    "/products/merry-plaid-print-sweatshirt-red/right.webp"
+    "/products/merry-plaid-print-sweatshirt-red/front-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-red/back-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-red/left-reviewed.webp",
+    "/products/merry-plaid-print-sweatshirt-red/right-reviewed.webp"
   ],
   "stock": 497,
   "shipsToUsOnly": true,
@@ -50095,14 +50095,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A red crewneck sweatshirt with a festive Santa motif and ribbed cuffs and hem. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A red crewneck sweatshirt with a festive Santa motif and ribbed cuffs and hem. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/santa-script-crewneck-sweatshirt-red/front.webp",
-    "/products/santa-script-crewneck-sweatshirt-red/back.webp",
-    "/products/santa-script-crewneck-sweatshirt-red/left.webp",
-    "/products/santa-script-crewneck-sweatshirt-red/right.webp"
+    "/products/santa-script-crewneck-sweatshirt-red/front-reviewed.webp",
+    "/products/santa-script-crewneck-sweatshirt-red/back-reviewed.webp",
+    "/products/santa-script-crewneck-sweatshirt-red/left-reviewed.webp",
+    "/products/santa-script-crewneck-sweatshirt-red/right-reviewed.webp"
   ],
   "stock": 500,
   "shipsToUsOnly": true,
@@ -50133,14 +50133,14 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "description": "A white crewneck sweatshirt with a playful turkey motif in warm fall colors. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A white crewneck sweatshirt with a playful turkey motif in warm fall colors. The gallery contains illustrations based on the supplier reference. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/harvest-turkey-print-sweatshirt-white/front.webp",
-    "/products/harvest-turkey-print-sweatshirt-white/back.webp",
-    "/products/harvest-turkey-print-sweatshirt-white/left.webp",
-    "/products/harvest-turkey-print-sweatshirt-white/right.webp"
+    "/products/harvest-turkey-print-sweatshirt-white/front-reviewed.webp",
+    "/products/harvest-turkey-print-sweatshirt-white/back-reviewed.webp",
+    "/products/harvest-turkey-print-sweatshirt-white/left-reviewed.webp",
+    "/products/harvest-turkey-print-sweatshirt-white/right-reviewed.webp"
   ],
   "stock": 500,
   "shipsToUsOnly": true,
@@ -50171,10 +50171,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orlaine-contrast-knit-skirt-set-black/front.webp",
-    "/products/orlaine-contrast-knit-skirt-set-black/back.webp",
-    "/products/orlaine-contrast-knit-skirt-set-black/left.webp",
-    "/products/orlaine-contrast-knit-skirt-set-black/right.webp"
+    "/products/orlaine-contrast-knit-skirt-set-black/front-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-black/back-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-black/left-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-black/right-reviewed.webp"
   ],
   "stock": 993,
   "shipsToUsOnly": true,
@@ -50205,10 +50205,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orlaine-contrast-knit-skirt-set-claret/front.webp",
-    "/products/orlaine-contrast-knit-skirt-set-claret/back.webp",
-    "/products/orlaine-contrast-knit-skirt-set-claret/left.webp",
-    "/products/orlaine-contrast-knit-skirt-set-claret/right.webp"
+    "/products/orlaine-contrast-knit-skirt-set-claret/front-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-claret/back-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-claret/left-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-claret/right-reviewed.webp"
   ],
   "stock": 998,
   "shipsToUsOnly": true,
@@ -50239,10 +50239,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/orlaine-contrast-knit-skirt-set-white/front.webp",
-    "/products/orlaine-contrast-knit-skirt-set-white/back.webp",
-    "/products/orlaine-contrast-knit-skirt-set-white/left.webp",
-    "/products/orlaine-contrast-knit-skirt-set-white/right.webp"
+    "/products/orlaine-contrast-knit-skirt-set-white/front-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-white/back-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-white/left-reviewed.webp",
+    "/products/orlaine-contrast-knit-skirt-set-white/right-reviewed.webp"
   ],
   "stock": 991,
   "shipsToUsOnly": true,
@@ -50273,10 +50273,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/seravelle-hooded-zip-skirt-set-apricot/front.webp",
-    "/products/seravelle-hooded-zip-skirt-set-apricot/back.webp",
-    "/products/seravelle-hooded-zip-skirt-set-apricot/left.webp",
-    "/products/seravelle-hooded-zip-skirt-set-apricot/right.webp"
+    "/products/seravelle-hooded-zip-skirt-set-apricot/front-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-apricot/back-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-apricot/left-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-apricot/right-reviewed.webp"
   ],
   "stock": 2980,
   "shipsToUsOnly": true,
@@ -50307,10 +50307,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/seravelle-hooded-zip-skirt-set-black/front.webp",
-    "/products/seravelle-hooded-zip-skirt-set-black/back.webp",
-    "/products/seravelle-hooded-zip-skirt-set-black/left.webp",
-    "/products/seravelle-hooded-zip-skirt-set-black/right.webp"
+    "/products/seravelle-hooded-zip-skirt-set-black/front-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-black/back-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-black/left-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-black/right-reviewed.webp"
   ],
   "stock": 2749,
   "shipsToUsOnly": true,
@@ -50341,10 +50341,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/seravelle-hooded-zip-skirt-set-sand/front.webp",
-    "/products/seravelle-hooded-zip-skirt-set-sand/back.webp",
-    "/products/seravelle-hooded-zip-skirt-set-sand/left.webp",
-    "/products/seravelle-hooded-zip-skirt-set-sand/right.webp"
+    "/products/seravelle-hooded-zip-skirt-set-sand/front-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-sand/back-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-sand/left-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-sand/right-reviewed.webp"
   ],
   "stock": 2863,
   "shipsToUsOnly": true,
@@ -50375,10 +50375,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/seravelle-hooded-zip-skirt-set-rose-pink/front.webp",
-    "/products/seravelle-hooded-zip-skirt-set-rose-pink/back.webp",
-    "/products/seravelle-hooded-zip-skirt-set-rose-pink/left.webp",
-    "/products/seravelle-hooded-zip-skirt-set-rose-pink/right.webp"
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/front-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/back-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/left-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-rose-pink/right-reviewed.webp"
   ],
   "stock": 2996,
   "shipsToUsOnly": true,
@@ -50409,10 +50409,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/seravelle-hooded-zip-skirt-set-white/front.webp",
-    "/products/seravelle-hooded-zip-skirt-set-white/back.webp",
-    "/products/seravelle-hooded-zip-skirt-set-white/left.webp",
-    "/products/seravelle-hooded-zip-skirt-set-white/right.webp"
+    "/products/seravelle-hooded-zip-skirt-set-white/front-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-white/back-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-white/left-reviewed.webp",
+    "/products/seravelle-hooded-zip-skirt-set-white/right-reviewed.webp"
   ],
   "stock": 2938,
   "shipsToUsOnly": true,
@@ -50447,10 +50447,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/corvaline-zip-front-skirt-set-white/front.webp",
-    "/products/corvaline-zip-front-skirt-set-white/back.webp",
-    "/products/corvaline-zip-front-skirt-set-white/left.webp",
-    "/products/corvaline-zip-front-skirt-set-white/right.webp"
+    "/products/corvaline-zip-front-skirt-set-white/front-reviewed.webp",
+    "/products/corvaline-zip-front-skirt-set-white/back-reviewed.webp",
+    "/products/corvaline-zip-front-skirt-set-white/left-reviewed.webp",
+    "/products/corvaline-zip-front-skirt-set-white/right-reviewed.webp"
   ],
   "stock": 1497,
   "shipsToUsOnly": true,
@@ -50485,10 +50485,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/corvaline-zip-front-skirt-set-black/front.webp",
-    "/products/corvaline-zip-front-skirt-set-black/back.webp",
-    "/products/corvaline-zip-front-skirt-set-black/left.webp",
-    "/products/corvaline-zip-front-skirt-set-black/right.webp"
+    "/products/corvaline-zip-front-skirt-set-black/front-reviewed.webp",
+    "/products/corvaline-zip-front-skirt-set-black/back-reviewed.webp",
+    "/products/corvaline-zip-front-skirt-set-black/left-reviewed.webp",
+    "/products/corvaline-zip-front-skirt-set-black/right-reviewed.webp"
   ],
   "stock": 1497,
   "shipsToUsOnly": true,
@@ -50524,10 +50524,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/maroven-quarter-zip-lounge-set-coffee-brown/front.webp",
-    "/products/maroven-quarter-zip-lounge-set-coffee-brown/back.webp",
-    "/products/maroven-quarter-zip-lounge-set-coffee-brown/left.webp",
-    "/products/maroven-quarter-zip-lounge-set-coffee-brown/right.webp"
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/front-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/back-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/left-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-coffee-brown/right-reviewed.webp"
   ],
   "stock": 657,
   "shipsToUsOnly": true,
@@ -50563,10 +50563,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/maroven-quarter-zip-lounge-set-dark-gray/front.webp",
-    "/products/maroven-quarter-zip-lounge-set-dark-gray/back.webp",
-    "/products/maroven-quarter-zip-lounge-set-dark-gray/left.webp",
-    "/products/maroven-quarter-zip-lounge-set-dark-gray/right.webp"
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/front-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/back-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/left-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-dark-gray/right-reviewed.webp"
   ],
   "stock": 653,
   "shipsToUsOnly": true,
@@ -50602,10 +50602,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/maroven-quarter-zip-lounge-set-ivory/front.webp",
-    "/products/maroven-quarter-zip-lounge-set-ivory/back.webp",
-    "/products/maroven-quarter-zip-lounge-set-ivory/left.webp",
-    "/products/maroven-quarter-zip-lounge-set-ivory/right.webp"
+    "/products/maroven-quarter-zip-lounge-set-ivory/front-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-ivory/back-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-ivory/left-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-ivory/right-reviewed.webp"
   ],
   "stock": 633,
   "shipsToUsOnly": true,
@@ -50641,10 +50641,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/maroven-quarter-zip-lounge-set-plum/front.webp",
-    "/products/maroven-quarter-zip-lounge-set-plum/back.webp",
-    "/products/maroven-quarter-zip-lounge-set-plum/left.webp",
-    "/products/maroven-quarter-zip-lounge-set-plum/right.webp"
+    "/products/maroven-quarter-zip-lounge-set-plum/front-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-plum/back-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-plum/left-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-plum/right-reviewed.webp"
   ],
   "stock": 660,
   "shipsToUsOnly": true,
@@ -50680,10 +50680,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/maroven-quarter-zip-lounge-set-black/front.webp",
-    "/products/maroven-quarter-zip-lounge-set-black/back.webp",
-    "/products/maroven-quarter-zip-lounge-set-black/left.webp",
-    "/products/maroven-quarter-zip-lounge-set-black/right.webp"
+    "/products/maroven-quarter-zip-lounge-set-black/front-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-black/back-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-black/left-reviewed.webp",
+    "/products/maroven-quarter-zip-lounge-set-black/right-reviewed.webp"
   ],
   "stock": 647,
   "shipsToUsOnly": true,
@@ -50717,10 +50717,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/neravyn-contrast-rib-jumpsuit-pink/front.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-pink/back.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-pink/left.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-pink/right.webp"
+    "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-pink/back-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-pink/left-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-pink/right-reviewed.webp"
   ],
   "stock": 3987,
   "shipsToUsOnly": true,
@@ -50754,10 +50754,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/neravyn-contrast-rib-jumpsuit-black/front.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-black/back.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-black/left.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-black/right.webp"
+    "/products/neravyn-contrast-rib-jumpsuit-black/front-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-black/back-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-black/left-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-black/right-reviewed.webp"
   ],
   "stock": 3973,
   "shipsToUsOnly": true,
@@ -50791,10 +50791,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/neravyn-contrast-rib-jumpsuit-beige/front.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-beige/back.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-beige/left.webp",
-    "/products/neravyn-contrast-rib-jumpsuit-beige/right.webp"
+    "/products/neravyn-contrast-rib-jumpsuit-beige/front-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-beige/back-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-beige/left-reviewed.webp",
+    "/products/neravyn-contrast-rib-jumpsuit-beige/right-reviewed.webp"
   ],
   "stock": 3988,
   "shipsToUsOnly": true,
@@ -50860,10 +50860,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-black/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-black/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-black/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-black/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-black/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -50894,10 +50894,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-white/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-white/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-white/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-white/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-white/right-reviewed.webp"
   ],
   "stock": 48,
   "shipsToUsOnly": true,
@@ -50928,10 +50928,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-beige/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-beige/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-beige/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-beige/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-beige/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -50962,10 +50962,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-chestnut/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -50996,10 +50996,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-camel/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-camel/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-camel/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-camel/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-camel/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -51030,10 +51030,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-gray/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-gray/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-gray/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-gray/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-gray/right-reviewed.webp"
   ],
   "stock": 49,
   "shipsToUsOnly": true,
@@ -51064,10 +51064,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-powder-blue/right-reviewed.webp"
   ],
   "stock": 49,
   "shipsToUsOnly": true,
@@ -51098,10 +51098,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-deep-teal/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -51132,10 +51132,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-royal-blue/right-reviewed.webp"
   ],
   "stock": 49,
   "shipsToUsOnly": true,
@@ -51166,10 +51166,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-sky-blue/right-reviewed.webp"
   ],
   "stock": 49,
   "shipsToUsOnly": true,
@@ -51200,10 +51200,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-fuchsia/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -51234,10 +51234,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-orange/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-orange/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-orange/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-orange/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-orange/right-reviewed.webp"
   ],
   "stock": 49,
   "shipsToUsOnly": true,
@@ -51268,10 +51268,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-marigold/right-reviewed.webp"
   ],
   "stock": 50,
   "shipsToUsOnly": true,
@@ -51302,10 +51302,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veradis-belted-ribbed-turtleneck-dress-wine/front.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-wine/back.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-wine/left.webp",
-    "/products/veradis-belted-ribbed-turtleneck-dress-wine/right.webp"
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/front-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/back-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/left-reviewed.webp",
+    "/products/veradis-belted-ribbed-turtleneck-dress-wine/right-reviewed.webp"
   ],
   "stock": 49,
   "shipsToUsOnly": true,
@@ -51340,10 +51340,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/corvaline-fringed-skirt-set-light-gray/front.webp",
-    "/products/corvaline-fringed-skirt-set-light-gray/back.webp",
-    "/products/corvaline-fringed-skirt-set-light-gray/left.webp",
-    "/products/corvaline-fringed-skirt-set-light-gray/right.webp"
+    "/products/corvaline-fringed-skirt-set-light-gray/front-reviewed.webp",
+    "/products/corvaline-fringed-skirt-set-light-gray/back-reviewed.webp",
+    "/products/corvaline-fringed-skirt-set-light-gray/left-reviewed.webp",
+    "/products/corvaline-fringed-skirt-set-light-gray/right-reviewed.webp"
   ],
   "stock": 1496,
   "shipsToUsOnly": true,
@@ -51761,12 +51761,12 @@ const allGeneratedProducts: Product[] = [
     "XL"
   ],
   "stock": 0,
-  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/paw-print-drawstring-hoodie-gray/front.webp",
-    "/products/paw-print-drawstring-hoodie-gray/back.webp",
-    "/products/paw-print-drawstring-hoodie-gray/left.webp",
-    "/products/paw-print-drawstring-hoodie-gray/right.webp"
+    "/products/paw-print-drawstring-hoodie-gray/front-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-gray/back-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-gray/left-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-gray/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813320242973",
@@ -51796,12 +51796,12 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/paw-print-drawstring-hoodie-navy/front.webp",
-    "/products/paw-print-drawstring-hoodie-navy/back.webp",
-    "/products/paw-print-drawstring-hoodie-navy/left.webp",
-    "/products/paw-print-drawstring-hoodie-navy/right.webp"
+    "/products/paw-print-drawstring-hoodie-navy/front-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-navy/back-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-navy/left-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-navy/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813320242973",
@@ -51831,12 +51831,12 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/paw-print-drawstring-hoodie-white/front.webp",
-    "/products/paw-print-drawstring-hoodie-white/back.webp",
-    "/products/paw-print-drawstring-hoodie-white/left.webp",
-    "/products/paw-print-drawstring-hoodie-white/right.webp"
+    "/products/paw-print-drawstring-hoodie-white/front-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-white/back-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-white/left-reviewed.webp",
+    "/products/paw-print-drawstring-hoodie-white/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813320242973",
@@ -51864,12 +51864,12 @@ const allGeneratedProducts: Product[] = [
     "XXL"
   ],
   "stock": 0,
-  "description": "A long-sleeve knit cardigan with a multicolor floral print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A long-sleeve knit cardigan with a multicolor floral print. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/bohemian-floral-knit-cardigan-multicolor/front.webp",
-    "/products/bohemian-floral-knit-cardigan-multicolor/back.webp",
-    "/products/bohemian-floral-knit-cardigan-multicolor/left.webp",
-    "/products/bohemian-floral-knit-cardigan-multicolor/right.webp"
+    "/products/bohemian-floral-knit-cardigan-multicolor/front-reviewed.webp",
+    "/products/bohemian-floral-knit-cardigan-multicolor/back-reviewed.webp",
+    "/products/bohemian-floral-knit-cardigan-multicolor/left-reviewed.webp",
+    "/products/bohemian-floral-knit-cardigan-multicolor/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813086300375",
@@ -51897,12 +51897,12 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "description": "A light blue button-front knit cardigan with a rose print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A light blue button-front knit cardigan with a rose print. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/vintage-rose-knit-cardigan-blue-floral/front.webp",
-    "/products/vintage-rose-knit-cardigan-blue-floral/back.webp",
-    "/products/vintage-rose-knit-cardigan-blue-floral/left.webp",
-    "/products/vintage-rose-knit-cardigan-blue-floral/right.webp"
+    "/products/vintage-rose-knit-cardigan-blue-floral/front-reviewed.webp",
+    "/products/vintage-rose-knit-cardigan-blue-floral/back-reviewed.webp",
+    "/products/vintage-rose-knit-cardigan-blue-floral/left-reviewed.webp",
+    "/products/vintage-rose-knit-cardigan-blue-floral/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813086810348",
@@ -51930,12 +51930,12 @@ const allGeneratedProducts: Product[] = [
     "XXL"
   ],
   "stock": 0,
-  "description": "A festive button-front cardigan with a cat print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A festive button-front cardigan with a cat print. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/holiday-cat-knit-cardigan-multicolor/front.webp",
-    "/products/holiday-cat-knit-cardigan-multicolor/back.webp",
-    "/products/holiday-cat-knit-cardigan-multicolor/left.webp",
-    "/products/holiday-cat-knit-cardigan-multicolor/right.webp"
+    "/products/holiday-cat-knit-cardigan-multicolor/front-reviewed.webp",
+    "/products/holiday-cat-knit-cardigan-multicolor/back-reviewed.webp",
+    "/products/holiday-cat-knit-cardigan-multicolor/left-reviewed.webp",
+    "/products/holiday-cat-knit-cardigan-multicolor/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813096659717",
@@ -51963,12 +51963,12 @@ const allGeneratedProducts: Product[] = [
     "L"
   ],
   "stock": 0,
-  "description": "A textured light gray knit cardigan with a button front and long sleeves. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A textured light gray knit cardigan with a button front and long sleeves. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/textured-button-knit-cardigan-light-gray/front.webp",
-    "/products/textured-button-knit-cardigan-light-gray/back.webp",
-    "/products/textured-button-knit-cardigan-light-gray/left.webp",
-    "/products/textured-button-knit-cardigan-light-gray/right.webp"
+    "/products/textured-button-knit-cardigan-light-gray/front-reviewed.webp",
+    "/products/textured-button-knit-cardigan-light-gray/back-reviewed.webp",
+    "/products/textured-button-knit-cardigan-light-gray/left-reviewed.webp",
+    "/products/textured-button-knit-cardigan-light-gray/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813097199718",
@@ -51996,12 +51996,12 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "description": "A crewneck knit pullover with a holiday jacquard pattern. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A crewneck knit pullover with a holiday jacquard pattern. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/holiday-jacquard-crewneck-sweater-multicolor/front.webp",
-    "/products/holiday-jacquard-crewneck-sweater-multicolor/back.webp",
-    "/products/holiday-jacquard-crewneck-sweater-multicolor/left.webp",
-    "/products/holiday-jacquard-crewneck-sweater-multicolor/right.webp"
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/front-reviewed.webp",
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/back-reviewed.webp",
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/left-reviewed.webp",
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256812467413080",
@@ -52025,10 +52025,10 @@ const allGeneratedProducts: Product[] = [
   "stock": 0,
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
-    "/products/draped-open-back-evening-dress-black/front.webp",
-    "/products/draped-open-back-evening-dress-black/back.webp",
-    "/products/draped-open-back-evening-dress-black/left.webp",
-    "/products/draped-open-back-evening-dress-black/right.webp"
+    "/products/draped-open-back-evening-dress-black/front-reviewed.webp",
+    "/products/draped-open-back-evening-dress-black/back-reviewed.webp",
+    "/products/draped-open-back-evening-dress-black/left-reviewed.webp",
+    "/products/draped-open-back-evening-dress-black/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256810620266411",
