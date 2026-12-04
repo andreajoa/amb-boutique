@@ -51761,7 +51761,6 @@ const allGeneratedProducts: Product[] = [
     "XL"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-gray/front.webp",
@@ -51797,7 +51796,6 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-navy/front.webp",
@@ -51833,7 +51831,6 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-white/front.webp",
@@ -51867,7 +51864,6 @@ const allGeneratedProducts: Product[] = [
     "XXL"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A long-sleeve knit cardigan with a multicolor floral print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/bohemian-floral-knit-cardigan-multicolor/front.webp",
@@ -51901,7 +51897,6 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A light blue button-front knit cardigan with a rose print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/vintage-rose-knit-cardigan-blue-floral/front.webp",
@@ -51935,7 +51930,6 @@ const allGeneratedProducts: Product[] = [
     "XXL"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A festive button-front cardigan with a cat print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/holiday-cat-knit-cardigan-multicolor/front.webp",
@@ -51969,7 +51963,6 @@ const allGeneratedProducts: Product[] = [
     "L"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A textured light gray knit cardigan with a button front and long sleeves. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/textured-button-knit-cardigan-light-gray/front.webp",
@@ -52003,7 +51996,6 @@ const allGeneratedProducts: Product[] = [
     "M"
   ],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A crewneck knit pullover with a holiday jacquard pattern. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
   "images": [
     "/products/holiday-jacquard-crewneck-sweater-multicolor/front.webp",
@@ -52031,7 +52023,6 @@ const allGeneratedProducts: Product[] = [
   ],
   "sizes": [],
   "stock": 0,
-  "availabilityNotice": "Currently unavailable",
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/draped-open-back-evening-dress-black/front.webp",

@@ -17,7 +17,7 @@ import { HolidayDesktopNav, HolidayMobileTiles, useHolidayWindow } from "./holid
 const SHOE_ATLAS_PRODUCT_COUNT = 27;
 
 export type ProductImageSource = Pick<Product, "images" | "gallerySprite" | "galleryAtlasIndex" | "galleryAtlasCount" | "heelAtlasIndex">;
-export type ProductCardProduct = ProductImageSource & Pick<Product, "slug" | "name" | "price" | "sizePrices" | "compareAt" | "badge" | "stock" | "availabilityNotice" | "sheet" | "quadrant" | "colors" | "rating" | "shipsToUsOnly">;
+export type ProductCardProduct = ProductImageSource & Pick<Product, "slug" | "name" | "price" | "sizePrices" | "compareAt" | "badge" | "stock" | "sheet" | "quadrant" | "colors" | "rating" | "shipsToUsOnly">;
 
 export function getDirectProductImage(product: ProductImageSource, view = 0): string | undefined {
   const firstImage = product.images?.[0];
@@ -207,7 +207,7 @@ export function ProductCard({ product, compact = false }: { product: ProductCard
   const { formatMoney, market, isProductUsWarehouse } = useStore();
   const directImage = getDirectProductImage(product, 0);
   const shipsFromUs = market === "US" && isProductUsWarehouse(product.slug);
-  const badge = product.stock === 0 ? product.availabilityNotice || "Sold out" : product.badge;
+  const badge = product.stock === 0 ? "Sold Out" : product.badge;
   // Na loja de um país o card leva para a página do produto da mesma loja (/uk/products/...).
   const pathname = usePathname();
   const productHref = localizedPath(`/products/${product.slug}`, marketFromPath(pathname) ?? "US");

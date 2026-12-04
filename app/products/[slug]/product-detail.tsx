@@ -260,7 +260,7 @@ export default function ProductDetail({
           {isShoe ? <div className="shoe-fit-summary"><div><span>Size system</span><strong>AMB numbered sizing</strong></div><div><span>Style</span><strong>{product.subcategory || "Shoes"}</strong></div>{(heelHeightCm ?? product.heelHeightCm) ? <div><span>Heel height</span><strong>{heelHeightCm ?? product.heelHeightCm} cm</strong></div> : null}<div><span>Fit tip</span><strong>Measure foot length first</strong></div></div> : null /* the old "How it fits" meter was the same static "Regular" for every piece; fit guidance lives in the Size Finder */}
 
           <div className="quantity-block"><span>Quantity</span><div><button type="button" disabled={unavailable || purchaseQuantity <= 1} onClick={() => setQuantity(Math.max(1, purchaseQuantity - 1))} aria-label="Decrease quantity">−</button><span>{purchaseQuantity}</span><button type="button" disabled={unavailable || purchaseQuantity >= quantityLimit} onClick={() => setQuantity(purchaseQuantity + 1)} aria-label="Increase quantity">+</button></div></div>
-          <p className="stock-line"><i/> {deliveryRestricted ? "U.S. delivery only" : unavailable ? product.availabilityNotice || "Sold out" : !preparationNotice && typeof activeStock === "number" && activeStock <= 5 ? `Only ${activeStock} left` : "Available to order"}</p>
+          <p className="stock-line"><i/> {deliveryRestricted ? "U.S. delivery only" : unavailable ? "Sold Out" : !preparationNotice && typeof activeStock === "number" && activeStock <= 5 ? `Only ${activeStock} left` : "Available to order"}</p>
           {preparationNotice && <p className="product-intro" data-preparation-notice>{preparationNotice}</p>}
           <div className="trust-line pdp-delivery-box" data-delivery-estimate data-delivery-source={deliveryEstimate.isSupplierLinked ? "dynamic" : "market-default"} data-ships-from-us={shipsFromUs ? "true" : "false"}>
             {(shipsFromUs || deliveryEstimate.isFast) && (
@@ -292,7 +292,7 @@ export default function ProductDetail({
             )}
           </div>
           <p className="trust-line" data-returns>30-day returns · unworn, with original tags · <Link href="/returns">See return policy</Link></p>
-          <button className="add-button" type="button" disabled={unavailable} onClick={addToBag}>{deliveryRestricted ? "U.S. delivery only" : unavailable ? product.availabilityNotice || "Sold out" : `Add to Bag · ${formatMoney(selectedPrice * purchaseQuantity)}`}</button>
+          <button className="add-button" type="button" disabled={unavailable} onClick={addToBag}>{deliveryRestricted ? "U.S. delivery only" : unavailable ? "Sold Out" : `Add to Bag · ${formatMoney(selectedPrice * purchaseQuantity)}`}</button>
           <button className="buy-button" type="button" disabled={unavailable} onClick={() => void buyNow(product, { size, color: color.name, quantity: purchaseQuantity, heelHeightCm: isShoe ? (heelHeightCm ?? product.heelHeightCm) : undefined })}>Buy Now</button>
 
           <div className="secure-box"><strong>Secure checkout</strong><span>Encrypted payment processing · Powered by Stripe</span><PaymentMarks /></div>
