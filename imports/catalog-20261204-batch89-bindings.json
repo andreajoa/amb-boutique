@@ -1,0 +1,142 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "norvella-pocket-cardigan-burnt-orange",
+      "sourceProductId": "3256813237900066",
+      "sourceColor": "Orange",
+      "supplierId": "cmx84s7st00ov1qkkc8tdig2b",
+      "sourceSkuIdsBySize": {
+        "S": "12000061059679689",
+        "M": "12000061059679690",
+        "L": "12000061059679691",
+        "XL": "12000061059679692"
+      },
+      "landedCostUsdBySize": {
+        "S": 25.99,
+        "M": 25.99,
+        "L": 25.99,
+        "XL": 25.99
+      },
+      "stockBySize": {
+        "S": 880,
+        "M": 992,
+        "L": 994,
+        "XL": 1000
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-04T18:56:44.915Z"
+    },
+    {
+      "slug": "evienne-lace-keyhole-mini-dress-black",
+      "sourceProductId": "3256812588923007",
+      "sourceColor": "black",
+      "supplierId": "cmx6a8e7700181qkk4k6g00ph",
+      "sourceSkuIdsBySize": {
+        "S": "12000059339580253",
+        "M": "12000059339580254",
+        "L": "12000059339580255"
+      },
+      "landedCostUsdBySize": {
+        "S": 13.08,
+        "M": 13.08,
+        "L": 13.08
+      },
+      "stockBySize": {
+        "S": 200,
+        "M": 200,
+        "L": 200
+      },
+      "retailPriceUsd": 39.9,
+      "verifiedAtUtc": "2026-12-04T18:56:48.438Z"
+    },
+    {
+      "slug": "lysette-contrast-trim-dress-set-burgundy",
+      "sourceProductId": "3256813354482791",
+      "sourceColor": "Burgundy",
+      "supplierId": "cmx6a6doe000l1qkkghmyq9g7",
+      "sourceSkuIdsBySize": {
+        "S": "12000061412847226",
+        "M": "12000061412847227",
+        "L": "12000061412847228",
+        "XL": "12000061412847229",
+        "XXL": "12000061412847230"
+      },
+      "landedCostUsdBySize": {
+        "S": 24.81,
+        "M": 24.81,
+        "L": 24.81,
+        "XL": 24.81,
+        "XXL": 24.81
+      },
+      "stockBySize": {
+        "S": 50,
+        "M": 50,
+        "L": 50,
+        "XL": 50,
+        "XXL": 50
+      },
+      "retailPriceUsd": 74.9,
+      "verifiedAtUtc": "2026-12-04T18:56:54.191Z"
+    },
+    {
+      "slug": "mavelle-drawstring-maxi-skirt-set-gray",
+      "sourceProductId": "3256813202042738",
+      "sourceColor": "GRAY",
+      "supplierId": "cmx84iyen00ht1qkk5cvahs42",
+      "sourceSkuIdsBySize": {
+        "S": "12000061033327800",
+        "M": "12000061033327801",
+        "L": "12000061033327802",
+        "XL": "12000061033327803",
+        "XXL": "12000061033327804"
+      },
+      "landedCostUsdBySize": {
+        "S": 17.78,
+        "M": 17.78,
+        "L": 17.78,
+        "XL": 17.78,
+        "XXL": 17.78
+      },
+      "stockBySize": {
+        "S": 18,
+        "M": 13,
+        "L": 21,
+        "XL": 15,
+        "XXL": 13
+      },
+      "retailPriceUsd": 53.9,
+      "verifiedAtUtc": "2026-12-04T18:56:59.696Z"
+    },
+    {
+      "slug": "mavelle-drawstring-maxi-skirt-set-camel",
+      "sourceProductId": "3256813202042738",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx84iyen00ht1qkk5cvahs42",
+      "sourceSkuIdsBySize": {
+        "S": "12000061033327795",
+        "M": "12000061033327796",
+        "L": "12000061033327797",
+        "XL": "12000061033327798",
+        "XXL": "12000061033327799"
+      },
+      "landedCostUsdBySize": {
+        "S": 17.78,
+        "M": 17.78,
+        "L": 17.78,
+        "XL": 17.78,
+        "XXL": 17.78
+      },
+      "stockBySize": {
+        "S": 15,
+        "M": 11,
+        "L": 18,
+        "XL": 12,
+        "XXL": 14
+      },
+      "retailPriceUsd": 53.9,
+      "verifiedAtUtc": "2026-12-04T18:56:59.696Z"
+    }
+  ]
+}

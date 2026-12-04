@@ -48835,6 +48835,465 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813264921924",
   "sourceColor": "creamy-white"
+},
+{
+  "slug": "norvella-pocket-cardigan-burnt-orange",
+  "name": "Norvella Pocket Cardigan — Burnt Orange",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 78.9,
+  "colors": [
+    "#BF671F"
+  ],
+  "colorNames": [
+    "Burnt Orange"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
+    "/products/norvella-pocket-cardigan-burnt-orange/back.webp",
+    "/products/norvella-pocket-cardigan-burnt-orange/left.webp",
+    "/products/norvella-pocket-cardigan-burnt-orange/right.webp"
+  ],
+  "stock": 3866,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 25.99,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813237900066",
+  "sourceColor": "Orange"
+},
+{
+  "slug": "evienne-lace-keyhole-mini-dress-black",
+  "name": "Evienne Lace Keyhole Mini Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 39.9,
+  "colors": [
+    "#1E1D20"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "description": "A black A-line mini dress with a fitted waist and lace detailing at the keyhole neckline and short sleeves. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/evienne-lace-keyhole-mini-dress-black/front.webp",
+    "/products/evienne-lace-keyhole-mini-dress-black/back.webp",
+    "/products/evienne-lace-keyhole-mini-dress-black/left.webp",
+    "/products/evienne-lace-keyhole-mini-dress-black/right.webp"
+  ],
+  "stock": 600,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 13.08,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256812588923007",
+  "sourceColor": "black"
+},
+{
+  "slug": "lysette-contrast-trim-dress-set-burgundy",
+  "name": "Lysette Contrast-Trim Dress Set — Burgundy",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 74.9,
+  "colors": [
+    "#66152C"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A square-neck fitted dress and matching long-sleeve open jacket with contrasting white trim. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/lysette-contrast-trim-dress-set-burgundy/front.webp",
+    "/products/lysette-contrast-trim-dress-set-burgundy/back.webp",
+    "/products/lysette-contrast-trim-dress-set-burgundy/left.webp",
+    "/products/lysette-contrast-trim-dress-set-burgundy/right.webp"
+  ],
+  "stock": 250,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 24.81,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813354482791",
+  "sourceColor": "Burgundy"
+},
+{
+  "slug": "mavelle-drawstring-maxi-skirt-set-gray",
+  "name": "Mavelle Drawstring Maxi Skirt Set — Charcoal Gray",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 53.9,
+  "colors": [
+    "#5A5F63"
+  ],
+  "colorNames": [
+    "Charcoal Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A fitted mock-neck crop top with flared sleeves and a matching drawstring maxi skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/front.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/back.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/left.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-gray/right.webp"
+  ],
+  "stock": 80,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 17.78,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813202042738",
+  "sourceColor": "GRAY"
+},
+{
+  "slug": "mavelle-drawstring-maxi-skirt-set-camel",
+  "name": "Mavelle Drawstring Maxi Skirt Set — Camel",
+  "category": "Sets",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 53.9,
+  "colors": [
+    "#87603A"
+  ],
+  "colorNames": [
+    "Camel"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A fitted mock-neck crop top with flared sleeves and a matching drawstring maxi skirt. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/front.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/back.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/left.webp",
+    "/products/mavelle-drawstring-maxi-skirt-set-camel/right.webp"
+  ],
+  "stock": 70,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 17.78,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813202042738",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "aurevyn-ruffle-hem-sweater-dress-black",
+  "name": "Aurevyn Ruffle-Hem Sweater Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 140.9,
+  "colors": [
+    "#212023"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed turtleneck sweater dress with long sleeves and a contrasting deep-toned ruffle at the hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/front.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/back.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/left.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-black/right.webp"
+  ],
+  "stock": 6999,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 46.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813233646375",
+  "sourceColor": "black"
+},
+{
+  "slug": "aurevyn-ruffle-hem-sweater-dress-dark-taupe",
+  "name": "Aurevyn Ruffle-Hem Sweater Dress — Dark Taupe",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 140.9,
+  "colors": [
+    "#5D4D46"
+  ],
+  "colorNames": [
+    "Dark Taupe"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed turtleneck sweater dress with long sleeves and a contrasting deep-toned ruffle at the hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/front.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/back.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/left.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-dark-taupe/right.webp"
+  ],
+  "stock": 7000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 46.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813233646375",
+  "sourceColor": "Dark Brown"
+},
+{
+  "slug": "aurevyn-ruffle-hem-sweater-dress-wine-red",
+  "name": "Aurevyn Ruffle-Hem Sweater Dress — Wine Red",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 140.9,
+  "colors": [
+    "#601A27"
+  ],
+  "colorNames": [
+    "Wine Red"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed turtleneck sweater dress with long sleeves and a contrasting deep-toned ruffle at the hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/front.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/back.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/left.webp",
+    "/products/aurevyn-ruffle-hem-sweater-dress-wine-red/right.webp"
+  ],
+  "stock": 7000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 46.89,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813233646375",
+  "sourceColor": "Red"
+},
+{
+  "slug": "orevelle-side-slit-longline-hoodie-black",
+  "name": "Orevelle Side-Slit Longline Hoodie — Black",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 61.9,
+  "colors": [
+    "#242325"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "1XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+  ],
+  "description": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orevelle-side-slit-longline-hoodie-black/front.webp",
+    "/products/orevelle-side-slit-longline-hoodie-black/back.webp",
+    "/products/orevelle-side-slit-longline-hoodie-black/left.webp",
+    "/products/orevelle-side-slit-longline-hoodie-black/right.webp"
+  ],
+  "stock": 100,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 20.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813437787136",
+  "sourceColor": "black"
+},
+{
+  "slug": "orevelle-side-slit-longline-hoodie-red",
+  "name": "Orevelle Side-Slit Longline Hoodie — Red",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 61.9,
+  "colors": [
+    "#BB122B"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "1XL"
+  ],
+  "description": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orevelle-side-slit-longline-hoodie-red/front.webp",
+    "/products/orevelle-side-slit-longline-hoodie-red/back.webp",
+    "/products/orevelle-side-slit-longline-hoodie-red/left.webp",
+    "/products/orevelle-side-slit-longline-hoodie-red/right.webp"
+  ],
+  "stock": 98,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 20.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813437787136",
+  "sourceColor": "Red"
+},
+{
+  "slug": "orevelle-side-slit-longline-hoodie-purple",
+  "name": "Orevelle Side-Slit Longline Hoodie — Purple",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 61.9,
+  "colors": [
+    "#82376E"
+  ],
+  "colorNames": [
+    "Purple"
+  ],
+  "sizes": [
+    "1XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+  ],
+  "description": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orevelle-side-slit-longline-hoodie-purple/front.webp",
+    "/products/orevelle-side-slit-longline-hoodie-purple/back.webp",
+    "/products/orevelle-side-slit-longline-hoodie-purple/left.webp",
+    "/products/orevelle-side-slit-longline-hoodie-purple/right.webp"
+  ],
+  "stock": 97,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 20.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813437787136",
+  "sourceColor": "PURPLE"
+},
+{
+  "slug": "orevelle-side-slit-longline-hoodie-ice-blue",
+  "name": "Orevelle Side-Slit Longline Hoodie — Ice Blue",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 61.9,
+  "colors": [
+    "#87D4CE"
+  ],
+  "colorNames": [
+    "Ice Blue"
+  ],
+  "sizes": [
+    "1XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+  ],
+  "description": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/front.webp",
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/back.webp",
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/left.webp",
+    "/products/orevelle-side-slit-longline-hoodie-ice-blue/right.webp"
+  ],
+  "stock": 100,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 20.61,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813437787136",
+  "sourceColor": "SKY BLUE"
 }
 ];
 
@@ -48844,6 +49303,18 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "aurevyn-ruffle-hem-sweater-dress-black",
+  "aurevyn-ruffle-hem-sweater-dress-dark-taupe",
+  "aurevyn-ruffle-hem-sweater-dress-wine-red",
+  "orevelle-side-slit-longline-hoodie-black",
+  "orevelle-side-slit-longline-hoodie-red",
+  "orevelle-side-slit-longline-hoodie-purple",
+  "orevelle-side-slit-longline-hoodie-ice-blue",
+  "norvella-pocket-cardigan-burnt-orange",
+  "evienne-lace-keyhole-mini-dress-black",
+  "lysette-contrast-trim-dress-set-burgundy",
+  "mavelle-drawstring-maxi-skirt-set-gray",
+  "mavelle-drawstring-maxi-skirt-set-camel",
   "ravelyn-brushed-longline-cardigan-black",
   "ravelyn-brushed-longline-cardigan-pink",
   "ravelyn-brushed-longline-cardigan-white",

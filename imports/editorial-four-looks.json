@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
-      "slug": "ravelyn-brushed-longline-cardigan-black",
-      "name": "Ravelyn Brushed Longline Cardigan — Black",
-      "image": "/products/ravelyn-brushed-longline-cardigan-black/front.webp",
+      "slug": "aurevyn-ruffle-hem-sweater-dress-black",
+      "name": "Aurevyn Ruffle-Hem Sweater Dress — Black",
+      "image": "/products/aurevyn-ruffle-hem-sweater-dress-black/front.webp",
       "eyebrow": "AFTER DARK",
-      "copy": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves.",
-      "category": "Knitwear",
-      "arrivalRank": 1596,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "clerelle-chevron-knit-cardigan-cream",
-      "name": "Clerelle Chevron-Knit Cardigan — Cream",
-      "image": "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
-      "copy": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges.",
-      "category": "Knitwear",
-      "arrivalRank": 1591,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "maevin-marl-crewneck-sweater-blue",
-      "name": "Maevin Marl Crewneck Sweater — Blue",
-      "image": "/products/maevin-marl-crewneck-sweater-blue/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem.",
-      "category": "Knitwear",
-      "arrivalRank": 1590,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "harlowe-tartan-blazer-dress-red",
-      "name": "Harlowe Tartan Blazer Dress — Red",
-      "image": "/products/harlowe-tartan-blazer-dress-red/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A fitted long-sleeve mini blazer dress in navy and red tartan, finished with notched lapels and double-breasted gold-tone buttons.",
+      "copy": "A relaxed turtleneck sweater dress with long sleeves and a contrasting deep-toned ruffle at the hem.",
       "category": "Dresses",
-      "arrivalRank": 1589,
+      "arrivalRank": 1608,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "orevelle-side-slit-longline-hoodie-black",
+      "name": "Orevelle Side-Slit Longline Hoodie — Black",
+      "image": "/products/orevelle-side-slit-longline-hoodie-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits.",
+      "category": "Tops",
+      "arrivalRank": 1605,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "norvella-pocket-cardigan-burnt-orange",
+      "name": "Norvella Pocket Cardigan — Burnt Orange",
+      "image": "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
+      "category": "Knitwear",
+      "arrivalRank": 1601,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "evienne-lace-keyhole-mini-dress-black",
+      "name": "Evienne Lace Keyhole Mini Dress — Black",
+      "image": "/products/evienne-lace-keyhole-mini-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A black A-line mini dress with a fitted waist and lace detailing at the keyhole neckline and short sleeves.",
+      "category": "Dresses",
+      "arrivalRank": 1600,
       "classification": "verified-model"
     }
   ]
