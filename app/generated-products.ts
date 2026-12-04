@@ -51405,15 +51405,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured wide-mouth tote with two flat shoulder straps and a slim gold-tone clasp. The interior image is a still from the supplier’s video. In the video, the tote is shown with personal items for scale. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured tote with shoulder straps, a gold-tone clasp and a tied scarf. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-taupe-gray/front.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/back.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/left.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/right.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/inside.webp"
+    "/products/veyra-top-handle-tote-taupe-gray/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/inside-reviewed.webp"
   ],
   "stock": 4,
   "shipsToUsOnly": true,
@@ -51650,15 +51650,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured tote with shoulder straps, a gold-tone clasp and a tied scarf. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-black-2/front.webp",
-    "/products/veyra-top-handle-tote-black-2/back.webp",
-    "/products/veyra-top-handle-tote-black-2/left.webp",
-    "/products/veyra-top-handle-tote-black-2/right.webp",
-    "/products/veyra-top-handle-tote-black-2/inside.webp"
+    "/products/veyra-top-handle-tote-black-2/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/inside-reviewed.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,
@@ -51685,15 +51685,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured tote with shoulder straps, a gold-tone clasp and a tied scarf. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-brown-2/front.webp",
-    "/products/veyra-top-handle-tote-brown-2/back.webp",
-    "/products/veyra-top-handle-tote-brown-2/left.webp",
-    "/products/veyra-top-handle-tote-brown-2/right.webp",
-    "/products/veyra-top-handle-tote-brown-2/inside.webp"
+    "/products/veyra-top-handle-tote-brown-2/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/inside-reviewed.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,
@@ -51720,15 +51720,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The five gallery views are illustrations based on supplier references. The open view illustrates the matching zip pouch inside the tote. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-crimson-2/front.webp",
-    "/products/veyra-top-handle-tote-crimson-2/back.webp",
-    "/products/veyra-top-handle-tote-crimson-2/left.webp",
-    "/products/veyra-top-handle-tote-crimson-2/right.webp",
-    "/products/veyra-top-handle-tote-crimson-2/inside.webp"
+    "/products/veyra-top-handle-tote-crimson-2/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/inside-reviewed.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,

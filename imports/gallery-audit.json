@@ -19,10 +19,6 @@
     "morielle-patterned-flap-top-handle-satchel-black": "Interior photo shows a different color variant.",
     "morielle-patterned-flap-top-handle-satchel-white": "Interior photo shows a different color variant.",
     "norielle-center-zip-top-handle-satchel-brown": "Interior photo shows a different color variant.",
-    "veyra-top-handle-tote-black-2": "Interior still shows the taupe variant.",
-    "veyra-top-handle-tote-brown-2": "Interior still shows the taupe variant.",
-    "veyra-top-handle-tote-crimson-2": "Interior still shows the taupe variant. Review all exterior views against this SKU.",
-    "veyra-top-handle-tote-taupe-gray": "Review studio framing and the interior view for a clear view of the bag.",
     "virelle-woven-crossbody-bag-berry-rose": "Missing authentic interior photo for this variant.",
     "virelle-woven-crossbody-bag-black": "Missing authentic interior photo for this variant.",
     "virelle-woven-crossbody-bag-butter-yellow": "Missing authentic interior photo for this variant.",
@@ -1102,6 +1098,74 @@
         "right": "c10051b9b1c42037643ec912f2b83fddea5905269ccdfacdf8fd1ab9f053dc52"
       },
       "fingerprint": "27dc39a8f171d772b9414154c740cd8a4a34530791f9ec5f9f764b20d437193e"
+    },
+    "veyra-top-handle-tote-crimson-2": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "crimson-2",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A9a0e53b3e0144bc89afb5a30d6e4f7fcJ.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "59c64947b95988c80e8ca45cb4a594bd34d31d977a2cfbe5ff6b62c600fa0955",
+        "back": "6d64d6eabe565c8ffc0a526110e4d392f02733e572713b062a267ec98995106e",
+        "left": "0f02daa59f65d0d6c895b1d25cb56bdad4798b8c99f5820cd34e947603001c37",
+        "right": "42b3ac73d517e53d8cf8da7bfca197dacfe63028382f85ff51812b62ded61d3e",
+        "inside": "19c7725681b120c9ec06fd122781df17faec5af1c478d78f66c79bbfbfee4ebc"
+      },
+      "fingerprint": "c9456bf101c0501acbb835cab4943b667f1626546edb8bbe594805552e082e12"
+    },
+    "veyra-top-handle-tote-black-2": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Black-2",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A12e9d9e636134899b472c25af86e256bD.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "195dc0ad5d5fa8aed3143b0698cd49fd9d4cbfde098dcf37dff6e0e83e88a4a7",
+        "back": "edceb0c0f6c7faee0f3476e91461cb2f5df3dae55080feb860a611e119feafe1",
+        "left": "3dc615094fc97653668e148123b95bca12ddd7703a5d93a0a96fa43f54c9ed89",
+        "right": "8ccf9e0e27b28b49f2184b92c8e3e1fbd11e679a2ed26863d7c478cb64729376",
+        "inside": "62368f986682c1b306ccea7a57a6a30b59e6fc8ad7639151e0f35d373c9a2d3b"
+      },
+      "fingerprint": "d1c0c01482f4d30805f9791096ab31926b10e13afd862d9056bb324734e8dc15"
+    },
+    "veyra-top-handle-tote-brown-2": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Brown-2",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A145bac910c174cb195f3343af035b675J.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "44f25db211c228ce3bb6b19020b20d87cc6580ba8ddfb0c87c38d0089356d68c",
+        "back": "b03c421b624953d865533fd3384c601a677c967971616b3ab2ca917625b77fdc",
+        "left": "da3efc81c0cca751814f8222877fdac7aa2455e7d366e450bb9925b28fc13e12",
+        "right": "70873f712e8789a6bb26bcac4bac5720167ca2603bc6810b75b7d7f496eaacab",
+        "inside": "4af140b2dc92f4571f98f6d86b03342c607d84ec736eafcb9c5159f2b2684a06"
+      },
+      "fingerprint": "2201574d87ba39817b366b9f1158c826af28f9bd6d7646619f36d54d52fb6f73"
+    },
+    "veyra-top-handle-tote-taupe-gray": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "grey",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A2837e588ddc24891858dd37afbdfb22aF.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "0d7deb86bc41833a62299738bde9385eaa256190f167d92b1cc94d7c71b27a0f",
+        "back": "1dcded0b7bd7964d3134cd504ea85f9df75636a7c7379169e89bee969d6bc663",
+        "left": "65a3b81f9177123ce13c0adc81701c939967b2db14c5251384d488c12aef3794",
+        "right": "022d3d6d9cbfa6e0d894f837b3bec3444e05197240eb0c1e5e80f8dc8be167da",
+        "inside": "5e33b4898d627120fab0218cca81bfb81cc3ff22cbe656b23a177b9d43a671aa"
+      },
+      "fingerprint": "5a01896f00ef5d5743658a7fccf58955c1fd59ce18fcc00f3b290720e114c613"
     }
   },
   "baseline": {
