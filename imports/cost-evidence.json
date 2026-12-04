@@ -941,6 +941,10 @@
    "landedCostUsd": 23.94,
    "source": "catalog-20261123-batch20-bindings.json"
   },
+  "clerelle-chevron-knit-cardigan-cream": {
+   "landedCostUsd": 24.49,
+   "source": "catalog-20261204-batch88-bindings.json"
+  },
   "cobre-arc-maxi-dress": {
    "landedCostUsd": 13.58,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
@@ -3536,6 +3540,26 @@
   "ravelle-structured-three-compartment-tote-burgundy": {
    "landedCostUsd": 32.28,
    "source": "catalog-20261123-batch40-bindings.json"
+  },
+  "ravelyn-brushed-longline-cardigan-black": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch88-bindings.json"
+  },
+  "ravelyn-brushed-longline-cardigan-gray": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch88-bindings.json"
+  },
+  "ravelyn-brushed-longline-cardigan-pink": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch88-bindings.json"
+  },
+  "ravelyn-brushed-longline-cardigan-sand": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch88-bindings.json"
+  },
+  "ravelyn-brushed-longline-cardigan-white": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch88-bindings.json"
   },
   "ravenna-black-tiered-mermaid-gown": {
    "landedCostUsd": 149.38,

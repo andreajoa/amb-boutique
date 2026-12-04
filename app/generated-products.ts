@@ -48628,6 +48628,213 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256806680953258",
   "sourceColor": "Red"
+},
+{
+  "slug": "ravelyn-brushed-longline-cardigan-black",
+  "name": "Ravelyn Brushed Longline Cardigan — Black",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#242325"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/ravelyn-brushed-longline-cardigan-black/front.webp",
+    "/products/ravelyn-brushed-longline-cardigan-black/back.webp",
+    "/products/ravelyn-brushed-longline-cardigan-black/left.webp",
+    "/products/ravelyn-brushed-longline-cardigan-black/right.webp"
+  ],
+  "stock": 1000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251810354",
+  "sourceColor": "black"
+},
+{
+  "slug": "ravelyn-brushed-longline-cardigan-pink",
+  "name": "Ravelyn Brushed Longline Cardigan — Pink",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#D99BAA"
+  ],
+  "colorNames": [
+    "Pink"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/ravelyn-brushed-longline-cardigan-pink/front.webp",
+    "/products/ravelyn-brushed-longline-cardigan-pink/back.webp",
+    "/products/ravelyn-brushed-longline-cardigan-pink/left.webp",
+    "/products/ravelyn-brushed-longline-cardigan-pink/right.webp"
+  ],
+  "stock": 1000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251810354",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "ravelyn-brushed-longline-cardigan-white",
+  "name": "Ravelyn Brushed Longline Cardigan — White",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#F3F0EB"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/ravelyn-brushed-longline-cardigan-white/front.webp",
+    "/products/ravelyn-brushed-longline-cardigan-white/back.webp",
+    "/products/ravelyn-brushed-longline-cardigan-white/left.webp",
+    "/products/ravelyn-brushed-longline-cardigan-white/right.webp"
+  ],
+  "stock": 1000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251810354",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "ravelyn-brushed-longline-cardigan-gray",
+  "name": "Ravelyn Brushed Longline Cardigan — Gray",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#6D696D"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/ravelyn-brushed-longline-cardigan-gray/front.webp",
+    "/products/ravelyn-brushed-longline-cardigan-gray/back.webp",
+    "/products/ravelyn-brushed-longline-cardigan-gray/left.webp",
+    "/products/ravelyn-brushed-longline-cardigan-gray/right.webp"
+  ],
+  "stock": 1000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251810354",
+  "sourceColor": "GRAY"
+},
+{
+  "slug": "ravelyn-brushed-longline-cardigan-sand",
+  "name": "Ravelyn Brushed Longline Cardigan — Sand",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#BEA082"
+  ],
+  "colorNames": [
+    "Sand"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "description": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/ravelyn-brushed-longline-cardigan-sand/front.webp",
+    "/products/ravelyn-brushed-longline-cardigan-sand/back.webp",
+    "/products/ravelyn-brushed-longline-cardigan-sand/left.webp",
+    "/products/ravelyn-brushed-longline-cardigan-sand/right.webp"
+  ],
+  "stock": 1000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251810354",
+  "sourceColor": "Khaki"
+},
+{
+  "slug": "clerelle-chevron-knit-cardigan-cream",
+  "name": "Clerelle Chevron-Knit Cardigan — Cream",
+  "category": "Knitwear",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 73.9,
+  "colors": [
+    "#F2E5BE"
+  ],
+  "colorNames": [
+    "Cream"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "description": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
+    "/products/clerelle-chevron-knit-cardigan-cream/back.webp",
+    "/products/clerelle-chevron-knit-cardigan-cream/left.webp",
+    "/products/clerelle-chevron-knit-cardigan-cream/right.webp"
+  ],
+  "stock": 4000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 24.49,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813264921924",
+  "sourceColor": "creamy-white"
 }
 ];
 
@@ -48637,6 +48844,12 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "ravelyn-brushed-longline-cardigan-black",
+  "ravelyn-brushed-longline-cardigan-pink",
+  "ravelyn-brushed-longline-cardigan-white",
+  "ravelyn-brushed-longline-cardigan-gray",
+  "ravelyn-brushed-longline-cardigan-sand",
+  "clerelle-chevron-knit-cardigan-cream",
   "maevin-marl-crewneck-sweater-blue",
   "harlowe-tartan-blazer-dress-red",
   "aurelle-sheer-wrap-scarf-blue",

@@ -1,0 +1,117 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "ravelyn-brushed-longline-cardigan-black",
+      "sourceProductId": "3256813251810354",
+      "sourceColor": "black",
+      "supplierId": "cmx84y8jw00pf1qkkzdwjgnwl",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061183608006"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 26.59
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:56:37.455Z"
+    },
+    {
+      "slug": "ravelyn-brushed-longline-cardigan-pink",
+      "sourceProductId": "3256813251810354",
+      "sourceColor": "Pink",
+      "supplierId": "cmx84y8jw00pf1qkkzdwjgnwl",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061183608007"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 26.59
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:56:37.455Z"
+    },
+    {
+      "slug": "ravelyn-brushed-longline-cardigan-white",
+      "sourceProductId": "3256813251810354",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx84y8jw00pf1qkkzdwjgnwl",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061183608010"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 26.59
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:56:37.455Z"
+    },
+    {
+      "slug": "ravelyn-brushed-longline-cardigan-gray",
+      "sourceProductId": "3256813251810354",
+      "sourceColor": "GRAY",
+      "supplierId": "cmx84y8jw00pf1qkkzdwjgnwl",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061183608008"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 26.59
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:56:37.455Z"
+    },
+    {
+      "slug": "ravelyn-brushed-longline-cardigan-sand",
+      "sourceProductId": "3256813251810354",
+      "sourceColor": "Khaki",
+      "supplierId": "cmx84y8jw00pf1qkkzdwjgnwl",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061183608009"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 26.59
+      },
+      "stockBySize": {
+        "One Size": 1000
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-04T18:56:37.455Z"
+    },
+    {
+      "slug": "clerelle-chevron-knit-cardigan-cream",
+      "sourceProductId": "3256813264921924",
+      "sourceColor": "creamy-white",
+      "supplierId": "cmx85ky5z00yx1qkkg36616tn",
+      "sourceSkuIdsBySize": {
+        "S": "12000061184276072",
+        "M": "12000061184276073",
+        "L": "12000061184276074",
+        "XL": "12000061184276075"
+      },
+      "landedCostUsdBySize": {
+        "S": 24.49,
+        "M": 24.49,
+        "L": 24.49,
+        "XL": 24.49
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000
+      },
+      "retailPriceUsd": 73.9,
+      "verifiedAtUtc": "2026-12-04T18:56:41.059Z"
+    }
+  ]
+}
