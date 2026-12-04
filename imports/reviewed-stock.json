@@ -8108,5 +8108,215 @@
    "4XL": 20,
    "5XL": 20
   }
+ },
+ "calverin-cable-knit-sweater-dress-black": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-burgundy": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-cream": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-gray": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-forest-green": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-mint-green": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-cocoa-brown": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-navy-blue": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-pale-blush": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-mauve-pink": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-rust-red": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "calverin-cable-knit-sweater-dress-white": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
+ },
+ "noel-print-crewneck-sweatshirt-gray": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "noel-print-crewneck-sweatshirt-forest-green": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "noel-print-crewneck-sweatshirt-red": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "noel-print-crewneck-sweatshirt-white": {
+  "stockBySize": {
+   "S": 99,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "merry-plaid-print-sweatshirt-black": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "merry-plaid-print-sweatshirt-gray": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 99,
+   "XXL": 100
+  }
+ },
+ "merry-plaid-print-sweatshirt-forest-green": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 99
+  }
+ },
+ "merry-plaid-print-sweatshirt-red": {
+  "stockBySize": {
+   "S": 99,
+   "M": 99,
+   "L": 99,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "santa-script-crewneck-sweatshirt-red": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "harvest-turkey-print-sweatshirt-white": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
  }
 }

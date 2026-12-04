@@ -49294,6 +49294,854 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813437787136",
   "sourceColor": "SKY BLUE"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-black",
+  "name": "Calverin Cable-Knit Sweater Dress — Black",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#242326"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-black/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-black/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-black/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-black/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "black"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-burgundy",
+  "name": "Calverin Cable-Knit Sweater Dress — Burgundy",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#5E2939"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-burgundy/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-burgundy/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-burgundy/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-burgundy/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "Burgundy"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-cream",
+  "name": "Calverin Cable-Knit Sweater Dress — Cream",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#EBDFC0"
+  ],
+  "colorNames": [
+    "Cream"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-cream/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-cream/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-cream/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-cream/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "creamy-white"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-gray",
+  "name": "Calverin Cable-Knit Sweater Dress — Gray",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#898B87"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-gray/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-gray/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-gray/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-gray/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "GRAY"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-forest-green",
+  "name": "Calverin Cable-Knit Sweater Dress — Forest Green",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#264637"
+  ],
+  "colorNames": [
+    "Forest Green"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-forest-green/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-forest-green/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-forest-green/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-forest-green/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "green"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-mint-green",
+  "name": "Calverin Cable-Knit Sweater Dress — Mint Green",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#9BC5B8"
+  ],
+  "colorNames": [
+    "Mint Green"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-mint-green/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-mint-green/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-mint-green/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-mint-green/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "Light Green"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-cocoa-brown",
+  "name": "Calverin Cable-Knit Sweater Dress — Cocoa Brown",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#654E42"
+  ],
+  "colorNames": [
+    "Cocoa Brown"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-cocoa-brown/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "MULTI"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-navy-blue",
+  "name": "Calverin Cable-Knit Sweater Dress — Navy Blue",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#2E4C5D"
+  ],
+  "colorNames": [
+    "Navy Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-navy-blue/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "Navy Blue"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-pale-blush",
+  "name": "Calverin Cable-Knit Sweater Dress — Pale Blush",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#EAD0C4"
+  ],
+  "colorNames": [
+    "Pale Blush"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-pale-blush/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "Pale pinkish gray"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-mauve-pink",
+  "name": "Calverin Cable-Knit Sweater Dress — Mauve Pink",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#B78E9D"
+  ],
+  "colorNames": [
+    "Mauve Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-mauve-pink/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "Pink"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-rust-red",
+  "name": "Calverin Cable-Knit Sweater Dress — Rust Red",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#A75034"
+  ],
+  "colorNames": [
+    "Rust Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-rust-red/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-rust-red/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-rust-red/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-rust-red/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "Red"
+},
+{
+  "slug": "calverin-cable-knit-sweater-dress-white",
+  "name": "Calverin Cable-Knit Sweater Dress — White",
+  "category": "Dresses",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 79.9,
+  "colors": [
+    "#EFEDE5"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "description": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem. Gallery views are illustrations based on the supplier’s product photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/calverin-cable-knit-sweater-dress-white/front.webp",
+    "/products/calverin-cable-knit-sweater-dress-white/back.webp",
+    "/products/calverin-cable-knit-sweater-dress-white/left.webp",
+    "/products/calverin-cable-knit-sweater-dress-white/right.webp"
+  ],
+  "stock": 6000,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 26.59,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813251588589",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "noel-print-crewneck-sweatshirt-gray",
+  "name": "Noel Tree-Print Crewneck Sweatshirt — Gray",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 44.9,
+  "colors": [
+    "#A8A9A6"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/noel-print-crewneck-sweatshirt-gray/front.webp",
+    "/products/noel-print-crewneck-sweatshirt-gray/back.webp",
+    "/products/noel-print-crewneck-sweatshirt-gray/left.webp",
+    "/products/noel-print-crewneck-sweatshirt-gray/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.95,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813355078459",
+  "sourceColor": "GRAY"
+},
+{
+  "slug": "noel-print-crewneck-sweatshirt-forest-green",
+  "name": "Noel Tree-Print Crewneck Sweatshirt — Forest Green",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 44.9,
+  "colors": [
+    "#435548"
+  ],
+  "colorNames": [
+    "Forest Green"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/noel-print-crewneck-sweatshirt-forest-green/front.webp",
+    "/products/noel-print-crewneck-sweatshirt-forest-green/back.webp",
+    "/products/noel-print-crewneck-sweatshirt-forest-green/left.webp",
+    "/products/noel-print-crewneck-sweatshirt-forest-green/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.95,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813355078459",
+  "sourceColor": "green"
+},
+{
+  "slug": "noel-print-crewneck-sweatshirt-red",
+  "name": "Noel Tree-Print Crewneck Sweatshirt — Red",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 44.9,
+  "colors": [
+    "#AB1F2F"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/noel-print-crewneck-sweatshirt-red/front.webp",
+    "/products/noel-print-crewneck-sweatshirt-red/back.webp",
+    "/products/noel-print-crewneck-sweatshirt-red/left.webp",
+    "/products/noel-print-crewneck-sweatshirt-red/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.95,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813355078459",
+  "sourceColor": "Red"
+},
+{
+  "slug": "noel-print-crewneck-sweatshirt-white",
+  "name": "Noel Tree-Print Crewneck Sweatshirt — White",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 44.9,
+  "colors": [
+    "#EFEAE5"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A relaxed crewneck sweatshirt with three illustrated trees, festive lettering and ribbed edges. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/noel-print-crewneck-sweatshirt-white/front.webp",
+    "/products/noel-print-crewneck-sweatshirt-white/back.webp",
+    "/products/noel-print-crewneck-sweatshirt-white/left.webp",
+    "/products/noel-print-crewneck-sweatshirt-white/right.webp"
+  ],
+  "stock": 499,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.95,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813355078459",
+  "sourceColor": "WHITE"
+},
+{
+  "slug": "merry-plaid-print-sweatshirt-black",
+  "name": "Merry Plaid-Print Sweatshirt — Black",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 43.9,
+  "colors": [
+    "#242225"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merry-plaid-print-sweatshirt-black/front.webp",
+    "/products/merry-plaid-print-sweatshirt-black/back.webp",
+    "/products/merry-plaid-print-sweatshirt-black/left.webp",
+    "/products/merry-plaid-print-sweatshirt-black/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.49,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813375359870",
+  "sourceColor": "black"
+},
+{
+  "slug": "merry-plaid-print-sweatshirt-gray",
+  "name": "Merry Plaid-Print Sweatshirt — Gray",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 43.9,
+  "colors": [
+    "#A8A7A4"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merry-plaid-print-sweatshirt-gray/front.webp",
+    "/products/merry-plaid-print-sweatshirt-gray/back.webp",
+    "/products/merry-plaid-print-sweatshirt-gray/left.webp",
+    "/products/merry-plaid-print-sweatshirt-gray/right.webp"
+  ],
+  "stock": 499,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.49,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813375359870",
+  "sourceColor": "GRAY"
+},
+{
+  "slug": "merry-plaid-print-sweatshirt-forest-green",
+  "name": "Merry Plaid-Print Sweatshirt — Forest Green",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 43.9,
+  "colors": [
+    "#46564A"
+  ],
+  "colorNames": [
+    "Forest Green"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merry-plaid-print-sweatshirt-forest-green/front.webp",
+    "/products/merry-plaid-print-sweatshirt-forest-green/back.webp",
+    "/products/merry-plaid-print-sweatshirt-forest-green/left.webp",
+    "/products/merry-plaid-print-sweatshirt-forest-green/right.webp"
+  ],
+  "stock": 499,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.49,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813375359870",
+  "sourceColor": "green"
+},
+{
+  "slug": "merry-plaid-print-sweatshirt-red",
+  "name": "Merry Plaid-Print Sweatshirt — Red",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 43.9,
+  "colors": [
+    "#A42833"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A classic crewneck sweatshirt with a festive plaid-letter print across the chest. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/merry-plaid-print-sweatshirt-red/front.webp",
+    "/products/merry-plaid-print-sweatshirt-red/back.webp",
+    "/products/merry-plaid-print-sweatshirt-red/left.webp",
+    "/products/merry-plaid-print-sweatshirt-red/right.webp"
+  ],
+  "stock": 497,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 14.49,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813375359870",
+  "sourceColor": "Red"
+},
+{
+  "slug": "santa-script-crewneck-sweatshirt-red",
+  "name": "Santa Script Crewneck Sweatshirt — Red",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 30.9,
+  "colors": [
+    "#AD2034"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A red crewneck sweatshirt with a festive Santa motif and ribbed cuffs and hem. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/santa-script-crewneck-sweatshirt-red/front.webp",
+    "/products/santa-script-crewneck-sweatshirt-red/back.webp",
+    "/products/santa-script-crewneck-sweatshirt-red/left.webp",
+    "/products/santa-script-crewneck-sweatshirt-red/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 10.15,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813499462274",
+  "sourceColor": "Red"
+},
+{
+  "slug": "harvest-turkey-print-sweatshirt-white",
+  "name": "Harvest Turkey-Print Sweatshirt — White",
+  "category": "Tops",
+  "vendor": "AMB BOUTIQUE",
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "price": 34.9,
+  "colors": [
+    "#F1EFE8"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "description": "A white crewneck sweatshirt with a playful turkey motif in warm fall colors. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "materials": "See the product label for fiber content.",
+  "care": "Follow the product care label.",
+  "images": [
+    "/products/harvest-turkey-print-sweatshirt-white/front.webp",
+    "/products/harvest-turkey-print-sweatshirt-white/back.webp",
+    "/products/harvest-turkey-print-sweatshirt-white/left.webp",
+    "/products/harvest-turkey-print-sweatshirt-white/right.webp"
+  ],
+  "stock": 500,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 11.52,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "3256813466646163",
+  "sourceColor": "WHITE"
 }
 ];
 
@@ -49303,6 +50151,28 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "noel-print-crewneck-sweatshirt-gray",
+  "noel-print-crewneck-sweatshirt-forest-green",
+  "noel-print-crewneck-sweatshirt-red",
+  "noel-print-crewneck-sweatshirt-white",
+  "merry-plaid-print-sweatshirt-black",
+  "merry-plaid-print-sweatshirt-gray",
+  "merry-plaid-print-sweatshirt-forest-green",
+  "merry-plaid-print-sweatshirt-red",
+  "santa-script-crewneck-sweatshirt-red",
+  "harvest-turkey-print-sweatshirt-white",
+  "calverin-cable-knit-sweater-dress-black",
+  "calverin-cable-knit-sweater-dress-burgundy",
+  "calverin-cable-knit-sweater-dress-cream",
+  "calverin-cable-knit-sweater-dress-gray",
+  "calverin-cable-knit-sweater-dress-forest-green",
+  "calverin-cable-knit-sweater-dress-mint-green",
+  "calverin-cable-knit-sweater-dress-cocoa-brown",
+  "calverin-cable-knit-sweater-dress-navy-blue",
+  "calverin-cable-knit-sweater-dress-pale-blush",
+  "calverin-cable-knit-sweater-dress-mauve-pink",
+  "calverin-cable-knit-sweater-dress-rust-red",
+  "calverin-cable-knit-sweater-dress-white",
   "aurevyn-ruffle-hem-sweater-dress-black",
   "aurevyn-ruffle-hem-sweater-dress-dark-taupe",
   "aurevyn-ruffle-hem-sweater-dress-wine-red",

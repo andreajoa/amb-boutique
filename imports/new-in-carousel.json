@@ -2,6 +2,16 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "calverin-cable-knit-sweater-dress-black",
+      "name": "Calverin Cable-Knit Sweater Dress — Black",
+      "image": "/products/calverin-cable-knit-sweater-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem.",
+      "category": "Dresses",
+      "arrivalRank": 1620,
+      "classification": "verified-model"
+    },
+    {
       "slug": "aurevyn-ruffle-hem-sweater-dress-black",
       "name": "Aurevyn Ruffle-Hem Sweater Dress — Black",
       "image": "/products/aurevyn-ruffle-hem-sweater-dress-black/front.webp",
@@ -25,7 +35,7 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
@@ -75,7 +85,7 @@
       "slug": "clerelle-chevron-knit-cardigan-cream",
       "name": "Clerelle Chevron-Knit Cardigan — Cream",
       "image": "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "NEW ARRIVAL",
       "copy": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1591,
@@ -85,7 +95,7 @@
       "slug": "maevin-marl-crewneck-sweater-blue",
       "name": "Maevin Marl Crewneck Sweater — Blue",
       "image": "/products/maevin-marl-crewneck-sweater-blue/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem.",
       "category": "Knitwear",
       "arrivalRank": 1590,
@@ -105,7 +115,7 @@
       "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
       "name": "Dorella Tiered Denim Shirt Dress — Sea Blue",
       "image": "/products/dorella-tiered-denim-shirt-dress-sea-blue/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A short-sleeve denim shirt dress with a button front, waist seam and gathered back tiers.",
       "category": "Dresses",
       "arrivalRank": 1583,
@@ -115,7 +125,7 @@
       "slug": "lorette-medallion-crochet-cardigan-white",
       "name": "Lorette Medallion Crochet Cardigan — White",
       "image": "/products/lorette-medallion-crochet-cardigan-white/front.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "NEW ARRIVAL",
       "copy": "An openwork crochet cardigan with round medallions and a button front.",
       "category": "Knitwear",
       "arrivalRank": 1582,
@@ -149,16 +159,6 @@
       "copy": "A slim lime sequin slip dress with contrasting pale floral lace and slender shoulder straps.",
       "category": "Dresses",
       "arrivalRank": 1578,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "verelle-cuffed-relaxed-shorts-white",
-      "name": "Verelle Cuffed Relaxed Shorts — White",
-      "image": "/products/verelle-cuffed-relaxed-shorts-white/front.webp",
-      "eyebrow": "THE AMB EDIT",
-      "copy": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
-      "category": "Shorts",
-      "arrivalRank": 1531,
       "classification": "verified-model"
     }
   ]

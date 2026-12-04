@@ -1,0 +1,296 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "noel-print-crewneck-sweatshirt-gray",
+      "sourceProductId": "3256813355078459",
+      "sourceColor": "GRAY",
+      "supplierId": "cmx857i9j00v01qkkyvlecf1s",
+      "sourceSkuIdsBySize": {
+        "S": "12000061414075259",
+        "M": "12000061414075260",
+        "L": "12000061414075261",
+        "XL": "12000061414075262",
+        "XXL": "12000061414075263"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.95,
+        "M": 14.95,
+        "L": 14.95,
+        "XL": 14.95,
+        "XXL": 14.95
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 44.9,
+      "verifiedAtUtc": "2026-12-04T19:00:28.427Z"
+    },
+    {
+      "slug": "noel-print-crewneck-sweatshirt-forest-green",
+      "sourceProductId": "3256813355078459",
+      "sourceColor": "green",
+      "supplierId": "cmx857i9j00v01qkkyvlecf1s",
+      "sourceSkuIdsBySize": {
+        "S": "12000061414075264",
+        "M": "12000061414075265",
+        "L": "12000061414075266",
+        "XL": "12000061414075267",
+        "XXL": "12000061414075268"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.95,
+        "M": 14.95,
+        "L": 14.95,
+        "XL": 14.95,
+        "XXL": 14.95
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 44.9,
+      "verifiedAtUtc": "2026-12-04T19:00:22.273Z"
+    },
+    {
+      "slug": "noel-print-crewneck-sweatshirt-red",
+      "sourceProductId": "3256813355078459",
+      "sourceColor": "Red",
+      "supplierId": "cmx857i9j00v01qkkyvlecf1s",
+      "sourceSkuIdsBySize": {
+        "S": "12000061414075269",
+        "M": "12000061414075270",
+        "L": "12000061414075271",
+        "XL": "12000061414075272",
+        "XXL": "12000061414075273"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.95,
+        "M": 14.95,
+        "L": 14.95,
+        "XL": 14.95,
+        "XXL": 14.95
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 44.9,
+      "verifiedAtUtc": "2026-12-04T19:00:16.666Z"
+    },
+    {
+      "slug": "noel-print-crewneck-sweatshirt-white",
+      "sourceProductId": "3256813355078459",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx857i9j00v01qkkyvlecf1s",
+      "sourceSkuIdsBySize": {
+        "S": "12000061414075274",
+        "M": "12000061414075275",
+        "L": "12000061414075276",
+        "XL": "12000061414075277",
+        "XXL": "12000061414075278"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.95,
+        "M": 14.95,
+        "L": 14.95,
+        "XL": 14.95,
+        "XXL": 14.95
+      },
+      "stockBySize": {
+        "S": 99,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 44.9,
+      "verifiedAtUtc": "2026-12-04T19:00:16.666Z"
+    },
+    {
+      "slug": "merry-plaid-print-sweatshirt-black",
+      "sourceProductId": "3256813375359870",
+      "sourceColor": "black",
+      "supplierId": "cmx855fce00t31qkks4uo16mr",
+      "sourceSkuIdsBySize": {
+        "S": "12000061434123836",
+        "M": "12000061434123837",
+        "L": "12000061434123838",
+        "XL": "12000061434123839",
+        "XXL": "12000061434123840"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.49,
+        "M": 14.49,
+        "L": 14.49,
+        "XL": 14.49,
+        "XXL": 14.49
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 43.9,
+      "verifiedAtUtc": "2026-12-04T19:00:45.399Z"
+    },
+    {
+      "slug": "merry-plaid-print-sweatshirt-gray",
+      "sourceProductId": "3256813375359870",
+      "sourceColor": "GRAY",
+      "supplierId": "cmx855fce00t31qkks4uo16mr",
+      "sourceSkuIdsBySize": {
+        "S": "12000061434123841",
+        "M": "12000061434123842",
+        "L": "12000061434123843",
+        "XL": "12000061434123844",
+        "XXL": "12000061434123845"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.49,
+        "M": 14.49,
+        "L": 14.49,
+        "XL": 14.49,
+        "XXL": 14.49
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 99,
+        "XXL": 100
+      },
+      "retailPriceUsd": 43.9,
+      "verifiedAtUtc": "2026-12-04T19:00:37.136Z"
+    },
+    {
+      "slug": "merry-plaid-print-sweatshirt-forest-green",
+      "sourceProductId": "3256813375359870",
+      "sourceColor": "green",
+      "supplierId": "cmx855fce00t31qkks4uo16mr",
+      "sourceSkuIdsBySize": {
+        "S": "12000061434123846",
+        "M": "12000061434123847",
+        "L": "12000061434123848",
+        "XL": "12000061434123849",
+        "XXL": "12000061434123850"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.49,
+        "M": 14.49,
+        "L": 14.49,
+        "XL": 14.49,
+        "XXL": 14.49
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 99
+      },
+      "retailPriceUsd": 43.9,
+      "verifiedAtUtc": "2026-12-04T19:00:37.136Z"
+    },
+    {
+      "slug": "merry-plaid-print-sweatshirt-red",
+      "sourceProductId": "3256813375359870",
+      "sourceColor": "Red",
+      "supplierId": "cmx855fce00t31qkks4uo16mr",
+      "sourceSkuIdsBySize": {
+        "S": "12000061434123851",
+        "M": "12000061434123852",
+        "L": "12000061434123853",
+        "XL": "12000061434123854",
+        "XXL": "12000061434123855"
+      },
+      "landedCostUsdBySize": {
+        "S": 14.49,
+        "M": 14.49,
+        "L": 14.49,
+        "XL": 14.49,
+        "XXL": 14.49
+      },
+      "stockBySize": {
+        "S": 99,
+        "M": 99,
+        "L": 99,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 43.9,
+      "verifiedAtUtc": "2026-12-04T19:00:50.797Z"
+    },
+    {
+      "slug": "santa-script-crewneck-sweatshirt-red",
+      "sourceProductId": "3256813499462274",
+      "sourceColor": "Red",
+      "supplierId": "cmx85bliw00wf1qkktpmx52d9",
+      "sourceSkuIdsBySize": {
+        "S": "12000061877291720",
+        "M": "12000061877291721",
+        "L": "12000061877291722",
+        "XL": "12000061877291723",
+        "XXL": "12000061877291724"
+      },
+      "landedCostUsdBySize": {
+        "S": 10.15,
+        "M": 10.15,
+        "L": 10.15,
+        "XL": 10.15,
+        "XXL": 10.15
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 30.9,
+      "verifiedAtUtc": "2026-12-04T18:57:49.693Z"
+    },
+    {
+      "slug": "harvest-turkey-print-sweatshirt-white",
+      "sourceProductId": "3256813466646163",
+      "sourceColor": "WHITE",
+      "supplierId": "cmx8502j200q11qkku2rb51x3",
+      "sourceSkuIdsBySize": {
+        "S": "12000061789396527",
+        "M": "12000061789396528",
+        "L": "12000061789396531",
+        "XL": "12000061789396529",
+        "XXL": "12000061789396530"
+      },
+      "landedCostUsdBySize": {
+        "S": 11.52,
+        "M": 11.52,
+        "L": 11.52,
+        "XL": 11.52,
+        "XXL": 11.52
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 34.9,
+      "verifiedAtUtc": "2026-12-04T18:57:54.291Z"
+    }
+  ]
+}

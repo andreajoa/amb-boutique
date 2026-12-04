@@ -625,6 +625,54 @@
    "landedCostUsd": 32.19,
    "source": "catalog-20261123-batch74-bindings.json"
   },
+  "calverin-cable-knit-sweater-dress-black": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-burgundy": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-cocoa-brown": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-cream": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-forest-green": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-gray": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-mauve-pink": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-mint-green": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-navy-blue": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-pale-blush": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-rust-red": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
+  "calverin-cable-knit-sweater-dress-white": {
+   "landedCostUsd": 26.59,
+   "source": "catalog-20261204-batch91-bindings.json"
+  },
   "camelia-blush-iris-dress": {
    "landedCostUsd": 44.59,
    "source": "markup-3x-20261025 (pilot)"
@@ -1637,6 +1685,10 @@
    "landedCostUsd": 31.41,
    "source": "catalog-20261204-batch87-bindings.json"
   },
+  "harvest-turkey-print-sweatshirt-white": {
+   "landedCostUsd": 11.52,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
   "haven-backless-dress": {
    "landedCostUsd": 28.18,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -2613,6 +2665,22 @@
    "landedCostUsd": 31.49,
    "source": "catalog-20261123-batch23-bindings.json"
   },
+  "merry-plaid-print-sweatshirt-black": {
+   "landedCostUsd": 14.49,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
+  "merry-plaid-print-sweatshirt-forest-green": {
+   "landedCostUsd": 14.49,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
+  "merry-plaid-print-sweatshirt-gray": {
+   "landedCostUsd": 14.49,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
+  "merry-plaid-print-sweatshirt-red": {
+   "landedCostUsd": 14.49,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
   "mimosa-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -2992,6 +3060,22 @@
   "noctelle-strapless-corset-midi-dress-black": {
    "landedCostUsd": 43.97,
    "source": "catalog-20261026-new-products-bindings.json"
+  },
+  "noel-print-crewneck-sweatshirt-forest-green": {
+   "landedCostUsd": 14.95,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
+  "noel-print-crewneck-sweatshirt-gray": {
+   "landedCostUsd": 14.95,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
+  "noel-print-crewneck-sweatshirt-red": {
+   "landedCostUsd": 14.95,
+   "source": "catalog-20261204-batch92-bindings.json"
+  },
+  "noel-print-crewneck-sweatshirt-white": {
+   "landedCostUsd": 14.95,
+   "source": "catalog-20261204-batch92-bindings.json"
   },
   "noelia-bow-satchel-black": {
    "landedCostUsd": 14.14,
@@ -3828,6 +3912,10 @@
   "salvia-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "santa-script-crewneck-sweatshirt-red": {
+   "landedCostUsd": 10.15,
+   "source": "catalog-20261204-batch92-bindings.json"
   },
   "saskia-blue-pleated-midi-dress": {
    "landedCostUsd": 36.16,
