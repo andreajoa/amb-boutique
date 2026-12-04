@@ -51440,15 +51440,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-big-red/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-big-red/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/inside-reviewed.webp"
   ],
   "stock": 836,
   "shipsToUsOnly": true,
@@ -51475,15 +51475,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-blue/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-blue/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/inside-reviewed.webp"
   ],
   "stock": 880,
   "shipsToUsOnly": true,
@@ -51510,15 +51510,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-green/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-green/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/inside-reviewed.webp"
   ],
   "stock": 894,
   "shipsToUsOnly": true,
@@ -51545,15 +51545,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-khaki/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-khaki/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/inside-reviewed.webp"
   ],
   "stock": 922,
   "shipsToUsOnly": true,
@@ -51580,15 +51580,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-off-white/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-off-white/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/inside-reviewed.webp"
   ],
   "stock": 469,
   "shipsToUsOnly": true,
@@ -51615,15 +51615,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-purple/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-purple/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/inside-reviewed.webp"
   ],
   "stock": 944,
   "shipsToUsOnly": true,
