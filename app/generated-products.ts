@@ -1962,10 +1962,13 @@ const allGeneratedProducts: Product[] = [
       "/products/zoe-square-neck-top/03.webp",
       "/products/zoe-square-neck-top/04.webp"
     ],
-    "stock": 0,
+    "stock": 212,
     "weightOz": 6,
-    "unitCostUsd": 4.32,
-    "minimumMarginPercent": 40
+    "unitCostUsd": 6.44,
+    "minimumMarginPercent": 40,
+    "shipsToUsOnly": true,
+    "sourceProductId": "3256806674905270",
+    "sourceColor": "Blue"
   },
   {
     "slug": "sienna-square-neck-top",
@@ -1997,10 +2000,13 @@ const allGeneratedProducts: Product[] = [
       "/products/sienna-square-neck-top/03.webp",
       "/products/sienna-square-neck-top/04.webp"
     ],
-    "stock": 0,
+    "stock": 211,
     "weightOz": 6,
-    "unitCostUsd": 4.22,
-    "minimumMarginPercent": 40
+    "unitCostUsd": 6.32,
+    "minimumMarginPercent": 40,
+    "shipsToUsOnly": true,
+    "sourceProductId": "3256806674905270",
+    "sourceColor": "Orange"
   },
   {
     "slug": "romy-square-neck-top",

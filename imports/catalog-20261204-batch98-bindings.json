@@ -1,0 +1,58 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "zoe-square-neck-top",
+      "sourceProductId": "3256806674905270",
+      "sourceColor": "Blue",
+      "supplierId": "sp_0d3a7ed034055792ea72fd",
+      "sourceSkuIdsBySize": {
+        "L": "12000062157812630",
+        "S": "12000062157812631",
+        "M": "12000062157812628",
+        "XS（old）": "12000062157812629"
+      },
+      "landedCostUsdBySize": {
+        "L": 6.44,
+        "S": 6.38,
+        "M": 6.38,
+        "XS（old）": 6.32
+      },
+      "stockBySize": {
+        "L": 49,
+        "S": 51,
+        "M": 54,
+        "XS（old）": 58
+      },
+      "retailPriceUsd": 54,
+      "verifiedAtUtc": "2026-12-04T21:32:30.797Z"
+    },
+    {
+      "slug": "sienna-square-neck-top",
+      "sourceProductId": "3256806674905270",
+      "sourceColor": "Orange",
+      "supplierId": "sp_0d3a7ed034055792ea72fd",
+      "sourceSkuIdsBySize": {
+        "L": "12000062157812634",
+        "S": "12000062157812635",
+        "M": "12000062157812632",
+        "XS（old）": "12000062157812633"
+      },
+      "landedCostUsdBySize": {
+        "L": 6.28,
+        "S": 6.28,
+        "M": 6.32,
+        "XS（old）": 6.18
+      },
+      "stockBySize": {
+        "L": 51,
+        "S": 50,
+        "M": 54,
+        "XS（old）": 56
+      },
+      "retailPriceUsd": 54,
+      "verifiedAtUtc": "2026-12-04T21:32:30.797Z"
+    }
+  ]
+}
