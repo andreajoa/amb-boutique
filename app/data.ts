@@ -33,6 +33,7 @@ export type Product = {
   colorNames?: string[];
   images?: string[];
   stock?: number;
+  availabilityNotice?: string;
   fulfillment?: { kind: "made-to-order" | "extended-preparation"; notice: string };
   weightOz?: number;
   unitCostUsd?: number;

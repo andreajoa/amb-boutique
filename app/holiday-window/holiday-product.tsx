@@ -171,7 +171,7 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
             <h1>{product.name}</h1>
           </div>
           <div className="hw-price-row">
-            <span className="hw-price">{formatMoney(price)}</span>
+            {price > 0 && <span className="hw-price">{formatMoney(price)}</span>}
             {product.compareAt && <del>{formatMoney(product.compareAt)}</del>}
             <small>{market === "US" ? `Free US delivery over $${US_FREE_SHIPPING_THRESHOLD_USD}` : `Tracked delivery to ${country}`}</small>
           </div>
@@ -198,12 +198,12 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
               const out = soldOut(s);
               return <button type="button" key={s} disabled={out} aria-pressed={size === s} onClick={() => { setSize(s); setSizeMsg(""); }} className={recommended === s ? "rec" : ""} title={out ? "Sold out" : recommended === s ? "Recommended for your fit" : undefined}>{s}{recommended === s && <em aria-label="Recommended for your fit">★</em>}</button>;
             })}</div>
-            <p className="hw-size-msg" aria-live="polite">{sizeMsg || (size && !preparationNotice && typeof stockOf(size) === "number" && (stockOf(size) as number) <= 5 ? `Only ${stockOf(size)} left in ${size}` : fitRec?.supported && recommended ? `Your fit match: ${recommended}` : "")}</p>
+            <p className="hw-size-msg" aria-live="polite">{sizeMsg || (size && !unavailable && !preparationNotice && typeof stockOf(size) === "number" && (stockOf(size) as number) <= 5 ? `Only ${stockOf(size)} left in ${size}` : fitRec?.supported && recommended ? `Your fit match: ${recommended}` : "")}</p>
             {!isShoe && <SizeFinder product={product} sizes={sizes} onSelect={(s) => { setSize(s); setSizeMsg(""); }} externalOpen={fitModalOpen} onExternalClose={() => setFitModalOpen(false)} activeTab={fitModalTab} onTabChange={setFitModalTab} hideTrigger/>}
           </div>
 
           <div className="hw-buy">
-            <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? "Sold out" : "Add to bag"}</button>
+            <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? product.availabilityNotice || "Sold out" : "Add to bag"}</button>
             <Heart slug={product.slug} name={product.name} category={product.category} className="hw-heart"/>
           </div>
 
@@ -241,8 +241,8 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
     </section>}
 
     <div className={`hw-sticky-buy${stickyOn ? " show" : ""}`} aria-hidden={!stickyOn}>
-      <span>{product.name} · {formatMoney(price)}</span>
-      <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable} tabIndex={stickyOn ? 0 : -1}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? "Sold out" : size ? "Add to bag" : "Choose size"}</button>
+      <span>{product.name}{price > 0 && ` · ${formatMoney(price)}`}</span>
+      <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable} tabIndex={stickyOn ? 0 : -1}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? product.availabilityNotice || "Sold out" : size ? "Add to bag" : "Choose size"}</button>
     </div>
     <Footer />
   </main>;

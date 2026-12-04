@@ -17,7 +17,7 @@ import { HolidayDesktopNav, HolidayMobileTiles, useHolidayWindow } from "./holid
 const SHOE_ATLAS_PRODUCT_COUNT = 27;
 
 export type ProductImageSource = Pick<Product, "images" | "gallerySprite" | "galleryAtlasIndex" | "galleryAtlasCount" | "heelAtlasIndex">;
-export type ProductCardProduct = ProductImageSource & Pick<Product, "slug" | "name" | "price" | "sizePrices" | "compareAt" | "badge" | "sheet" | "quadrant" | "colors" | "rating" | "shipsToUsOnly">;
+export type ProductCardProduct = ProductImageSource & Pick<Product, "slug" | "name" | "price" | "sizePrices" | "compareAt" | "badge" | "stock" | "availabilityNotice" | "sheet" | "quadrant" | "colors" | "rating" | "shipsToUsOnly">;
 
 export function getDirectProductImage(product: ProductImageSource, view = 0): string | undefined {
   const firstImage = product.images?.[0];
@@ -207,6 +207,7 @@ export function ProductCard({ product, compact = false }: { product: ProductCard
   const { formatMoney, market, isProductUsWarehouse } = useStore();
   const directImage = getDirectProductImage(product, 0);
   const shipsFromUs = market === "US" && isProductUsWarehouse(product.slug);
+  const badge = product.stock === 0 ? product.availabilityNotice || "Sold out" : product.badge;
   // Na loja de um país o card leva para a página do produto da mesma loja (/uk/products/...).
   const pathname = usePathname();
   const productHref = localizedPath(`/products/${product.slug}`, marketFromPath(pathname) ?? "US");
@@ -215,15 +216,15 @@ export function ProductCard({ product, compact = false }: { product: ProductCard
     <article className={`product-card${compact ? " compact" : ""}`} data-product-slug={product.slug}>
       <Link href={productHref} className={`product-photo sheet-${product.sheet} q${product.quadrant}${directImage ? " has-direct-image" : ""}`} style={directImage ? undefined : getProductImageStyle(product, 0)} aria-label={`View ${product.name}`} data-track={`view-product:${product.slug}`}>
         {directImage && <Image className="product-card-image" src={directImage} alt={product.name} fill sizes={compact ? "(max-width: 560px) 50vw, (max-width: 900px) 50vw, 25vw" : "(max-width: 560px) 50vw, (max-width: 900px) 50vw, 33vw"}/>}
-        {product.badge && <span className={`product-badge${product.badge === "New" || product.badge === "Just In" ? " dark" : ""}`}>{product.badge}</span>}
+        {badge && <span className={`product-badge${badge === "New" || badge === "Just In" ? " dark" : ""}`}>{badge}</span>}
         <span className="quick-shop">View Product</span>
       </Link>
       <div className="product-meta">
         <Link href={productHref}>{product.name}</Link>
-        <div className="price-row">
+        {product.price > 0 && <div className="price-row">
           <span className={product.compareAt ? "sale-price" : ""}>{hasPriceRange(product) ? "From " : ""}{formatMoney(productPrice(product))}</span>
           {product.compareAt && <del>{formatMoney(product.compareAt)}</del>}
-        </div>
+        </div>}
         {shipsFromUs && <p className="product-origin-tag">Ships from U.S.</p>}
         <div className="swatches" aria-label="Available colors">
           {product.colors.map((color) => <span key={color} style={{ backgroundColor: color }} />)}

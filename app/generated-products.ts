@@ -51736,6 +51736,342 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "crimson-2"
+},
+{
+  "slug": "paw-print-drawstring-hoodie-gray",
+  "name": "Paw-Print Drawstring Hoodie — Heather Gray",
+  "category": "Tops",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#A09E9D"
+  ],
+  "colorNames": [
+    "Heather Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "petite ppp",
+    "XXL",
+    "XXXL",
+    "L",
+    "XL"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/paw-print-drawstring-hoodie-gray/front.webp",
+    "/products/paw-print-drawstring-hoodie-gray/back.webp",
+    "/products/paw-print-drawstring-hoodie-gray/left.webp",
+    "/products/paw-print-drawstring-hoodie-gray/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813320242973",
+  "sourceColor": "Gray"
+},
+{
+  "slug": "paw-print-drawstring-hoodie-navy",
+  "name": "Paw-Print Drawstring Hoodie — Navy",
+  "category": "Tops",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#212D46"
+  ],
+  "colorNames": [
+    "Navy"
+  ],
+  "sizes": [
+    "petite ppp",
+    "XXL",
+    "XXXL",
+    "L",
+    "XL",
+    "S",
+    "M"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/paw-print-drawstring-hoodie-navy/front.webp",
+    "/products/paw-print-drawstring-hoodie-navy/back.webp",
+    "/products/paw-print-drawstring-hoodie-navy/left.webp",
+    "/products/paw-print-drawstring-hoodie-navy/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813320242973",
+  "sourceColor": "navyblue"
+},
+{
+  "slug": "paw-print-drawstring-hoodie-white",
+  "name": "Paw-Print Drawstring Hoodie — White",
+  "category": "Tops",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#EEECE9"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "petite ppp",
+    "XXL",
+    "XXXL",
+    "L",
+    "XL",
+    "S",
+    "M"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/paw-print-drawstring-hoodie-white/front.webp",
+    "/products/paw-print-drawstring-hoodie-white/back.webp",
+    "/products/paw-print-drawstring-hoodie-white/left.webp",
+    "/products/paw-print-drawstring-hoodie-white/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813320242973",
+  "sourceColor": "white"
+},
+{
+  "slug": "bohemian-floral-knit-cardigan-multicolor",
+  "name": "Bohemian Floral Knit Cardigan — Multicolor",
+  "category": "Knitwear",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#A9685C"
+  ],
+  "colorNames": [
+    "Multicolor"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A long-sleeve knit cardigan with a multicolor floral print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/bohemian-floral-knit-cardigan-multicolor/front.webp",
+    "/products/bohemian-floral-knit-cardigan-multicolor/back.webp",
+    "/products/bohemian-floral-knit-cardigan-multicolor/left.webp",
+    "/products/bohemian-floral-knit-cardigan-multicolor/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813086300375",
+  "sourceColor": "MULTI"
+},
+{
+  "slug": "vintage-rose-knit-cardigan-blue-floral",
+  "name": "Vintage Rose Knit Cardigan — Blue Floral",
+  "category": "Knitwear",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#93A9BA"
+  ],
+  "colorNames": [
+    "Blue Floral"
+  ],
+  "sizes": [
+    "L",
+    "XXL",
+    "S",
+    "XL",
+    "M"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A light blue button-front knit cardigan with a rose print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/vintage-rose-knit-cardigan-blue-floral/front.webp",
+    "/products/vintage-rose-knit-cardigan-blue-floral/back.webp",
+    "/products/vintage-rose-knit-cardigan-blue-floral/left.webp",
+    "/products/vintage-rose-knit-cardigan-blue-floral/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813086810348",
+  "sourceColor": "MULTI"
+},
+{
+  "slug": "holiday-cat-knit-cardigan-multicolor",
+  "name": "Holiday Cat Knit Cardigan — Multicolor",
+  "category": "Knitwear",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#A65551"
+  ],
+  "colorNames": [
+    "Multicolor"
+  ],
+  "sizes": [
+    "M",
+    "S",
+    "XL",
+    "L",
+    "XXL"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A festive button-front cardigan with a cat print. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/holiday-cat-knit-cardigan-multicolor/front.webp",
+    "/products/holiday-cat-knit-cardigan-multicolor/back.webp",
+    "/products/holiday-cat-knit-cardigan-multicolor/left.webp",
+    "/products/holiday-cat-knit-cardigan-multicolor/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813096659717",
+  "sourceColor": "MULTI"
+},
+{
+  "slug": "textured-button-knit-cardigan-light-gray",
+  "name": "Textured Button Knit Cardigan — Light Gray",
+  "category": "Knitwear",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#9D9993"
+  ],
+  "colorNames": [
+    "Light Gray"
+  ],
+  "sizes": [
+    "XXL",
+    "M",
+    "S",
+    "XL",
+    "L"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A textured light gray knit cardigan with a button front and long sleeves. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/textured-button-knit-cardigan-light-gray/front.webp",
+    "/products/textured-button-knit-cardigan-light-gray/back.webp",
+    "/products/textured-button-knit-cardigan-light-gray/left.webp",
+    "/products/textured-button-knit-cardigan-light-gray/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256813097199718",
+  "sourceColor": "Light Grey"
+},
+{
+  "slug": "holiday-jacquard-crewneck-sweater-multicolor",
+  "name": "Holiday Jacquard Crewneck Sweater — Multicolor",
+  "category": "Knitwear",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#9F322B"
+  ],
+  "colorNames": [
+    "Multicolor"
+  ],
+  "sizes": [
+    "L",
+    "XL",
+    "XXL",
+    "S",
+    "M"
+  ],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A crewneck knit pullover with a holiday jacquard pattern. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/front.webp",
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/back.webp",
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/left.webp",
+    "/products/holiday-jacquard-crewneck-sweater-multicolor/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256812467413080",
+  "sourceColor": "MULTI"
+},
+{
+  "slug": "draped-open-back-evening-dress-black",
+  "name": "Draped Open-Back Evening Dress — Black",
+  "category": "Dresses",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#262426"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [],
+  "stock": 0,
+  "availabilityNotice": "Currently unavailable",
+  "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
+  "images": [
+    "/products/draped-open-back-evening-dress-black/front.webp",
+    "/products/draped-open-back-evening-dress-black/back.webp",
+    "/products/draped-open-back-evening-dress-black/left.webp",
+    "/products/draped-open-back-evening-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256810620266411",
+  "sourceColor": "Black"
+},
+{
+  "slug": "fiorenne-mini-floral-backpack-khaki",
+  "name": "Fiorenne Mini Floral Backpack — Khaki",
+  "category": "Bags",
+  "price": 0,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#B79867"
+  ],
+  "colorNames": [
+    "Khaki"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "stock": 0,
+  "description": "A small floral-print backpack with a zip front pocket and a top handle. The supplier’s interior photograph shows this model in Dark Brown. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "images": [
+    "/products/fiorenne-mini-floral-backpack-khaki/front.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/back.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/left.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/right.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/inside.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005007329172807",
+  "sourceColor": "Khaki"
 }
 ];
 
@@ -51745,6 +52081,16 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "paw-print-drawstring-hoodie-gray",
+  "paw-print-drawstring-hoodie-navy",
+  "paw-print-drawstring-hoodie-white",
+  "bohemian-floral-knit-cardigan-multicolor",
+  "vintage-rose-knit-cardigan-blue-floral",
+  "holiday-cat-knit-cardigan-multicolor",
+  "textured-button-knit-cardigan-light-gray",
+  "holiday-jacquard-crewneck-sweater-multicolor",
+  "draped-open-back-evening-dress-black",
+  "fiorenne-mini-floral-backpack-khaki",
   "lanyi-structured-three-compartment-satchel-big-red",
   "lanyi-structured-three-compartment-satchel-blue",
   "lanyi-structured-three-compartment-satchel-green",

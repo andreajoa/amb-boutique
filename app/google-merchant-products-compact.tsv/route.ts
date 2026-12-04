@@ -86,7 +86,7 @@ function priceFields(product: Product) {
 }
 
 function productRow(product: Product): FeedRow | null {
-  if (typeof product.stock !== "number") return null;
+  if (typeof product.stock !== "number" || product.price <= 0) return null;
   const image = getMerchantImage(product);
   if (!image) return null;
 
