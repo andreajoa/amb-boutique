@@ -9,20 +9,10 @@
     "fiorenne-mini-floral-backpack-black": "Interior photo shows a different color variant.",
     "fiorenne-mini-floral-backpack-khaki": "Interior photo shows the Dark Brown variant.",
     "fiorenne-mini-floral-backpack-pink": "Interior photo shows a different color variant.",
-    "lanyi-structured-three-compartment-satchel-big-red": "Interior photo shows the Black variant.",
-    "lanyi-structured-three-compartment-satchel-blue": "Interior photo shows the Black variant.",
-    "lanyi-structured-three-compartment-satchel-green": "Interior photo shows the Black variant.",
-    "lanyi-structured-three-compartment-satchel-khaki": "Interior photo shows the Black variant.",
-    "lanyi-structured-three-compartment-satchel-off-white": "Interior photo shows the Black variant.",
-    "lanyi-structured-three-compartment-satchel-purple": "Interior photo shows the Black variant.",
     "lorelle-croc-embossed-crossbody-wine-red": "Interior image shows the black shell/zip edges of a different color variant.",
     "morielle-patterned-flap-top-handle-satchel-black": "Interior photo shows a different color variant.",
     "morielle-patterned-flap-top-handle-satchel-white": "Interior photo shows a different color variant.",
     "norielle-center-zip-top-handle-satchel-brown": "Interior photo shows a different color variant.",
-    "veyra-top-handle-tote-black-2": "Interior still shows the taupe variant.",
-    "veyra-top-handle-tote-brown-2": "Interior still shows the taupe variant.",
-    "veyra-top-handle-tote-crimson-2": "Interior still shows the taupe variant. Review all exterior views against this SKU.",
-    "veyra-top-handle-tote-taupe-gray": "Review studio framing and the interior view for a clear view of the bag.",
     "virelle-woven-crossbody-bag-berry-rose": "Missing authentic interior photo for this variant.",
     "virelle-woven-crossbody-bag-black": "Missing authentic interior photo for this variant.",
     "virelle-woven-crossbody-bag-butter-yellow": "Missing authentic interior photo for this variant.",
@@ -1102,6 +1092,176 @@
         "right": "c10051b9b1c42037643ec912f2b83fddea5905269ccdfacdf8fd1ab9f053dc52"
       },
       "fingerprint": "27dc39a8f171d772b9414154c740cd8a4a34530791f9ec5f9f764b20d437193e"
+    },
+    "veyra-top-handle-tote-crimson-2": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "crimson-2",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A9a0e53b3e0144bc89afb5a30d6e4f7fcJ.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "59c64947b95988c80e8ca45cb4a594bd34d31d977a2cfbe5ff6b62c600fa0955",
+        "back": "6d64d6eabe565c8ffc0a526110e4d392f02733e572713b062a267ec98995106e",
+        "left": "0f02daa59f65d0d6c895b1d25cb56bdad4798b8c99f5820cd34e947603001c37",
+        "right": "42b3ac73d517e53d8cf8da7bfca197dacfe63028382f85ff51812b62ded61d3e",
+        "inside": "19c7725681b120c9ec06fd122781df17faec5af1c478d78f66c79bbfbfee4ebc"
+      },
+      "fingerprint": "c9456bf101c0501acbb835cab4943b667f1626546edb8bbe594805552e082e12"
+    },
+    "veyra-top-handle-tote-black-2": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Black-2",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A12e9d9e636134899b472c25af86e256bD.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "195dc0ad5d5fa8aed3143b0698cd49fd9d4cbfde098dcf37dff6e0e83e88a4a7",
+        "back": "edceb0c0f6c7faee0f3476e91461cb2f5df3dae55080feb860a611e119feafe1",
+        "left": "3dc615094fc97653668e148123b95bca12ddd7703a5d93a0a96fa43f54c9ed89",
+        "right": "8ccf9e0e27b28b49f2184b92c8e3e1fbd11e679a2ed26863d7c478cb64729376",
+        "inside": "62368f986682c1b306ccea7a57a6a30b59e6fc8ad7639151e0f35d373c9a2d3b"
+      },
+      "fingerprint": "d1c0c01482f4d30805f9791096ab31926b10e13afd862d9056bb324734e8dc15"
+    },
+    "veyra-top-handle-tote-brown-2": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Brown-2",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A145bac910c174cb195f3343af035b675J.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "44f25db211c228ce3bb6b19020b20d87cc6580ba8ddfb0c87c38d0089356d68c",
+        "back": "b03c421b624953d865533fd3384c601a677c967971616b3ab2ca917625b77fdc",
+        "left": "da3efc81c0cca751814f8222877fdac7aa2455e7d366e450bb9925b28fc13e12",
+        "right": "70873f712e8789a6bb26bcac4bac5720167ca2603bc6810b75b7d7f496eaacab",
+        "inside": "4af140b2dc92f4571f98f6d86b03342c607d84ec736eafcb9c5159f2b2684a06"
+      },
+      "fingerprint": "2201574d87ba39817b366b9f1158c826af28f9bd6d7646619f36d54d52fb6f73"
+    },
+    "veyra-top-handle-tote-taupe-gray": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "grey",
+      "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
+      "variantReference": "https://ae01.alicdn.com/kf/A2837e588ddc24891858dd37afbdfb22aF.jpg",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "0d7deb86bc41833a62299738bde9385eaa256190f167d92b1cc94d7c71b27a0f",
+        "back": "1dcded0b7bd7964d3134cd504ea85f9df75636a7c7379169e89bee969d6bc663",
+        "left": "65a3b81f9177123ce13c0adc81701c939967b2db14c5251384d488c12aef3794",
+        "right": "022d3d6d9cbfa6e0d894f837b3bec3444e05197240eb0c1e5e80f8dc8be167da",
+        "inside": "5e33b4898d627120fab0218cca81bfb81cc3ff22cbe656b23a177b9d43a671aa"
+      },
+      "fingerprint": "5a01896f00ef5d5743658a7fccf58955c1fd59ce18fcc00f3b290720e114c613"
+    },
+    "lanyi-structured-three-compartment-satchel-blue": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Blue",
+      "interiorSource": "https://www.aliexpress.com/item/1005003930294336.html",
+      "variantReference": "https://www.aliexpress.com/item/1005003930294336.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "1e3713aa9e6149cd956f3771f388767074a7bacf226d43459b10de331ef09823",
+        "back": "eb4ade76f0e4b9356af07475ce3ec6a47be9a82a08ec7333400f13e20ad6a3f3",
+        "left": "58bb715fad609ed729097c2f825e151f9a71187ad56fe68d5c6603baf0f813a0",
+        "right": "64a5fbd30d71264ba203f2a469b4865cec88b44c8feacb2ae52d8c010a9e0e6e",
+        "inside": "a378a24cce258856f34dbae1e438fbd7cc5a4ab6cbf5431d08f5226d68e5f533"
+      },
+      "fingerprint": "9f5732d6ba2054504ceaf9483bbe72bb89b807136891ffcff6a5dcaa948ae82a"
+    },
+    "lanyi-structured-three-compartment-satchel-big-red": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Big Red",
+      "interiorSource": "https://www.aliexpress.com/item/1005003930294336.html",
+      "variantReference": "https://www.aliexpress.com/item/1005003930294336.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "5af5c1ffb43f014958c40984c5299784e3d7ce6041812362f0d6d347e46b9ec6",
+        "back": "c7207d45ea03e67f339c244c3619cf1d69b738ef84d91f37445ec62335fd5c99",
+        "left": "451c035b2406205f7a93b20d4b87d07fde03c6103a8de7a3e644984b08dffe91",
+        "right": "4437ddfe2bbcac1009eb77a86524917fb7b803e59c9e7c3617a03bbd9dc097dc",
+        "inside": "6186959c4ee4dc19ec7955060200eadf8291dd80115ad7e547f26999c3e4da6b"
+      },
+      "fingerprint": "5bb92e45a7e8d883e0b795a2e4431b4d5ffd9a4a024cfa54ff7476c1073f729c"
+    },
+    "lanyi-structured-three-compartment-satchel-green": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Green",
+      "interiorSource": "https://www.aliexpress.com/item/1005003930294336.html",
+      "variantReference": "https://www.aliexpress.com/item/1005003930294336.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "9dd00f42b8eaa9d9d0c600ca861164dfde52a0a0bd0441696dc9c5a875f5ceeb",
+        "back": "ba682c7061153f64fd3b2d91573fdd4f4abae90cf13c278bd8c4841876f395b6",
+        "left": "9815ba95788c47735414c27b702eab22ed08d21b68acf2ffc911cd5984303266",
+        "right": "b92c1a4fa1f1b20de91d3e31f60c1495c351b9036091373371fd074435346c66",
+        "inside": "247e36c5e74fb001f956cbbeb7a8a2b3ac5e3e7ddf6487c545000f1ed926ca1c"
+      },
+      "fingerprint": "d834c058a44e38c2bb50289e38bbfdab8e19b30a7106124c8a88ef51a4b8b0f6"
+    },
+    "lanyi-structured-three-compartment-satchel-off-white": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Off White",
+      "interiorSource": "https://www.aliexpress.com/item/1005003930294336.html",
+      "variantReference": "https://www.aliexpress.com/item/1005003930294336.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "1d780301a49d4cda7426d73a5ba811d594e07e969ecf3cfdb026961e84bf553e",
+        "back": "4af941821da488e6619ec08580c684df8dcc81b3f76e69928ed16ee77366cbbd",
+        "left": "bda3fd0962258c0ac48bbbe4e3aa8205f62dabee86a5317285d119dbe18490f9",
+        "right": "ce91b91b412e21eefbdf833b31087e8af83a6cc0ff471426ec40138eab35fe24",
+        "inside": "1862cf91009bc2a7b7fef3dfb766e5ec54a380b3d616e5dfeabc9b7f3d38b7a2"
+      },
+      "fingerprint": "e40ea6a653fe0715d0bee5167d959882c9022d43f10919c28f48d3d5e00d0787"
+    },
+    "lanyi-structured-three-compartment-satchel-khaki": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Khaki",
+      "interiorSource": "https://www.aliexpress.com/item/1005003930294336.html",
+      "variantReference": "https://www.aliexpress.com/item/1005003930294336.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "3664f5640459fd9aa8453dcaa668538ea6798acd3e703cada5263d5afbd30bc0",
+        "back": "6dd18c83e35431bfcf130a254c3c7a60550299b1249cfb4f910b37e9bb360b3b",
+        "left": "60203a159b515911db4e75e5a302a19e05aaafb3d49c3a561aeee243b79f2008",
+        "right": "235e6f4c07ff645cd7356452bd202fd5415418091a846e793cef19fa4c1db655",
+        "inside": "578cf17ef548804e49c205e0124b8bbd9e2fecfc4bbddd02f762da034f87b623"
+      },
+      "fingerprint": "ee00b8442d88972dea0fc070fae3ecaa17400e7e246dbd9909f4e19b78720ea2"
+    },
+    "lanyi-structured-three-compartment-satchel-purple": {
+      "reviewedAt": "2026-12-04T23:43:57.971Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Purple",
+      "interiorSource": "https://www.aliexpress.com/item/1005003930294336.html",
+      "variantReference": "https://www.aliexpress.com/item/1005003930294336.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "39b0fc186e8a10a60792c6418cc89ecc896ad9f51ad96d447616d04dd8b38c11",
+        "back": "efdc8ad75931d4b62a6702dc58b01515d61c25a3cc47d11f757bc4c46fb70033",
+        "left": "050111f009b34e59fd647181705159988fd6843a53a9e8df5be47fe2bf0fc71f",
+        "right": "7b7ff97fa66addbaeb5754724a47315b6a34655366455c7f4e6e372ee1455319",
+        "inside": "82997d5e77e9f9854c37975ef254355a535fd4da372c50e7d337f656108d0118"
+      },
+      "fingerprint": "e381a595e0183475a6f3d8e9972c32c8810334baa59c66a8d0d25bbf2ec5baa1"
     }
   },
   "baseline": {

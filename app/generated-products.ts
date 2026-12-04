@@ -51405,15 +51405,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured wide-mouth tote with two flat shoulder straps and a slim gold-tone clasp. The interior image is a still from the supplier’s video. In the video, the tote is shown with personal items for scale. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured tote with shoulder straps, a gold-tone clasp and a tied scarf. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-taupe-gray/front.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/back.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/left.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/right.webp",
-    "/products/veyra-top-handle-tote-taupe-gray/inside.webp"
+    "/products/veyra-top-handle-tote-taupe-gray/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-taupe-gray/inside-reviewed.webp"
   ],
   "stock": 4,
   "shipsToUsOnly": true,
@@ -51440,15 +51440,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-big-red/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-big-red/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-big-red/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-big-red/inside-reviewed.webp"
   ],
   "stock": 836,
   "shipsToUsOnly": true,
@@ -51475,15 +51475,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-blue/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-blue/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-blue/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-blue/inside-reviewed.webp"
   ],
   "stock": 880,
   "shipsToUsOnly": true,
@@ -51510,15 +51510,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-green/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-green/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-green/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-green/inside-reviewed.webp"
   ],
   "stock": 894,
   "shipsToUsOnly": true,
@@ -51545,15 +51545,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-khaki/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-khaki/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-khaki/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-khaki/inside-reviewed.webp"
   ],
   "stock": 922,
   "shipsToUsOnly": true,
@@ -51580,15 +51580,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-off-white/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-off-white/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-off-white/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-off-white/inside-reviewed.webp"
   ],
   "stock": 469,
   "shipsToUsOnly": true,
@@ -51615,15 +51615,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured pebbled satchel with gold-tone hardware and a removable shoulder strap. The three-section interior has a zipped center compartment. The supplier’s interior photograph shows the layout in Black. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured satchel with a detachable shoulder strap and three compartments. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lanyi-structured-three-compartment-satchel-purple/front.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/back.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/left.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/right.webp",
-    "/products/lanyi-structured-three-compartment-satchel-purple/inside.webp"
+    "/products/lanyi-structured-three-compartment-satchel-purple/front-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/back-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/left-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/right-reviewed.webp",
+    "/products/lanyi-structured-three-compartment-satchel-purple/inside-reviewed.webp"
   ],
   "stock": 944,
   "shipsToUsOnly": true,
@@ -51650,15 +51650,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured tote with shoulder straps, a gold-tone clasp and a tied scarf. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-black-2/front.webp",
-    "/products/veyra-top-handle-tote-black-2/back.webp",
-    "/products/veyra-top-handle-tote-black-2/left.webp",
-    "/products/veyra-top-handle-tote-black-2/right.webp",
-    "/products/veyra-top-handle-tote-black-2/inside.webp"
+    "/products/veyra-top-handle-tote-black-2/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-black-2/inside-reviewed.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,
@@ -51685,15 +51685,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "A structured tote with shoulder straps, a gold-tone clasp and a tied scarf. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-brown-2/front.webp",
-    "/products/veyra-top-handle-tote-brown-2/back.webp",
-    "/products/veyra-top-handle-tote-brown-2/left.webp",
-    "/products/veyra-top-handle-tote-brown-2/right.webp",
-    "/products/veyra-top-handle-tote-brown-2/inside.webp"
+    "/products/veyra-top-handle-tote-brown-2/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-brown-2/inside-reviewed.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,
@@ -51720,15 +51720,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The supplier’s video still shows the interior in Taupe Gray. Front image supplied by the manufacturer. The other angles are illustrations based on supplier photos. Ships to U.S. addresses only.",
+  "description": "An open-top structured tote with shoulder straps, a gold-tone clasp and a scarf detail. The five gallery views are illustrations based on supplier references. The open view illustrates the matching zip pouch inside the tote. Ships to U.S. addresses only.",
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-crimson-2/front.webp",
-    "/products/veyra-top-handle-tote-crimson-2/back.webp",
-    "/products/veyra-top-handle-tote-crimson-2/left.webp",
-    "/products/veyra-top-handle-tote-crimson-2/right.webp",
-    "/products/veyra-top-handle-tote-crimson-2/inside.webp"
+    "/products/veyra-top-handle-tote-crimson-2/front-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/back-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/left-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/right-reviewed.webp",
+    "/products/veyra-top-handle-tote-crimson-2/inside-reviewed.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,

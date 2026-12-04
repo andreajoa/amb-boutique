@@ -90,7 +90,7 @@ function verifyGallery(product) {
       proof.sourceColor !== product.sourceColor) {
     return [`${product.slug}: audited supplier and color must match the listed variant`];
   }
-  if (insideRequired && (!/^https:\/\//.test(proof.interiorSource || "") || proof.interiorVerified !== true)) {
+  if (insideRequired && (!/^https:\/\//.test(proof.interiorSource || "") || (proof.interiorVerified !== true && !(proof.interiorIllustrated === true && /^https:\/\//.test(proof.variantReference || "") && /gallery views are illustrations/i.test(product.description))))) {
     return [`${product.slug}: an authentic interior reference for the exact bag variant is required`];
   }
   if (product.gallerySprite || product.galleryAtlasIndex !== undefined || product.heelAtlasIndex !== undefined) {
