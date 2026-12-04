@@ -2,6 +2,66 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "aurevyn-ruffle-hem-sweater-dress-black",
+      "name": "Aurevyn Ruffle-Hem Sweater Dress — Black",
+      "image": "/products/aurevyn-ruffle-hem-sweater-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A relaxed turtleneck sweater dress with long sleeves and a contrasting deep-toned ruffle at the hem.",
+      "category": "Dresses",
+      "arrivalRank": 1608,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "orevelle-side-slit-longline-hoodie-black",
+      "name": "Orevelle Side-Slit Longline Hoodie — Black",
+      "image": "/products/orevelle-side-slit-longline-hoodie-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits.",
+      "category": "Tops",
+      "arrivalRank": 1605,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "norvella-pocket-cardigan-burnt-orange",
+      "name": "Norvella Pocket Cardigan — Burnt Orange",
+      "image": "/products/norvella-pocket-cardigan-burnt-orange/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
+      "category": "Knitwear",
+      "arrivalRank": 1601,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "evienne-lace-keyhole-mini-dress-black",
+      "name": "Evienne Lace Keyhole Mini Dress — Black",
+      "image": "/products/evienne-lace-keyhole-mini-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A black A-line mini dress with a fitted waist and lace detailing at the keyhole neckline and short sleeves.",
+      "category": "Dresses",
+      "arrivalRank": 1600,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "lysette-contrast-trim-dress-set-burgundy",
+      "name": "Lysette Contrast-Trim Dress Set — Burgundy",
+      "image": "/products/lysette-contrast-trim-dress-set-burgundy/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A square-neck fitted dress and matching long-sleeve open jacket with contrasting white trim.",
+      "category": "Sets",
+      "arrivalRank": 1599,
+      "classification": "verified-model"
+    },
+    {
+      "slug": "mavelle-drawstring-maxi-skirt-set-gray",
+      "name": "Mavelle Drawstring Maxi Skirt Set — Charcoal Gray",
+      "image": "/products/mavelle-drawstring-maxi-skirt-set-gray/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A fitted mock-neck crop top with flared sleeves and a matching drawstring maxi skirt.",
+      "category": "Sets",
+      "arrivalRank": 1598,
+      "classification": "verified-model"
+    },
+    {
       "slug": "ravelyn-brushed-longline-cardigan-black",
       "name": "Ravelyn Brushed Longline Cardigan — Black",
       "image": "/products/ravelyn-brushed-longline-cardigan-black/front.webp",
@@ -15,7 +75,7 @@
       "slug": "clerelle-chevron-knit-cardigan-cream",
       "name": "Clerelle Chevron-Knit Cardigan — Cream",
       "image": "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1591,
@@ -25,7 +85,7 @@
       "slug": "maevin-marl-crewneck-sweater-blue",
       "name": "Maevin Marl Crewneck Sweater — Blue",
       "image": "/products/maevin-marl-crewneck-sweater-blue/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "NEW ARRIVAL",
       "copy": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem.",
       "category": "Knitwear",
       "arrivalRank": 1590,
@@ -45,7 +105,7 @@
       "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
       "name": "Dorella Tiered Denim Shirt Dress — Sea Blue",
       "image": "/products/dorella-tiered-denim-shirt-dress-sea-blue/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A short-sleeve denim shirt dress with a button front, waist seam and gathered back tiers.",
       "category": "Dresses",
       "arrivalRank": 1583,
@@ -55,7 +115,7 @@
       "slug": "lorette-medallion-crochet-cardigan-white",
       "name": "Lorette Medallion Crochet Cardigan — White",
       "image": "/products/lorette-medallion-crochet-cardigan-white/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "An openwork crochet cardigan with round medallions and a button front.",
       "category": "Knitwear",
       "arrivalRank": 1582,
@@ -95,70 +155,10 @@
       "slug": "verelle-cuffed-relaxed-shorts-white",
       "name": "Verelle Cuffed Relaxed Shorts — White",
       "image": "/products/verelle-cuffed-relaxed-shorts-white/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "Cuffed knee-length shorts with an elasticated rear waist and angled side pockets.",
       "category": "Shorts",
       "arrivalRank": 1531,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "lianelle-ruffle-trim-knit-cardigan-charcoal",
-      "name": "Lianelle Ruffle-Trim Knit Cardigan — Charcoal",
-      "image": "/products/lianelle-ruffle-trim-knit-cardigan-charcoal/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A button-front knit cardigan with a round neckline and delicate ruffle trim.",
-      "category": "Knitwear",
-      "arrivalRank": 1527,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "alvienne-sleeveless-shell-wide-leg-set-deep-olive",
-      "name": "Alvienne Sleeveless Shell Wide-Leg Set — Deep Olive",
-      "image": "/products/alvienne-sleeveless-shell-wide-leg-set-deep-olive/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A sleeveless round-neck shell and matching wide-leg trousers with a relaxed, full-length cut.",
-      "category": "Sets",
-      "arrivalRank": 1510,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "lorenne-four-pocket-cropped-tweed-jacket-ivory",
-      "name": "Lorenne Four-Pocket Cropped Tweed Jacket — Ivory",
-      "image": "/products/lorenne-four-pocket-cropped-tweed-jacket-ivory/front.webp",
-      "eyebrow": "NEW ARRIVAL",
-      "copy": "A collarless cropped jacket with four buttoned flap pockets and a textured finish.",
-      "category": "Tops",
-      "arrivalRank": 1494,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "sorelle-scalloped-rib-knit-cardigan-white",
-      "name": "Sorelle Scalloped Rib-Knit Cardigan — White",
-      "image": "/products/sorelle-scalloped-rib-knit-cardigan-white/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
-      "copy": "A fitted rib-knit cardigan with a scalloped V-neck, long sleeves, and a button front.",
-      "category": "Knitwear",
-      "arrivalRank": 1491,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "norelle-pleated-wide-leg-trousers-olive-mustard",
-      "name": "Norelle Pleated Wide-Leg Trousers — Olive Mustard",
-      "image": "/products/norelle-pleated-wide-leg-trousers-olive-mustard/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "Relaxed high-rise trousers with front pleats, a wide leg, and an elasticated back waist.",
-      "category": "Pants",
-      "arrivalRank": 1488,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "danelle-crease-front-wide-leg-trousers-wine",
-      "name": "Danelle Crease-Front Wide-Leg Trousers — Wine",
-      "image": "/products/danelle-crease-front-wide-leg-trousers-wine/front.webp",
-      "eyebrow": "THE AMB EDIT",
-      "copy": "High-rise full-length trousers with pressed front creases, wide legs, and a slim fit through the upper hip.",
-      "category": "Pants",
-      "arrivalRank": 1482,
       "classification": "verified-model"
     }
   ]

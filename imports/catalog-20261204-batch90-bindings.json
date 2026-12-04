@@ -1,0 +1,227 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "aurevyn-ruffle-hem-sweater-dress-black",
+      "sourceProductId": "3256813233646375",
+      "sourceColor": "black",
+      "supplierId": "cmx84c46n00g91qkk6ebylqr1",
+      "sourceSkuIdsBySize": {
+        "XS": "12000061080837376",
+        "S": "12000061080837379",
+        "M": "12000061080837382",
+        "L": "12000061080837385",
+        "XL": "12000061080837388",
+        "XXL": "12000061080837391",
+        "XXXL": "12000061080837394"
+      },
+      "landedCostUsdBySize": {
+        "XS": 46.89,
+        "S": 46.89,
+        "M": 46.89,
+        "L": 46.89,
+        "XL": 46.89,
+        "XXL": 46.89,
+        "XXXL": 46.89
+      },
+      "stockBySize": {
+        "XS": 1000,
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 999,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 140.9,
+      "verifiedAtUtc": "2026-12-04T18:58:52.036Z"
+    },
+    {
+      "slug": "aurevyn-ruffle-hem-sweater-dress-dark-taupe",
+      "sourceProductId": "3256813233646375",
+      "sourceColor": "Dark Brown",
+      "supplierId": "cmx84c46n00g91qkk6ebylqr1",
+      "sourceSkuIdsBySize": {
+        "XS": "12000061080837378",
+        "S": "12000061080837381",
+        "M": "12000061080837384",
+        "L": "12000061080837387",
+        "XL": "12000061080837390",
+        "XXL": "12000061080837393",
+        "XXXL": "12000061080837396"
+      },
+      "landedCostUsdBySize": {
+        "XS": 46.89,
+        "S": 46.89,
+        "M": 46.89,
+        "L": 46.89,
+        "XL": 46.89,
+        "XXL": 46.89,
+        "XXXL": 46.89
+      },
+      "stockBySize": {
+        "XS": 1000,
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 140.9,
+      "verifiedAtUtc": "2026-12-04T18:58:46.656Z"
+    },
+    {
+      "slug": "aurevyn-ruffle-hem-sweater-dress-wine-red",
+      "sourceProductId": "3256813233646375",
+      "sourceColor": "Red",
+      "supplierId": "cmx84c46n00g91qkk6ebylqr1",
+      "sourceSkuIdsBySize": {
+        "XS": "12000061080837377",
+        "S": "12000061080837380",
+        "M": "12000061080837383",
+        "L": "12000061080837386",
+        "XL": "12000061080837389",
+        "XXL": "12000061080837392",
+        "XXXL": "12000061080837395"
+      },
+      "landedCostUsdBySize": {
+        "XS": 46.89,
+        "S": 46.89,
+        "M": 46.89,
+        "L": 46.89,
+        "XL": 46.89,
+        "XXL": 46.89,
+        "XXXL": 46.89
+      },
+      "stockBySize": {
+        "XS": 1000,
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "retailPriceUsd": 140.9,
+      "verifiedAtUtc": "2026-12-04T18:58:57.716Z"
+    },
+    {
+      "slug": "orevelle-side-slit-longline-hoodie-black",
+      "sourceProductId": "3256813437787136",
+      "sourceColor": "black",
+      "supplierId": "cmx85io7b00xj1qkk9p28l6zu",
+      "sourceSkuIdsBySize": {
+        "1XL": "12000061731172298",
+        "2XL": "12000061731172299",
+        "3XL": "12000061731172300",
+        "4XL": "12000061731172301",
+        "5XL": "12000061731172302"
+      },
+      "landedCostUsdBySize": {
+        "1XL": 20.61,
+        "2XL": 20.61,
+        "3XL": 20.61,
+        "4XL": 20.61,
+        "5XL": 20.61
+      },
+      "stockBySize": {
+        "1XL": 20,
+        "2XL": 20,
+        "3XL": 20,
+        "4XL": 20,
+        "5XL": 20
+      },
+      "retailPriceUsd": 61.9,
+      "verifiedAtUtc": "2026-12-04T18:58:36.951Z"
+    },
+    {
+      "slug": "orevelle-side-slit-longline-hoodie-red",
+      "sourceProductId": "3256813437787136",
+      "sourceColor": "Red",
+      "supplierId": "cmx85io7b00xj1qkk9p28l6zu",
+      "sourceSkuIdsBySize": {
+        "2XL": "12000061731172304",
+        "3XL": "12000061731172305",
+        "4XL": "12000061731172306",
+        "5XL": "12000061731172307",
+        "1XL": "12000061731172303"
+      },
+      "landedCostUsdBySize": {
+        "2XL": 20.61,
+        "3XL": 20.61,
+        "4XL": 20.61,
+        "5XL": 20.61,
+        "1XL": 20.61
+      },
+      "stockBySize": {
+        "2XL": 20,
+        "3XL": 20,
+        "4XL": 20,
+        "5XL": 19,
+        "1XL": 19
+      },
+      "retailPriceUsd": 61.9,
+      "verifiedAtUtc": "2026-12-04T18:58:26.545Z"
+    },
+    {
+      "slug": "orevelle-side-slit-longline-hoodie-purple",
+      "sourceProductId": "3256813437787136",
+      "sourceColor": "PURPLE",
+      "supplierId": "cmx85io7b00xj1qkk9p28l6zu",
+      "sourceSkuIdsBySize": {
+        "1XL": "12000061731172308",
+        "2XL": "12000061731172309",
+        "3XL": "12000061731172310",
+        "4XL": "12000061731172311",
+        "5XL": "12000061731172312"
+      },
+      "landedCostUsdBySize": {
+        "1XL": 20.61,
+        "2XL": 20.61,
+        "3XL": 20.61,
+        "4XL": 20.61,
+        "5XL": 20.61
+      },
+      "stockBySize": {
+        "1XL": 19,
+        "2XL": 19,
+        "3XL": 20,
+        "4XL": 20,
+        "5XL": 19
+      },
+      "retailPriceUsd": 61.9,
+      "verifiedAtUtc": "2026-12-04T18:58:26.545Z"
+    },
+    {
+      "slug": "orevelle-side-slit-longline-hoodie-ice-blue",
+      "sourceProductId": "3256813437787136",
+      "sourceColor": "SKY BLUE",
+      "supplierId": "cmx85io7b00xj1qkk9p28l6zu",
+      "sourceSkuIdsBySize": {
+        "1XL": "12000061731172293",
+        "2XL": "12000061731172294",
+        "3XL": "12000061731172295",
+        "4XL": "12000061731172296",
+        "5XL": "12000061731172297"
+      },
+      "landedCostUsdBySize": {
+        "1XL": 20.61,
+        "2XL": 20.61,
+        "3XL": 20.61,
+        "4XL": 20.61,
+        "5XL": 20.61
+      },
+      "stockBySize": {
+        "1XL": 20,
+        "2XL": 20,
+        "3XL": 20,
+        "4XL": 20,
+        "5XL": 20
+      },
+      "retailPriceUsd": 61.9,
+      "verifiedAtUtc": "2026-12-04T18:58:31.438Z"
+    }
+  ]
+}

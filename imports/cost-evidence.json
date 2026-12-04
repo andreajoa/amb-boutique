@@ -365,6 +365,18 @@
    "landedCostUsd": 13.64,
    "source": "catalog-20261123-batch49-bindings.json"
   },
+  "aurevyn-ruffle-hem-sweater-dress-black": {
+   "landedCostUsd": 46.89,
+   "source": "catalog-20261204-batch90-bindings.json"
+  },
+  "aurevyn-ruffle-hem-sweater-dress-dark-taupe": {
+   "landedCostUsd": 46.89,
+   "source": "catalog-20261204-batch90-bindings.json"
+  },
+  "aurevyn-ruffle-hem-sweater-dress-wine-red": {
+   "landedCostUsd": 46.89,
+   "source": "catalog-20261204-batch90-bindings.json"
+  },
   "aurielle-three-strand-necklace-gold": {
    "landedCostUsd": 9.61,
    "source": "catalog-20261123-batch82-bindings.json"
@@ -1461,6 +1473,10 @@
    "landedCostUsd": 26.79,
    "source": "catalog-20261123-batch28-bindings.json"
   },
+  "evienne-lace-keyhole-mini-dress-black": {
+   "landedCostUsd": 13.08,
+   "source": "catalog-20261204-batch89-bindings.json"
+  },
   "evora-navy-halter-midi-dress": {
    "landedCostUsd": 24.44,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
@@ -2213,6 +2229,10 @@
    "landedCostUsd": 8.79,
    "source": "catalog-20261123-batch82-bindings.json"
   },
+  "lysette-contrast-trim-dress-set-burgundy": {
+   "landedCostUsd": 24.81,
+   "source": "catalog-20261204-batch89-bindings.json"
+  },
   "maelle-champagne-satin-midi-dress": {
    "landedCostUsd": 21.84,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
@@ -2500,6 +2520,14 @@
   "mavella-leopard-maxi-kaftan-leopard": {
    "landedCostUsd": 31.53,
    "source": "catalog-20261123-batch22-bindings.json"
+  },
+  "mavelle-drawstring-maxi-skirt-set-camel": {
+   "landedCostUsd": 17.78,
+   "source": "catalog-20261204-batch89-bindings.json"
+  },
+  "mavelle-drawstring-maxi-skirt-set-gray": {
+   "landedCostUsd": 17.78,
+   "source": "catalog-20261204-batch89-bindings.json"
   },
   "meliane-satin-a-line-midi-skirt-black": {
    "landedCostUsd": 19.24,
@@ -3085,6 +3113,10 @@
    "landedCostUsd": 23.09,
    "source": "catalog-20261123-batch83-bindings.json"
   },
+  "norvella-pocket-cardigan-burnt-orange": {
+   "landedCostUsd": 25.99,
+   "source": "catalog-20261204-batch89-bindings.json"
+  },
   "nova-galaxy-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -3244,6 +3276,22 @@
   "onyx-tribal-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "orevelle-side-slit-longline-hoodie-black": {
+   "landedCostUsd": 20.61,
+   "source": "catalog-20261204-batch90-bindings.json"
+  },
+  "orevelle-side-slit-longline-hoodie-ice-blue": {
+   "landedCostUsd": 20.61,
+   "source": "catalog-20261204-batch90-bindings.json"
+  },
+  "orevelle-side-slit-longline-hoodie-purple": {
+   "landedCostUsd": 20.61,
+   "source": "catalog-20261204-batch90-bindings.json"
+  },
+  "orevelle-side-slit-longline-hoodie-red": {
+   "landedCostUsd": 20.61,
+   "source": "catalog-20261204-batch90-bindings.json"
   },
   "oriana-eyelet-wide-leg-trouser-set-buttercream": {
    "landedCostUsd": 48.78,
