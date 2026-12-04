@@ -8544,5 +8544,50 @@
   "stockBySize": {
    "One Size": 4
   }
+ },
+ "lanyi-structured-three-compartment-satchel-big-red": {
+  "stockBySize": {
+   "One Size": 836
+  }
+ },
+ "lanyi-structured-three-compartment-satchel-blue": {
+  "stockBySize": {
+   "One Size": 880
+  }
+ },
+ "lanyi-structured-three-compartment-satchel-green": {
+  "stockBySize": {
+   "One Size": 894
+  }
+ },
+ "lanyi-structured-three-compartment-satchel-khaki": {
+  "stockBySize": {
+   "One Size": 922
+  }
+ },
+ "lanyi-structured-three-compartment-satchel-off-white": {
+  "stockBySize": {
+   "One Size": 469
+  }
+ },
+ "lanyi-structured-three-compartment-satchel-purple": {
+  "stockBySize": {
+   "One Size": 944
+  }
+ },
+ "veyra-top-handle-tote-black-2": {
+  "stockBySize": {
+   "One Size": 12
+  }
+ },
+ "veyra-top-handle-tote-brown-2": {
+  "stockBySize": {
+   "One Size": 12
+  }
+ },
+ "veyra-top-handle-tote-crimson-2": {
+  "stockBySize": {
+   "One Size": 12
+  }
  }
 }

@@ -1,0 +1,159 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-big-red",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Big Red",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000034362103531"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 836
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T21:32:38.739Z"
+    },
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-blue",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Blue",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027496432990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 880
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T21:32:38.739Z"
+    },
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-green",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Green",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027496432991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 894
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T21:32:38.739Z"
+    },
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-khaki",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Khaki",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027496432993"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 922
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T21:32:38.739Z"
+    },
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-off-white",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Off White",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000034362103530"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 469
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T21:32:38.739Z"
+    },
+    {
+      "slug": "lanyi-structured-three-compartment-satchel-purple",
+      "sourceProductId": "1005003930294336",
+      "sourceColor": "Purple",
+      "supplierId": "cmww1tmup00r01rtq644ld658",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000027496432994"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 43.53
+      },
+      "stockBySize": {
+        "One Size": 944
+      },
+      "retailPriceUsd": 130.9,
+      "verifiedAtUtc": "2026-12-04T21:32:38.739Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-black-2",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Black-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215177"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.78
+      },
+      "stockBySize": {
+        "One Size": 12
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-04T21:32:42.590Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-brown-2",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215179"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.88
+      },
+      "stockBySize": {
+        "One Size": 12
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-04T21:32:42.590Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-crimson-2",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "crimson-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215178"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.88
+      },
+      "stockBySize": {
+        "One Size": 12
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-04T21:32:42.590Z"
+    }
+  ]
+}
