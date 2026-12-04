@@ -47,7 +47,8 @@ function variantOption(name: string, value: string | number) {
 /** Linhas g:shipping (mesma tabela do checkout). EUA: os 5 países em USD; país: só ele, na moeda dele. */
 export function merchantShippingXml(product: Product, market: MarketCode = "US") {
   const currency = markets[market].currency;
-  return (market === "US" ? [...marketCodes] : [market]).map((destination) => {
+  const destinations = product.shipsToUsOnly || market !== "US" ? [market] : marketCodes;
+  return destinations.map((destination) => {
     const quote = getShippingQuotes(destination, product.price, product.weightOz || 12)[0];
     const amount = convertFromUsd(quote.amountUsd, market);
     return `<g:shipping><g:country>${isoCountry[destination]}</g:country><g:service>${xml(quote.label)}</g:service><g:price>${amount.toFixed(2)} ${currency}</g:price><g:min_handling_time>${HANDLING_DAYS.min}</g:min_handling_time><g:max_handling_time>${HANDLING_DAYS.max}</g:max_handling_time><g:min_transit_time>${deliveryWindows[destination].min}</g:min_transit_time><g:max_transit_time>${deliveryWindows[destination].max}</g:max_transit_time></g:shipping>`;
@@ -83,6 +84,7 @@ function commonFields(product: Product, title: string, link: string, image: stri
 }
 
 function productItems(product: Product, market: MarketCode) {
+  if (product.shipsToUsOnly && market !== "US") return [];
   const link = (size?: string, heel?: number) => {
     const url = new URL(merchantVariantLink(product, size, heel));
     return `${merchantSiteUrl}${localizedPath(url.pathname, market)}${url.search}`;

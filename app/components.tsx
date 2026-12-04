@@ -17,7 +17,7 @@ import { HolidayDesktopNav, HolidayMobileTiles, useHolidayWindow } from "./holid
 const SHOE_ATLAS_PRODUCT_COUNT = 27;
 
 export type ProductImageSource = Pick<Product, "images" | "gallerySprite" | "galleryAtlasIndex" | "galleryAtlasCount" | "heelAtlasIndex">;
-export type ProductCardProduct = ProductImageSource & Pick<Product, "slug" | "name" | "price" | "sizePrices" | "compareAt" | "badge" | "sheet" | "quadrant" | "colors" | "rating">;
+export type ProductCardProduct = ProductImageSource & Pick<Product, "slug" | "name" | "price" | "sizePrices" | "compareAt" | "badge" | "sheet" | "quadrant" | "colors" | "rating" | "shipsToUsOnly">;
 
 export function getDirectProductImage(product: ProductImageSource, view = 0): string | undefined {
   const firstImage = product.images?.[0];
@@ -210,6 +210,7 @@ export function ProductCard({ product, compact = false }: { product: ProductCard
   // Na loja de um país o card leva para a página do produto da mesma loja (/uk/products/...).
   const pathname = usePathname();
   const productHref = localizedPath(`/products/${product.slug}`, marketFromPath(pathname) ?? "US");
+  if (product.shipsToUsOnly && market !== "US") return null;
   return (
     <article className={`product-card${compact ? " compact" : ""}`} data-product-slug={product.slug}>
       <Link href={productHref} className={`product-photo sheet-${product.sheet} q${product.quadrant}${directImage ? " has-direct-image" : ""}`} style={directImage ? undefined : getProductImageStyle(product, 0)} aria-label={`View ${product.name}`} data-track={`view-product:${product.slug}`}>

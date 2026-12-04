@@ -2,10 +2,30 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "maevin-marl-crewneck-sweater-blue",
+      "name": "Maevin Marl Crewneck Sweater — Blue",
+      "image": "/products/maevin-marl-crewneck-sweater-blue/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A relaxed crewneck sweater in blue and ochre marl, with dropped shoulders, ribbed cuffs and a stepped hem.",
+      "category": "Knitwear",
+      "arrivalRank": 1590,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "harlowe-tartan-blazer-dress-red",
+      "name": "Harlowe Tartan Blazer Dress — Red",
+      "image": "/products/harlowe-tartan-blazer-dress-red/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A fitted long-sleeve mini blazer dress in navy and red tartan, finished with notched lapels and double-breasted gold-tone buttons.",
+      "category": "Dresses",
+      "arrivalRank": 1589,
+      "classification": "verified-model"
+    },
+    {
       "slug": "dorella-tiered-denim-shirt-dress-sea-blue",
       "name": "Dorella Tiered Denim Shirt Dress — Sea Blue",
       "image": "/products/dorella-tiered-denim-shirt-dress-sea-blue/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A short-sleeve denim shirt dress with a button front, waist seam and gathered back tiers.",
       "category": "Dresses",
       "arrivalRank": 1583,
@@ -15,30 +35,10 @@
       "slug": "lorette-medallion-crochet-cardigan-white",
       "name": "Lorette Medallion Crochet Cardigan — White",
       "image": "/products/lorette-medallion-crochet-cardigan-white/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "An openwork crochet cardigan with round medallions and a button front.",
       "category": "Knitwear",
       "arrivalRank": 1582,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "selienne-tie-halter-skirt-set-sage",
-      "name": "Selienne Beaded Halter Skirt Set — Sage",
-      "image": "/products/selienne-tie-halter-skirt-set-sage/front.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A ruched halter top and a draped maxi skirt finished with bead trim.",
-      "category": "Sets",
-      "arrivalRank": 1580,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "auralie-open-back-sequin-mini-dress-smoked-bronze",
-      "name": "Auralie Open-Back Sequin Mini Dress — Smoked Bronze",
-      "image": "/products/auralie-open-back-sequin-mini-dress-smoked-bronze/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "An open-back halter mini dress with oversized, overlapping dark sequins that pick up bronze tones in the light.",
-      "category": "Dresses",
-      "arrivalRank": 1579,
       "classification": "verified-model"
     }
   ]

@@ -40,6 +40,12 @@ export async function POST(request: Request) {
     const resolvedSlug = item.slug ? resolveShoeProductSlug(item.slug, requestedHeel) : undefined;
     const product = products.find((candidate) => candidate.slug === resolvedSlug);
     if (!product) continue;
+    if (product.shipsToUsOnly && market !== "US") {
+      return NextResponse.json(
+        { error: `${product.name} ships only to addresses in the United States.` },
+        { status: 400, headers: { "Cache-Control": "no-store" } },
+      );
+    }
 
     const size = typeof item.size === "string" ? item.size.trim() : "";
     let pricedProduct = product;

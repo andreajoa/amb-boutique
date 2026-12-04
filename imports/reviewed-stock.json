@@ -7944,5 +7944,25 @@
   "stockBySize": {
    "One Size": 10
   }
+ },
+ "maevin-marl-crewneck-sweater-blue": {
+  "stockBySize": {
+   "S": 100,
+   "M": 100,
+   "L": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "harlowe-tartan-blazer-dress-red": {
+  "stockBySize": {
+   "S": 220,
+   "M": 217,
+   "L": 219,
+   "XL": 219,
+   "XXL": 218,
+   "XXXL": 219,
+   "XXXXL": 219
+  }
  }
 }

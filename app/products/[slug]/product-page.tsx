@@ -31,7 +31,7 @@ export type ProductPageProps = {
 export async function productMetadata({ params }: Pick<ProductPageProps, "params">, market: MarketCode = "US"): Promise<Metadata> {
   const { slug } = await params;
   const product = products.find((item) => item.slug === slug);
-  if (!product) return {};
+  if (!product || product.shipsToUsOnly && market !== "US") return {};
 
   const description = product.description || `${product.name} by AMB BOUTIQUE. Shop contemporary women’s ${product.category.toLowerCase()} with tracked delivery to the US, Canada, UK, Australia and New Zealand.`;
   const socialImage = getMerchantImage(product) || "/images/product-gallery.webp";
@@ -39,7 +39,9 @@ export async function productMetadata({ params }: Pick<ProductPageProps, "params
   return {
     title: product.name,
     description,
-    alternates: pageAlternates(`/products/${product.slug}`, market),
+    alternates: product.shipsToUsOnly
+      ? { canonical: `${siteUrl}/products/${product.slug}` }
+      : pageAlternates(`/products/${product.slug}`, market),
     robots: { index: true, follow: true },
     openGraph: {
       type: "website",
@@ -62,7 +64,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
   const { slug } = await params;
   const query = await searchParams;
   const product = products.find((item) => item.slug === slug);
-  if (!product) notFound();
+  if (!product || product.shipsToUsOnly && market !== "US") notFound();
 
   const requestedHeel = query.heel === undefined ? undefined : Number(query.heel);
   const initialHeelHeightCm = Number.isFinite(requestedHeel) ? requestedHeel : undefined;
@@ -110,7 +112,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
       price: convertFromUsd(selectedPrice, market).toFixed(2),
       availability: activeStock === 0 ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
-      eligibleRegion: servedIsoCountries,
+      eligibleRegion: product.shipsToUsOnly ? ["US"] : servedIsoCountries,
       seller: { "@id": `${siteUrl}/#store` },
       hasMerchantReturnPolicy: merchantReturnPolicy,
       shippingDetails: offerShippingDetails(
@@ -118,7 +120,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
         product.weightOz || 12,
         !preparationNotice ? { min: usResolvedDelivery.transitMin, max: usResolvedDelivery.transitMax } : undefined,
         market,
-      ),
+      ).filter((details) => !product.shipsToUsOnly || details.shippingDestination.addressCountry === "US"),
     },
   };
 

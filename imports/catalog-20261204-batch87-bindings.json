@@ -1,0 +1,70 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "maevin-marl-crewneck-sweater-blue",
+      "sourceProductId": "3256813327485633",
+      "sourceColor": "Blue",
+      "supplierId": "cmx849gti00f81qkkqlst7fhh",
+      "sourceSkuIdsBySize": {
+        "S": "12000061362402172",
+        "M": "12000061362402173",
+        "L": "12000061362402174",
+        "XL": "12000061362402175",
+        "XXL": "12000061362402176"
+      },
+      "landedCostUsdBySize": {
+        "S": 24.99,
+        "M": 24.99,
+        "L": 24.99,
+        "XL": 24.99,
+        "XXL": 24.99
+      },
+      "stockBySize": {
+        "S": 100,
+        "M": 100,
+        "L": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 75.9,
+      "verifiedAtUtc": "2026-12-04T18:17:34.842Z"
+    },
+    {
+      "slug": "harlowe-tartan-blazer-dress-red",
+      "sourceProductId": "3256806680953258",
+      "sourceColor": "Red",
+      "supplierId": "cmx6abosu00201qkk3olcwvdt",
+      "sourceSkuIdsBySize": {
+        "S": "12000038563672974",
+        "M": "12000038563672982",
+        "L": "12000038563672980",
+        "XL": "12000038563672976",
+        "XXL": "12000038563672984",
+        "XXXL": "12000038563672986",
+        "XXXXL": "12000038563672978"
+      },
+      "landedCostUsdBySize": {
+        "S": 30.91,
+        "M": 31.41,
+        "L": 29.27,
+        "XL": 29.44,
+        "XXL": 28.47,
+        "XXXL": 30.34,
+        "XXXXL": 31.11
+      },
+      "stockBySize": {
+        "S": 220,
+        "M": 217,
+        "L": 219,
+        "XL": 219,
+        "XXL": 218,
+        "XXXL": 219,
+        "XXXXL": 219
+      },
+      "retailPriceUsd": 94.9,
+      "verifiedAtUtc": "2026-12-04T18:17:31.268Z"
+    }
+  ]
+}

@@ -43,6 +43,7 @@ export type Product = {
   /** Optional sale-price floor, expressed as a multiple of confirmed landed cost. */
   /** List price must be at least this × landed cost (checked at build). Not a floor for discounts. */
   minimumCostMultiplier?: number;
+  shipsToUsOnly?: boolean;
   sourceProductId?: string;
   sourceColor?: string;
   complementarySlugs?: string[];

@@ -54,7 +54,6 @@ export default function ProductDetail({
 
   const [size, setSize] = useState(startingSize);
   const activeStock = stockForSize({ slug: product.slug, stock: activeShoeVariant?.stock ?? product.stock }, size);
-  const unavailable = activeStock !== undefined && activeStock <= 0;
   const selectedPrice = productPrice(product, size);
   const [color, setColor] = useState(colors[0] || defaultColors[0]);
   const [quantity, setQuantity] = useState(1);
@@ -65,6 +64,8 @@ export default function ProductDetail({
   const lightboxCloseRef = useRef<HTMLButtonElement>(null);
   const lightboxReturnFocus = useRef<HTMLElement | null>(null);
   const { addItem, buyNow, formatMoney, preferredCategories, recordProductView, market, catalog: products, getProductDeliveryWindow } = useStore();
+  const deliveryRestricted = product.shipsToUsOnly && market !== "US";
+  const unavailable = deliveryRestricted || activeStock !== undefined && activeStock <= 0;
   const { profile: fitProfile } = useFitProfile();
   const [fitModalTab, setFitModalTab] = useState<SizeFinderTab>("profile");
   const [fitModalOpen, setFitModalOpen] = useState(false);
@@ -259,7 +260,7 @@ export default function ProductDetail({
           {isShoe ? <div className="shoe-fit-summary"><div><span>Size system</span><strong>AMB numbered sizing</strong></div><div><span>Style</span><strong>{product.subcategory || "Shoes"}</strong></div>{(heelHeightCm ?? product.heelHeightCm) ? <div><span>Heel height</span><strong>{heelHeightCm ?? product.heelHeightCm} cm</strong></div> : null}<div><span>Fit tip</span><strong>Measure foot length first</strong></div></div> : null /* the old "How it fits" meter was the same static "Regular" for every piece; fit guidance lives in the Size Finder */}
 
           <div className="quantity-block"><span>Quantity</span><div><button type="button" disabled={unavailable || purchaseQuantity <= 1} onClick={() => setQuantity(Math.max(1, purchaseQuantity - 1))} aria-label="Decrease quantity">−</button><span>{purchaseQuantity}</span><button type="button" disabled={unavailable || purchaseQuantity >= quantityLimit} onClick={() => setQuantity(purchaseQuantity + 1)} aria-label="Increase quantity">+</button></div></div>
-          <p className="stock-line"><i/> {unavailable ? "Currently unavailable" : !preparationNotice && typeof activeStock === "number" && activeStock <= 5 ? `Only ${activeStock} left` : "Available to order"}</p>
+          <p className="stock-line"><i/> {deliveryRestricted ? "U.S. delivery only" : unavailable ? "Currently unavailable" : !preparationNotice && typeof activeStock === "number" && activeStock <= 5 ? `Only ${activeStock} left` : "Available to order"}</p>
           {preparationNotice && <p className="product-intro" data-preparation-notice>{preparationNotice}</p>}
           <div className="trust-line pdp-delivery-box" data-delivery-estimate data-delivery-source={deliveryEstimate.isSupplierLinked ? "dynamic" : "market-default"} data-ships-from-us={shipsFromUs ? "true" : "false"}>
             {(shipsFromUs || deliveryEstimate.isFast) && (

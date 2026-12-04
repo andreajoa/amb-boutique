@@ -11,6 +11,7 @@ export function toCollectionProducts(selectedProducts: Product[]): CollectionPro
     category: product.category,
     subcategory: product.subcategory,
     price: product.price,
+    shipsToUsOnly: product.shipsToUsOnly,
     sizePrices: product.sizePrices,
     compareAt: product.compareAt,
     badge: product.badge,
