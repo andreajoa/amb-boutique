@@ -45,6 +45,7 @@ export type Product = {
   /** List price must be at least this × landed cost (checked at build). Not a floor for discounts. */
   minimumCostMultiplier?: number;
   shipsToUsOnly?: boolean;
+  supplierImage?: string;
   sourceProductId?: string;
   sourceColor?: string;
   complementarySlugs?: string[];

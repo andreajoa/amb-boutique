@@ -1,5 +1,5 @@
 import type { Product, ShoeVariant } from "./data";
-import { shoeHeightGalleries } from "./shoe-height-galleries";
+import { reviewedShoeGallery } from "./shoe-height-galleries";
 
 export const shoeHeightSlugs: Record<string, Record<string, string>> = {};
 
@@ -12,8 +12,6 @@ const CARE = "Wipe gently with a soft dry cloth after wear. Keep away from prolo
 const SYNTHETIC = "Smooth synthetic upper with decorative detailing, synthetic lining and sole. Exact composition follows the product label.";
 const CRYSTAL = "Textile and synthetic upper with crystal-look embellishment, smooth lining and synthetic sole. Exact composition follows the product label.";
 const WOVEN = "Woven textile upper with smooth synthetic lining and sole. Exact composition follows the product label.";
-const SHOE_GALLERY_BASE = "/editorial/shoes/products";
-const shoeGallery = { columns: 1, rows: 3, viewWidth: 418, viewHeight: 418 };
 
 let placement = 0;
 function shell(product: Omit<Product, "vendor" | "category" | "subcategory" | "sheet" | "quadrant" | "care" | "styleEligible">): Product {
@@ -30,16 +28,15 @@ function shell(product: Omit<Product, "vendor" | "category" | "subcategory" | "s
   };
 }
 
-function fixed(slug: string, name: string, price: number, color: string, colorName: string, sizes: string[], stock: number, weightOz: number, unitCostUsd: number, description: string, materials: string, _hero: string, _family: number, heelHeightCm?: number): Product {
+function fixed(slug: string, name: string, price: number, color: string, colorName: string, sizes: string[], stock: number, weightOz: number, unitCostUsd: number, description: string, materials: string, supplierImage: string, _family: number, heelHeightCm?: number): Product {
   return shell({
     slug, name, price, badge: placement < 5 ? "Just In" : "New", colors: [color], colorNames: [colorName], sizes, stock, weightOz, unitCostUsd,
     minimumMarginPercent: 40, description, materials, heelHeightCm,
-    images: [`${SHOE_GALLERY_BASE}/${slug}.webp?v=20260811-generated`],
-    gallerySprite: shoeGallery,
+    images: reviewedShoeGallery(slug), supplierImage,
   });
 }
 
-function variable(slug: string, name: string, price: number, color: string, colorName: string, variants: ShoeVariant[], weightOz: number, unitCostUsd: number, description: string, _hero: string, _family: number): Product[] {
+function variable(slug: string, name: string, price: number, color: string, colorName: string, variants: ShoeVariant[], weightOz: number, unitCostUsd: number, description: string, supplierImage: string, _family: number): Product[] {
   const heightSlugs = Object.fromEntries(variants.map((variant, index) => [
     String(variant.heelHeightCm),
     index === 0 ? slug : `${slug}-${String(variant.heelHeightCm).replace(".", "-")}cm`,
@@ -47,13 +44,12 @@ function variable(slug: string, name: string, price: number, color: string, colo
   for (const heightSlug of Object.values(heightSlugs)) shoeHeightSlugs[heightSlug] = heightSlugs;
   return variants.map((variant) => {
     const heightSlug = heightSlugs[String(variant.heelHeightCm)];
-    const images = shoeHeightGalleries[heightSlug];
-    if (!images?.length) throw new Error(`Missing heel-height gallery: ${heightSlug}`);
+    const images = reviewedShoeGallery(heightSlug);
     return shell({
       slug: heightSlug, name: `${name} — ${variant.heelHeightCm} cm`, price, badge: "New",
       colors: [color], colorNames: [colorName], sizes: variant.sizes, stock: variant.stock,
       weightOz, unitCostUsd, minimumMarginPercent: 40, materials: SYNTHETIC,
-      heelHeightCm: variant.heelHeightCm, description: `${description} This version has a ${variant.heelHeightCm} cm heel.`, images,
+      heelHeightCm: variant.heelHeightCm, description: `${description} This version has a ${variant.heelHeightCm} cm heel.`, images, supplierImage,
     });
   });
 }

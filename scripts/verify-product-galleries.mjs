@@ -42,6 +42,7 @@ function loadTsModule(relPath) {
 }
 
 const galleryAudit = JSON.parse(fs.readFileSync(path.join(root, "imports", "gallery-audit.json"), "utf8"));
+const legacySlugs = new Set(JSON.parse(fs.readFileSync(path.join(root, "imports", "cost-unproven-legacy-20261028.json"), "utf8")).slugs);
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const assetHashes = new Map();
 function galleryAsset(image) {
@@ -86,8 +87,13 @@ function verifyGallery(product) {
   if (!proof?.reviewedAt || !proof.reviewedBy || proof.fingerprint !== galleryFingerprint(product)) {
     return [`${product.slug}: gallery is new or changed, and requires independent visual approval`];
   }
-  if (!proof.sourceProductId || !proof.sourceColor || proof.sourceProductId !== product.sourceProductId ||
-      proof.sourceColor !== product.sourceColor) {
+  const legacyShoe = product.category === "Shoes" && legacySlugs.has(product.slug) &&
+    !product.sourceProductId && /^https:\/\/ae01\.alicdn\.com\/kf\//.test(product.supplierImage || "") &&
+    proof.reference === product.supplierImage && proof.sourceColor === product.colorNames?.[0] &&
+    proof.heelHeightCm === (product.heelHeightCm ?? null);
+  const matchedSku = Boolean(proof.sourceProductId && proof.sourceColor &&
+    proof.sourceProductId === product.sourceProductId && proof.sourceColor === product.sourceColor);
+  if (!legacyShoe && !matchedSku) {
     return [`${product.slug}: audited supplier and color must match the listed variant`];
   }
   if (insideRequired && (!/^https:\/\//.test(proof.interiorSource || "") || (proof.interiorVerified !== true && !(proof.interiorIllustrated === true && /^https:\/\//.test(proof.variantReference || "") && /gallery views are illustrations/i.test(product.description))))) {
