@@ -7,6 +7,7 @@ import { getAnalyticsSql, jsonForDatabase } from "../../analytics/db";
 import { cartRecoveryCampaigns } from "../../email/campaigns";
 import { cancelJourneyEmails, hasPurchased, scheduleRecoverySequence } from "../../email/send";
 import { createJourneyToken } from "../../email/journey-token";
+import { currentProductSlug } from "../../product-slug-aliases";
 
 type CartItem = {
   slug?: string;
@@ -31,7 +32,7 @@ export async function POST(request: Request) {
 
   const cart = body.items.flatMap((item) => {
     const requestedHeel = item.heelHeightCm === undefined ? undefined : Number(item.heelHeightCm);
-    const resolvedSlug = item.slug ? resolveShoeProductSlug(item.slug, requestedHeel) : undefined;
+    const resolvedSlug = item.slug ? resolveShoeProductSlug(currentProductSlug(item.slug), requestedHeel) : undefined;
     const product = products.find((candidate) => candidate.slug === resolvedSlug);
     if (!product) return [];
     if (product.sizePrices && (!item.size || !product.sizes?.includes(item.size))) return [];

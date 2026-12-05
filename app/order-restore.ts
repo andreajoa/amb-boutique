@@ -5,6 +5,7 @@ import { getAnalyticsSql, jsonForDatabase } from "./analytics/db";
 import { products } from "./data";
 import { cancelContactRecoveryEmails, cancelJourneyEmails } from "./email/send";
 import { getStripe } from "./stripe-server";
+import { currentProductSlug } from "./product-slug-aliases";
 
 // Stripe is the record of every paid AMB order. These helpers let customer
 // tracking survive a lost or rebuilt store database (12 Nov 2026 migration).
@@ -53,7 +54,7 @@ export async function restoreCompletedJourneyFromStripe(session: Stripe.Checkout
   const cart = lines.data.map((line) => {
     const product = expandedProduct(line);
     const meta = product?.metadata || {};
-    const catalogue = products.find((item) => item.slug === meta.slug);
+    const catalogue = products.find((item) => item.slug === currentProductSlug(meta.slug));
     return {
       slug: meta.slug || null,
       name: product?.name || line.description || catalogue?.name || "Purchased item",

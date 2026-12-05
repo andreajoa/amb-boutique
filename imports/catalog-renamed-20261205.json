@@ -1,0 +1,11 @@
+{
+  "renamedAt": "2026-12-05",
+  "reason": "Google Merchant Center classified \"Renova\" (tretinoin brand) as a prescription drug; slug renamed to the product's current name Rivelle. Old URLs, photos and orders keep resolving through these aliases.",
+  "redirects": {
+    "renova-notched-denim-cutoffs-aqua": "rivelle-notched-denim-cutoffs-aqua",
+    "renova-notched-denim-cutoffs-black": "rivelle-notched-denim-cutoffs-black",
+    "renova-notched-denim-cutoffs-hot-pink": "rivelle-notched-denim-cutoffs-hot-pink",
+    "renova-notched-denim-cutoffs-lemon": "rivelle-notched-denim-cutoffs-lemon",
+    "renova-notched-denim-cutoffs-white": "rivelle-notched-denim-cutoffs-white"
+  }
+}

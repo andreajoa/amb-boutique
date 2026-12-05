@@ -3805,26 +3805,6 @@
    "landedCostUsd": 36.16,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
   },
-  "renova-notched-denim-cutoffs-aqua": {
-   "landedCostUsd": 24.38,
-   "source": "catalog-20261123-batch24-bindings.json"
-  },
-  "renova-notched-denim-cutoffs-black": {
-   "landedCostUsd": 24.62,
-   "source": "catalog-20261123-batch26-bindings.json"
-  },
-  "renova-notched-denim-cutoffs-hot-pink": {
-   "landedCostUsd": 24.09,
-   "source": "catalog-20261123-batch24-bindings.json"
-  },
-  "renova-notched-denim-cutoffs-lemon": {
-   "landedCostUsd": 24.18,
-   "source": "catalog-20261123-batch24-bindings.json"
-  },
-  "renova-notched-denim-cutoffs-white": {
-   "landedCostUsd": 24.56,
-   "source": "catalog-20261123-batch25-bindings.json"
-  },
   "rielle-single-station-necklace-gold": {
    "landedCostUsd": 9.72,
    "source": "catalog-20261123-batch82-bindings.json"
@@ -3860,6 +3840,26 @@
   "rivella-two-buckle-knit-dress-taupe": {
    "landedCostUsd": 30.71,
    "source": "catalog-20261123-batch14-bindings.json"
+  },
+  "rivelle-notched-denim-cutoffs-aqua": {
+   "landedCostUsd": 24.38,
+   "source": "catalog-20261123-batch24-bindings.json"
+  },
+  "rivelle-notched-denim-cutoffs-black": {
+   "landedCostUsd": 24.62,
+   "source": "catalog-20261123-batch26-bindings.json"
+  },
+  "rivelle-notched-denim-cutoffs-hot-pink": {
+   "landedCostUsd": 24.09,
+   "source": "catalog-20261123-batch24-bindings.json"
+  },
+  "rivelle-notched-denim-cutoffs-lemon": {
+   "landedCostUsd": 24.18,
+   "source": "catalog-20261123-batch24-bindings.json"
+  },
+  "rivelle-notched-denim-cutoffs-white": {
+   "landedCostUsd": 24.56,
+   "source": "catalog-20261123-batch25-bindings.json"
   },
   "roma-studded-hobo-black": {
    "landedCostUsd": 21.88,

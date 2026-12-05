@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import retired from "./imports/catalog-retired-20261028.json";
+import renamed from "./imports/catalog-renamed-20261205.json";
 import { MEDIA_DEVICE_SIZES, MEDIA_IMAGE_SIZES } from "./app/media-widths";
 
 // Páginas retiradas (duplicatas e cores que o fornecedor não vende); lista em imports/.
@@ -33,6 +34,13 @@ const nextConfig: NextConfig = {
       // Mesma regra nas lojas por país (/ca, /uk, /au, /nz).
       { source: `/:country(ca|uk|au|nz)/products/${from}`, destination: `/:country/products/${to}`, permanent: true },
     ]);
+    // Slugs renomeados (ex.: Renova → Rivelle, o Google lia "Renova" como remédio): página, fotos e /media.
+    const renamedRedirects = Object.entries(renamed.redirects as Record<string, string>).flatMap(([from, to]) => [
+      { source: `/products/${from}`, destination: `/products/${to}`, permanent: true },
+      { source: `/:country(ca|uk|au|nz)/products/${from}`, destination: `/:country/products/${to}`, permanent: true },
+      { source: `/products/${from}/:file*`, destination: `/products/${to}/:file*`, permanent: true },
+      { source: `/media/products/${from}/:file*`, destination: `/media/products/${to}/:file*`, permanent: true },
+    ]);
     return [
       // Um host só para o Google: ambboutique.online → www (301). /api fica de fora (webhooks do Stripe,
       // Store Manager e e-mail fazem POST no apex e um redirect quebraria a chamada).
@@ -43,6 +51,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       ...retiredRedirects,
+      ...renamedRedirects,
     ];
   },
 };

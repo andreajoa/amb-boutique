@@ -4,6 +4,7 @@ import { productForSize } from "../../../product-pricing";
 import { resolveShoeProductSlug } from "../../../shoe-products";
 import { isMarketCode } from "../../../commerce";
 import { calculateCartOfferPricing, type PricedCheckoutItem } from "../../../checkout-pricing";
+import { currentProductSlug } from "../../../product-slug-aliases";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -37,7 +38,7 @@ export async function POST(request: Request) {
 
   for (const item of body.items) {
     const requestedHeel = item.heelHeightCm === undefined ? undefined : Number(item.heelHeightCm);
-    const resolvedSlug = item.slug ? resolveShoeProductSlug(item.slug, requestedHeel) : undefined;
+    const resolvedSlug = item.slug ? resolveShoeProductSlug(currentProductSlug(item.slug), requestedHeel) : undefined;
     const product = products.find((candidate) => candidate.slug === resolvedSlug);
     if (!product) continue;
     if (product.shipsToUsOnly && market !== "US") {

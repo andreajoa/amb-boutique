@@ -28842,7 +28842,7 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "MULTI"
 },
 {
-  "slug": "renova-notched-denim-cutoffs-hot-pink",
+  "slug": "rivelle-notched-denim-cutoffs-hot-pink",
   "name": "Rivelle Notched Denim Cutoffs — Hot Pink",
   "category": "Pants",
   "vendor": "AMB BOUTIQUE",
@@ -28867,10 +28867,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "Refer to the garment care label for fiber content.",
   "care": "Follow the garment or product care label.",
   "images": [
-    "/products/renova-notched-denim-cutoffs-hot-pink/front.webp",
-    "/products/renova-notched-denim-cutoffs-hot-pink/back.webp",
-    "/products/renova-notched-denim-cutoffs-hot-pink/left.webp",
-    "/products/renova-notched-denim-cutoffs-hot-pink/right.webp"
+    "/products/rivelle-notched-denim-cutoffs-hot-pink/front.webp",
+    "/products/rivelle-notched-denim-cutoffs-hot-pink/back.webp",
+    "/products/rivelle-notched-denim-cutoffs-hot-pink/left.webp",
+    "/products/rivelle-notched-denim-cutoffs-hot-pink/right.webp"
   ],
   "stock": 500,
   "unitCostUsd": 24.09,
@@ -28879,7 +28879,7 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "Hot Pink"
 },
 {
-  "slug": "renova-notched-denim-cutoffs-lemon",
+  "slug": "rivelle-notched-denim-cutoffs-lemon",
   "name": "Rivelle Notched Denim Cutoffs — Lemon",
   "category": "Pants",
   "vendor": "AMB BOUTIQUE",
@@ -28904,10 +28904,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "Refer to the garment care label for fiber content.",
   "care": "Follow the garment or product care label.",
   "images": [
-    "/products/renova-notched-denim-cutoffs-lemon/front.webp",
-    "/products/renova-notched-denim-cutoffs-lemon/back.webp",
-    "/products/renova-notched-denim-cutoffs-lemon/left.webp",
-    "/products/renova-notched-denim-cutoffs-lemon/right.webp"
+    "/products/rivelle-notched-denim-cutoffs-lemon/front.webp",
+    "/products/rivelle-notched-denim-cutoffs-lemon/back.webp",
+    "/products/rivelle-notched-denim-cutoffs-lemon/left.webp",
+    "/products/rivelle-notched-denim-cutoffs-lemon/right.webp"
   ],
   "stock": 500,
   "unitCostUsd": 24.18,
@@ -28916,7 +28916,7 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "Yellow"
 },
 {
-  "slug": "renova-notched-denim-cutoffs-aqua",
+  "slug": "rivelle-notched-denim-cutoffs-aqua",
   "name": "Rivelle Notched Denim Cutoffs — Aqua",
   "category": "Pants",
   "vendor": "AMB BOUTIQUE",
@@ -28940,10 +28940,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "Refer to the garment care label for fiber content.",
   "care": "Follow the garment or product care label.",
   "images": [
-    "/products/renova-notched-denim-cutoffs-aqua/front.webp",
-    "/products/renova-notched-denim-cutoffs-aqua/back.webp",
-    "/products/renova-notched-denim-cutoffs-aqua/left.webp",
-    "/products/renova-notched-denim-cutoffs-aqua/right.webp"
+    "/products/rivelle-notched-denim-cutoffs-aqua/front.webp",
+    "/products/rivelle-notched-denim-cutoffs-aqua/back.webp",
+    "/products/rivelle-notched-denim-cutoffs-aqua/left.webp",
+    "/products/rivelle-notched-denim-cutoffs-aqua/right.webp"
   ],
   "stock": 400,
   "unitCostUsd": 24.38,
@@ -29278,7 +29278,7 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "Light Blue"
 },
 {
-  "slug": "renova-notched-denim-cutoffs-white",
+  "slug": "rivelle-notched-denim-cutoffs-white",
   "name": "Rivelle Notched Denim Cutoffs — White",
   "category": "Shorts",
   "vendor": "AMB BOUTIQUE",
@@ -29303,10 +29303,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "Refer to the garment care label for fiber content.",
   "care": "Follow the garment or product care label.",
   "images": [
-    "/products/renova-notched-denim-cutoffs-white/front.webp",
-    "/products/renova-notched-denim-cutoffs-white/back.webp",
-    "/products/renova-notched-denim-cutoffs-white/left.webp",
-    "/products/renova-notched-denim-cutoffs-white/right.webp"
+    "/products/rivelle-notched-denim-cutoffs-white/front.webp",
+    "/products/rivelle-notched-denim-cutoffs-white/back.webp",
+    "/products/rivelle-notched-denim-cutoffs-white/left.webp",
+    "/products/rivelle-notched-denim-cutoffs-white/right.webp"
   ],
   "stock": 500,
   "unitCostUsd": 24.56,
@@ -29536,7 +29536,7 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "Ro1"
 },
 {
-  "slug": "renova-notched-denim-cutoffs-black",
+  "slug": "rivelle-notched-denim-cutoffs-black",
   "name": "Rivelle Notched Denim Cutoffs — Black",
   "category": "Shorts",
   "vendor": "AMB BOUTIQUE",
@@ -29561,10 +29561,10 @@ const allGeneratedProducts: Product[] = [
   "materials": "Refer to the garment care label for fiber content.",
   "care": "Follow the garment or product care label.",
   "images": [
-    "/products/renova-notched-denim-cutoffs-black/front.webp",
-    "/products/renova-notched-denim-cutoffs-black/back.webp",
-    "/products/renova-notched-denim-cutoffs-black/left.webp",
-    "/products/renova-notched-denim-cutoffs-black/right.webp"
+    "/products/rivelle-notched-denim-cutoffs-black/front.webp",
+    "/products/rivelle-notched-denim-cutoffs-black/back.webp",
+    "/products/rivelle-notched-denim-cutoffs-black/left.webp",
+    "/products/rivelle-notched-denim-cutoffs-black/right.webp"
   ],
   "stock": 500,
   "unitCostUsd": 24.62,
@@ -52918,7 +52918,7 @@ export const approvedNewProductSlugs = new Set<string>([
   "beloria-swirl-print-maxi-dress-ink-sweep",
   "beloria-swirl-print-maxi-dress-pink-dot",
   "beloria-swirl-print-maxi-dress-monochrome-geometric",
-  "renova-notched-denim-cutoffs-black",
+  "rivelle-notched-denim-cutoffs-black",
   "rovella-cuffed-denim-shorts-dark-wash",
   "rovella-cuffed-denim-shorts-medium-wash",
   "rovella-cuffed-denim-shorts-black",
@@ -52932,7 +52932,7 @@ export const approvedNewProductSlugs = new Set<string>([
   "beloria-swirl-print-maxi-dress-ochre-mosaic",
   "beloria-swirl-print-maxi-dress-floral-spray",
   "danora-distressed-denim-cutoffs-light-wash",
-  "renova-notched-denim-cutoffs-white",
+  "rivelle-notched-denim-cutoffs-white",
 
   "mareselle-fringe-crochet-maxi-dress-buttercream",
   "orvella-knotted-halter-maxi-dress-black",
@@ -52941,9 +52941,9 @@ export const approvedNewProductSlugs = new Set<string>([
   "beloria-daisy-print-maxi-dress-black-white",
   "vionelle-trimmed-velvet-midi-dress-black",
   "vilora-ribbed-camisole-four-pack-multi",
-  "renova-notched-denim-cutoffs-hot-pink",
-  "renova-notched-denim-cutoffs-lemon",
-  "renova-notched-denim-cutoffs-aqua",
+  "rivelle-notched-denim-cutoffs-hot-pink",
+  "rivelle-notched-denim-cutoffs-lemon",
+  "rivelle-notched-denim-cutoffs-aqua",
 
   "mareselle-fringe-crochet-maxi-dress-orange",
   "vionelle-trimmed-velvet-midi-dress-burgundy",

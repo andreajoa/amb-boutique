@@ -7,6 +7,7 @@ import { storeManagerSyncToken } from "./store-manager-auth";
 import { products } from "./data";
 import { findPaidStripeSessionsForEmail, restoreCompletedJourneyFromStripe, stripeSessionMatchesReference } from "./order-restore";
 import { trackingEventTime } from "./tracking-time";
+import { currentProductSlug } from "./product-slug-aliases";
 
 export type AmbTrackingEvent = {
   eventDesc: string;
@@ -512,7 +513,7 @@ async function purchasedItemsFor(sessionId: string, email: string): Promise<AmbP
     if (!value || typeof value !== "object" || Array.isArray(value)) return [];
     const item = value as Record<string, unknown>;
     const slug = typeof item.slug === "string" ? item.slug : "";
-    const catalogueProduct = products.find((product) => product.slug === slug);
+    const catalogueProduct = products.find((product) => product.slug === currentProductSlug(slug));
     const rawImage = typeof item.image === "string" ? item.image : catalogueProduct?.images?.[0];
     const image = rawImage && ((rawImage.startsWith("/") && !rawImage.startsWith("//")) || rawImage.startsWith("https://")) ? rawImage : null;
     const quantity = Number(item.quantity);
