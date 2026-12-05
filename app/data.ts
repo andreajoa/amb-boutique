@@ -129,23 +129,25 @@ type CategoryPage = {
   slug: string;
   name: Product["category"];
   title: string;
+  /** Título de busca (cauda longa); o layout soma " | AMB BOUTIQUE". */
+  metaTitle: string;
   description: string;
   subcategory?: string;
 };
 
 export const categoryPages: CategoryPage[] = [
-  { slug: "dresses", name: "Dresses", title: "Women’s Dresses", description: "Shop women’s mini, midi, maxi and occasion dresses selected for weddings, dinners, vacations and effortless everyday dressing." },
-  { slug: "tops-blouses", name: "Tops", title: "Women’s Tops & Blouses", description: "Shop women’s tops and blouses, from polished shirts and refined tanks to easy layers designed for workdays, weekends and evenings out." },
-  { slug: "sets", name: "Sets", title: "Women’s Matching Sets", description: "Shop coordinated women’s two-piece sets designed for effortless styling, versatile separates and polished warm-weather dressing." },
-  { slug: "rompers-playsuits", name: "Playsuits", title: "Women’s Rompers & Playsuits", description: "Shop women’s rompers and playsuits with one-and-done silhouettes for warm days, vacations, weekends and polished casual plans." },
-  { slug: "skirts", name: "Skirts", title: "Women’s Skirts", description: "Shop women’s mini and midi skirts with flattering proportions, movement and modern styling for casual days, work and evening plans." },
-  { slug: "pants", name: "Pants", title: "Women’s Pants & Trousers", description: "Shop women’s tailored trousers and relaxed wide-leg pants for polished workwear, travel outfits and elevated everyday style." },
-  { slug: "shorts", name: "Shorts", title: "Women’s Shorts", description: "Shop women’s tailored and relaxed shorts for warm-weather outfits, vacations and elevated everyday dressing." },
-  { slug: "knitwear", name: "Knitwear", title: "Women’s Knitwear", description: "Shop women’s knitwear and light layers selected for softness, texture, comfort and repeat wear across seasons." },
-  { slug: "bags", name: "Bags", title: "Women’s Bags", description: "Shop women’s shoulder bags, totes and polished everyday bags selected to finish work, weekend and evening outfits." },
-  { slug: "shoes", name: "Shoes", title: "Women’s Shoes", description: "Shop women’s shoes including elegant heels, slingbacks and occasion styles selected to complete polished day-to-evening looks." },
-  { slug: "heels", name: "Shoes", subcategory: "Heels", title: "Women’s Heels", description: "Shop women’s heels including pumps, slingbacks, block heels and stilettos curated for weddings, dinners, work and evening occasions." },
-  { slug: "accessories", name: "Accessories", title: "Women’s Accessories", description: "Shop women’s accessories and finishing touches curated to make everyday, occasion and travel outfits feel complete." },
+  { slug: "dresses", name: "Dresses", title: "Women’s Dresses", metaTitle: "Women’s Dresses: Mini, Midi, Maxi & Occasion", description: "Shop women’s mini, midi, maxi and occasion dresses selected for weddings, dinners, vacations and effortless everyday dressing." },
+  { slug: "tops-blouses", name: "Tops", title: "Women’s Tops & Blouses", metaTitle: "Women’s Tops & Blouses: Tanks, Blouses & Jackets", description: "Shop women’s tops and blouses, from polished shirts and refined tanks to easy layers designed for workdays, weekends and evenings out." },
+  { slug: "sets", name: "Sets", title: "Women’s Matching Sets", metaTitle: "Women’s Matching Sets & Two-Piece Outfits", description: "Shop coordinated women’s two-piece sets designed for effortless styling, versatile separates and polished warm-weather dressing." },
+  { slug: "rompers-playsuits", name: "Playsuits", title: "Women’s Rompers & Playsuits", metaTitle: "Women’s Rompers, Playsuits & Jumpsuits", description: "Shop women’s rompers and playsuits with one-and-done silhouettes for warm days, vacations, weekends and polished casual plans." },
+  { slug: "skirts", name: "Skirts", title: "Women’s Skirts", metaTitle: "Women’s Skirts: Maxi, Midi, Satin & Denim", description: "Shop women’s maxi, midi and mini skirts in satin, gingham, layered mesh, knit and denim, styled for casual days, work and evening plans." },
+  { slug: "pants", name: "Pants", title: "Women’s Pants & Trousers", metaTitle: "Women’s Pants: Wide-Leg & Pleated Trousers", description: "Shop women’s tailored trousers and relaxed wide-leg pants for polished workwear, travel outfits and elevated everyday style." },
+  { slug: "shorts", name: "Shorts", title: "Women’s Shorts", metaTitle: "Women’s Shorts: Denim, Cutoffs & Bermuda", description: "Shop women’s denim shorts, raw-hem cutoffs and pleated Bermuda shorts for warm-weather outfits, vacations and elevated everyday dressing." },
+  { slug: "knitwear", name: "Knitwear", title: "Women’s Knitwear", metaTitle: "Women’s Knitwear: Cardigans & Sweaters", description: "Shop women’s knitwear and light layers selected for softness, texture, comfort and repeat wear across seasons." },
+  { slug: "bags", name: "Bags", title: "Women’s Bags", metaTitle: "Women’s Bags: Totes, Shoulder & Crossbody", description: "Shop women’s shoulder bags, totes and polished everyday bags selected to finish work, weekend and evening outfits." },
+  { slug: "shoes", name: "Shoes", title: "Women’s Shoes", metaTitle: "Women’s Shoes: Pumps, Slingbacks & Heels", description: "Shop women’s shoes including elegant heels, slingbacks and occasion styles selected to complete polished day-to-evening looks." },
+  { slug: "heels", name: "Shoes", subcategory: "Heels", title: "Women’s Heels", metaTitle: "Women’s Heels: Pumps, Slingbacks & Bow Heels", description: "Shop women’s heels including pumps, slingbacks, block heels and stilettos curated for weddings, dinners, work and evening occasions." },
+  { slug: "accessories", name: "Accessories", title: "Women’s Accessories", metaTitle: "Women’s Accessories: Necklaces, Belts & Scarves", description: "Shop women’s necklaces, earrings, rings, statement belts and scarves — finishing touches curated for everyday, occasion and travel outfits." },
 ];
 
 export const formatPrice = (value: number) =>

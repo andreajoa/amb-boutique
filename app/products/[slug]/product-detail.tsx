@@ -20,6 +20,7 @@ import { ProductReviews } from "../../product-reviews";
 import { PaymentMarks } from "../../payment-marks";
 import { markets } from "../../commerce";
 import { SaveButton } from "../../saved-items";
+import { productImageAlt } from "../../product-image-alt";
 
 const defaultSizes = ["2", "4", "6", "8", "10", "12"];
 const defaultColors = [
@@ -33,11 +34,14 @@ export default function ProductDetail({
   initialSize,
   initialHeelHeightCm,
   initialDeliveryWindows,
+  answers,
 }: {
   product: Product;
   initialSize?: string;
   initialHeelHeightCm?: number;
   initialDeliveryWindows?: ProductDeliveryWindows;
+  /** Perguntas e guias da peça, renderizados no servidor (SEO/GEO), antes do rodapé. */
+  answers?: React.ReactNode;
 }) {
   const isShoe = product.category === "Shoes";
   const colors = product.colors.map((value, index) => ({ name: product.colorNames?.[index] || defaultColors[index]?.name || `Color ${index + 1}`, value }));
@@ -158,7 +162,7 @@ export default function ProductDetail({
                 (/\/editorial\/bags\/products\/.+\/04\.webp$/i.test(directImage) && index === 3)
               ),
             );
-            return <button type="button" key={`${image || "gallery"}-${index}`} className={`gallery-image gallery-q${Math.min(4, index + 1)}${directImage ? " has-direct-image" : ""}${isBagInterior ? " is-bag-interior" : ""}`} style={image && !directImage ? getProductImageStyle(product, index) : undefined} aria-label={isBagInterior ? `Open ${product.name} inside view (${index + 1} of ${gallery.length})` : `Open ${product.name} image ${index + 1} of ${gallery.length}`} onClick={(event) => { lightboxReturnFocus.current = event.currentTarget; setActiveImage(index); }} data-track={`product-gallery:${product.slug}:${index + 1}`}>{directImage && <Image src={directImage} alt={isBagInterior ? `${product.name}, inside view` : `${product.name}, view ${index + 1}`} fill unoptimized={directImage.startsWith("/editorial/")} sizes={gallery.length === 5 && index === 4 ? "(max-width: 900px) 100vw, 66vw" : "(max-width: 560px) 88vw, (max-width: 900px) 100vw, 33vw"}/>}{isBagInterior && <em className="gallery-view-badge">Inside View</em>}<span aria-hidden="true">⌕</span></button>;
+            return <button type="button" key={`${image || "gallery"}-${index}`} className={`gallery-image gallery-q${Math.min(4, index + 1)}${directImage ? " has-direct-image" : ""}${isBagInterior ? " is-bag-interior" : ""}`} style={image && !directImage ? getProductImageStyle(product, index) : undefined} aria-label={isBagInterior ? `Open ${product.name} inside view (${index + 1} of ${gallery.length})` : `Open ${product.name} image ${index + 1} of ${gallery.length}`} onClick={(event) => { lightboxReturnFocus.current = event.currentTarget; setActiveImage(index); }} data-track={`product-gallery:${product.slug}:${index + 1}`}>{directImage && <Image src={directImage} alt={isBagInterior ? `${product.name}, inside view` : productImageAlt(product, directImage, index)} fill unoptimized={directImage.startsWith("/editorial/")} sizes={gallery.length === 5 && index === 4 ? "(max-width: 900px) 100vw, 66vw" : "(max-width: 560px) 88vw, (max-width: 900px) 100vw, 33vw"}/>}{isBagInterior && <em className="gallery-view-badge">Inside View</em>}<span aria-hidden="true">⌕</span></button>;
           })}
         </section>
 
@@ -313,6 +317,7 @@ export default function ProductDetail({
       {completeLook.length > 0 && <section className="section shell product-recommendations" data-reveal><div className="section-heading centered"><div><p>SELECTED FOR THIS LOOK</p><h2>Complete the Look</h2></div></div><div className="product-row">{completeLook.map((item) => <ProductCard key={item.slug} product={item} compact />)}</div></section>}
       <section className="product-campaign" data-reveal><div><p>THE AMB EDIT</p><h2>More to discover</h2><span>New silhouettes and finishing touches, curated for warm days and easy nights.</span><Link className="button light" href="/collections">Explore the Collection</Link></div></section>
       <section className="collection-explore shell product-explore" data-reveal><p>SHOP BY CATEGORY</p><h2>More to Explore</h2><div><Link href="/collections/dresses" className="category-one q1"><span>Dresses<small>Effortless silhouettes</small></span></Link><Link href="/collections/rompers-playsuits" className="category-one q3"><span>Playsuits<small>One-and-done style</small></span></Link><Link href="/collections/heels" className="category-one q2"><span>Heels<small>Polished finishing touch</small></span></Link></div></section>
+      {answers}
       <Footer />
     </main>
   );

@@ -23,6 +23,7 @@ import { useSavedItems } from "../saved-items";
 import { holidayFontClass } from "./fonts";
 import "./holiday-home.css";
 import "./holiday-product.css";
+import { productImageAlt } from "../product-image-alt";
 
 const defaultSizes = ["2", "4", "6", "8", "10", "12"];
 const fallbackColorNames = ["Ivory", "Black", "Camel"];
@@ -48,8 +49,10 @@ function Heart({ slug, name, category, className }: { slug: string; name: string
   </button>;
 }
 
-export default function HolidayProductDetail({ product, initialSize, initialHeelHeightCm, initialDeliveryWindows }: {
+export default function HolidayProductDetail({ product, initialSize, initialHeelHeightCm, initialDeliveryWindows, answers }: {
   product: Product; initialSize?: string; initialHeelHeightCm?: number; initialDeliveryWindows?: ProductDeliveryWindows;
+  /** Perguntas e guias da peça, renderizados no servidor (SEO/GEO), antes do rodapé. */
+  answers?: React.ReactNode;
 }) {
   const isShoe = product.category === "Shoes";
   const colors = product.colors.map((value, index) => ({ name: product.colorNames?.[index] || fallbackColorNames[index] || `Color ${index + 1}`, value }));
@@ -136,7 +139,7 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
 
   const media = (i: number, sizesAttr: string, priority = false) => {
     const direct = gallery[i] ? getDirectProductImage(product, i) : undefined;
-    if (direct) return <Image src={direct} alt={`${product.name}, view ${i + 1}`} fill sizes={sizesAttr} priority={priority} unoptimized={direct.startsWith("/editorial/")}/>;
+    if (direct) return <Image src={direct} alt={productImageAlt(product, direct, i)} fill sizes={sizesAttr} priority={priority} unoptimized={direct.startsWith("/editorial/")}/>;
     return <span className={`hw-pdp-sprite sheet-${product.sheet} q${product.quadrant}`} style={getProductImageStyle(product, i)} aria-hidden="true"/>;
   };
 
@@ -244,6 +247,7 @@ export default function HolidayProductDetail({ product, initialSize, initialHeel
       <span>{product.name}{price > 0 && ` · ${formatMoney(price)}`}</span>
       <button className="hw-btn hw-btn-ink" type="button" onClick={add} disabled={unavailable} tabIndex={stickyOn ? 0 : -1}>{deliveryRestricted ? "U.S. delivery only" : allSoldOut ? "Sold Out" : size ? "Add to bag" : "Choose size"}</button>
     </div>
+    {answers}
     <Footer />
   </main>;
 }
