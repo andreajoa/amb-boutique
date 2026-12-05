@@ -17,6 +17,9 @@ import HolidayProductDetail from "../../holiday-window/holiday-product";
 import { holidayWindowActive } from "../../holiday/window";
 import { CatalogSeed } from "../../store-provider";
 import { getProductPageSeed } from "../../store-catalog";
+import Link from "next/link";
+import { merchantId } from "../../merchant-id";
+import { productFaqs, productGuides, productMetaDescription, productTitle } from "./product-seo";
 import type { Metadata } from "next";
 
 // 10 min: a página de fim de ano troca sozinha pela atual em 02/01/2027 sem novo deploy.
@@ -33,11 +36,12 @@ export async function productMetadata({ params }: Pick<ProductPageProps, "params
   const product = products.find((item) => item.slug === slug);
   if (!product || product.shipsToUsOnly && market !== "US") return {};
 
-  const description = product.description || `${product.name} by AMB BOUTIQUE. Shop contemporary women’s ${product.category.toLowerCase()} with tracked delivery to the US, Canada, UK, Australia and New Zealand.`;
+  // Única por cor e por país (as cores da mesma peça repetiam o mesmo texto).
+  const description = productMetaDescription(product, market);
   const socialImage = getMerchantImage(product) || "/images/product-gallery.webp";
 
   return {
-    title: product.name,
+    title: productTitle(product),
     description,
     alternates: product.shipsToUsOnly
       ? { canonical: `${siteUrl}/products/${product.slug}` }
@@ -89,39 +93,84 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
   const initialDeliveryWindows = await getProductDeliveryWindows(product.slug);
   const usResolvedDelivery = resolveCustomerDeliveryWindow("US", initialDeliveryWindows?.US);
 
-  const productJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "@id": `${pageUrl}#product`,
-    url: pageUrl,
+  const usShipping = (priceUsd: number) => offerShippingDetails(
+    priceUsd,
+    product.weightOz || 12,
+    !preparationNotice ? { min: usResolvedDelivery.transitMin, max: usResolvedDelivery.transitMax } : undefined,
+    market,
+  ).filter((details) => !product.shipsToUsOnly || details.shippingDestination.addressCountry === "US");
+  const offerFor = (priceUsd: number, inStock: boolean, url: string) => ({
+    "@type": "Offer",
+    url,
+    // Na loja do país, o preço na moeda local é o mesmo que o checkout cobra (convertFromUsd).
+    priceCurrency: markets[market].currency,
+    price: convertFromUsd(priceUsd, market).toFixed(2),
+    availability: inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+    itemCondition: "https://schema.org/NewCondition",
+    eligibleRegion: product.shipsToUsOnly ? ["US"] : servedIsoCountries,
+    seller: { "@id": `${siteUrl}/#store` },
+    hasMerchantReturnPolicy: merchantReturnPolicy,
+    shippingDetails: usShipping(priceUsd),
+  });
+  const description = product.description || `${product.name}, a contemporary women’s ${product.category.toLowerCase()} style curated by AMB BOUTIQUE.`;
+  const sharedFields = {
     name: product.name,
-    description: product.description || `${product.name}, a contemporary women’s ${product.category.toLowerCase()} style curated by AMB BOUTIQUE.`,
-    sku: `AMB-${product.slug.toUpperCase()}`,
+    description: [description, product.materials ? `Materials: ${product.materials}` : "", product.care ? `Care: ${product.care}` : ""].filter(Boolean).join(" "),
     brand: { "@type": "Brand", name: product.vendor || "AMB BOUTIQUE" },
     category: `Women’s ${product.category}`,
     image: productImages,
     ...(product.colorNames?.length ? { color: product.colorNames.join(", ") } : {}),
     ...(product.materials ? { material: product.materials } : {}),
-    ...(query.size ? { size: query.size } : {}),
     audience: { "@type": "PeopleAudience", suggestedGender: "female", suggestedMinAge: 18 },
-    offers: selectedPrice > 0 ? {
-      "@type": "Offer",
-      url: pageUrl,
-      // Na loja do país, o preço na moeda local é o mesmo que o checkout cobra (convertFromUsd).
-      priceCurrency: markets[market].currency,
-      price: convertFromUsd(selectedPrice, market).toFixed(2),
-      availability: activeStock === 0 ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
-      itemCondition: "https://schema.org/NewCondition",
-      eligibleRegion: product.shipsToUsOnly ? ["US"] : servedIsoCountries,
-      seller: { "@id": `${siteUrl}/#store` },
-      hasMerchantReturnPolicy: merchantReturnPolicy,
-      shippingDetails: offerShippingDetails(
-        selectedPrice,
-        product.weightOz || 12,
-        !preparationNotice ? { min: usResolvedDelivery.transitMin, max: usResolvedDelivery.transitMax } : undefined,
-        market,
-      ).filter((details) => !product.shipsToUsOnly || details.shippingDestination.addressCountry === "US"),
-    } : undefined,
+  };
+  // Variantes por tamanho (Google lê ProductGroup + hasVariant): mesmo grupo e mesmos links ?size= do feed.
+  const sizeVariants = !product.shoeVariants?.length && (product.sizes?.length || 0) > 1
+    ? (product.sizes || []).flatMap((size) => {
+      let price = 0;
+      try { price = productPrice(product, size); } catch { return []; }
+      if (!(price > 0)) return [];
+      const url = `${pageUrl}?size=${encodeURIComponent(size)}`;
+      return [{
+        "@type": "Product",
+        "@id": `${url}#variant`,
+        name: `${product.name} — Size ${size}`,
+        sku: `AMB-${product.slug.toUpperCase()}-${size.toUpperCase().replace(/[^A-Z0-9]+/g, "")}`,
+        size,
+        image: productImages[0],
+        ...(product.colorNames?.length ? { color: product.colorNames.join(", ") } : {}),
+        offers: offerFor(price, stockForSize({ slug: product.slug, stock: product.stock }, size) !== 0, url),
+      }];
+    })
+    : [];
+  // Peça esgotada sem preço não ganha schema de produto (Offer sem preço dá erro no Search Console).
+  const productJsonLd = selectedPrice > 0 ? sizeVariants.length > 1 ? {
+    "@context": "https://schema.org",
+    "@type": "ProductGroup",
+    "@id": `${pageUrl}#product`,
+    url: pageUrl,
+    ...sharedFields,
+    productGroupID: market === "US" ? merchantId(`amb-${product.slug}-group`) : product.slug.slice(0, 50),
+    variesBy: ["https://schema.org/size"],
+    hasVariant: sizeVariants,
+  } : {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${pageUrl}#product`,
+    url: pageUrl,
+    ...sharedFields,
+    sku: `AMB-${product.slug.toUpperCase()}`,
+    ...(query.size ? { size: query.size } : {}),
+    offers: offerFor(selectedPrice, activeStock !== 0, pageUrl),
+  } : undefined;
+
+  const marketDelivery = resolveCustomerDeliveryWindow(market, initialDeliveryWindows?.[market]);
+  const faqs = productFaqs(product, market, marketDelivery, preparationNotice, selectedPrice > 0 ? selectedPrice : product.price);
+  const relatedGuides = productGuides(product, market);
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
+    mainEntity: faqs.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })),
   };
 
   const categoryPage = categoryPages.find((page) => page.name === product.category && page.subcategory === product.subcategory)
@@ -136,8 +185,26 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
     ],
   };
 
+  const answers = (
+      <section className="product-answers shell" aria-labelledby="product-answers-title">
+        <div className="product-answers-faq">
+          <h2 id="product-answers-title">Questions about the {product.name}</h2>
+          {faqs.map((faq) => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
+          <p className="product-answers-links"><Link href="/size-guide">Size guide</Link> · <Link href="/shipping">Shipping</Link> · <Link href="/returns">Returns</Link></p>
+        </div>
+        <nav className="product-answers-guides" aria-label="Style guides for this piece">
+          <h2>Style it</h2>
+          <ul>
+            {relatedGuides.map((guide) => <li key={guide.slug}><Link href={localizedPath(`/guides/${guide.slug}`, market)}><span>{guide.eyebrow}</span><strong>{guide.title}</strong></Link></li>)}
+            <li><Link href={localizedPath(`/collections${categoryPage ? `/${categoryPage.slug}` : ""}`, market)}><span>SHOP THE EDIT</span><strong>More {categoryPage?.title || `women’s ${product.category.toLowerCase()}`}</strong></Link></li>
+          </ul>
+        </nav>
+      </section>
+  );
+
   return <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}/>
+    {productJsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}/>}
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}/>
     <CatalogSeed products={getProductPageSeed(product.slug)}>
     {holidayWindowActive() ? <HolidayProductDetail
@@ -145,11 +212,13 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
       initialSize={query.size}
       initialHeelHeightCm={initialHeelHeightCm}
       initialDeliveryWindows={initialDeliveryWindows}
+      answers={answers}
     /> : <ProductDetail
       product={product}
       initialSize={query.size}
       initialHeelHeightCm={initialHeelHeightCm}
       initialDeliveryWindows={initialDeliveryWindows}
+      answers={answers}
     />}
     </CatalogSeed>
   </>;

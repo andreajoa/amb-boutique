@@ -1,17 +1,11 @@
 import { NextResponse } from "next/server";
 import { products } from "../../../data";
 import { productPrice } from "../../../product-pricing";
-import { createHash } from "node:crypto";
 import { SITE_URL } from "../../../site";
 import { getGoogleProductCategory, merchantImageOverrides } from "../../../merchant";
 import { merchantShippingXml } from "../../../merchant-feed";
+import { merchantId } from "../../../merchant-id";
 
-/** O Merchant recusa id/item_group_id com mais de 50 caracteres (133 peças caíam por isso).
- * Ids até 50 ficam iguais (não perdem a aprovação); os longos viram prefixo + hash estável e único. */
-function merchantId(raw: string) {
-  if (raw.length <= 50) return raw;
-  return `${raw.slice(0, 41).replace(/-+$/, "")}-${createHash("sha1").update(raw).digest("hex").slice(0, 8)}`;
-}
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
