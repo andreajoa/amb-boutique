@@ -1105,16 +1105,16 @@
       "sourceProductId": "1005012574020961",
       "sourceColor": "Brown-2",
       "interiorSource": "https://video.aliexpress-media.com/play/5000575082670.mp4",
-      "variantReference": "https://ae01.alicdn.com/kf/A145bac910c174cb195f3343af035b675J.jpg",
+      "variantReference": "https://ae01.alicdn.com/kf/A75b6a8b25dbe4e1eb9acb2c00979da01h.jpg",
       "interiorIllustrated": true,
       "assets": {
-        "front": "44f25db211c228ce3bb6b19020b20d87cc6580ba8ddfb0c87c38d0089356d68c",
-        "back": "b03c421b624953d865533fd3384c601a677c967971616b3ab2ca917625b77fdc",
-        "left": "da3efc81c0cca751814f8222877fdac7aa2455e7d366e450bb9925b28fc13e12",
-        "right": "70873f712e8789a6bb26bcac4bac5720167ca2603bc6810b75b7d7f496eaacab",
-        "inside": "4af140b2dc92f4571f98f6d86b03342c607d84ec736eafcb9c5159f2b2684a06"
+        "front": "97b526a43d27f626b186c6584a31d6c4a48c62527d9f90ef249e387d0f14279b",
+        "back": "b8e91b3e5e4f9cb12f297d81daa2cb8732cba105fc4b61069d10acca3dc27dea",
+        "left": "25aa3f5953b2ac0f150250b548d9d8f894857bcba070856b92b59dda5bbd39b5",
+        "right": "c1a847fd551e42fd715538db5d33a7a2077f13117076e51cc077eac4314cd940",
+        "inside": "c675847268abcd0629cf987f2566406620211e81cc497260fcf9a596e09dd2a6"
       },
-      "fingerprint": "2201574d87ba39817b366b9f1158c826af28f9bd6d7646619f36d54d52fb6f73"
+      "fingerprint": "b44be1f4dbf53a451ad9f676aeed3518a7689d01e9c0ba06b2863ac9dff88f46"
     },
     "veyra-top-handle-tote-taupe-gray": {
       "reviewedAt": "2026-12-04T23:43:57.971Z",
@@ -1693,6 +1693,749 @@
         "inside": "7de15d836efdd4a20504789d1babcf1f270b6dab76f6d43ba065ebd8f13042d6"
       },
       "fingerprint": "626f6012d04af875e6907d9d1147a8d46880f3f62fce1a7cf6e01af95cc85a39"
+    },
+    "solene-woven-slingback": {
+      "reviewedAt": "2026-12-05T12:36:26.577Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S655d62ab31404631807ff432090cb079c.jpg",
+      "sourceColor": "Cream Ivory",
+      "heelHeightCm": null,
+      "assets": {
+        "front": "e52e89a634f159abbc3b5fddd88d2a83fd994294d203bb92a3bbbe23fa1cd92d",
+        "back": "bd2ef85e97600d136050666471aac69f9fdcb6fe6f20a517b5c4c765f6e52f6c",
+        "left": "7ba35ea82e64a235da66a7f3f7c20219922194b9363e4d9df87b16b82e06f1c4",
+        "right": "9bf9bfc512cdf5941d1d61007bec668268f99f7e3a383bec9f090e4313100ee5"
+      },
+      "fingerprint": "4dd37eccf725ca24a8a53ade69634b74701ae2ebfe6deb6a93da50d941b3c9d9"
+    },
+    "valentina-crystal-sandal": {
+      "reviewedAt": "2026-12-05T12:36:27.687Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Se0fc50cec9e54028a07e74806cf0489dw.jpg",
+      "sourceColor": "Red",
+      "heelHeightCm": null,
+      "assets": {
+        "front": "190b9453792b666ed7d6563ca793ba71f1551f9cb13a3e2ee596bde4fa777635",
+        "back": "0268f88b5c32b96c0db8a3b4d7fceb8930fc7286e4e13c799ef9d07c179a6a99",
+        "left": "4929b3ace899cca45a90f269423c81faae8d42a1b2805fe0f13706c29c4fa1d1",
+        "right": "74b39c982bffd37386dd3a06b109f42e6c1feb58b9f2fc08b7b1889190244a6c"
+      },
+      "fingerprint": "a8fda690433c9421e7cb1715582060f1932fdf5901c0927383bbe521c2a45d27"
+    },
+    "luna-crystal-sandal": {
+      "reviewedAt": "2026-12-05T12:36:29.059Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S7cfe0e8d352c4c0ba57b2110eb7b4a40z.jpg",
+      "sourceColor": "Beige",
+      "heelHeightCm": null,
+      "assets": {
+        "front": "25f32000862a1ab1fcf207ff4a4ce731cea39f6cba06ac8afd0ba5372caf486d",
+        "back": "d199d1e369bb571a7b667568405865d62a19f7633c4b6a9fc7eb28da764a069c",
+        "left": "0a0c86cdd5c290892b000d9de31faaef3fe5761c507705156efe7f755e426735",
+        "right": "9bfedb3e84dfad49825042221ed59ca998ebebca9ee02b818cd5c30f84ce633f"
+      },
+      "fingerprint": "e460e3e0e947801fb4fef58ebcf891dab032410a842bdae8f74762a62406bdec"
+    },
+    "noir-crystal-sandal": {
+      "reviewedAt": "2026-12-05T12:36:30.121Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S98bdb61f48674ad7aa8f1a06dc84ef403.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": null,
+      "assets": {
+        "front": "d486a867753f02b3a0a08eab1733aef080e352f5b321a5c3d6395d1ee087f0ef",
+        "back": "216f079496a821e262c8432427382501655b06a4d23c77dd8c64ac5cf4d5500f",
+        "left": "3ab8fa557700b3f587c343c71d77f76f78abf5b77a506d54bf423a38d2f3d606",
+        "right": "335b662a1120e8b6b7a31730e7a763d526c3edf004d34458650785a0d5da3d0a"
+      },
+      "fingerprint": "e78a7e5f0633c7529fcc985416d700b42b141f095564f3101893a3da555f4785"
+    },
+    "elodie-crystal-slingback": {
+      "reviewedAt": "2026-12-05T12:36:31.258Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S76577406bf604e7d9e3fe54dc5713b3eZ.jpg",
+      "sourceColor": "Champagne",
+      "heelHeightCm": null,
+      "assets": {
+        "front": "36fc680f9809b8b82517a2083e7b52539b6ae31462452e27e47c8dcceab80d45",
+        "back": "e38e36ea6ac15acfd283b98513835361a4dee8e6aa13d04c1a866fdd33d2e7eb",
+        "left": "3eb28f15a76c2a0e1554b960cbe0e972147f4de7887b13e1f283b610a2137691",
+        "right": "cf50570ef3d6bab00fb00b5abf122bb13077d471cc0a77d6de4fa83c9459297c"
+      },
+      "fingerprint": "b00bbebfe504ee248740ef4a0e83c86f9a3b9c133e947cfbd5edc8d6ea2095ce"
+    },
+    "monaco-buckle-slingback": {
+      "reviewedAt": "2026-12-05T12:36:32.653Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S1fbeb0fa6d6c463facd3d85f6a2f7c60g.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "4580583c531fb7de3a590c839714a0a3a5beb7e0b548cd72a0b3c6fea1dbc3ec",
+        "back": "b87b05a105e2dc008b986c4c728dc19fe5ca2750d1198322688fd681fea3a60f",
+        "left": "de875cce8cb363bdf13f43fb2cccc1f438d31f32c1cc381abe223fbaaf05a4b8",
+        "right": "9fc203a9655370814a2aba66ec427c9b861803461670b8cfd00437fd6eafa194"
+      },
+      "fingerprint": "32281e89a034c911720b6fbfd7dc46042709350f54cd15de1ea9674c905b93e2"
+    },
+    "bianca-buckle-slingback": {
+      "reviewedAt": "2026-12-05T12:36:33.912Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sbba85139abfd4a5488e35d4e8dbb5184S.jpg",
+      "sourceColor": "White",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "52e65fbbf75db4af42675ad28cc6f7fe32e6a693c0245b8c5e3da11523b11143",
+        "back": "fc4888ad04c950177d280cb3b7562291003089611327f1134662cd464b205798",
+        "left": "77ae3690e321714495332b42c0b0d9781ef987ff81b4f783c4fa43c1dd796599",
+        "right": "08208917102b6f65e0d6a1073289e22b736ef76a11007d84af9d623283fe905c"
+      },
+      "fingerprint": "bdc4d34a5635b9c8a2ab51b0d14cdd243f702930d552f8ff61321ea0de977d6e"
+    },
+    "celeste-buckle-slingback": {
+      "reviewedAt": "2026-12-05T12:36:34.894Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S774f31f49ca144e78e6082ca897f25e1F.jpg",
+      "sourceColor": "Champagne",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "1ea90da770dffe64fa784bce504c7aa2a1c1278f8c393a9d31db78267a33aa6c",
+        "back": "bb7a08e8100af486134e3f7f0dce77471c4a8a4fc8351e7e6ad0399e7ef52881",
+        "left": "8ff01b91499516d9e9a7054a175fd40b127d41d212667c4836cbee58d12126cc",
+        "right": "d3c5194457c6cb4c213ad23bf5935147db9161e682472a6e4fb4cf80be97ebec"
+      },
+      "fingerprint": "172f4ac84af21646299404cb0999b49124065c2231646c8f7f4e38e175de5117"
+    },
+    "mosaic-buckle-pump": {
+      "reviewedAt": "2026-12-05T12:36:36.022Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sb3820bcec3104f4581db65b8ec02faf4B.jpg",
+      "sourceColor": "Metallic Mix",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "ab5d8dc3715fb41479ddfa710970c5f74fef8fd21253693f3b2c9510fddd4fd2",
+        "back": "0b5933776a53fd0356b1ed34cb007459eb31b06dbd0b8dd6e75072e0697d7af1",
+        "left": "7f72cde071fc2f931de4e2471fa0430a1998770778028fb943239d8691244dd5",
+        "right": "95b4b8ffd1c89252d7cf0c21a8edbc5c3e3a7d621b656e0f469ce75cd637a274"
+      },
+      "fingerprint": "a2b6a6f56067d9f511117e63eff337910c04226994ccdb90d357048d566b4275"
+    },
+    "sable-buckle-pump": {
+      "reviewedAt": "2026-12-05T12:36:37.004Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S800b3f6eb2394d099dc78afc4c43ecaaB.jpg",
+      "sourceColor": "Beige",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "0ccd5bbbd9001532a731c5f75c6b3a388dcb37cf109a60a2c69c0434c01d646a",
+        "back": "4c9408facee73114db0312f0c16235136c812cdc1660dfc51ea41683005915ef",
+        "left": "d23ea0fa6afc46f55c0d63867d388d22e9196f490a764bbd9defb1b758a4fbff",
+        "right": "e457a0c42ae204cbaf9c6a318610b34e679a2f2997cdad20ac2f360064d9ff6d"
+      },
+      "fingerprint": "882c11694ed307404a180d348a8b10254a9af897dbe5a6194fd218e32003ad20"
+    },
+    "onyx-buckle-pump": {
+      "reviewedAt": "2026-12-05T12:36:37.981Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sd67d5605437e42508835c41803929a83e.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "e737f5cca1dc2fe6f8d686d297f3e3377b456a0768510f205674cb07ce045c2b",
+        "back": "b3faad47fe11f64b63f04c8e9d460f4261ce664a4f309e9c5c4321d79fe3aec0",
+        "left": "dcbb601777539ccc1683758c2eee06709ecb1ae5f91acab8494735b3d3f69f72",
+        "right": "d8445531c955b8a7e530011c2c0042ba163b979783a67ad844f363efdfd267b1"
+      },
+      "fingerprint": "84cd695c3fc1d5b3c053eb37df01233ffd8b25e29406e3e727bf7d2ed99861fc"
+    },
+    "rouge-buckle-pump": {
+      "reviewedAt": "2026-12-05T12:36:38.998Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S9d03454c183b42dda66bd7ae3285d8c8u.jpg",
+      "sourceColor": "Red",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "5e02ca87c7c2809268dd0dd0ff7cc6c32fd823c77dd6bf4ac942cbb9296f5ec8",
+        "back": "2824537501b1293cf0c944ad4168acd2464e6fb6c77ef1303f56db2c416ec854",
+        "left": "dc49af36908065e1f8be6b03fb125a77b4aa74c2f06fb20c14f11503a9c97923",
+        "right": "83776d417fe63527ff03cfdbfc47430b95e776e8f7d5f344568fc4c94868b71e"
+      },
+      "fingerprint": "e314f1e4bed70867be4d656c60e98c0402cdf5968976bf2deb790b64468f050d"
+    },
+    "cognac-buckle-pump": {
+      "reviewedAt": "2026-12-05T12:36:40.038Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sf2170425fdbe4c269e02bbcc0d58bbe4w.jpg",
+      "sourceColor": "Cognac",
+      "heelHeightCm": 9,
+      "assets": {
+        "front": "0090316711a796fc2f6844de58c6e84662e04be7e6c82f296ac84ced98bb0103",
+        "back": "914185652bc067417456cc924e3495c62ba29a67e1c282ab5fdf399f4d8b4a05",
+        "left": "6d7c5b30d39b7b10e1e0dd111461365226e851cc485886b3b9e914dafba8f6b2",
+        "right": "1d08010062db5f1014b2854ab6be4a96ce5291ce6798faab506216ef850454d6"
+      },
+      "fingerprint": "1232ba6c9bc698ee9ee8bee2ab3eedd58b7a001fa539d57f2fc915fefb4cc193"
+    },
+    "aurelia-patent-slingback": {
+      "reviewedAt": "2026-12-05T12:36:41.021Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sc300939d3fb54bb180e9f3193819285ce.jpg",
+      "sourceColor": "Nude",
+      "heelHeightCm": 6,
+      "assets": {
+        "front": "93ad7c05a14c7826c190f4c33628d902b5f50d824efe86476b5bae5ee3724c50",
+        "back": "0940969194daf6250753ae5fdb5582aec2c4da2ee0ff2857deb764d3175775ee",
+        "left": "70ee95694bc56e544b5faddc530eeaf62c597bd977506994205352c432c5c64d",
+        "right": "bcf55f5749f10059793967048ba12ccdd7988a4d1df16b9eb847193d129383cb"
+      },
+      "fingerprint": "6e7307b8a4d88766481d0696ca5b33948354a9424f5ae65a4209aa58e619a072"
+    },
+    "aurelia-patent-slingback-8cm": {
+      "reviewedAt": "2026-12-05T12:36:41.962Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sc300939d3fb54bb180e9f3193819285ce.jpg",
+      "sourceColor": "Nude",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "21693e505850e217a73194e0afbdca3a5c47fc2faf5cbb7b960fec29e6b966d0",
+        "back": "b58355e0602b89090c266644db58c7a2fa4cb70919bf4dac7562a2a8a695e259",
+        "left": "f8a660b7deffe2e5c1d324ae1c9b87aedfe054125d2bf15235514da5b11e6f65",
+        "right": "1b87d7a5b69414005e6b182829c00c049d585c5739d03f3577ee0a36fb38ab5c"
+      },
+      "fingerprint": "ddf140c4ba253e0896c54583532b31c3cc792856e298ab4e3a2c02034e894353"
+    },
+    "aurelia-patent-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:36:42.876Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sc300939d3fb54bb180e9f3193819285ce.jpg",
+      "sourceColor": "Nude",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "af704ef9a56efae62a159233187d5612dd9e40033517fe30bd229a2a2c4750c7",
+        "back": "09246b300c3fee43b2f8a8c9fdc83c42b841ceff4258790b976825d99f67b253",
+        "left": "a7fddf9f9d09eab340deeb11f2066afc0bd7c6ec85b9c99680d9dc2bdd0495a1",
+        "right": "e9167ccceef835055e6250e5614d7a3c80b5c3e20b76c9afb9f78050a1672036"
+      },
+      "fingerprint": "fd8b25d200e449d2993a26fc901b3f07d21ac5ea9b73ee229a8de63a7b2cbec1"
+    },
+    "aurelia-patent-slingback-12cm": {
+      "reviewedAt": "2026-12-05T12:36:44.172Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sc300939d3fb54bb180e9f3193819285ce.jpg",
+      "sourceColor": "Nude",
+      "heelHeightCm": 12,
+      "assets": {
+        "front": "73cf6ac8f6a6fd31617a24fdb99fb726663ffef3e04a1f373ebce906f380ebfc",
+        "back": "65978379429f0267ccaae2494b9a1fa11a837e96b85df77452e7d22213bc6b44",
+        "left": "9be1d0ddc79f9797eb02e701d675fac81aff62f33a92f452bd254b919264a106",
+        "right": "0112d5e023ba92629d7e69dc2e18cdf78f759105db7a326100f146cccf234100"
+      },
+      "fingerprint": "650693c0fb399e0e477eaca8bd3ea18a45146f79ef7e0ba537b930a07fbba0dc"
+    },
+    "rouge-patent-slingback": {
+      "reviewedAt": "2026-12-05T12:36:45.106Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S039ea985e44449638e96f3091f6c1e38t.jpg",
+      "sourceColor": "Laser Red",
+      "heelHeightCm": 6,
+      "assets": {
+        "front": "255fc3379cfc97d7e1fd16f7cb17d0a82ce73209c4d270851aacc1eaf5075d97",
+        "back": "12904cb5cd0ec88e3b71451676db9b2964572cb1fa964498dce194677ed0b9fc",
+        "left": "f519eaaf3596634eb03a86667d3a979f604aa6deea94e9dbe984ae629d1dc02f",
+        "right": "1e50af20475c2fa607f76c9370a965a071bde60bbe93b85244c3bb7a424741ea"
+      },
+      "fingerprint": "30531fbeb1a50cfee3fd7c079f4b93ff43b76a21075bbebb34a329920c18e839"
+    },
+    "rouge-patent-slingback-8cm": {
+      "reviewedAt": "2026-12-05T12:36:46.487Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S039ea985e44449638e96f3091f6c1e38t.jpg",
+      "sourceColor": "Laser Red",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "6e5e69b03472477f055f0c6bd13786da7dd18f3c2b323c134bcf69ee28978a10",
+        "back": "e24a799de1a01f732a776bccaa978ec424dbfb60ac12b7d2243eeb425d681498",
+        "left": "33d04121701b66a96255b70d80fead40ebb9b24ffde6f401e23f05b109b6eb53",
+        "right": "07ec6c485ea629006ead6468ba20c9a1c5148d23eb4b7757320ae19957946e05"
+      },
+      "fingerprint": "257eec7d9fcd282278c9cda4224529250a675f3e98633a6a52a0a74b99c378dd"
+    },
+    "rouge-patent-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:36:47.814Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S039ea985e44449638e96f3091f6c1e38t.jpg",
+      "sourceColor": "Laser Red",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "c34666cc1c6d3017648e64f1d6ab5b512af8ca99233e9d5f95b2a51ebf0e5931",
+        "back": "c96e03c656c2195d9f95f0f89fc5e6212a856a334739290c663c74ec94bc3bd6",
+        "left": "65c2f02a7f160608b776d48a8eb28152c1039a4c385f6842821090df77178689",
+        "right": "e4c51dd25a231f92075e4d04686fd5d6ac55d6d3598d9916dd9b6725466ddab3"
+      },
+      "fingerprint": "f6df67b6a4b5919239d3810ebd804b10df17362640b52b5a68a2ee8e5e3f1240"
+    },
+    "rouge-patent-slingback-12cm": {
+      "reviewedAt": "2026-12-05T12:36:48.791Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S039ea985e44449638e96f3091f6c1e38t.jpg",
+      "sourceColor": "Laser Red",
+      "heelHeightCm": 12,
+      "assets": {
+        "front": "f8496b70c758ed5222a400e9fdb04ff14aa023f887583bc8e2c0e96170fc794f",
+        "back": "c3f6039c48dc7f735517852340a945791e6ecddad1b18c67eed648f09cd82fb3",
+        "left": "fa5848d8b8206cf1c58fdcfbccb970a901d68288f730697fa5218520a3ad203a",
+        "right": "5d698bfcd65989add8619404aa0c7b34c34d009286a1be082c4b2961de9700a8"
+      },
+      "fingerprint": "2140f4354f401f810d4ab62c9065f53d9be3e65727f42514c7655abd8b313cd4"
+    },
+    "onyx-patent-slingback": {
+      "reviewedAt": "2026-12-05T12:36:50.324Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S8380cd7d53244deb99ac5d0856f1137bV.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 6,
+      "assets": {
+        "front": "6d5d77a7b6e5fbb3b5e02add80e5ef252ff5982bcddd7245ce9bb1d7ce810f39",
+        "back": "893f07c5a7368d9bdc88dcd100cff10948e1b6cacd9405f2fb61d180c1680f63",
+        "left": "8270022be1112653087049bd49802b90398aff64c6e8d397330f28ef020c3b73",
+        "right": "c9c73a88184795a10d5551410a55fab281041146db90874baa5d9b989f07e837"
+      },
+      "fingerprint": "8ec783867070e0dcdca8febed69db7c3daf3054b61e9236e073aae1d647ebd0b"
+    },
+    "onyx-patent-slingback-8cm": {
+      "reviewedAt": "2026-12-05T12:36:51.384Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S8380cd7d53244deb99ac5d0856f1137bV.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "b290a92eeaa9975b10ce5a2962aa20fd4f8d8cc95420b1bd811b51f7fff55326",
+        "back": "70228c3dc683420d4d59fc7e0064940bc4f75f4feb168470bb8ccfa7336ef993",
+        "left": "1facf6ca20458032a00a8f80f3d19295748ed676c1ed5779bc262c4c21114c10",
+        "right": "562ff9356512ed3ed6e7f8bcfac88bf65e787cf894c10baf7eab7e85237ef759"
+      },
+      "fingerprint": "759327335657cb667ef9005137ad18cef6db1a555e9139322a65e5cea7e88d3a"
+    },
+    "onyx-patent-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:36:52.388Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S8380cd7d53244deb99ac5d0856f1137bV.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "f6223e126eab847f616171e71e248333d314bb9620b38cd484defd2adbd7912d",
+        "back": "8dd95c7fda1599d5d280af5fd4dd3bc51f14da8d38903891c382e2f0c5a838a8",
+        "left": "728d8f82cac98dce4653c44543579e0edb5d8d34351d6a39ba1e353aaf072a25",
+        "right": "3a2b8c10bd51ed90f2ca39114ed4d2b8bc9230635328443ea092c32cb36cb62c"
+      },
+      "fingerprint": "ccd7dd0a65eb40da128d920e2fa51cee072307e79190922a5261139ba1419f6c"
+    },
+    "onyx-patent-slingback-12cm": {
+      "reviewedAt": "2026-12-05T12:36:54.694Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S8380cd7d53244deb99ac5d0856f1137bV.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 12,
+      "assets": {
+        "front": "6f5908abd80c3d45e221657e566e57ef475f00a75392e492d1b399843c6da3aa",
+        "back": "2baad00ad0b2a630d3782e2d1fed19bd0f54f952f61cb2a9a8e9f69936094707",
+        "left": "566332da24dbcdf67292fc14ca88d9a5c60947494c412d146fa536fb91244f98",
+        "right": "73a54cd29cbc347e0650e9f22d4df3f2a86144ba4dbb2e6e6c6e012bf4c91794"
+      },
+      "fingerprint": "2a69e35a91e083ba88e68f9253b82586717b3752d72dc8a198e96bb751718061"
+    },
+    "lucia-gloss-slingback": {
+      "reviewedAt": "2026-12-05T12:36:56.379Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S2f27ee9d7d284bccadd4484a9871e402J.jpg",
+      "sourceColor": "Nude Gloss",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "4ef50ac124ea5c6f3b04f0f72c06be40e44a1a570f9fe19571a8e30b59ea84d6",
+        "back": "02c8ffe919a8770b8b6ac26fba572121dc73afb02357ee4f37b22928d7d67516",
+        "left": "4495a575b7b486f13b02724df21b5df4ad2e1e445fc1bcde595e899b737a95b0",
+        "right": "9d0089771a7ece1824e273f21e1eaa032627c4f88c81d92e70eca73af1591d17"
+      },
+      "fingerprint": "2937f5ad057f326d1f472356d50f2ad78029f163cfc424f4851943d94b8f4c89"
+    },
+    "lucia-gloss-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:36:57.559Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S2f27ee9d7d284bccadd4484a9871e402J.jpg",
+      "sourceColor": "Nude Gloss",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "a56b3f0a1997d9b21e24fa16262c3fd5201b58fa7d1d25017e0d770f4cc03859",
+        "back": "b79a12806b7123c1ae78d28faf210d70bba85fcd2723b5b32ec7035c49f73462",
+        "left": "b183268376847d2dcfe1a66bf02433051cce736af212b06bbac6822599fd327c",
+        "right": "a14fe0d7abda79a76107983b49ca1e2f2caff42b508346b6981236cd31ef1ace"
+      },
+      "fingerprint": "5b5e8372627aae13ef793951bb2ef64d8bdef8be310ef898cb0a6024daa68f2a"
+    },
+    "pearl-gloss-slingback": {
+      "reviewedAt": "2026-12-05T12:36:58.736Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S5e1553f4e52a4c90baa3b9b0afe6e94fq.jpg",
+      "sourceColor": "Pearl Grey",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "21408869bb2de8ec15d96fcd8af6c5b7f7d284605a9c4a4b6dc0c8fa6cb7ef84",
+        "back": "58b2f30ddebc44a767b9267081e8f28c1ab7b6b6fd2bf4138afe5902fc201ca4",
+        "left": "7286a691192198c1e6cdb35be7885824f5b012459c03614948f0ae9e1672a7ed",
+        "right": "23725b7bebf37af1d47bdd0db73162509e9f32852b3b8d92301147272d3d389a"
+      },
+      "fingerprint": "955e65a6c606adbf3e2f08600b1c2fb3e8adf35689e6e7e593a8a1925dabc7cb"
+    },
+    "pearl-gloss-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:37:00.114Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S5e1553f4e52a4c90baa3b9b0afe6e94fq.jpg",
+      "sourceColor": "Pearl Grey",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "74ba6279ca27cf0f2991c0bd1dcdf4d10fc118adeb3c6f3d9962202e4a8adb97",
+        "back": "62a60fb91bad9e5451afd46df17284a9c6b40a2442d70501efe24fcefacc802b",
+        "left": "0a7079b926a774282e8c75b8f7643f0ac9c00ca19ba38d64b9c07948b24b43ae",
+        "right": "e8a635e7818f202c29fa9e772490770fb48a5f4cf3dee6e4f65deef15f881bd5"
+      },
+      "fingerprint": "5087b0ca9512802e5fef66e2a6f4f6be6bb58d3cb988591b61dfa8e64e2dad26"
+    },
+    "noir-matte-slingback": {
+      "reviewedAt": "2026-12-05T12:37:01.462Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sa5c914c312d843978ca77e11e99d8299w.jpg",
+      "sourceColor": "Black Matte",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "7bdf51f7d4ca586b59ce21a957368fcbd4898a480c120411c84e3b8f6c51b2a9",
+        "back": "772f28f03cb24679043066c6129290a7d5505f45639ccd8fa916e645058ecc5a",
+        "left": "9eac32284a1fe063cd5f1e286558796797e97e70fc3ddcbe4abbae9977973c11",
+        "right": "cde0db1d120ba699c9672d30703033527f49bbd3971ad378f71fb6648c4181b8"
+      },
+      "fingerprint": "94399f5a72a28473cb54bf93ba95415769dd62cc9784cf19a8311a3d85a5d575"
+    },
+    "noir-matte-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:37:02.923Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sa5c914c312d843978ca77e11e99d8299w.jpg",
+      "sourceColor": "Black Matte",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "c8957354ac94462a46928d54eb3756c65c6bc7cbd66053d092cc21e055aee184",
+        "back": "43c7b3b6246ced3d8d9002e450e11a8f0767f9a08f143003d06995053cbbead0",
+        "left": "ad58183e9166c5a1065a1577e702cf7bff6c012c46bad2cb0625dd71ff3d0323",
+        "right": "326aa2ce65b20e6fe44f46384e5372b220e0fc4d2f9574bbf58cca9bca8af1e4"
+      },
+      "fingerprint": "26a5079b78abe7fffaf56b1792d9ce1f3183532cd8780a861eb9f1dfc9bef060"
+    },
+    "noir-gloss-slingback": {
+      "reviewedAt": "2026-12-05T12:37:04.572Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S6abc9c6b02d7485aa7d65b25aeae2228M.jpg",
+      "sourceColor": "Black Gloss",
+      "heelHeightCm": 8,
+      "assets": {
+        "front": "6dc7160ebd571d87b04b6d9e5800b409bf9a496626e8f815a92b1ba2c7e52810",
+        "back": "3b2895642218f75482dd5c855e92df1ca94f0c80e0aec51f0b1b083e630a62ed",
+        "left": "a5b765e0d792ad288a82917be1aaee4116086d19cc25872cb30e1058618af591",
+        "right": "c748b7cfb191ee98c16a48472d684afbc7600314bd08ffbdcc08980f1a6f5413"
+      },
+      "fingerprint": "0c2597e8acf13ee9b5d6ed8eeb6e85fb387ca571fef1add969a7f2821fcccb63"
+    },
+    "noir-gloss-slingback-10cm": {
+      "reviewedAt": "2026-12-05T12:37:06.536Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S6abc9c6b02d7485aa7d65b25aeae2228M.jpg",
+      "sourceColor": "Black Gloss",
+      "heelHeightCm": 10,
+      "assets": {
+        "front": "8a7a8bc385d2e1cca3b3b94dc5002fc57667327a76f48572efde60dfea18bb11",
+        "back": "25071321093e75fa25bdfcf56b399af098a678f21a00570ca909a6abb56d8ffc",
+        "left": "e53499da986b0119d746f7190eb70d471f8e5f911fa38a79ae71dfb7f35e501f",
+        "right": "58b4b4d1a16b70385519a0a1aab301e08321fab9e988da73ce24a889067b10de"
+      },
+      "fingerprint": "8eb4ae6def5e95acedbdf46f3c48a099d70d8cf7f8e0bad28b7f0bd705a3a5b1"
+    },
+    "soleil-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:07.731Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S9554a47074564e75b683ab30762797c8D.jpg",
+      "sourceColor": "Yellow",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "12660587d3f7a70a35eb2927d79cc3708d8a04436ac486eccdff04a4c711974b",
+        "back": "0f2e3951fe1c6220905117ad86460c4583516dd2624f2fffd69936637944685d",
+        "left": "6f51d5ba5f10a528ebe2b0afbaa15c9c34f2c1e93446d486df2c53431b320706",
+        "right": "8f239c144fd2cf0c452f0548189205b7b7a56982f87a5fce98349e487b49a696"
+      },
+      "fingerprint": "dda3b9dacf80b1cbb865b08b379d62ce15ccaf9b852c5635658017acf54435aa"
+    },
+    "soleil-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:09.010Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S9554a47074564e75b683ab30762797c8D.jpg",
+      "sourceColor": "Yellow",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "ce23a2041fd785bb513d779ab30caf001b5152ae91ab633fb65731b5c35b640e",
+        "back": "7b967f0ec08f4c702294b7704ea070e57766f1e61c99dfbabc54b00570520cf6",
+        "left": "65a84ac526c74b26ce529f8d7fd259d1a8ac9767a113006d24a7ebc238353308",
+        "right": "501fd4cc232ce76da89861120cf828676830eb0588ccddedde16f79acbe791fa"
+      },
+      "fingerprint": "b8d911dbfb777c3b159828b301b0defd172c1335e5c8320c7c8470f85e7d5312"
+    },
+    "pearl-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:10.245Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S0a8bc128b9284a8bbd9442b20c09e3e4h.jpg",
+      "sourceColor": "White",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "a7033dae9075d23f1e45b0fe291c27201300ba2ae31d22a02933e6b39d480355",
+        "back": "e6cf7c4fbb855ea34eede7b2f22edd68f9fa8921730214400669afba0b123406",
+        "left": "bc5d23a4ab9f20622a0995eb2c830ba1de3c6b7aa9a07c61725302e9dbd9c208",
+        "right": "ef5593aa3e2f539d14926740fda9f1eb8cb2761c34bc5b8074451732a8513c76"
+      },
+      "fingerprint": "3bc0a0b207a8364d8bffc177045d379fec891312e2c78a802b5dd99e611a0293"
+    },
+    "pearl-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:11.414Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S0a8bc128b9284a8bbd9442b20c09e3e4h.jpg",
+      "sourceColor": "White",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "43eda512ee9acc8425385099d278acf474b9e391878d9d1172aeacae4ea12678",
+        "back": "7cf3d8c8b9136d7fd3f7ac530a91af96f8bcb01c674ac252bb8d7c232dd0e6f8",
+        "left": "acc837e8578700b44a643b76b551f8ac489613222e0d436173dbeb1e5b0f9a25",
+        "right": "90341588922296900e822195ecdda5f80e8cd3dcbde2cb9f0343b05eb2df7fb7"
+      },
+      "fingerprint": "55b931b769f062376058dfa9dd400eee6ae38d1f498a864ea9f09d6133ce7dff"
+    },
+    "rouge-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:12.563Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S29b4f55d90b24469abc87f809b0fd13fA.jpg",
+      "sourceColor": "Red",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "d6ea2fcbde86ac4a229ce63117b4114d8e71ebbd50b5303ac68e6afc9bafdfa5",
+        "back": "d4e6baaac7cea763df9b4ebd41d3d98191ddf04c93c84c13a3eab06313f3631e",
+        "left": "7f45fb2f9d7cc2aaa3604ed2186dfee6c0933d0d5202a77f294319e4b95f1ba2",
+        "right": "99177b328259f454d647db393d8871781c48189559ab81fe9c612fff49969353"
+      },
+      "fingerprint": "333369fca217bdb3b7e6bfb8157950075cf807ec530d03a2310cedc6c65b6bf5"
+    },
+    "rouge-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:14.092Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S29b4f55d90b24469abc87f809b0fd13fA.jpg",
+      "sourceColor": "Red",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "586be0b4832d8251a3b44394ce1cadb8d3eb84c5040acb431d4c54c3e8dcdef7",
+        "back": "b01e13e8b39e389797c5354d8f612fd288ee36f44e1c8bddc8a1c2cb01a03f0f",
+        "left": "2f83d2064f8d89423d4e69e1eaa0a14c568b8901efdd1504d87686d404d29d02",
+        "right": "5d9bacbca45fd397e013ac7796d707b8495b3516e42b40768cf796c0dc9d229c"
+      },
+      "fingerprint": "cf67f2a07ac33a943b3e47dce7dee65a867ce6fa3a7dea3bed7dfc430e76f455"
+    },
+    "blush-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:16.582Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S1052fcf646df49cb9ebed06b54d0f3e0s.jpg",
+      "sourceColor": "Blush Pink",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "ae9008d9dd75c9ce71c653c831c4e60247efe77ca48846ff7d84af0cec54a222",
+        "back": "aa2ae179f64c6cdf5df4f49d7af359ed99059aa0b12ee7f5f192dca69e3d9e38",
+        "left": "388fba63e1f9dda19290684381ecf7b3ba54d41cf658b1f38162e0c68db38027",
+        "right": "9dc6c56d17c44f27d980ad5ddcaf80f45668f92ce4aac2d024d93ad19ba395a3"
+      },
+      "fingerprint": "03bfbccd124308683eb3b15be6fd25b51abb3bc7db0f4967c75f38832bcdd343"
+    },
+    "blush-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:18.468Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/S1052fcf646df49cb9ebed06b54d0f3e0s.jpg",
+      "sourceColor": "Blush Pink",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "524556b995877cb916caa0241387e637d15620a1787b6af40f11be1d84bd11ac",
+        "back": "3099675cac95bac1dc357adbca32c05da832d8552a746031730c9b03b60dbf10",
+        "left": "b21b5ebb0b88025916c87e5e4470728b960588f2a35a17f20f4d234d08b8a5fc",
+        "right": "613dbe106f5b82b2684ef293bf8cce1f12b454c27b26733d274148567490d10a"
+      },
+      "fingerprint": "06cb4b7a2f877fe5af6ffeb87049b0ff22867613ce2f939f08c1574dbaff294a"
+    },
+    "mist-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:19.696Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sd640949b714943058e4ee94b6b963016L.jpg",
+      "sourceColor": "Grey",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "81b131a659e8163864e6934edd191cd0fc2f5a7cce7d3370bbae48962e553080",
+        "back": "56cfdc3217105b62de586b3ffafa580da341b4ba79bb0583453fb4e27f76d25e",
+        "left": "cad752e19be6c37d71150a8ebb854636ec96e73312ce4a80ee50dfecb0232b14",
+        "right": "451b1ac4a65fe9e78fddd9c8230c342e7f5fa2d5a7d13e5023e359998cc3ffd3"
+      },
+      "fingerprint": "808f1b32c440d9a8f3b425efeafc851ce317ed126a8e3c47c11d9564af20001a"
+    },
+    "mist-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:20.967Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sd640949b714943058e4ee94b6b963016L.jpg",
+      "sourceColor": "Grey",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "6a64e76f963558a44c39fbcb5ac6368829b121ab697db4045bac1f5a2d983f46",
+        "back": "34b336a1908b1b52ed2da1d10b978b0f44597cd8d307ca6d4084811d672be110",
+        "left": "bc6063c564fbb3635d19b283547374828f98e9f424d9f23c8b9cea2e3f4dfb53",
+        "right": "3aee099a687c797a058e08bd528fdce0f3f67ed5719f95a151e0f75893f0c843"
+      },
+      "fingerprint": "dd48d17da69165432351b9187fcc3ef688f90b51f61f4f082d3a005f457910f4"
+    },
+    "sky-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:22.154Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sdfbe9656ac824de1baef6afed7cce5c1V.jpg",
+      "sourceColor": "Powder Blue",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "d1a530c8637cacd7258b88c1077eb844f3f2af1809a70dd58fc339d95e7ba722",
+        "back": "0a7d46dba69b1e6c6d39acdfadec7e34515d4e4afbf3ff08dc1850c363e1d42d",
+        "left": "427f832c7ee174785db096173ab9b90cc3e668eb9849fed007b69968670a5389",
+        "right": "cdc83943b77d01880b8a77d97e7d113757c5573563b653c7a56609c261fc0be5"
+      },
+      "fingerprint": "072a66c319692c8512e27b43d807de9857d98260766a12ea8fd0e9a2ddc23d23"
+    },
+    "sky-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:23.446Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sdfbe9656ac824de1baef6afed7cce5c1V.jpg",
+      "sourceColor": "Powder Blue",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "111fa93e99d7e8a121a60aa130c490f743954bc8263ca1029905305f0441ba42",
+        "back": "e4b1c456c3872d21bc0491111d1175569bab9af6e3d84a101adff6ee43da11f7",
+        "left": "4867fb10a6b112554cdd40347ec926649d8f78c0cbcde44920af4a6727941904",
+        "right": "9d9827e3b5fdbd34f2a48c22fbe0abe088c9d7c63d6e1b21e691f77749c06bf6"
+      },
+      "fingerprint": "60388ab3c6441807c5dea71dc05c66487d7b5658edaf2b6571007c6e7a4ee493"
+    },
+    "noir-bow-pump": {
+      "reviewedAt": "2026-12-05T12:37:25.036Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sb7bddbb6c0614ef0a5674bb3b52922a2j.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 7.5,
+      "assets": {
+        "front": "053fab04a7aaed79b1d204a0b9bf7fcc3a015d82f5e1bcde74c41812fd197341",
+        "back": "8044857a24ce4f59930691699540ae9a41fb84027e96e690a86ff4a9bdaa32bd",
+        "left": "3a2a24fc974dcda1c33db61fc873e96ac0144717720b3e2cc87bd23f6ffe5d8c",
+        "right": "b8759601d0bf20c31be5f61c8d52b457f457c0c508ea3a1239f1bfdd5c1dda6b"
+      },
+      "fingerprint": "6f8c7a7bd80029dbaf74bc387f0aaa1aedf61955acc473aad0d6374060313a22"
+    },
+    "noir-bow-pump-10-5cm": {
+      "reviewedAt": "2026-12-05T12:37:26.848Z",
+      "reviewedBy": "AMB visual gallery review",
+      "reference": "https://ae01.alicdn.com/kf/Sb7bddbb6c0614ef0a5674bb3b52922a2j.jpg",
+      "sourceColor": "Black",
+      "heelHeightCm": 10.5,
+      "assets": {
+        "front": "cabb4d58a6734a0ec0c8c7756fd926a231cd49407288a51fb8d003a66678d0cf",
+        "back": "d1ce6d7f2643fc040e2fb3da8a766212237fd605d5c1a9b43d4640c69bbdf331",
+        "left": "1cec9dbee3b67d6642963a57fb07436a9fe053ca9e41ab6f1e041cefe9983a46",
+        "right": "3850d68679f33db8c0bba7501605320203aa3bfd7d0b1405c335defd8184bb52"
+      },
+      "fingerprint": "77291ded4f4cb9a96fac821f8b9bc3ead23f05fac56a5b4c2eec613b66ac37a1"
+    },
+    "twinbird-quilted-chain-bag-black": {
+      "reviewedAt": "2026-12-05T12:38:03.161Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Black",
+      "variantReference": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "f5ba3d068b555bde39001842e24ef3cbc1cc3e42f2177a607447fa1c444d5f59",
+        "back": "b4c6c5a0753da228eeb87e6edbb1b24d12ea8124e9cad229f24154504c932a78",
+        "left": "5a34f5d42b64975e26d7d4c0b48aa089f6052f910d7ab24f68201306ab323563",
+        "right": "a9c803e126bef9e00e5c4923005718efbb1562de681806310dd90a3168d2350e",
+        "inside": "946258587044712d3878475766f48d5c13392e42a6db1e7de9e2664d325feb00"
+      },
+      "fingerprint": "33ac2be804954d44d1c045f5b2036405917c8794ccba20340501e2e0b8bdec3b"
+    },
+    "twinbird-quilted-chain-bag-brown": {
+      "reviewedAt": "2026-12-05T12:38:04.603Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Brown",
+      "variantReference": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "da2e93819c12f697a7f3c5ed94a50b324e3058f78eae8e7d44a895c99ca5e65f",
+        "back": "b9dbc829e2f9788c8bfbad479ce2760a115a18f6219f7409ed6751223550091b",
+        "left": "0b54e34569294d2bab1418a5518b51590ed3297831ed9ae4c6ab53d67047f7fe",
+        "right": "1bf3eab5b64535f52410b57df759c081d43dcf95e0beb18f10532cbc7527162c",
+        "inside": "635c28274cd5ec02b6e99f52c7bdf7745b90fffdb133857c37d7cd810d6de174"
+      },
+      "fingerprint": "9547f922cb651ea5de48ab283e2986722e9a4186d5a3dfde1fd856f606e78236"
+    },
+    "twinbird-quilted-chain-bag-pink": {
+      "reviewedAt": "2026-12-05T12:38:06.039Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Pink",
+      "variantReference": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "0fe28a0f6199b0d5089983a5c6ac2e030f24d49c00fd5394a09f4f41d35f8e61",
+        "back": "074d4efc7c1cb76a9bc87c405b799daa64a22b19a9a3934df57a45ab7a6fddfb",
+        "left": "78ff473771c277b9b268ba7bd49ad70776628918d46322f6d729b560914ea764",
+        "right": "64900bdbba5c61d7d55c1de16bf74e9ff81beb7ba5d401e5091cd37f82b3f03d",
+        "inside": "9f7fd9dacd54764fee7d3dd1622f26a7b2139efa2c02b0710d2e54320f3fad34"
+      },
+      "fingerprint": "439bfcd4752bc66dce99753f8ec601b66d4657ab9cfe4871d3058859b653c557"
+    },
+    "twinbird-quilted-chain-bag-white": {
+      "reviewedAt": "2026-12-05T12:38:07.730Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-White",
+      "variantReference": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012129193379.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "e00ede3034ff9958b7302b76281a3782f56c82fb3e8c8e0a3c62184099b5ba5c",
+        "back": "a462cbc5decc55f64d5759c955c9186b1232182c6b57ed2c8d447e3e96fdb8db",
+        "left": "0a3a3ad91bb4c66e19b9041617d9f4dfd70114d37b3024063fdf13420ce925e4",
+        "right": "196e50be1af33ebc4fa6f7031ef9be52d8b855f9d9f6a4da5b17a9628430c3d9",
+        "inside": "c35777f30c197c0331fd3608929754bbe5bcf39b89bd9156122f6b9d1af01f25"
+      },
+      "fingerprint": "2f88690ad4636dc75b1baee1a222c0fa13170a6c031218425ad9cc6337f04716"
+    },
+    "veyra-top-handle-tote-caramel": {
+      "reviewedAt": "2026-12-05T12:38:09.268Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "brown-2",
+      "variantReference": "https://www.aliexpress.com/item/1005012574020961.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012574020961.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "2500666ee574442d6b6ae2e5c3837246afb74c76f68b0e8823b1e4feff14133a",
+        "back": "47d44189fd73dee3090905a5d2c1849eea1c8fdb45274d59034af03b296527ef",
+        "left": "969462bf9c6f8587c473fe31eafb478786d47ed5149bf128e183b0eabbfb3a78",
+        "right": "48574e95dd5604f96d7aa3cd8b622405ce13ece8dd9894a57fc5153da400c18b",
+        "inside": "582efaf843ae486933d0d2e954b244a1ea626c8f0d462899ca753a27796b4e81"
+      },
+      "fingerprint": "1daf0cf74890a8dfa97758f75746affe9d97af18db9cd3322d2fb33f0e936419"
     }
   },
   "baseline": {

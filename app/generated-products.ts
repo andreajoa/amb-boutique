@@ -51682,7 +51682,7 @@ const allGeneratedProducts: Product[] = [
 },
 {
   "slug": "veyra-top-handle-tote-brown-2",
-  "name": "Veyra Top-Handle Tote — Caramel",
+  "name": "Veyra Top-Handle Tote — Chocolate Brown",
   "category": "Bags",
   "vendor": "AMB BOUTIQUE",
   "badge": "Just In",
@@ -51690,10 +51690,10 @@ const allGeneratedProducts: Product[] = [
   "quadrant": 1,
   "price": 95.9,
   "colors": [
-    "#966223"
+    "#5A3828"
   ],
   "colorNames": [
-    "Caramel"
+    "Chocolate Brown"
   ],
   "sizes": [
     "One Size"
@@ -51702,11 +51702,11 @@ const allGeneratedProducts: Product[] = [
   "materials": "See the product label for fiber content.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/veyra-top-handle-tote-brown-2/front-reviewed.webp",
-    "/products/veyra-top-handle-tote-brown-2/back-reviewed.webp",
-    "/products/veyra-top-handle-tote-brown-2/left-reviewed.webp",
-    "/products/veyra-top-handle-tote-brown-2/right-reviewed.webp",
-    "/products/veyra-top-handle-tote-brown-2/inside-reviewed.webp"
+    "/products/veyra-top-handle-tote-brown-2/front-chocolate.webp",
+    "/products/veyra-top-handle-tote-brown-2/back-chocolate.webp",
+    "/products/veyra-top-handle-tote-brown-2/left-chocolate.webp",
+    "/products/veyra-top-handle-tote-brown-2/right-chocolate.webp",
+    "/products/veyra-top-handle-tote-brown-2/inside-chocolate.webp"
   ],
   "stock": 12,
   "shipsToUsOnly": true,
@@ -52076,6 +52076,169 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "1005007329172807",
   "sourceColor": "Khaki"
+},
+{
+  "slug": "twinbird-quilted-chain-bag-black",
+  "name": "Twinbird Quilted Chain Bag — Black",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "sheet": "one",
+  "quadrant": 1,
+  "badge": "Just In",
+  "price": 0,
+  "colors": [
+    "#202020"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "images": [
+    "/products/twinbird-quilted-chain-bag-black/front.webp",
+    "/products/twinbird-quilted-chain-bag-black/back.webp",
+    "/products/twinbird-quilted-chain-bag-black/left.webp",
+    "/products/twinbird-quilted-chain-bag-black/right.webp",
+    "/products/twinbird-quilted-chain-bag-black/inside.webp"
+  ],
+  "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
+  "stock": 0,
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005012129193379",
+  "sourceColor": "B3-Black"
+},
+{
+  "slug": "twinbird-quilted-chain-bag-brown",
+  "name": "Twinbird Quilted Chain Bag — Brown",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "sheet": "one",
+  "quadrant": 1,
+  "badge": "Just In",
+  "price": 92.9,
+  "colors": [
+    "#AC652D"
+  ],
+  "colorNames": [
+    "Brown"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "images": [
+    "/products/twinbird-quilted-chain-bag-brown/front.webp",
+    "/products/twinbird-quilted-chain-bag-brown/back.webp",
+    "/products/twinbird-quilted-chain-bag-brown/left.webp",
+    "/products/twinbird-quilted-chain-bag-brown/right.webp",
+    "/products/twinbird-quilted-chain-bag-brown/inside.webp"
+  ],
+  "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
+  "stock": 1,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 30.78,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012129193379",
+  "sourceColor": "B3-Brown"
+},
+{
+  "slug": "twinbird-quilted-chain-bag-pink",
+  "name": "Twinbird Quilted Chain Bag — Pink",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "sheet": "one",
+  "quadrant": 1,
+  "badge": "Just In",
+  "price": 94.9,
+  "colors": [
+    "#E8AFC0"
+  ],
+  "colorNames": [
+    "Pink"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "images": [
+    "/products/twinbird-quilted-chain-bag-pink/front.webp",
+    "/products/twinbird-quilted-chain-bag-pink/back.webp",
+    "/products/twinbird-quilted-chain-bag-pink/left.webp",
+    "/products/twinbird-quilted-chain-bag-pink/right.webp",
+    "/products/twinbird-quilted-chain-bag-pink/inside.webp"
+  ],
+  "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
+  "stock": 1,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.58,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012129193379",
+  "sourceColor": "B3-Pink"
+},
+{
+  "slug": "twinbird-quilted-chain-bag-white",
+  "name": "Twinbird Quilted Chain Bag — White",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "sheet": "one",
+  "quadrant": 1,
+  "badge": "Just In",
+  "price": 95.9,
+  "colors": [
+    "#F1EBDD"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "images": [
+    "/products/twinbird-quilted-chain-bag-white/front.webp",
+    "/products/twinbird-quilted-chain-bag-white/back.webp",
+    "/products/twinbird-quilted-chain-bag-white/left.webp",
+    "/products/twinbird-quilted-chain-bag-white/right.webp",
+    "/products/twinbird-quilted-chain-bag-white/inside.webp"
+  ],
+  "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
+  "stock": 1,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.68,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012129193379",
+  "sourceColor": "B3-White"
+},
+{
+  "slug": "veyra-top-handle-tote-caramel",
+  "name": "Veyra Top-Handle Tote — Caramel",
+  "category": "Bags",
+  "vendor": "AMB BOUTIQUE",
+  "sheet": "one",
+  "quadrant": 1,
+  "badge": "Just In",
+  "price": 95.9,
+  "colors": [
+    "#966223"
+  ],
+  "colorNames": [
+    "Caramel"
+  ],
+  "sizes": [
+    "One Size"
+  ],
+  "images": [
+    "/products/veyra-top-handle-tote-caramel/front.webp",
+    "/products/veyra-top-handle-tote-caramel/back.webp",
+    "/products/veyra-top-handle-tote-caramel/left.webp",
+    "/products/veyra-top-handle-tote-caramel/right.webp",
+    "/products/veyra-top-handle-tote-caramel/inside.webp"
+  ],
+  "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
+  "stock": 11,
+  "shipsToUsOnly": true,
+  "unitCostUsd": 31.88,
+  "minimumCostMultiplier": 3,
+  "sourceProductId": "1005012574020961",
+  "sourceColor": "brown-2"
 }
 ];
 
@@ -52085,6 +52248,11 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "twinbird-quilted-chain-bag-black",
+  "twinbird-quilted-chain-bag-brown",
+  "twinbird-quilted-chain-bag-pink",
+  "twinbird-quilted-chain-bag-white",
+  "veyra-top-handle-tote-caramel",
   "paw-print-drawstring-hoodie-gray",
   "paw-print-drawstring-hoodie-navy",
   "paw-print-drawstring-hoodie-white",

@@ -1,0 +1,74 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "twinbird-quilted-chain-bag-brown",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Brown",
+      "supplierId": "cmww0l9ma00et1rtqmqu9x8g7",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057581965895"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 30.78
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 92.9,
+      "verifiedAtUtc": "2026-12-05T12:36:33.484Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-pink",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Pink",
+      "supplierId": "cmww0l9ma00et1rtqmqu9x8g7",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057581965898"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.58
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 94.9,
+      "verifiedAtUtc": "2026-12-05T12:36:33.484Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-white",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-White",
+      "supplierId": "cmww0l9ma00et1rtqmqu9x8g7",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057581965897"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.68
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-05T12:36:33.484Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-caramel",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215180"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.88
+      },
+      "stockBySize": {
+        "One Size": 11
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-05T12:37:10.214Z"
+    }
+  ]
+}
