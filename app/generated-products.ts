@@ -52253,6 +52253,371 @@ const allGeneratedProducts: Product[] = [
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "brown-2"
+},
+{
+  "slug": "winged-top-handle-tote-black",
+  "name": "Winged Top-Handle Tote — Black",
+  "category": "Bags",
+  "colors": [
+    "#121213"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Black",
+  "images": [
+    "/products/winged-top-handle-tote-black/front.webp",
+    "/products/winged-top-handle-tote-black/back.webp",
+    "/products/winged-top-handle-tote-black/left.webp",
+    "/products/winged-top-handle-tote-black/right.webp",
+    "/products/winged-top-handle-tote-black/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-black-croc-embossed",
+  "name": "Winged Top-Handle Tote — Black Croc-Embossed",
+  "category": "Bags",
+  "colors": [
+    "#191919"
+  ],
+  "colorNames": [
+    "Black Croc-Embossed"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Black crocodile",
+  "images": [
+    "/products/winged-top-handle-tote-black-croc-embossed/front.webp",
+    "/products/winged-top-handle-tote-black-croc-embossed/back.webp",
+    "/products/winged-top-handle-tote-black-croc-embossed/left.webp",
+    "/products/winged-top-handle-tote-black-croc-embossed/right.webp",
+    "/products/winged-top-handle-tote-black-croc-embossed/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-natural-canvas-with-brown-trim",
+  "name": "Winged Top-Handle Tote — Natural Canvas with Brown Trim",
+  "category": "Bags",
+  "colors": [
+    "#C8BD9D"
+  ],
+  "colorNames": [
+    "Natural Canvas with Brown Trim"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Brown Canvas",
+  "images": [
+    "/products/winged-top-handle-tote-natural-canvas-with-brown-trim/front.webp",
+    "/products/winged-top-handle-tote-natural-canvas-with-brown-trim/back.webp",
+    "/products/winged-top-handle-tote-natural-canvas-with-brown-trim/left.webp",
+    "/products/winged-top-handle-tote-natural-canvas-with-brown-trim/right.webp",
+    "/products/winged-top-handle-tote-natural-canvas-with-brown-trim/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-chestnut",
+  "name": "Winged Top-Handle Tote — Chestnut",
+  "category": "Bags",
+  "colors": [
+    "#985634"
+  ],
+  "colorNames": [
+    "Chestnut"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Brown",
+  "images": [
+    "/products/winged-top-handle-tote-chestnut/front.webp",
+    "/products/winged-top-handle-tote-chestnut/back.webp",
+    "/products/winged-top-handle-tote-chestnut/left.webp",
+    "/products/winged-top-handle-tote-chestnut/right.webp",
+    "/products/winged-top-handle-tote-chestnut/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-dark-brown",
+  "name": "Winged Top-Handle Tote — Dark Brown",
+  "category": "Bags",
+  "colors": [
+    "#48352E"
+  ],
+  "colorNames": [
+    "Dark Brown"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Dark Brown",
+  "images": [
+    "/products/winged-top-handle-tote-dark-brown/front.webp",
+    "/products/winged-top-handle-tote-dark-brown/back.webp",
+    "/products/winged-top-handle-tote-dark-brown/left.webp",
+    "/products/winged-top-handle-tote-dark-brown/right.webp",
+    "/products/winged-top-handle-tote-dark-brown/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-latte",
+  "name": "Winged Top-Handle Tote — Latte",
+  "category": "Bags",
+  "colors": [
+    "#BC9263"
+  ],
+  "colorNames": [
+    "Latte"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Latte Canvas",
+  "images": [
+    "/products/winged-top-handle-tote-latte/front.webp",
+    "/products/winged-top-handle-tote-latte/back.webp",
+    "/products/winged-top-handle-tote-latte/left.webp",
+    "/products/winged-top-handle-tote-latte/right.webp",
+    "/products/winged-top-handle-tote-latte/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-ivory",
+  "name": "Winged Top-Handle Tote — Ivory",
+  "category": "Bags",
+  "colors": [
+    "#E9DEC3"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Off white",
+  "images": [
+    "/products/winged-top-handle-tote-ivory/front.webp",
+    "/products/winged-top-handle-tote-ivory/back.webp",
+    "/products/winged-top-handle-tote-ivory/left.webp",
+    "/products/winged-top-handle-tote-ivory/right.webp",
+    "/products/winged-top-handle-tote-ivory/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-olive-green",
+  "name": "Winged Top-Handle Tote — Olive Green",
+  "category": "Bags",
+  "colors": [
+    "#657046"
+  ],
+  "colorNames": [
+    "Olive Green"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Olive Green",
+  "images": [
+    "/products/winged-top-handle-tote-olive-green/front.webp",
+    "/products/winged-top-handle-tote-olive-green/back.webp",
+    "/products/winged-top-handle-tote-olive-green/left.webp",
+    "/products/winged-top-handle-tote-olive-green/right.webp",
+    "/products/winged-top-handle-tote-olive-green/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-burgundy",
+  "name": "Winged Top-Handle Tote — Burgundy",
+  "category": "Bags",
+  "colors": [
+    "#831C38"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Dark Brown",
+  "images": [
+    "/products/winged-top-handle-tote-burgundy/front.webp",
+    "/products/winged-top-handle-tote-burgundy/back.webp",
+    "/products/winged-top-handle-tote-burgundy/left.webp",
+    "/products/winged-top-handle-tote-burgundy/right.webp",
+    "/products/winged-top-handle-tote-burgundy/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "ravissa-pointed-buckle-pump-black",
+  "name": "Pointed Buckle Pump — Black",
+  "category": "Shoes",
+  "subcategory": "Heels",
+  "sourceColor": "black",
+  "sourceProductId": "3256810518393673",
+  "colorNames": [
+    "Black"
+  ],
+  "colors": [
+    "#151515"
+  ],
+  "images": [
+    "/products/ravissa-pointed-buckle-pump-black/front.webp",
+    "/products/ravissa-pointed-buckle-pump-black/back.webp",
+    "/products/ravissa-pointed-buckle-pump-black/left.webp",
+    "/products/ravissa-pointed-buckle-pump-black/right.webp"
+  ],
+  "description": "A closed-back stiletto pump with a pointed toe and a tonal buckle. The front and angled views are supplier photographs. The rear view is an illustration based on the supplier’s photos. Ships to U.S. addresses only.",
+  "sizes": [
+    "36",
+    "38",
+    "40"
+  ],
+  "unitCostUsd": 63.47,
+  "price": 190.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "ravissa-pointed-buckle-pump-cognac",
+  "name": "Pointed Buckle Pump — Cognac",
+  "category": "Shoes",
+  "subcategory": "Heels",
+  "sourceColor": "Brown",
+  "sourceProductId": "3256810518393673",
+  "colorNames": [
+    "Cognac"
+  ],
+  "colors": [
+    "#995C3E"
+  ],
+  "images": [
+    "/products/ravissa-pointed-buckle-pump-cognac/front.webp",
+    "/products/ravissa-pointed-buckle-pump-cognac/back.webp",
+    "/products/ravissa-pointed-buckle-pump-cognac/left.webp",
+    "/products/ravissa-pointed-buckle-pump-cognac/right.webp"
+  ],
+  "description": "A closed-back stiletto pump with a pointed toe and a tonal buckle. The front and angled views are supplier photographs. The rear view is an illustration based on the supplier’s photos. Ships to U.S. addresses only.",
+  "sizes": [
+    "38",
+    "39",
+    "40"
+  ],
+  "unitCostUsd": 63.47,
+  "price": 190.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
 }
 ];
 
@@ -52262,6 +52627,17 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "winged-top-handle-tote-black",
+  "winged-top-handle-tote-black-croc-embossed",
+  "winged-top-handle-tote-natural-canvas-with-brown-trim",
+  "winged-top-handle-tote-chestnut",
+  "winged-top-handle-tote-dark-brown",
+  "winged-top-handle-tote-latte",
+  "winged-top-handle-tote-ivory",
+  "winged-top-handle-tote-olive-green",
+  "winged-top-handle-tote-burgundy",
+  "ravissa-pointed-buckle-pump-black",
+  "ravissa-pointed-buckle-pump-cognac",
   "twinbird-quilted-chain-bag-black",
   "twinbird-quilted-chain-bag-brown",
   "twinbird-quilted-chain-bag-pink",
