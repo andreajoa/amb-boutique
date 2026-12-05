@@ -5815,7 +5815,7 @@
  },
  "fiorenne-mini-floral-backpack-pink": {
   "stockBySize": {
-   "One Size": 37
+   "One Size": 999
   }
  },
  "fiorenne-mini-floral-backpack-dark-brown": {
@@ -8608,6 +8608,36 @@
  "veyra-top-handle-tote-caramel": {
   "stockBySize": {
    "One Size": 11
+  }
+ },
+ "paw-print-drawstring-hoodie-gray": {
+  "stockBySize": {
+   "M": 100,
+   "L": 100,
+   "S": 100,
+   "XXXL": 100,
+   "XL": 100,
+   "XXL": 100
+  }
+ },
+ "paw-print-drawstring-hoodie-white": {
+  "stockBySize": {
+   "S": 100,
+   "XL": 100,
+   "XXL": 100,
+   "M": 100,
+   "L": 100,
+   "XXXL": 100
+  }
+ },
+ "fiorenne-mini-floral-backpack-khaki": {
+  "stockBySize": {
+   "One Size": 999
+  }
+ },
+ "twinbird-quilted-chain-bag-black": {
+  "stockBySize": {
+   "One Size": 97
   }
  }
 }

@@ -1,0 +1,121 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "paw-print-drawstring-hoodie-gray",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-gray-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "M": "12000061609130706",
+        "L": "12000061609130707",
+        "S": "12000061609130705",
+        "XXXL": "12000061609130710",
+        "XL": "12000061609130708",
+        "XXL": "12000061609130709"
+      },
+      "landedCostUsdBySize": {
+        "M": 11.48,
+        "L": 11.48,
+        "S": 11.48,
+        "XXXL": 11.48,
+        "XL": 11.48,
+        "XXL": 11.48
+      },
+      "stockBySize": {
+        "M": 100,
+        "L": 100,
+        "S": 100,
+        "XXXL": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 34.9,
+      "verifiedAtUtc": "2026-12-05T14:19:11.007Z"
+    },
+    {
+      "slug": "paw-print-drawstring-hoodie-white",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-white-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "S": "12000061609130699",
+        "XL": "12000061609130702",
+        "XXL": "12000061609130703",
+        "M": "12000061609130700",
+        "L": "12000061609130701",
+        "XXXL": "12000061609130704"
+      },
+      "landedCostUsdBySize": {
+        "S": 11.48,
+        "XL": 11.48,
+        "XXL": 11.48,
+        "M": 11.48,
+        "L": 11.48,
+        "XXXL": 11.48
+      },
+      "stockBySize": {
+        "S": 100,
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 34.9,
+      "verifiedAtUtc": "2026-12-05T14:19:14.163Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-khaki",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Khaki",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.98
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-05T14:19:16.647Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-pink",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Pink",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.98
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-05T14:19:18.297Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-black",
+      "sourceProductId": "3256813187918907",
+      "sourceColor": "B3-Black",
+      "supplierId": "cmxahzzok00261qkkcs7d6aa4",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061022162693"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 30.48
+      },
+      "stockBySize": {
+        "One Size": 97
+      },
+      "retailPriceUsd": 91.9,
+      "verifiedAtUtc": "2026-12-05T14:19:20.099Z"
+    }
+  ]
+}
