@@ -1,33 +1,5 @@
 {
-  "held": {
-    "avelisse-patterned-zip-tote-chocolate": "Interior photo has the supplier overlay Internal Capacity with an uncontrolled staged background.",
-    "celora-woven-turnlock-box-bag-black": "Interior photo shows a different color variant.",
-    "celora-woven-turnlock-box-bag-dark-brown": "Interior photo shows a different color variant.",
-    "celora-woven-turnlock-box-bag-green": "Interior photo shows a different color variant.",
-    "celora-woven-turnlock-box-bag-pink": "Interior photo shows a different color variant.",
-    "fiorenne-mini-floral-backpack-apricot": "Interior photo shows a different color variant.",
-    "fiorenne-mini-floral-backpack-black": "Interior photo shows a different color variant.",
-    "fiorenne-mini-floral-backpack-khaki": "Interior photo shows the Dark Brown variant.",
-    "fiorenne-mini-floral-backpack-pink": "Interior photo shows a different color variant.",
-    "lorelle-croc-embossed-crossbody-wine-red": "Interior image shows the black shell/zip edges of a different color variant.",
-    "morielle-patterned-flap-top-handle-satchel-black": "Interior photo shows a different color variant.",
-    "morielle-patterned-flap-top-handle-satchel-white": "Interior photo shows a different color variant.",
-    "norielle-center-zip-top-handle-satchel-brown": "Interior photo shows a different color variant.",
-    "virelle-woven-crossbody-bag-berry-rose": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-black": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-butter-yellow": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-chocolate": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-cream": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-emerald-green": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-jade-green": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-lavender": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-mint": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-pale-sage": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-purple": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-terracotta": "Missing authentic interior photo for this variant.",
-    "virelle-woven-crossbody-bag-white": "Missing authentic interior photo for this variant.",
-    "zmbird-coil-handle-satchel-beige": "Interior image shows a dark brown or black shell and dark coil, while beige listing has cream shell and cognac handle."
-  },
+  "held": {},
   "approved": {
     "evienne-lace-keyhole-mini-dress-black": {
       "reviewedAt": "2026-12-04T22:13:00.104Z",
@@ -1262,6 +1234,465 @@
         "inside": "82997d5e77e9f9854c37975ef254355a535fd4da372c50e7d337f656108d0118"
       },
       "fingerprint": "e381a595e0183475a6f3d8e9972c32c8810334baa59c66a8d0d25bbf2ec5baa1"
+    },
+    "avelisse-patterned-zip-tote-chocolate": {
+      "reviewedAt": "2026-12-05T00:08:22.886Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256812237797031",
+      "sourceColor": "Chocolate",
+      "variantReference": "https://www.aliexpress.com/item/3256812237797031.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256812237797031.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "3f8a648a599a420c83e9cd7213bf0dc38ff2f7161063de32c3cff90322f296e2",
+        "back": "b400664b2fc68d445cd5de8902db7e6e1e9c330c0c4e886be4be53d55219486b",
+        "left": "a22afcc3bd5d8a2efa4f285180ec4ffebaaf9381dfa6be0971429bae8d510ea6",
+        "right": "0bc0a8a137ee61f12d590175153236b629039cf7ece748cf17801d02e4f980b6",
+        "inside": "6d7aeb57ce838e4984f92cb4de790764edfe991948198315c5414a651cbaa7c8"
+      },
+      "fingerprint": "147eacdb6cc1b422eb1ae6ae1a31dd635f2779c729527dcec3f1a661146d90ad"
+    },
+    "celora-woven-turnlock-box-bag-black": {
+      "reviewedAt": "2026-12-05T00:08:27.125Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Black",
+      "variantReference": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "ead8660c4d0626b5e438d9f74fe2c1eb0e6ce1a9cd2a75799616dc47fb646eae",
+        "back": "bf3ade081207b809c9be9fcf2111d1ea0c6219b05e6d757960005873d34f7e70",
+        "left": "4fba31c70c3d5f043e42d9122bb4d4e881cea61a6306526130c4b98ec35ccd35",
+        "right": "e5ed79ded6114e937c89f0434bb8c9bc8f21c8b49721fe7d0879112d4e614adf",
+        "inside": "73af39594f2dfab98d81a4dd612d24e87359505915720b1bc27c3effd4a801ea"
+      },
+      "fingerprint": "1107c7b9801b09780e2c4951a15a02dab1bc00f577228109141c792167b6cc3e"
+    },
+    "celora-woven-turnlock-box-bag-dark-brown": {
+      "reviewedAt": "2026-12-05T00:08:31.692Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Dark Brown",
+      "variantReference": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "da22a8f403cc63f4fade259a9d5228538b9b3d53fffcd5acbfab875f21382fb4",
+        "back": "888038bbb1650980712ac7bccde43ddd3828bc835fb20bf97876d03d0bfe6712",
+        "left": "de8d8f684ce727d871009bb875745a2fba1a89e4dbd00e23848306a1626a54ea",
+        "right": "e938ba3ccafc91ec2f22b3c92982d2be6ed1d337bfb18383187b41d507baa5f0",
+        "inside": "a4b781e929e3f093136291919b553c80dc0e23a14e68d2024bbf81088152f197"
+      },
+      "fingerprint": "d5ec41cff9f02f2a9682b23171669f28f1b3bd4d38bc1be41a614b0e278a03b4"
+    },
+    "celora-woven-turnlock-box-bag-green": {
+      "reviewedAt": "2026-12-05T00:08:34.922Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Green",
+      "variantReference": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "cc22e9aa592740aa6a962493360c5f804239d77b44d8e31dfb2a7e21129db735",
+        "back": "d9ce02c6baf0365568bbb00029b7de1fd3bdc1bb54a4b48c8ef25514b75e597b",
+        "left": "900f9d8b114c724c4c8501ac43b7bb325236c0bcb36bd76601f76b708e49eb0b",
+        "right": "288165db2c663387dd9587042f86fa4fdddf355132c08f999b746a5d57946d22",
+        "inside": "ed96b9426a846396f8bcd02ee35ca85f876a462d78ae1897d41cc4e6186de6be"
+      },
+      "fingerprint": "8a179ea84215f40550c855d91adcb32bfa594293e8320fcd86af8fa2703c80c8"
+    },
+    "celora-woven-turnlock-box-bag-pink": {
+      "reviewedAt": "2026-12-05T00:08:37.908Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005010360183185",
+      "sourceColor": "Pink",
+      "variantReference": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005010360183185.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "fb6d8611c3e41b2c3d98c60d1fc7c8c08a33d17f8c0fbd90404b2c5de9e09b79",
+        "back": "5631f2c5d8f2c724abc6d2b8860b11c946fbfda5ac3cbb964fbf79912d8a6933",
+        "left": "baf0fd828618e21ff5f6abafa43cc057b16314dca27f4ec3ca2b1b1ab705bbac",
+        "right": "6fb69f80ef81a7b8dce27ab3f7deb2ea1bc7d8092013e20b4d20d430255ab39e",
+        "inside": "fffcef4e5b09334b1a5f8ce8f0a2f5536cbc7afc290b59abb16b3a5afd4eb398"
+      },
+      "fingerprint": "b3c44b0cbba28c29ee15e1f307c51db75528cc119fb6098dcdf25254154a1cc4"
+    },
+    "fiorenne-mini-floral-backpack-apricot": {
+      "reviewedAt": "2026-12-05T00:08:46.207Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005006994948987",
+      "sourceColor": "apricot",
+      "variantReference": "https://www.aliexpress.com/item/1005006994948987.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005006994948987.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "46045830a5cafa71444b86e2f67f93853a6901c6e52d246d7c41ed8d7e560f52",
+        "back": "8be0c1155dbf71d39e53238c557990bbd91ec28f3cae65a292aeb2ce3f1572ef",
+        "left": "8cf11b1da622a7c092a4da73c6337c70f176b383ec93f91967fe75dfa63a76c4",
+        "right": "25cc2acb22d9c8b6993175b907e4dc153013bdef46e7a8ef49bd15bc273c10b3",
+        "inside": "39d9c62c713cfcb551757ca6bc36b198df551f7b94c7611e4796623b96de074a"
+      },
+      "fingerprint": "25a335abbe911f203d5380896ed829a4a756d0d377998bbdfc07f7975fcd29d7"
+    },
+    "fiorenne-mini-floral-backpack-black": {
+      "reviewedAt": "2026-12-05T00:08:54.902Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005006994948987",
+      "sourceColor": "black",
+      "variantReference": "https://www.aliexpress.com/item/1005006994948987.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005006994948987.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "768d00589c1ddcef6a1bb390f6e0af66deb89ba880d54e664e1b02396502ae5b",
+        "back": "705ea3f7137a659d65c56025f2ac3e05d53424918991f4947962bf1122fe9255",
+        "left": "f9fd9ce7e42e2720b7ca1345870728dd3d94b1cd7382b34dd0325a3bd152a1a3",
+        "right": "e94835e9580bc0f70594a65723659ff847098154705bc595b6a43a653dd894e0",
+        "inside": "bad1881a6d33cbf46ee9b6e7ea01bb0bbff4c40a31ca1f4ef060dd8d33d6e5a5"
+      },
+      "fingerprint": "0c615f25f433a27088076eea78d2d277bd8c6d4c2c6a7c7614da1ed93ad9b615"
+    },
+    "fiorenne-mini-floral-backpack-khaki": {
+      "reviewedAt": "2026-12-05T00:09:04.303Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005007329172807",
+      "sourceColor": "Khaki",
+      "variantReference": "https://www.aliexpress.com/item/1005007329172807.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005007329172807.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "beb1d8f4ea1dbbdd1669639f76434128cb2ad28341e34e22c538354f564abcf0",
+        "back": "d933aa76439b0c0820151c433eba9b4f77b0112be0274a0d244583ca021071a5",
+        "left": "026089fb75a374dc32153e50749b1ab23a754f95f649afb382c2f0d5c5fd82fc",
+        "right": "91636bf046ff8e51fcc2d369d32bbac7d7e79aa2b597680a84481172d36b1af8",
+        "inside": "83c13ff1ddecdef44c1ce69c2362537766ab508444f17fb1c9153ff3bc7b3cd6"
+      },
+      "fingerprint": "8c7c205db5b07dbdbdeaefbbc0a7623891b1c209387c7f5fbce3fe47205d2949"
+    },
+    "fiorenne-mini-floral-backpack-pink": {
+      "reviewedAt": "2026-12-05T00:09:15.755Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005006994948987",
+      "sourceColor": "Pink",
+      "variantReference": "https://www.aliexpress.com/item/1005006994948987.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005006994948987.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "f98b0b595010b7fdd08a2b99323c17a42cf728c69fd3a6657e4bad91d9fba814",
+        "back": "308d64c4d039d0dd84dba86cff5cb07f4e6142e6328f0d7c4552b388c70beadf",
+        "left": "e7852b0f7d927a2519bda8348160dd47dca1dbaa2d0a0a2c122568b9d3bcb544",
+        "right": "117d855de5c276db885bd27f4e9bc7900260b9c5bd8a27115d5ee684d6ceb531",
+        "inside": "be745fdcbfe4c14c800661466199b24021a67084458f4fd79d318199aa90aca1"
+      },
+      "fingerprint": "d83d89000937fee8ff53a2153b507962403083e641aa89c4bd4e58831323e2ab"
+    },
+    "lorelle-croc-embossed-crossbody-wine-red": {
+      "reviewedAt": "2026-12-05T00:09:24.365Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256805030578196",
+      "sourceColor": "Winered",
+      "variantReference": "https://www.aliexpress.com/item/3256805030578196.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256805030578196.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "36f9b5a2a95f63004e6762a4765df1b89a3d5ff0754e87caf0c2fc2884fc470e",
+        "back": "22bcf0efa912a4a95ccafb06bbac0d049b26177fdf300a1f3731ad0c1d3680b4",
+        "left": "c55efff5588655a740c0b2314a5e34afdd705465a6f35ede9989c4b9ee5faacb",
+        "right": "f84995c481f1c0c45e8d2c5bd6ffc4371b0bf170001c802cb396e043cee61dad",
+        "inside": "215172bdc61c162c34539fe91dc9893dcfcb63b336436ffeaf3867361e6436a4"
+      },
+      "fingerprint": "7f0cad37b46ce432713747772fd4a96f6e95b99382d34510a36bbbec6d23a59f"
+    },
+    "morielle-patterned-flap-top-handle-satchel-black": {
+      "reviewedAt": "2026-12-05T00:09:29.424Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012916398308",
+      "sourceColor": "Black",
+      "variantReference": "https://www.aliexpress.com/item/1005012916398308.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012916398308.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "c4193ec5454356993e7d1188d04579b9f08ad3bc6f1bacc5c5a397e045d0326f",
+        "back": "cfee16074a5628bf2192e7c48a73c7dddf38e8a51b9df1da0bd94bb4ea72ae80",
+        "left": "49078825ac2a7918ac286f63098816c3bcb8c399ebb1b9483c3b4196a4e27157",
+        "right": "7373ab9788a7fffe3ecd50b16b7735be0935ce6fb322a21636bb5b51ee341553",
+        "inside": "ff10fd824dd9fc95da9c13157f377b75b823f4dc5db47d1a7d2062760f9d455b"
+      },
+      "fingerprint": "6803d5fd879d9e586daf472bf2284cf2dbfe2dd4fb4661bb1bd8045df51748af"
+    },
+    "morielle-patterned-flap-top-handle-satchel-white": {
+      "reviewedAt": "2026-12-05T00:09:34.178Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005012916398308",
+      "sourceColor": "White",
+      "variantReference": "https://www.aliexpress.com/item/1005012916398308.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005012916398308.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "9aa5d8b75a7b197f091ea9a99432625eecb06effe7b5c8233123bf2183fa2f5e",
+        "back": "5c924d6e098801d608b79b8d808e568fbb5f6a3349808fa5ac6ba3d2f0015dff",
+        "left": "47678aa3f67d7e273d9e52c1034f550c0a668ce18bbc4bb0447d3ab40583266e",
+        "right": "2d94d6e456f22a0a65e1af87f43815bb1e8108b742436ab21e5944e21ea81ccd",
+        "inside": "fffd53539f2233e8c59344f1a0d3494589feadc9fee13ca8882a93962aad7efa"
+      },
+      "fingerprint": "df0617515ce273159f70d27ffe8ec5198181661b0ad400aa899ae16267f41346"
+    },
+    "norielle-center-zip-top-handle-satchel-brown": {
+      "reviewedAt": "2026-12-05T00:09:40.275Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "1005008727852222",
+      "sourceColor": "Brown",
+      "variantReference": "https://www.aliexpress.com/item/1005008727852222.html",
+      "interiorSource": "https://www.aliexpress.com/item/1005008727852222.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "950c178de286540e55e191ba6fe4abaa036163485223b43e65afc7931803f3d9",
+        "back": "c831e23e55dca30d5f443adf681991a69b9c92e109b533cc3ff2d60f5dd435bf",
+        "left": "dd3dafd95bf10b1be027c930a329b519216cad40f20f2274ebfd2e268bbb27b6",
+        "right": "e5161707e67e0ea658e2c3aceae9526c69f53d62e73b82e58a73199dcc18177f",
+        "inside": "1a620744bb1d207d874b611f4ac0dc207fe0f2e644656dce5e9de3ea5c63c264"
+      },
+      "fingerprint": "d7fc06756e33f702009d03a825e59c29e9a61e2acc1ea408ad64ede52a840070"
+    },
+    "virelle-woven-crossbody-bag-berry-rose": {
+      "reviewedAt": "2026-12-05T00:09:45.216Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "Red",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "c3ba242efb9ca9b0f15cfd8957b0203fdc3fe5e7dce297858e78ce6cff9ba607",
+        "back": "1e4e1a1913ae650af38997346feb921050b85d0c12c422ebc777d4c34b243bf2",
+        "left": "9dfb80d1a997fdcc4dcb52827e1848dcc80241d99ffeb1cf63ac3151eb7e201d",
+        "right": "b1877cf59f9b08324f45d708430ea49ba200bb439ab0b75f5c206d375b878b09",
+        "inside": "7eaee20897f0ed99c1ee672781d46fda17af804170c38904f4032499300b2680"
+      },
+      "fingerprint": "ee22e2b847a990fbdb173f814ffc302cebf7f70db3bd46e4fc31e792d265dc3e"
+    },
+    "virelle-woven-crossbody-bag-black": {
+      "reviewedAt": "2026-12-05T00:09:51.499Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "black",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "415dce1000da28408d38c1d2a887b77261fca0658cccff498f8b80f13406abd9",
+        "back": "64b0dfa31fd23dd9b794f2fbc73dfaf1c0b5805eafbbc54d56a4d537370764ea",
+        "left": "6b99f741df01209f36b55ebc32f600dad70ced5b2e1621e639b628758570598c",
+        "right": "a12dfb77b2c4952fe92bdd80c9ad08cdf985b5adf0439cbb8d6177581b27ca45",
+        "inside": "36cbe118ec6e2c7b46c7c6ec3363457677ce010fbcf69c1c282cc6fd16ae2bec"
+      },
+      "fingerprint": "d825936526cc7890b1bbd1177b9b1a735089d338f38424b36fbcfd8455aad286"
+    },
+    "virelle-woven-crossbody-bag-butter-yellow": {
+      "reviewedAt": "2026-12-05T00:09:55.576Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "YELLOW",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "fc98896819d257717fce17aac8bb040044632c029df06c9e2b0a79bdfd07c208",
+        "back": "4837e94076e52a47f4a2e603f554a615a5e43bb9291aece08a2532cdfda04000",
+        "left": "5251dc0f97359c576eac78343d429857c8d2305e784c005e62af288025ca46a9",
+        "right": "2765a2d2cd79931f09759bc94008bd0cdb03f6d9acf2b688387cdacb6caa3762",
+        "inside": "48da00096ee356a40c843fb2346c9fed8f7caa89b3449a3a2c3477096614fd94"
+      },
+      "fingerprint": "d5a95568a8e11a6f8cb9065a91d53f174b8a547ae5b5f8dfd73ac65c8d047a58"
+    },
+    "virelle-woven-crossbody-bag-chocolate": {
+      "reviewedAt": "2026-12-05T00:09:57.832Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "Brown",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "edc12718e3c82853d4d89bd5b6bdfbd70dd27840ef9b63af6cd748de7eee8f3b",
+        "back": "495c3e2c6a56dc3fb2ab26c2b22230dff55ab450a0026429e731236b5a170e70",
+        "left": "2a013418ec73ea05c87be4e91ea32ac9433c180899c2ce51caeae0d213e172c1",
+        "right": "a5c003d8771a7c9facd1b393a00d3f5036b47b5ac654217cd26ff0c89f5e4449",
+        "inside": "763035649ce420abf620ae8853736dd4025ef172529b5dfae36ff852d22f9966"
+      },
+      "fingerprint": "c6df1adc40122278ad7e0c54dd52de24730746799262a5e4bfad4b0ee3886596"
+    },
+    "virelle-woven-crossbody-bag-cream": {
+      "reviewedAt": "2026-12-05T00:09:59.969Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "SKY BLUE",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "8d5aa1436d742d34da5826ef3eff8a1c9138fe4e7fd9a50997b751a1a8a6452e",
+        "back": "24af20bae21743c924984c5a169510a91d5aef08241b8d91d680cb3daa3d9230",
+        "left": "73113274725029e0ae15c10f5fe0188cbb8e7e8eaa38260b18da860bd3481361",
+        "right": "35097c47b3f9c03f3be97891a8ff4c873108983b1ca320f0e88af9779044566a",
+        "inside": "4031e461e070d012a272381309a900b910ef25cd5f15d5d0170ceb8b1e212e91"
+      },
+      "fingerprint": "3ad22eec938915677a894e0b06c49046f6416ec8c09e088b90b27a9546ab9a8f"
+    },
+    "virelle-woven-crossbody-bag-emerald-green": {
+      "reviewedAt": "2026-12-05T00:10:01.856Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "green",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "b855df0e6f5b3afe4fd17079cd538b482d2874dcec495b0e163f9658f5e055b6",
+        "back": "98b9f6aab87d5fcc3d416e5bd8d724a5141dd23df31bd4762987813b2ea5c397",
+        "left": "19e98cf8fec2052a3e4d95fac4cb89e53254ca181823c3fc1e44e9e7122491f5",
+        "right": "b46aa7f789376ad145c6ae61d426c32569a0c6fb21957b4863612c19adc710b3",
+        "inside": "a19007f96a450552aaa2be6f10357b1e7c1f255ea75c025ba78a1a02c0173492"
+      },
+      "fingerprint": "ac5e8dfb05757e21dc0e9dd426f661a1a7e7315dcbc2b7fd5973f9e4ce757c0f"
+    },
+    "virelle-woven-crossbody-bag-jade-green": {
+      "reviewedAt": "2026-12-05T00:10:03.826Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "Blue",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "fe47a27785397b70e420d634ed0ab402e387bd8ff03b92db3fbedd1b72802b6c",
+        "back": "f266b3692096441bde971a42bc4b6ac4a7f295b48cc5ad777b7851ea5ee57e51",
+        "left": "4567f54185648656ea0165ba16825846ea14883c0abb7fe7ebd91b79a5275ce3",
+        "right": "c73029cbf6e706dc09dc7ea348820ef928568b81a1d98d76b176fc3eafda647c",
+        "inside": "9d91eee3b73e3f939267694a4054e15071691d8ef5f4adf3158dfc0b39cb98f7"
+      },
+      "fingerprint": "ddec9eb6ca9421800ab86087e2677b166d2efc1e770545cac815fa38ffe322a4"
+    },
+    "virelle-woven-crossbody-bag-lavender": {
+      "reviewedAt": "2026-12-05T00:10:06.511Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "Lavender",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "8331dbd1874d3760d52620f041fa38ecf2aadfa37cd128625c8e6712468147cf",
+        "back": "4d49ae25e7858eb4153957a7008eeda66ca60970c1acaf5341bc8718a8771cf9",
+        "left": "958e4864d7257ce710825c80e87a4c8fde2a0751d702a894e81206f23762765c",
+        "right": "f6dbca03581a29c7b1b6fc66708fc6d77cd371a3581611ae474d3384386c7c5f",
+        "inside": "4cc3b920fccdcc559023db09ca878b5c7cce22b0377d0e4321d39bbe9cfc60b9"
+      },
+      "fingerprint": "6b11010ed0c56edcfe2aa91fb7c678734d74f87e8a7c3328bcd480bd474199e2"
+    },
+    "virelle-woven-crossbody-bag-mint": {
+      "reviewedAt": "2026-12-05T00:10:08.752Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "army green",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "6ccad058d7ca5509b92bef1fcc8ecb0648dec4e7ac8235463d8f5fca7201bb27",
+        "back": "689220157772302e841ef464fe3119da381be5d5d9211f6090cf15cbce345b5e",
+        "left": "544d8ea24967b8caf4e41b8b089a6817896cad67f342a0941c5f87523ced321e",
+        "right": "a1f323d3498ab2a0cca46bf5d19119409cc366adb8f76293943341b984d3c043",
+        "inside": "7168b53572c684ce6e5e8ee1c23107fa4bd22a1618d3b3a78dd1846b3203cccf"
+      },
+      "fingerprint": "6b73016397023ad483b7a87704a0a562a0e8c9613ac25d5d182747bf6b1d45d4"
+    },
+    "virelle-woven-crossbody-bag-pale-sage": {
+      "reviewedAt": "2026-12-05T00:10:10.826Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "Ivory",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "c43bc7b8b464981f408984ac446c7d1f61fe05faeb36ddfd9dedc6f4a3649151",
+        "back": "49e90894e36f088295390ceb15ed69d16b4166e0f535885629fc64b4fd3f87e5",
+        "left": "2eb45e3bba18713ea08817eaf72df4e1c9db6688e3fb159c7609819260054dea",
+        "right": "58e452186f2e187895dea906488996b32f68c6b68caa99f36c4dc69f90b7306d",
+        "inside": "def1d6daa67d3cc34a7761b54327f4e33aad051a102bd9f41d07bcdc102f0c96"
+      },
+      "fingerprint": "49e2b05cdd8742e7757270e2dffc43ef0992fcbe6784566336a2f8d7fae0f1e3"
+    },
+    "virelle-woven-crossbody-bag-purple": {
+      "reviewedAt": "2026-12-05T00:10:12.984Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "PURPLE",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "2fe6336ba9ab1847ffb2f7a3eb5ef47932d6091c1705ca726a5e622d8ad6e399",
+        "back": "10449346d94578cd3bc4fc36d3260a37433a1ed737107957ac4452ab5e4d0d1c",
+        "left": "28232d48167fc14d21bf079ad92c2eb78064a7aeb73633a29a7fcabf197affda",
+        "right": "821b6687fba7ac009e158c6949dfb0a854248abfc4c44eccdc554d71f8db9ee2",
+        "inside": "82dd3420e416cd7ef29a932c45c71619507e2bf2c6554cf4fb54383f04784b0f"
+      },
+      "fingerprint": "d1f56e67b63e0052a37c3d01adba155c682a27f5f9f8da27ca9bf98454ffce70"
+    },
+    "virelle-woven-crossbody-bag-terracotta": {
+      "reviewedAt": "2026-12-05T00:10:15.814Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "Orange",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "179bf1af5453af603fbc350858fa7061b32feea42770d035acd1daceae2cdcf2",
+        "back": "61a37151194a4aea4c0891c638804d0fc2492a08eda0dccc22d22085ef515c3c",
+        "left": "6e1a12d4aaab7ae06f6009e7f608d587b8b5c3e36c732136df478697cdf81d9f",
+        "right": "7ae1c6d64d34d0017113c23cca1e55eb7b28883203c12b30c074ad4e8eeceeed",
+        "inside": "6502ca4d59070934afe1784bb4980865fd0e5d9f1a49a88389005958962d6d52"
+      },
+      "fingerprint": "30f676410eca962d0b404061955749e31bef0780dc6ae6b5b8f56b0fd2ab8f1e"
+    },
+    "virelle-woven-crossbody-bag-white": {
+      "reviewedAt": "2026-12-05T00:10:18.880Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256806033190638",
+      "sourceColor": "WHITE",
+      "variantReference": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256806033190638.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "073c0f235922247574951a8f5acde4017b9a579bdb69716c3a2c3581e15c1204",
+        "back": "394ef1b43d6d8ed701446bc543e1b10397304e4ef86c007f37662bb6419232f0",
+        "left": "e5b09813b7cbdcd24f94a3885a09c169438a1edc4b6ed2ab3bbcd7e188f9000e",
+        "right": "d5e21eaf8dd0ea4e2aff335daa545ba1b20e940a6bb9cd08e3fcce127d76a106",
+        "inside": "15a565f8265df91cfb0e34bbd3a2ce42c3e84c168d09d315b9afe46e0014500f"
+      },
+      "fingerprint": "7b9c8d5fb129db25006e4ae2ab2bdb664c62aff7cc4c18052faaae37cec8c9dd"
+    },
+    "zmbird-coil-handle-satchel-beige": {
+      "reviewedAt": "2026-12-05T00:10:21.849Z",
+      "reviewedBy": "AMB visual review",
+      "sourceProductId": "3256805030578196",
+      "sourceColor": "Beige",
+      "variantReference": "https://www.aliexpress.com/item/3256805030578196.html",
+      "interiorSource": "https://www.aliexpress.com/item/3256805030578196.html",
+      "interiorIllustrated": true,
+      "assets": {
+        "front": "7d9e91d29009e43c6ca69278113d16b6ba3b6b2ae3e01ce2c29e710a55fb2cc7",
+        "back": "e6a9533a22dc29e1448ad83ddc109d655511588c0e14471db38f4bf751f39f79",
+        "left": "314acf81f4a0bd229954cfe9282a310619924fff7960ad199da0802e4e40a3ed",
+        "right": "dc6330fb8bb35e5a88e0cdfbbe71692771d9d43c3508a0e22eaef323038ed3a1",
+        "inside": "7de15d836efdd4a20504789d1babcf1f270b6dab76f6d43ba065ebd8f13042d6"
+      },
+      "fingerprint": "626f6012d04af875e6907d9d1147a8d46880f3f62fce1a7cf6e01af95cc85a39"
     }
   },
   "baseline": {

@@ -18874,14 +18874,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-black/front.webp",
-    "/products/virelle-woven-crossbody-bag-black/back.webp",
-    "/products/virelle-woven-crossbody-bag-black/left.webp",
-    "/products/virelle-woven-crossbody-bag-black/right.webp"
+    "/products/virelle-woven-crossbody-bag-black/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-black/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-black/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-black/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-black/inside-studio.webp"
   ],
   "stock": 987,
   "unitCostUsd": 27.53,
@@ -18907,14 +18908,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-emerald-green/front.webp",
-    "/products/virelle-woven-crossbody-bag-emerald-green/back.webp",
-    "/products/virelle-woven-crossbody-bag-emerald-green/left.webp",
-    "/products/virelle-woven-crossbody-bag-emerald-green/right.webp"
+    "/products/virelle-woven-crossbody-bag-emerald-green/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-emerald-green/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-emerald-green/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-emerald-green/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-emerald-green/inside-studio.webp"
   ],
   "stock": 989,
   "unitCostUsd": 27.66,
@@ -18940,14 +18942,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-butter-yellow/front.webp",
-    "/products/virelle-woven-crossbody-bag-butter-yellow/back.webp",
-    "/products/virelle-woven-crossbody-bag-butter-yellow/left.webp",
-    "/products/virelle-woven-crossbody-bag-butter-yellow/right.webp"
+    "/products/virelle-woven-crossbody-bag-butter-yellow/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-butter-yellow/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-butter-yellow/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-butter-yellow/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-butter-yellow/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 30.77,
@@ -18973,14 +18976,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-white/front.webp",
-    "/products/virelle-woven-crossbody-bag-white/back.webp",
-    "/products/virelle-woven-crossbody-bag-white/left.webp",
-    "/products/virelle-woven-crossbody-bag-white/right.webp"
+    "/products/virelle-woven-crossbody-bag-white/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-white/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-white/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-white/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-white/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 28.42,
@@ -19006,14 +19010,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-mint/front.webp",
-    "/products/virelle-woven-crossbody-bag-mint/back.webp",
-    "/products/virelle-woven-crossbody-bag-mint/left.webp",
-    "/products/virelle-woven-crossbody-bag-mint/right.webp"
+    "/products/virelle-woven-crossbody-bag-mint/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-mint/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-mint/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-mint/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-mint/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 27.31,
@@ -19039,14 +19044,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-cream/front.webp",
-    "/products/virelle-woven-crossbody-bag-cream/back.webp",
-    "/products/virelle-woven-crossbody-bag-cream/left.webp",
-    "/products/virelle-woven-crossbody-bag-cream/right.webp"
+    "/products/virelle-woven-crossbody-bag-cream/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-cream/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-cream/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-cream/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-cream/inside-studio.webp"
   ],
   "stock": 987,
   "unitCostUsd": 27.78,
@@ -19072,14 +19078,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-lavender/front.webp",
-    "/products/virelle-woven-crossbody-bag-lavender/back.webp",
-    "/products/virelle-woven-crossbody-bag-lavender/left.webp",
-    "/products/virelle-woven-crossbody-bag-lavender/right.webp"
+    "/products/virelle-woven-crossbody-bag-lavender/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-lavender/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-lavender/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-lavender/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-lavender/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 30.77,
@@ -19139,14 +19146,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-chocolate/front.webp",
-    "/products/virelle-woven-crossbody-bag-chocolate/back.webp",
-    "/products/virelle-woven-crossbody-bag-chocolate/left.webp",
-    "/products/virelle-woven-crossbody-bag-chocolate/right.webp"
+    "/products/virelle-woven-crossbody-bag-chocolate/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-chocolate/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-chocolate/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-chocolate/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-chocolate/inside-studio.webp"
   ],
   "stock": 2,
   "unitCostUsd": 27.03,
@@ -19172,14 +19180,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-purple/front.webp",
-    "/products/virelle-woven-crossbody-bag-purple/back.webp",
-    "/products/virelle-woven-crossbody-bag-purple/left.webp",
-    "/products/virelle-woven-crossbody-bag-purple/right.webp"
+    "/products/virelle-woven-crossbody-bag-purple/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-purple/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-purple/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-purple/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-purple/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 27.42,
@@ -19205,14 +19214,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-berry-rose/front.webp",
-    "/products/virelle-woven-crossbody-bag-berry-rose/back.webp",
-    "/products/virelle-woven-crossbody-bag-berry-rose/left.webp",
-    "/products/virelle-woven-crossbody-bag-berry-rose/right.webp"
+    "/products/virelle-woven-crossbody-bag-berry-rose/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-berry-rose/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-berry-rose/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-berry-rose/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-berry-rose/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 27.34,
@@ -19238,14 +19248,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-terracotta/front.webp",
-    "/products/virelle-woven-crossbody-bag-terracotta/back.webp",
-    "/products/virelle-woven-crossbody-bag-terracotta/left.webp",
-    "/products/virelle-woven-crossbody-bag-terracotta/right.webp"
+    "/products/virelle-woven-crossbody-bag-terracotta/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-terracotta/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-terracotta/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-terracotta/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-terracotta/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 27.29,
@@ -19271,14 +19282,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-pale-sage/front.webp",
-    "/products/virelle-woven-crossbody-bag-pale-sage/back.webp",
-    "/products/virelle-woven-crossbody-bag-pale-sage/left.webp",
-    "/products/virelle-woven-crossbody-bag-pale-sage/right.webp"
+    "/products/virelle-woven-crossbody-bag-pale-sage/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-pale-sage/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-pale-sage/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-pale-sage/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-pale-sage/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 27.42,
@@ -19304,14 +19316,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A compact woven crossbody bag with a flap and adjustable strap. Broad interlaced strips give the rectangular silhouette its texture.",
+  "description": "A compact woven crossbody bag with a flap and adjustable strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "Woven synthetic PU.",
   "care": "Follow the care instructions on the product label.",
   "images": [
-    "/products/virelle-woven-crossbody-bag-jade-green/front.webp",
-    "/products/virelle-woven-crossbody-bag-jade-green/back.webp",
-    "/products/virelle-woven-crossbody-bag-jade-green/left.webp",
-    "/products/virelle-woven-crossbody-bag-jade-green/right.webp"
+    "/products/virelle-woven-crossbody-bag-jade-green/front-studio.webp",
+    "/products/virelle-woven-crossbody-bag-jade-green/back-studio.webp",
+    "/products/virelle-woven-crossbody-bag-jade-green/left-studio.webp",
+    "/products/virelle-woven-crossbody-bag-jade-green/right-studio.webp",
+    "/products/virelle-woven-crossbody-bag-jade-green/inside-studio.webp"
   ],
   "stock": 990,
   "unitCostUsd": 27.08,
@@ -38335,15 +38348,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A rounded floral mini backpack with adjustable straps, a top handle and a front zip pocket. The interior photo shows the Dark Brown version of the same design.",
+  "description": "A rounded floral mini backpack with adjustable straps, a top handle and a front zip pocket. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/fiorenne-mini-floral-backpack-apricot/front.webp",
-    "/products/fiorenne-mini-floral-backpack-apricot/back.webp",
-    "/products/fiorenne-mini-floral-backpack-apricot/left.webp",
-    "/products/fiorenne-mini-floral-backpack-apricot/right.webp",
-    "/products/fiorenne-mini-floral-backpack-apricot/inside.webp"
+    "/products/fiorenne-mini-floral-backpack-apricot/front-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-apricot/back-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-apricot/left-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-apricot/right-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-apricot/inside-studio.webp"
   ],
   "stock": 10,
   "unitCostUsd": 6.94,
@@ -38369,15 +38382,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A rounded floral mini backpack with adjustable straps, a top handle and a front zip pocket. The interior photo shows the Dark Brown version of the same design.",
+  "description": "A rounded floral mini backpack with adjustable straps, a top handle and a front zip pocket. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/fiorenne-mini-floral-backpack-black/front.webp",
-    "/products/fiorenne-mini-floral-backpack-black/back.webp",
-    "/products/fiorenne-mini-floral-backpack-black/left.webp",
-    "/products/fiorenne-mini-floral-backpack-black/right.webp",
-    "/products/fiorenne-mini-floral-backpack-black/inside.webp"
+    "/products/fiorenne-mini-floral-backpack-black/front-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-black/back-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-black/left-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-black/right-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-black/inside-studio.webp"
   ],
   "stock": 70,
   "unitCostUsd": 6.98,
@@ -38403,15 +38416,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A rounded floral mini backpack with adjustable straps, a top handle and a front zip pocket. The interior photo shows the Dark Brown version of the same design.",
+  "description": "A rounded floral mini backpack with adjustable straps, a top handle and a front zip pocket. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/fiorenne-mini-floral-backpack-pink/front.webp",
-    "/products/fiorenne-mini-floral-backpack-pink/back.webp",
-    "/products/fiorenne-mini-floral-backpack-pink/left.webp",
-    "/products/fiorenne-mini-floral-backpack-pink/right.webp",
-    "/products/fiorenne-mini-floral-backpack-pink/inside.webp"
+    "/products/fiorenne-mini-floral-backpack-pink/front-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-pink/back-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-pink/left-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-pink/right-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 37,
   "unitCostUsd": 6.84,
@@ -39550,15 +39563,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured shoulder tote with a patterned exterior, chocolate trim, a zip closure and a lined main compartment. The supplier’s open view shows the interior with styling props.",
+  "description": "A structured shoulder tote with a patterned exterior, chocolate trim, a zip closure and a lined main compartment. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/avelisse-patterned-zip-tote-chocolate/front.webp",
-    "/products/avelisse-patterned-zip-tote-chocolate/back.webp",
-    "/products/avelisse-patterned-zip-tote-chocolate/left.webp",
-    "/products/avelisse-patterned-zip-tote-chocolate/right.webp",
-    "/products/avelisse-patterned-zip-tote-chocolate/inside.webp"
+    "/products/avelisse-patterned-zip-tote-chocolate/front-studio.webp",
+    "/products/avelisse-patterned-zip-tote-chocolate/back-studio.webp",
+    "/products/avelisse-patterned-zip-tote-chocolate/left-studio.webp",
+    "/products/avelisse-patterned-zip-tote-chocolate/right-studio.webp",
+    "/products/avelisse-patterned-zip-tote-chocolate/inside-studio.webp"
   ],
   "stock": 291,
   "unitCostUsd": 37.88,
@@ -39584,15 +39597,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A wine-red crossbody with a crocodile-embossed front panel, gold-tone hardware, a detachable strap and three zip compartments. The supplier’s interior photo shows the same design in black.",
+  "description": "A wine-red crossbody with a crocodile-embossed front panel, gold-tone hardware, a detachable strap and three zip compartments. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/lorelle-croc-embossed-crossbody-wine-red/front.webp",
-    "/products/lorelle-croc-embossed-crossbody-wine-red/back.webp",
-    "/products/lorelle-croc-embossed-crossbody-wine-red/left.webp",
-    "/products/lorelle-croc-embossed-crossbody-wine-red/right.webp",
-    "/products/lorelle-croc-embossed-crossbody-wine-red/inside.webp"
+    "/products/lorelle-croc-embossed-crossbody-wine-red/front-studio.webp",
+    "/products/lorelle-croc-embossed-crossbody-wine-red/back-studio.webp",
+    "/products/lorelle-croc-embossed-crossbody-wine-red/left-studio.webp",
+    "/products/lorelle-croc-embossed-crossbody-wine-red/right-studio.webp",
+    "/products/lorelle-croc-embossed-crossbody-wine-red/inside-studio.webp"
   ],
   "stock": 91997,
   "unitCostUsd": 23.64,
@@ -39791,15 +39804,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A cream satchel with caramel handles, gunmetal coil fittings and a detachable shoulder strap. A zip divider organizes the interior. The interior view is a studio reconstruction from the supplier’s photograph of the same design in black.",
+  "description": "A cream satchel with caramel handles, gunmetal coil fittings and a detachable shoulder strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/zmbird-coil-handle-satchel-beige/front.webp",
-    "/products/zmbird-coil-handle-satchel-beige/back.webp",
-    "/products/zmbird-coil-handle-satchel-beige/left.webp",
-    "/products/zmbird-coil-handle-satchel-beige/right.webp",
-    "/products/zmbird-coil-handle-satchel-beige/inside.webp"
+    "/products/zmbird-coil-handle-satchel-beige/front-studio.webp",
+    "/products/zmbird-coil-handle-satchel-beige/back-studio.webp",
+    "/products/zmbird-coil-handle-satchel-beige/left-studio.webp",
+    "/products/zmbird-coil-handle-satchel-beige/right-studio.webp",
+    "/products/zmbird-coil-handle-satchel-beige/inside-studio.webp"
   ],
   "stock": 79996,
   "unitCostUsd": 37.48,
@@ -47895,15 +47908,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/celora-woven-turnlock-box-bag-black/front.webp",
-    "/products/celora-woven-turnlock-box-bag-black/back.webp",
-    "/products/celora-woven-turnlock-box-bag-black/left.webp",
-    "/products/celora-woven-turnlock-box-bag-black/right.webp",
-    "/products/celora-woven-turnlock-box-bag-black/inside.webp"
+    "/products/celora-woven-turnlock-box-bag-black/front-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-black/back-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-black/left-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-black/right-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-black/inside-studio.webp"
   ],
   "stock": 1000,
   "unitCostUsd": 32.13,
@@ -47929,15 +47942,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/celora-woven-turnlock-box-bag-green/front.webp",
-    "/products/celora-woven-turnlock-box-bag-green/back.webp",
-    "/products/celora-woven-turnlock-box-bag-green/left.webp",
-    "/products/celora-woven-turnlock-box-bag-green/right.webp",
-    "/products/celora-woven-turnlock-box-bag-green/inside.webp"
+    "/products/celora-woven-turnlock-box-bag-green/front-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-green/back-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-green/left-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-green/right-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-green/inside-studio.webp"
   ],
   "stock": 1000,
   "unitCostUsd": 32.13,
@@ -47963,15 +47976,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/celora-woven-turnlock-box-bag-dark-brown/front.webp",
-    "/products/celora-woven-turnlock-box-bag-dark-brown/back.webp",
-    "/products/celora-woven-turnlock-box-bag-dark-brown/left.webp",
-    "/products/celora-woven-turnlock-box-bag-dark-brown/right.webp",
-    "/products/celora-woven-turnlock-box-bag-dark-brown/inside.webp"
+    "/products/celora-woven-turnlock-box-bag-dark-brown/front-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/back-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/left-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/right-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-dark-brown/inside-studio.webp"
   ],
   "stock": 999,
   "unitCostUsd": 32.13,
@@ -47997,15 +48010,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A structured top-handle bag with woven panels and an oval turnlock. The interior photo shows the same model in Cream and Chestnut.",
+  "description": "A structured top-handle bag with woven panels and an oval turnlock. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/celora-woven-turnlock-box-bag-pink/front.webp",
-    "/products/celora-woven-turnlock-box-bag-pink/back.webp",
-    "/products/celora-woven-turnlock-box-bag-pink/left.webp",
-    "/products/celora-woven-turnlock-box-bag-pink/right.webp",
-    "/products/celora-woven-turnlock-box-bag-pink/inside.webp"
+    "/products/celora-woven-turnlock-box-bag-pink/front-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/back-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/left-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/right-studio.webp",
+    "/products/celora-woven-turnlock-box-bag-pink/inside-studio.webp"
   ],
   "stock": 1000,
   "unitCostUsd": 32.13,
@@ -48031,15 +48044,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A patterned satchel with a curved flap, top handle, detachable strap, and a zippered center divider. The interior photo shows the same model in Brown.",
+  "description": "A patterned satchel with a curved flap, top handle, detachable strap, and a zippered center divider. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/morielle-patterned-flap-top-handle-satchel-black/front.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-black/back.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-black/left.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-black/right.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-black/inside.webp"
+    "/products/morielle-patterned-flap-top-handle-satchel-black/front-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/back-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/left-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/right-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-black/inside-studio.webp"
   ],
   "stock": 299,
   "unitCostUsd": 24.18,
@@ -48065,15 +48078,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A patterned satchel with a curved flap, top handle, detachable strap, and a zippered center divider. The interior photo shows the same model in Brown.",
+  "description": "A patterned satchel with a curved flap, top handle, detachable strap, and a zippered center divider. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/morielle-patterned-flap-top-handle-satchel-white/front.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-white/back.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-white/left.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-white/right.webp",
-    "/products/morielle-patterned-flap-top-handle-satchel-white/inside.webp"
+    "/products/morielle-patterned-flap-top-handle-satchel-white/front-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/back-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/left-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/right-studio.webp",
+    "/products/morielle-patterned-flap-top-handle-satchel-white/inside-studio.webp"
   ],
   "stock": 297,
   "unitCostUsd": 24.32,
@@ -48099,15 +48112,15 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "description": "A top-handle satchel with a center zipper accent and detachable shoulder strap. The interior photo shows the same model in Black.",
+  "description": "A top-handle satchel with a center zipper accent and detachable shoulder strap. The five gallery views are illustrations based on supplier references, including the open interior.",
   "materials": "See the product label for material details.",
   "care": "Follow the product care label.",
   "images": [
-    "/products/norielle-center-zip-top-handle-satchel-brown/front.webp",
-    "/products/norielle-center-zip-top-handle-satchel-brown/back.webp",
-    "/products/norielle-center-zip-top-handle-satchel-brown/left.webp",
-    "/products/norielle-center-zip-top-handle-satchel-brown/right.webp",
-    "/products/norielle-center-zip-top-handle-satchel-brown/inside.webp"
+    "/products/norielle-center-zip-top-handle-satchel-brown/front-studio.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/back-studio.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/left-studio.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/right-studio.webp",
+    "/products/norielle-center-zip-top-handle-satchel-brown/inside-studio.webp"
   ],
   "stock": 500,
   "unitCostUsd": 23.09,
@@ -52052,13 +52065,13 @@ const allGeneratedProducts: Product[] = [
     "One Size"
   ],
   "stock": 0,
-  "description": "A small floral-print backpack with a zip front pocket and a top handle. The supplier’s interior photograph shows this model in Dark Brown. The front image is from the supplier. The other exterior views are illustrations based on the supplier reference.",
+  "description": "A small floral-print backpack with a zip front pocket and a top handle. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "images": [
-    "/products/fiorenne-mini-floral-backpack-khaki/front.webp",
-    "/products/fiorenne-mini-floral-backpack-khaki/back.webp",
-    "/products/fiorenne-mini-floral-backpack-khaki/left.webp",
-    "/products/fiorenne-mini-floral-backpack-khaki/right.webp",
-    "/products/fiorenne-mini-floral-backpack-khaki/inside.webp"
+    "/products/fiorenne-mini-floral-backpack-khaki/front-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/back-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/left-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/right-studio.webp",
+    "/products/fiorenne-mini-floral-backpack-khaki/inside-studio.webp"
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "1005007329172807",
