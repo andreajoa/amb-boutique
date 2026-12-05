@@ -38406,7 +38406,7 @@ const allGeneratedProducts: Product[] = [
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
-  "price": 20.9,
+  "price": 78.9,
   "colors": [
     "#D6A4A9"
   ],
@@ -38426,10 +38426,10 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/right-studio.webp",
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
-  "stock": 0,
-  "unitCostUsd": 6.84,
+  "stock": 999,
+  "unitCostUsd": 25.98,
   "minimumCostMultiplier": 3,
-  "sourceProductId": "1005006994948987",
+  "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
 },
 {
@@ -51754,7 +51754,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "paw-print-drawstring-hoodie-gray",
   "name": "Paw-Print Drawstring Hoodie — Heather Gray",
   "category": "Tops",
-  "price": 0,
+  "price": 34.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51772,7 +51772,7 @@ const allGeneratedProducts: Product[] = [
     "XXL",
     "XXXL"
   ],
-  "stock": 0,
+  "stock": 600,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-gray/front-reviewed.webp",
@@ -51781,8 +51781,10 @@ const allGeneratedProducts: Product[] = [
     "/products/paw-print-drawstring-hoodie-gray/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
-  "sourceProductId": "3256813320242973",
-  "sourceColor": "Gray"
+  "sourceProductId": "3256813416825791",
+  "sourceColor": "LJ2515-gray-WY",
+  "unitCostUsd": 11.48,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "paw-print-drawstring-hoodie-navy",
@@ -51823,7 +51825,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "paw-print-drawstring-hoodie-white",
   "name": "Paw-Print Drawstring Hoodie — White",
   "category": "Tops",
-  "price": 0,
+  "price": 34.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51841,7 +51843,7 @@ const allGeneratedProducts: Product[] = [
     "XXL",
     "XXXL"
   ],
-  "stock": 0,
+  "stock": 600,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-white/front-reviewed.webp",
@@ -51850,8 +51852,10 @@ const allGeneratedProducts: Product[] = [
     "/products/paw-print-drawstring-hoodie-white/right-reviewed.webp"
   ],
   "shipsToUsOnly": true,
-  "sourceProductId": "3256813320242973",
-  "sourceColor": "white"
+  "sourceProductId": "3256813416825791",
+  "sourceColor": "LJ2515-white-WY",
+  "unitCostUsd": 11.48,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "bohemian-floral-knit-cardigan-multicolor",
@@ -52049,7 +52053,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "fiorenne-mini-floral-backpack-khaki",
   "name": "Fiorenne Mini Floral Backpack — Khaki",
   "category": "Bags",
-  "price": 0,
+  "price": 78.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -52062,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "One Size"
   ],
-  "stock": 0,
+  "stock": 999,
   "description": "A small floral-print backpack with a zip front pocket and a top handle. The five gallery views are illustrations based on supplier references, including the open interior. Ships to U.S. addresses only.",
   "images": [
     "/products/fiorenne-mini-floral-backpack-khaki/front-studio.webp",
@@ -52072,8 +52076,10 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-khaki/inside-studio.webp"
   ],
   "shipsToUsOnly": true,
-  "sourceProductId": "1005007329172807",
-  "sourceColor": "Khaki"
+  "sourceProductId": "3256813144790558",
+  "sourceColor": "Khaki",
+  "unitCostUsd": 25.98,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "twinbird-quilted-chain-bag-black",
@@ -52083,7 +52089,7 @@ const allGeneratedProducts: Product[] = [
   "sheet": "one",
   "quadrant": 1,
   "badge": "Just In",
-  "price": 0,
+  "price": 91.9,
   "colors": [
     "#202020"
   ],
@@ -52101,10 +52107,12 @@ const allGeneratedProducts: Product[] = [
     "/products/twinbird-quilted-chain-bag-black/inside.webp"
   ],
   "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
-  "stock": 0,
+  "stock": 97,
   "shipsToUsOnly": true,
-  "sourceProductId": "1005012129193379",
-  "sourceColor": "B3-Black"
+  "sourceProductId": "3256813187918907",
+  "sourceColor": "B3-Black",
+  "unitCostUsd": 30.48,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "twinbird-quilted-chain-bag-brown",

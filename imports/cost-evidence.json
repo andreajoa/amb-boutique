@@ -1593,9 +1593,13 @@
    "landedCostUsd": 6.14,
    "source": "catalog-20261123-batch55-bindings.json"
   },
+  "fiorenne-mini-floral-backpack-khaki": {
+   "landedCostUsd": 25.98,
+   "source": "catalog-20261205-batch9999-bindings.json"
+  },
   "fiorenne-mini-floral-backpack-pink": {
-   "landedCostUsd": 6.84,
-   "source": "catalog-20261123-batch55-bindings.json"
+   "landedCostUsd": 25.98,
+   "source": "catalog-20261205-batch9999-bindings.json"
   },
   "fiorenza-sequin-bodice-maxi-dress-black": {
    "landedCostUsd": 28.55,
@@ -3657,6 +3661,14 @@
    "landedCostUsd": 29.51,
    "source": "catalog-20261123-batch01-bindings.json"
   },
+  "paw-print-drawstring-hoodie-gray": {
+   "landedCostUsd": 11.48,
+   "source": "catalog-20261205-batch9999-bindings.json"
+  },
+  "paw-print-drawstring-hoodie-white": {
+   "landedCostUsd": 11.48,
+   "source": "catalog-20261205-batch9999-bindings.json"
+  },
   "pedra-patch-maxi-dress": {
    "landedCostUsd": 13.14,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
@@ -4416,6 +4428,10 @@
   "tide-mosaic-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "twinbird-quilted-chain-bag-black": {
+   "landedCostUsd": 30.48,
+   "source": "catalog-20261205-batch9999-bindings.json"
   },
   "twinbird-quilted-chain-bag-brown": {
    "landedCostUsd": 30.78,
