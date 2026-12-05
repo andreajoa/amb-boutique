@@ -15,6 +15,7 @@ import { getStripe } from "../../stripe-server";
 import { recordCheckoutJourney } from "../../email/commerce-lifecycle";
 import { getAnalyticsSql } from "../../analytics/db";
 import { attachHoldToSession, holdGiftCard, looksLikeGiftCardCode, releaseGiftCardHold, type GiftCardHold } from "../../gift-cards/store";
+import { currentProductSlug } from "../../product-slug-aliases";
 
 export const runtime = "nodejs";
 
@@ -37,7 +38,7 @@ export async function POST(request: NextRequest) {
     const market = isMarketCode(body.market) ? body.market : "US";
     const normalized = body.items.map((line) => {
       const requestedHeel = line.heelHeightCm === undefined ? undefined : Number(line.heelHeightCm);
-      const resolvedSlug = line.slug ? resolveShoeProductSlug(line.slug, requestedHeel) : undefined;
+      const resolvedSlug = line.slug ? resolveShoeProductSlug(currentProductSlug(line.slug), requestedHeel) : undefined;
       const product = products.find((item) => item.slug === resolvedSlug);
       const quantity = line.quantity === undefined ? 1 : Number(line.quantity);
       if (!product) throw new Error("One of the selected products is no longer available.");

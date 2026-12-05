@@ -13,6 +13,7 @@ import { estimateOrderDelivery, type OrderDeliveryEstimate } from "./fit-engine"
 import { rankRecommendations } from "./recommendations";
 import { approvedOfferPercent } from "./offer-ceiling";
 import { localizedPath, marketFromPath } from "./market-path";
+import { currentProductSlug } from "./product-slug-aliases";
 
 type OfferType = "cart-bump" | "post-purchase";
 export type CartLineOffer = { approvedPercent: number; discountedLineUsd: number; excluded: boolean };
@@ -167,7 +168,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         const saved = window.localStorage.getItem(storageKey);
         if (saved) {
           const savedLines = JSON.parse(saved) as CartLine[];
-          setCart(savedLines.flatMap((line) => {
+          setCart(savedLines.map((line) => ({ ...line, slug: currentProductSlug(line.slug) })).flatMap((line) => {
             const product = catalog.find((item) => item.slug === line.slug);
             if (!product?.sizePrices) return [line];
             if (!product.sizes?.includes(line.size)) return [];
