@@ -38426,7 +38426,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/right-studio.webp",
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
-  "stock": 37,
+  "stock": 0,
   "unitCostUsd": 6.84,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005006994948987",
@@ -51767,11 +51767,10 @@ const allGeneratedProducts: Product[] = [
   "sizes": [
     "S",
     "M",
-    "petite ppp",
-    "XXL",
-    "XXXL",
     "L",
-    "XL"
+    "XL",
+    "XXL",
+    "XXXL"
   ],
   "stock": 0,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
@@ -51835,13 +51834,12 @@ const allGeneratedProducts: Product[] = [
     "White"
   ],
   "sizes": [
-    "petite ppp",
-    "XXL",
-    "XXXL",
+    "S",
+    "M",
     "L",
     "XL",
-    "S",
-    "M"
+    "XXL",
+    "XXXL"
   ],
   "stock": 0,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
