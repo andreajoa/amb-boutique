@@ -52036,7 +52036,13 @@ const allGeneratedProducts: Product[] = [
   "colorNames": [
     "Black"
   ],
-  "sizes": [],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
   "stock": 0,
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
