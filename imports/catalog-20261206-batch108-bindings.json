@@ -1,0 +1,35 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "draped-square-neck-evening-dress-white",
+      "sourceColor": "White",
+      "sourceProductId": "3256811754513722",
+      "supplierId": "cmxai3z1v004c1qkkcgdxdoin",
+      "sourceSkuIdsBySize": {
+        "XS": "12000059049507476",
+        "S": "12000057076625885",
+        "M": "12000057076625886",
+        "L": "12000057076625887",
+        "XL": "12000059049507477"
+      },
+      "stockBySize": {
+        "XS": 999,
+        "S": 999,
+        "M": 999,
+        "L": 999,
+        "XL": 999
+      },
+      "landedCostUsdBySize": {
+        "XS": 37.39,
+        "S": 37.39,
+        "M": 37.39,
+        "L": 37.39,
+        "XL": 37.39
+      },
+      "retailPriceUsd": 112.9,
+      "verifiedAtUtc": "2026-12-06T02:53:58.775Z"
+    }
+  ]
+}
