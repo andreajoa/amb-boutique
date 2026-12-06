@@ -8692,5 +8692,61 @@
    "L": 999,
    "XL": 999
   }
+ },
+ "paw-print-drawstring-hoodie-navy": {
+  "stockBySize": {
+   "petite ppp": 19,
+   "XXL": 20,
+   "XXXL": 20,
+   "L": 20,
+   "XL": 20,
+   "S": 20,
+   "M": 20
+  }
+ },
+ "bohemian-floral-knit-cardigan-multicolor": {
+  "stockBySize": {
+   "S": 25,
+   "M": 22,
+   "L": 23,
+   "XL": 24,
+   "XXL": 24
+  }
+ },
+ "vintage-rose-knit-cardigan-blue-floral": {
+  "stockBySize": {
+   "L": 9,
+   "XXL": 10,
+   "S": 8,
+   "XL": 10,
+   "M": 8
+  }
+ },
+ "holiday-cat-knit-cardigan-multicolor": {
+  "stockBySize": {
+   "M": 7,
+   "S": 10,
+   "XL": 10,
+   "L": 6,
+   "XXL": 8
+  }
+ },
+ "textured-button-knit-cardigan-light-gray": {
+  "stockBySize": {
+   "XXL": 5,
+   "M": 5,
+   "S": 4,
+   "XL": 5,
+   "L": 5
+  }
+ },
+ "holiday-jacquard-crewneck-sweater-multicolor": {
+  "stockBySize": {
+   "L": 4,
+   "XL": 4,
+   "XXL": 5,
+   "S": 4,
+   "M": 5
+  }
  }
 }

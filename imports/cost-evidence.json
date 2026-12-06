@@ -533,6 +533,10 @@
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
   },
+  "bohemian-floral-knit-cardigan-multicolor": {
+   "landedCostUsd": 30.55,
+   "source": "catalog-20261206-batch106-bindings.json"
+  },
   "boho-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -1716,6 +1720,14 @@
   "helena-wine-satin-midi-dress": {
    "landedCostUsd": 19.52,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T01-54-57-137Z/analysis-2026-10-25T02-03-00.377538+00-00)"
+  },
+  "holiday-cat-knit-cardigan-multicolor": {
+   "landedCostUsd": 37.19,
+   "source": "catalog-20261206-batch106-bindings.json"
+  },
+  "holiday-jacquard-crewneck-sweater-multicolor": {
+   "landedCostUsd": 36.39,
+   "source": "catalog-20261206-batch106-bindings.json"
   },
   "hollis-festive-knit-sweater-dress-red": {
    "landedCostUsd": 22.75,
@@ -3669,6 +3681,10 @@
    "landedCostUsd": 11.48,
    "source": "catalog-20261205-batch9999-bindings.json"
   },
+  "paw-print-drawstring-hoodie-navy": {
+   "landedCostUsd": 31.23,
+   "source": "catalog-20261206-batch106-bindings.json"
+  },
   "paw-print-drawstring-hoodie-white": {
    "landedCostUsd": 11.48,
    "source": "catalog-20261205-batch9999-bindings.json"
@@ -4425,6 +4441,10 @@
    "landedCostUsd": 23.66,
    "source": "catalog-20261123-batch19-bindings.json"
   },
+  "textured-button-knit-cardigan-light-gray": {
+   "landedCostUsd": 34.29,
+   "source": "catalog-20261206-batch106-bindings.json"
+  },
   "thessa-asymmetric-button-knit-midi-dress-black": {
    "landedCostUsd": 29.27,
    "source": "catalog-20261123-batch13-bindings.json"
@@ -4716,6 +4736,10 @@
   "vilora-ribbed-camisole-four-pack-multi": {
    "landedCostUsd": 22.54,
    "source": "catalog-20261123-batch24-bindings.json"
+  },
+  "vintage-rose-knit-cardigan-blue-floral": {
+   "landedCostUsd": 30.55,
+   "source": "catalog-20261206-batch106-bindings.json"
   },
   "vionelle-bow-embossed-crossbody-black": {
    "landedCostUsd": 9.08,

@@ -2,6 +2,26 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "bohemian-floral-knit-cardigan-multicolor",
+      "name": "Bohemian Floral Knit Cardigan — Multicolor",
+      "image": "/products/bohemian-floral-knit-cardigan-multicolor/front-reviewed.webp",
+      "eyebrow": "THE PRINT EDIT",
+      "copy": "A long-sleeve knit cardigan with a multicolor floral print.",
+      "category": "Knitwear",
+      "arrivalRank": 1682,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "vintage-rose-knit-cardigan-blue-floral",
+      "name": "Vintage Rose Knit Cardigan — Blue Floral",
+      "image": "/products/vintage-rose-knit-cardigan-blue-floral/front-reviewed.webp",
+      "eyebrow": "THE PRINT EDIT",
+      "copy": "A light blue button-front knit cardigan with a rose print.",
+      "category": "Knitwear",
+      "arrivalRank": 1681,
+      "classification": "detected-model"
+    },
+    {
       "slug": "corvaline-fringed-skirt-set-light-gray",
       "name": "Corvaline Fringed Skirt Set — Light Gray",
       "image": "/products/corvaline-fringed-skirt-set-light-gray/front-reviewed.webp",
@@ -35,7 +55,7 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
@@ -105,7 +125,7 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front-reviewed.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "NEW ARRIVAL",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
@@ -139,26 +159,6 @@
       "copy": "A fitted mock-neck crop top with flared sleeves and a matching drawstring maxi skirt.",
       "category": "Sets",
       "arrivalRank": 1598,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "ravelyn-brushed-longline-cardigan-black",
-      "name": "Ravelyn Brushed Longline Cardigan — Black",
-      "image": "/products/ravelyn-brushed-longline-cardigan-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A knee-length open-front cardigan with a softly brushed knit and long, relaxed sleeves.",
-      "category": "Knitwear",
-      "arrivalRank": 1596,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "clerelle-chevron-knit-cardigan-cream",
-      "name": "Clerelle Chevron-Knit Cardigan — Cream",
-      "image": "/products/clerelle-chevron-knit-cardigan-cream/front.webp",
-      "eyebrow": "THE AMB EDIT",
-      "copy": "A round-neck button-front cardigan with chevron-knit panels, softly gathered shoulders and ribbed edges.",
-      "category": "Knitwear",
-      "arrivalRank": 1591,
       "classification": "verified-model"
     }
   ]
