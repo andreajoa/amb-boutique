@@ -3000,7 +3000,7 @@ button { cursor: pointer; }
 .guide-page p, .guide-page li { line-height: 1.7; }
 .guide-answer { margin-top: 30px; padding: 26px 28px; background: var(--cream); }
 .guide-answer p { margin: 0; font: 400 19px/1.65 var(--font-cormorant); }
-.guide-tips, .guide-faq, .guide-delivery, .guide-related { margin-top: 46px; }
+.guide-tips, .guide-compare, .guide-faq, .guide-delivery, .guide-related { margin-top: 46px; }
 .guide-tips > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 34px; }
 .guide-tips > div p { margin: 0; color: var(--muted); font-size: 14px; }
 .guide-products { padding-bottom: 20px; }
@@ -3046,9 +3046,17 @@ button { cursor: pointer; }
 .footer-markets a { color: inherit; }
 .footer-markets a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-/* Perguntas e guias da peça (SEO/GEO de cauda longa), acima do rodapé nas duas páginas de produto. */
-.product-answers { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 48px; padding-block: 56px 64px; border-top: 1px solid var(--line); }
+/* Perguntas, resumo citável (.answer) e ficha técnica (.key-facts) da peça (SEO/GEO/AEO), acima do rodapé. */
+.product-answers { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 40px 48px; padding-block: 56px 64px; border-top: 1px solid var(--line); }
 .product-answers h2 { margin: 0 0 16px; font: 500 clamp(24px, 3vw, 32px)/1.15 var(--font-cormorant); overflow-wrap: anywhere; }
+.product-answers-spec { grid-column: 1 / -1; padding: 26px 28px; background: var(--cream); border: 1px solid var(--line); }
+.product-answers-spec .eyebrow { margin: 0 0 10px; color: var(--camel); font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.product-answer-summary { margin: 0 0 20px; font: 400 18.5px/1.6 var(--font-cormorant); color: var(--ink); max-width: 78ch; }
+.product-key-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px 24px; margin: 0; padding: 18px 0 0; border-top: 1px solid var(--line); }
+.product-key-facts > div { margin: 0; }
+.product-key-facts dt { margin: 0 0 4px; color: var(--muted); font-size: 10.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.product-key-facts dd { margin: 0; color: var(--ink); font-size: 13.5px; line-height: 1.5; }
+.product-key-facts dd a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .product-answers-faq details { border-bottom: 1px solid var(--line); padding: 15px 0; }
 .product-answers-faq details:first-of-type { border-top: 1px solid var(--line); }
 .product-answers-faq summary { cursor: pointer; font-weight: 600; font-size: 15px; line-height: 1.45; }
@@ -3059,4 +3067,8 @@ button { cursor: pointer; }
 .product-answers-guides a { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 1px solid var(--line); font-weight: 600; line-height: 1.35; }
 .product-answers-guides a span { color: var(--camel); font-size: 10px; font-weight: 700; letter-spacing: .16em; }
 .product-answers-guides a:hover, .product-answers-guides a:focus-visible { border-color: currentColor; }
-@media (max-width: 860px) { .product-answers { grid-template-columns: 1fr; gap: 32px; padding-block: 40px 48px; } }
+@media (max-width: 860px) {
+  .product-answers { grid-template-columns: 1fr; gap: 28px; padding-block: 40px 48px; }
+  .product-answers-spec { padding: 20px; }
+  .product-key-facts { grid-template-columns: 1fr; gap: 12px; }
+}

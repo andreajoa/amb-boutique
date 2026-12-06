@@ -6,6 +6,7 @@ import { Footer, Header, ProductCard } from "../components";
 import { ClosetPanel } from "../closet-panel";
 import { ContactForm } from "../contact-form";
 import { products } from "../data";
+import { SITE_URL } from "../site";
 
 type PageKey = keyof typeof pageMeta;
 const pageMeta = {
@@ -39,15 +40,82 @@ export default async function StandardPage({ params }: { params: Promise<{ page:
   const [title, description] = pageMeta[key];
   if (key === "sale") return <main><Header/><section className="info-hero sale-hero"><p>THE AMB EDIT</p><h1>Sale</h1><span>Considered pieces, special prices.</span></section><section className="section shell"><div className="product-grid">{products.filter((product) => product.compareAt).map((product) => <ProductCard product={product} key={product.slug}/>)}</div></section><Footer/></main>;
 
-  return <main><Header/><section className="info-hero"><p>AMB BOUTIQUE</p><h1>{title}</h1><span>{description}</span></section><article className={`info-content shell info-${key}`}>{content[key]}</article><Footer/></main>;
+  const faqJsonLd = key === "faq" ? {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${SITE_URL}/faq#webpage`,
+        url: `${SITE_URL}/faq`,
+        name: `${title} | AMB BOUTIQUE`,
+        description,
+        inLanguage: "en-US",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        mainEntity: { "@id": `${SITE_URL}/faq#faq` },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", ".faq-list summary", ".faq-list p"],
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/faq#faq`,
+        mainEntity: faqEntries.map((entry) => ({
+          "@type": "Question",
+          name: entry.q,
+          acceptedAnswer: { "@type": "Answer", text: entry.plainAnswer },
+        })),
+      },
+    ],
+  } : null;
+
+  return <main><Header/>{faqJsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}/>}<section className="info-hero"><p>AMB BOUTIQUE</p><h1>{title}</h1><span>{description}</span></section><article className={`info-content shell info-${key}`}>{content[key]}</article><Footer/></main>;
 }
 
 const effectiveDate = <p className="policy-date">Effective August 8, 2026 · Last updated October 1, 2026</p>;
 
+const faqEntries: Array<{ q: string; plainAnswer: string; answer: React.ReactNode }> = [
+  {
+    q: "Where does AMB BOUTIQUE deliver?",
+    plainAnswer: "AMB BOUTIQUE is an online boutique serving customers in the United States, Canada, the United Kingdom, Australia and New Zealand, with checkout available in USD, CAD, GBP, AUD and NZD.",
+    answer: <p>AMB BOUTIQUE is an online boutique serving customers in the United States, Canada, the United Kingdom, Australia and New Zealand, with checkout available in USD, CAD, GBP, AUD and NZD.</p>,
+  },
+  {
+    q: "Which sizes do you carry?",
+    plainAnswer: "Available sizes appear on each product page. Apparel uses US sizing (including extended sizes up to 26W on selected formal gowns), shoes use EU sizes, and product-specific measurements and international conversions are provided in our Size Guide.",
+    answer: <p>Available sizes appear on each product page. Product-specific measurements and international conversions are provided in our <Link href="/size-guide">Size Guide</Link>.</p>,
+  },
+  {
+    q: "When will my order ship?",
+    plainAnswer: "In-stock orders are normally processed within 1–3 business days before tracked dispatch. Pre-order or extended-preparation timing is clearly shown on the product page when applicable.",
+    answer: <p>In-stock orders are normally processed within 1–3 business days. Pre-order timing will be clearly shown on the product page when applicable.</p>,
+  },
+  {
+    q: "Do you ship internationally?",
+    plainAnswer: "Yes. We ship with tracking to Canada, the United Kingdom, Australia and New Zealand in addition to the United States (where standard shipping is complimentary on orders of $99 USD or more). Final shipping charges are shown at checkout. International customers are responsible for import duties, taxes and brokerage fees unless checkout expressly says they are included.",
+    answer: <p>Yes. We ship to Canada, the United Kingdom, Australia and New Zealand. Final shipping charges are shown at checkout. International customers are responsible for import duties, taxes and brokerage fees unless checkout expressly says they are included.</p>,
+  },
+  {
+    q: "What is your return window?",
+    plainAnswer: "You may request a return within 30 days after delivery for unworn, unwashed items with original tags and packaging, subject to the conditions in our Returns Policy at https://www.ambboutique.online/returns.",
+    answer: <p>You may request a return within 30 days after delivery, subject to the conditions in our <Link href="/returns">Returns Policy</Link>.</p>,
+  },
+  {
+    q: "How do Spend & Save discounts and promo codes work?",
+    plainAnswer: "Spend & Save discounts apply automatically at checkout: 5% off $100+, 10% off $200+, 15% off $300+, 20% off $400+ and 25% off $500+ USD (or local currency equivalent). First-time shoppers may also enter AMBWELCOME10 for 10% off; offers do not stack and checkout automatically applies whichever discount is higher.",
+    answer: <p>Spend &amp; Save tiers apply automatically at checkout from 5% off $100 up to 25% off $500 USD (or local currency equivalent). First-time shoppers may also use code <strong>AMBWELCOME10</strong> for 10% off; checkout automatically applies whichever single discount is higher.</p>,
+  },
+  {
+    q: "How do I contact you?",
+    plainAnswer: "Email info@ambboutique.online or use our contact form at https://www.ambboutique.online/contact. Support hours are Monday–Friday, 9:00 a.m.–5:00 p.m. Pacific Time.",
+    answer: <p>Email <a href="mailto:info@ambboutique.online">info@ambboutique.online</a> or use our <Link href="/contact">contact form</Link>.</p>,
+  },
+];
+
 const content: Record<Exclude<PageKey, "sale">, React.ReactNode> = {
   about: <><div className="about-lead"><div className="about-image"/><div><p className="eyebrow">FOUNDED BY ANA PAULA MACIEL</p><h2>California ease, thoughtfully curated.</h2><p>AMB BOUTIQUE began with a clear point of view: getting dressed should feel effortless, polished and personal. Founder Ana Paula Maciel curates feminine silhouettes, versatile separates, statement bags and finishing-touch shoes for days that move from coffee to dinner.</p><p>Our edit is created for women in the United States, Canada, the United Kingdom, Australia and New Zealand, with clear sizing, honest product details and service that feels human.</p><Link className="button dark" href="/collections">Explore the Edit</Link></div></div><section className="values-copy"><div><strong>Considered style</strong><p>Pieces selected for versatility, confidence and repeat wear.</p></div><div><strong>California spirit</strong><p>Warm, modern and relaxed without losing its polish.</p></div><div><strong>Personal service</strong><p>Questions are answered by a real team at info@ambboutique.online.</p></div></section></>,
   contact: <div className="two-column-info"><div><h2>We’re here to help.</h2><p>For product guidance, sizing questions, order support, returns, press or partnerships, send us a note. We aim to reply within two business days.</p><address>AMB BOUTIQUE<br/>Owner &amp; operator: Ana Paula Maciel<br/><a href="mailto:info@ambboutique.online">info@ambboutique.online</a></address><p>Support hours: Monday–Friday, 9:00 a.m.–5:00 p.m. Pacific Time, excluding U.S. holidays.</p></div><ContactForm/></div>,
-  faq: <div className="faq-list"><details open><summary>Where does AMB BOUTIQUE deliver?</summary><p>AMB BOUTIQUE is an online boutique serving customers in the United States, Canada, the United Kingdom, Australia and New Zealand.</p></details><details><summary>Which sizes do you carry?</summary><p>Available sizes appear on each product page. Product-specific measurements and international conversions are provided where relevant.</p></details><details><summary>When will my order ship?</summary><p>In-stock orders are normally processed within 1–3 business days. Pre-order timing will be clearly shown on the product page when applicable.</p></details><details><summary>Do you ship internationally?</summary><p>Yes. We ship to Canada, the United Kingdom, Australia and New Zealand. Final shipping charges are shown at checkout. International customers are responsible for import duties, taxes and brokerage fees unless checkout expressly says they are included.</p></details><details><summary>What is your return window?</summary><p>You may request a return within 30 days after delivery, subject to the conditions in our <Link href="/returns">Returns Policy</Link>.</p></details><details><summary>How do I contact you?</summary><p>Email <a href="mailto:info@ambboutique.online">info@ambboutique.online</a> or use our <Link href="/contact">contact form</Link>.</p></details></div>,
+  faq: <div className="faq-list">{faqEntries.map((entry, idx) => <details key={entry.q} open={idx === 0}><summary>{entry.q}</summary>{entry.answer}</details>)}</div>,
   shipping: <>{effectiveDate}<h2>Order processing</h2><p>In-stock orders are normally prepared within 1–3 business days, excluding weekends and U.S. holidays. During launches or high-volume periods, processing may take longer. Pre-order and made-to-order timing will be disclosed on the relevant product page when applicable.</p><h2>Delivery estimates</h2><div className="policy-table"><div><strong>United States</strong><span>Approximately 12–18 business days after dispatch</span></div><div><strong>Canada</strong><span>Approximately 12–18 business days after dispatch</span></div><div><strong>United Kingdom</strong><span>Approximately 10–21 business days after dispatch</span></div><div><strong>Australia & New Zealand</strong><span>Approximately 12–21 business days after dispatch</span></div></div><p>These are estimates, not guarantees. Customs, weather and carrier delays are outside our control.</p><h2>Rates, duties and taxes</h2><p>Available services and final shipping charges are shown at checkout. U.S. merchandise orders of $99 or more qualify for complimentary standard domestic shipping unless an exclusion is stated. International delivery is charged separately based on destination and packed weight. International orders do not qualify for complimentary shipping unless checkout expressly states otherwise. International customers are responsible for import duties, taxes and brokerage fees unless checkout expressly says they are included.</p><h2>Tracking and address changes</h2><p>When an order ships, we will send tracking to the email used at checkout. Contact us immediately if the address is wrong; we cannot guarantee changes after fulfilment begins.</p><h2>Lost or damaged parcels</h2><p>Contact <a href="mailto:info@ambboutique.online">info@ambboutique.online</a> within seven days of a damaged delivery. For a parcel marked delivered but not received, check with household members and the carrier before contacting us.</p></>,
   returns: <>{effectiveDate}<h2>30-day return requests</h2><p>You may request a return within 30 days after delivery. Items must be unworn, unwashed, unaltered, free from fragrance or marks, and returned with original tags and packaging. A return must be authorized before it is sent.</p><h2>Non-returnable items</h2><ul><li>Final sale items and gift cards</li><li>Personal-care or hygiene-sensitive items where the seal has been opened</li><li>Items showing wear, washing, alteration, scent, makeup or damage after delivery</li></ul><h2>How to request a return</h2><ol><li>Email <a href="mailto:info@ambboutique.online">info@ambboutique.online</a> with your order number and reason.</li><li>Wait for authorization and the correct return address.</li><li>Pack the item securely and retain proof of postage.</li></ol><p>Do not send returns to an unconfirmed address. Unless the item arrived defective or incorrect, original delivery charges and return postage are not refundable.</p><h2>Refunds and exchanges</h2><p>Approved refunds are issued to the original payment method after inspection. Bank processing time varies. Exchanges depend on inventory; the fastest option may be to return the original item and place a new order.</p><h2>Your statutory rights</h2><p>Nothing in this policy limits consumer rights that cannot legally be excluded in your country or state.</p></>,
   privacy: <>{effectiveDate}<p>AMB BOUTIQUE, operated by Ana Paula Maciel, is responsible for the personal information described in this policy. Questions and privacy requests may be sent to <a href="mailto:info@ambboutique.online">info@ambboutique.online</a>.</p><h2>Information we collect</h2><ul><li>Contact and identity details, such as name, email, phone and shipping or billing address.</li><li>Order, payment and transaction details. Full payment-card numbers are handled by our payment provider and are not stored by us.</li><li>Account, customer-service, return, survey and marketing preferences.</li><li>Device, browser, IP address, approximate location, cookie and website-usage information.</li></ul><h2>How we use information</h2><p>We use information to provide the store, process and deliver orders, prevent fraud, communicate with you, manage returns, comply with law, improve our services and—where permitted or consented—send marketing.</p><h2>How we disclose information</h2><p>We disclose only what is reasonably needed to providers supporting payments, hosting, email, analytics, fraud prevention, fulfilment, shipping and professional advice; to authorities when required; or in a legitimate business transfer. We do not sell personal information for money. We do not share it for cross-context behavioural advertising unless we first provide the choices required by applicable law.</p><h2>International processing and retention</h2><p>Because we serve several countries, information may be processed in the United States and other locations where our providers operate. We use appropriate contractual or legal safeguards when required. We retain information only as long as necessary for the purposes above, legal obligations, disputes and security.</p><h2>Your privacy choices</h2><p>Depending on where you live, you may have rights to access, correct, delete, restrict or object to processing, receive a portable copy, withdraw consent, opt out of certain sharing, or appeal a decision. California residents may also request categories or specific pieces of information and receive equal service after exercising rights. UK residents may complain to the ICO; Canadian, Australian and New Zealand residents may contact their local privacy regulator.</p><p>To exercise a right, email us with “Privacy Request” in the subject. We may verify identity before responding. You can unsubscribe from marketing through any marketing email.</p><h2>Children and security</h2><p>Our store is not directed to children under 13, and we do not knowingly collect their personal information. We use reasonable administrative, technical and organisational safeguards, but no online system is completely secure.</p><h2>Changes</h2><p>We may update this policy and will post the revised date here. Material changes will be communicated where required.</p></>,
