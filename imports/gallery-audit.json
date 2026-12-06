@@ -2617,6 +2617,20 @@
         "inside": "f8453f622b97f9b2bd2b855458405384e64168d9db64ea45ad59cdb8ffc948db"
       },
       "fingerprint": "6bf36a86ebaa5d5fb61599565a2065b3d26c508a8fe357329a7e23fbf05229e8"
+    },
+    "draped-square-neck-evening-dress-white": {
+      "reviewedAt": "2026-12-06T02:54:18.715978+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "3256811754513722",
+      "sourceColor": "White",
+      "reference": "https://ae01.alicdn.com/kf/Sdf283094998a4b8184c3f2032b0160a4f.jpg",
+      "assets": {
+        "front": "a4ca5d5442c0fb3823ec90010a87f8f41a99234e3e042f3534f53b12b3686e3b",
+        "back": "5902da534f2906b20cfb51f00d17dc7514112bfa2e47355ce16f38c8f80e5d67",
+        "left": "4be0358d60f9fcef1e2dd56dd84cfd8de6b55e7bfcebfae4e7406b348788869e",
+        "right": "d3ce381e6d11a8b8691eb515426d45e8e446524f254fa0817a0c374fa4ce4c2d"
+      },
+      "fingerprint": "526837266c7047d46b699ee001827c98d548272ec7797ef745ce5deb0cf456e9"
     }
   },
   "baseline": {

@@ -52630,6 +52630,41 @@ const allGeneratedProducts: Product[] = [
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1
+},
+{
+  "slug": "draped-square-neck-evening-dress-white",
+  "name": "Draped Square-Neck Evening Dress — White",
+  "category": "Dresses",
+  "price": 112.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#F7F5F0"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 0,
+  "description": "A white floor-length gown with a square neckline, a fitted paneled bodice and soft draping at the hips. The four studio views are illustrations based on the supplier’s photograph of the white dress.",
+  "images": [
+    "/products/draped-square-neck-evening-dress-white/front.webp",
+    "/products/draped-square-neck-evening-dress-white/back.webp",
+    "/products/draped-square-neck-evening-dress-white/left.webp",
+    "/products/draped-square-neck-evening-dress-white/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256811754513722",
+  "sourceColor": "White",
+  "unitCostUsd": 37.39,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -52639,6 +52674,7 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "draped-square-neck-evening-dress-white",
   "winged-top-handle-tote-burgundy",
   "winged-top-handle-tote-latte",
   "winged-top-handle-tote-chestnut",
