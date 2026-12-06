@@ -52255,39 +52255,6 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "brown-2"
 },
 {
-  "slug": "winged-top-handle-tote-black",
-  "name": "Winged Top-Handle Tote — Black",
-  "category": "Bags",
-  "colors": [
-    "#121213"
-  ],
-  "colorNames": [
-    "Black"
-  ],
-  "sourceProductId": "1005012792299896",
-  "sourceColor": "Black",
-  "images": [
-    "/products/winged-top-handle-tote-black/front.webp",
-    "/products/winged-top-handle-tote-black/back.webp",
-    "/products/winged-top-handle-tote-black/left.webp",
-    "/products/winged-top-handle-tote-black/right.webp",
-    "/products/winged-top-handle-tote-black/inside.webp"
-  ],
-  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
-  "sizes": [
-    "Small size bag",
-    "Large dumpling bag"
-  ],
-  "unitCostUsd": 63.78,
-  "price": 191.9,
-  "stock": 0,
-  "minimumCostMultiplier": 3,
-  "shipsToUsOnly": true,
-  "badge": "Just In",
-  "sheet": "one",
-  "quadrant": 1
-},
-{
   "slug": "winged-top-handle-tote-black-croc-embossed",
   "name": "Winged Top-Handle Tote — Black Croc-Embossed",
   "category": "Bags",
@@ -52354,39 +52321,6 @@ const allGeneratedProducts: Product[] = [
   "quadrant": 1
 },
 {
-  "slug": "winged-top-handle-tote-chestnut",
-  "name": "Winged Top-Handle Tote — Chestnut",
-  "category": "Bags",
-  "colors": [
-    "#985634"
-  ],
-  "colorNames": [
-    "Chestnut"
-  ],
-  "sourceProductId": "1005012792299896",
-  "sourceColor": "Brown",
-  "images": [
-    "/products/winged-top-handle-tote-chestnut/front.webp",
-    "/products/winged-top-handle-tote-chestnut/back.webp",
-    "/products/winged-top-handle-tote-chestnut/left.webp",
-    "/products/winged-top-handle-tote-chestnut/right.webp",
-    "/products/winged-top-handle-tote-chestnut/inside.webp"
-  ],
-  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
-  "sizes": [
-    "Small size bag",
-    "Large dumpling bag"
-  ],
-  "unitCostUsd": 63.78,
-  "price": 191.9,
-  "stock": 0,
-  "minimumCostMultiplier": 3,
-  "shipsToUsOnly": true,
-  "badge": "Just In",
-  "sheet": "one",
-  "quadrant": 1
-},
-{
   "slug": "winged-top-handle-tote-dark-brown",
   "name": "Winged Top-Handle Tote — Dark Brown",
   "category": "Bags",
@@ -52406,39 +52340,6 @@ const allGeneratedProducts: Product[] = [
     "/products/winged-top-handle-tote-dark-brown/inside.webp"
   ],
   "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
-  "sizes": [
-    "Small size bag",
-    "Large dumpling bag"
-  ],
-  "unitCostUsd": 63.78,
-  "price": 191.9,
-  "stock": 0,
-  "minimumCostMultiplier": 3,
-  "shipsToUsOnly": true,
-  "badge": "Just In",
-  "sheet": "one",
-  "quadrant": 1
-},
-{
-  "slug": "winged-top-handle-tote-latte",
-  "name": "Winged Top-Handle Tote — Latte",
-  "category": "Bags",
-  "colors": [
-    "#BC9263"
-  ],
-  "colorNames": [
-    "Latte"
-  ],
-  "sourceProductId": "1005012792299896",
-  "sourceColor": "Latte Canvas",
-  "images": [
-    "/products/winged-top-handle-tote-latte/front.webp",
-    "/products/winged-top-handle-tote-latte/back.webp",
-    "/products/winged-top-handle-tote-latte/left.webp",
-    "/products/winged-top-handle-tote-latte/right.webp",
-    "/products/winged-top-handle-tote-latte/inside.webp"
-  ],
-  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
   "sizes": [
     "Small size bag",
     "Large dumpling bag"
@@ -52505,39 +52406,6 @@ const allGeneratedProducts: Product[] = [
     "/products/winged-top-handle-tote-olive-green/inside.webp"
   ],
   "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The final photograph shows the open interior. Ships to U.S. addresses only.",
-  "sizes": [
-    "Small size bag",
-    "Large dumpling bag"
-  ],
-  "unitCostUsd": 63.78,
-  "price": 191.9,
-  "stock": 0,
-  "minimumCostMultiplier": 3,
-  "shipsToUsOnly": true,
-  "badge": "Just In",
-  "sheet": "one",
-  "quadrant": 1
-},
-{
-  "slug": "winged-top-handle-tote-burgundy",
-  "name": "Winged Top-Handle Tote — Burgundy",
-  "category": "Bags",
-  "colors": [
-    "#831C38"
-  ],
-  "colorNames": [
-    "Burgundy"
-  ],
-  "sourceProductId": "1005012792299896",
-  "sourceColor": "Dark Brown",
-  "images": [
-    "/products/winged-top-handle-tote-burgundy/front.webp",
-    "/products/winged-top-handle-tote-burgundy/back.webp",
-    "/products/winged-top-handle-tote-burgundy/left.webp",
-    "/products/winged-top-handle-tote-burgundy/right.webp",
-    "/products/winged-top-handle-tote-burgundy/inside.webp"
-  ],
-  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
   "sizes": [
     "Small size bag",
     "Large dumpling bag"
@@ -52627,15 +52495,11 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
-  "winged-top-handle-tote-black",
   "winged-top-handle-tote-black-croc-embossed",
   "winged-top-handle-tote-natural-canvas-with-brown-trim",
-  "winged-top-handle-tote-chestnut",
   "winged-top-handle-tote-dark-brown",
-  "winged-top-handle-tote-latte",
   "winged-top-handle-tote-ivory",
   "winged-top-handle-tote-olive-green",
-  "winged-top-handle-tote-burgundy",
   "ravissa-pointed-buckle-pump-black",
   "ravissa-pointed-buckle-pump-cognac",
   "twinbird-quilted-chain-bag-black",
