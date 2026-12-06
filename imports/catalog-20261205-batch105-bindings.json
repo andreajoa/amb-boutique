@@ -1,0 +1,152 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "winged-top-handle-tote-black-croc-embossed",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Black crocodile",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313482",
+        "Large dumpling bag": "12000059355313481"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:01:06.651Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-natural-canvas-with-brown-trim",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Brown Canvas",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313474",
+        "Large dumpling bag": "12000059355313473"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:01:09.671Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-dark-brown",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Dark Brown",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313470",
+        "Large dumpling bag": "12000059355313469"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:01:12.809Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-ivory",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Off white",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313454",
+        "Large dumpling bag": "12000059355313453"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:01:16.070Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-olive-green",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Olive Green",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313466",
+        "Large dumpling bag": "12000059355313465"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:01:19.268Z"
+    },
+    {
+      "slug": "ravissa-pointed-buckle-pump-black",
+      "sourceProductId": "3256810518393673",
+      "sourceColor": "black",
+      "supplierId": "cmxajez2u006x1qkkp83yj4p7",
+      "sourceSkuIdsBySize": {
+        "36": "12000053247916655",
+        "38": "12000053247916657",
+        "40": "12000053247916659"
+      },
+      "landedCostUsdBySize": {
+        "36": 63.47,
+        "38": 63.47,
+        "40": 63.47
+      },
+      "stockBySize": {
+        "36": 2,
+        "38": 1,
+        "40": 13
+      },
+      "retailPriceUsd": 190.9,
+      "verifiedAtUtc": "2026-12-06T02:01:22.860Z"
+    },
+    {
+      "slug": "ravissa-pointed-buckle-pump-cognac",
+      "sourceProductId": "3256810518393673",
+      "sourceColor": "Brown",
+      "supplierId": "cmxajez2u006x1qkkp83yj4p7",
+      "sourceSkuIdsBySize": {
+        "38": "12000053247916667",
+        "39": "12000053247916668",
+        "40": "12000053247916669"
+      },
+      "landedCostUsdBySize": {
+        "38": 63.47,
+        "39": 63.47,
+        "40": 63.47
+      },
+      "stockBySize": {
+        "38": 8,
+        "39": 1,
+        "40": 1
+      },
+      "retailPriceUsd": 190.9,
+      "verifiedAtUtc": "2026-12-06T02:01:25.962Z"
+    }
+  ]
+}
