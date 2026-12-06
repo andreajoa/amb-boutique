@@ -11,7 +11,16 @@ import { merchantReturnPolicy, offerShippingDetails, servedIsoCountries } from "
 import { getMerchantAdditionalImages, getMerchantImage } from "../../merchant";
 import ProductDetail from "./product-detail";
 import type { MarketCode } from "../../commerce";
-import { convertFromUsd, markets } from "../../commerce";
+import { convertFromUsd, formatMarketPrice, getShippingQuotes, markets, US_FREE_SHIPPING_THRESHOLD_USD } from "../../commerce";
+import {
+  cleanText,
+  formatProductPriceForMarket,
+  productAllSizes,
+  productColoursLabel,
+  productInStockSizes,
+  productMarkdownUrl,
+  productSilhouetteAndMaterialSummary,
+} from "../../llms/shared";
 import { localizedPath, pageAlternates } from "../../market-path";
 import HolidayProductDetail from "../../holiday-window/holiday-product";
 import { holidayWindowActive } from "../../holiday/window";
@@ -40,12 +49,17 @@ export async function productMetadata({ params }: Pick<ProductPageProps, "params
   const description = productMetaDescription(product, market);
   const socialImage = getMerchantImage(product) || "/images/product-gallery.webp";
 
+  const baseAlternates = product.shipsToUsOnly
+    ? { canonical: `${siteUrl}/products/${product.slug}` }
+    : pageAlternates(`/products/${product.slug}`, market);
+
   return {
     title: productTitle(product),
     description,
-    alternates: product.shipsToUsOnly
-      ? { canonical: `${siteUrl}/products/${product.slug}` }
-      : pageAlternates(`/products/${product.slug}`, market),
+    alternates: {
+      ...baseAlternates,
+      types: { "text/markdown": productMarkdownUrl(product.slug) },
+    },
     robots: { index: true, follow: true },
     openGraph: {
       type: "website",
@@ -178,6 +192,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumb`,
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}${market === "US" ? "" : localizedPath("/", market)}` },
       { "@type": "ListItem", position: 2, name: categoryPage?.title || product.category, item: `${siteUrl}${localizedPath(`/collections${categoryPage ? `/${categoryPage.slug}` : ""}`, market)}` },
@@ -185,8 +200,63 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
     ],
   };
 
+  const webPageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: `${product.name} | AMB BOUTIQUE`,
+    description,
+    inLanguage: markets[market].locale,
+    isPartOf: { "@id": `${siteUrl}/#website` },
+    about: { "@id": `${siteUrl}/#store` },
+    ...(productJsonLd ? { mainEntity: { "@id": `${pageUrl}#product` } } : {}),
+    breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+    hasPart: [{ "@id": `${pageUrl}#faq` }],
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", ".answer", ".key-facts"],
+    },
+  };
+
+  const marketCountry = markets[market].country;
+  const priceFact = formatProductPriceForMarket(product, market);
+  const inStockSizes = productInStockSizes(product);
+  const allSizes = productAllSizes(product);
+  const sizesFact = inStockSizes.length
+    ? `${inStockSizes.join(", ")}${product.category === "Shoes" ? " (EU sizes)" : " (US sizes)"}`
+    : allSizes.length
+      ? `Currently sold out (offered in ${allSizes.join(", ")})`
+      : "One Size";
+  const colourFact = productColoursLabel(product);
+  const materialFact = cleanText(product.materials) || productSilhouetteAndMaterialSummary(product);
+  const shippingQuote = getShippingQuotes(market, selectedPrice > 0 ? selectedPrice : product.price || 50, product.weightOz || 12)[0];
+  const deliveryTimingText = marketDelivery.isSupplierLinked
+    ? `${marketDelivery.windowLabel}${marketDelivery.prepMin > 0 ? ` (includes ${marketDelivery.prepMin}-day preparation)` : ""}`
+    : `${marketDelivery.prepMin > 0 ? `${marketDelivery.prepMin}-day preparation, then ` : ""}${marketDelivery.transitMin}–${marketDelivery.transitMax} business days`;
+  const deliveryRateText = market === "US"
+    ? shippingQuote.amountUsd === 0
+      ? `complimentary standard U.S. shipping`
+      : `${formatMarketPrice(shippingQuote.amountUsd, "US")} USD (complimentary from $${US_FREE_SHIPPING_THRESHOLD_USD} USD)`
+    : `from ${formatMarketPrice(shippingQuote.amountUsd, market)} ${markets[market].currency} tracked`;
+  const deliveryFact = `${preparationNotice ? `${cleanText(preparationNotice)} · ` : ""}${deliveryTimingText} · ${deliveryRateText}`;
+  const citableAnswer = `${product.name} by AMB BOUTIQUE is a women’s ${product.subcategory ? `${product.subcategory.toLowerCase()} (${product.category.toLowerCase()})` : product.category.toLowerCase()} piece in ${colourFact}, priced at ${priceFact}. ${inStockSizes.length ? `Available in ${sizesFact}` : "Currently out of stock"}${product.materials ? `, crafted in ${cleanText(product.materials).replace(/[.!?]+$/, "")}` : ""}, with tracked delivery to ${marketCountry} (${deliveryTimingText}) and 30-day return requests.`;
+
   const answers = (
       <section className="product-answers shell" aria-labelledby="product-answers-title">
+        <div className="product-answers-spec">
+          <p className="eyebrow">AT A GLANCE</p>
+          <p className="answer product-answer-summary">{citableAnswer}</p>
+          <dl className="key-facts product-key-facts">
+            <div><dt>Category</dt><dd>Women’s {product.category}{product.subcategory ? ` · ${product.subcategory}` : ""}</dd></div>
+            <div><dt>Price ({markets[market].currency})</dt><dd>{priceFact}</dd></div>
+            <div><dt>Available Sizes</dt><dd>{sizesFact}</dd></div>
+            <div><dt>Colour</dt><dd>{colourFact}</dd></div>
+            <div><dt>Material</dt><dd>{materialFact}</dd></div>
+            <div><dt>Tracked Delivery ({marketCountry})</dt><dd>{deliveryFact}</dd></div>
+            <div><dt>Returns</dt><dd>30-day return requests for unworn items with tags · <Link href="/returns">Return policy</Link></dd></div>
+          </dl>
+        </div>
         <div className="product-answers-faq">
           <h2 id="product-answers-title">Questions about the {product.name}</h2>
           {faqs.map((faq) => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
@@ -204,6 +274,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
 
   return <>
     {productJsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}/>}
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}/>
     <CatalogSeed products={getProductPageSeed(product.slug)}>

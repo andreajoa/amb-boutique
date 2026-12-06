@@ -8,7 +8,13 @@ const SITE = "https://www.ambboutique.online";
 const key = readdirSync(new URL("../public/", import.meta.url)).find((file) => /^[0-9a-f]{32}\.txt$/.test(file))?.replace(/\.txt$/, "");
 if (!key) throw new Error("Chave IndexNow não encontrada em public/<32 hex>.txt");
 
-const filter = process.argv[2] ? new RegExp(process.argv[2]) : null;
+const dryRun = process.argv.includes("--dry-run");
+const patternArg = process.argv.slice(2).find((arg) => !arg.startsWith("--"));
+const filter = patternArg ? new RegExp(patternArg) : null;
+if (dryRun) {
+  console.log(`IndexNow dry-run ok: host=${new URL(SITE).host} key=${key} keyLocation=${SITE}/${key}.txt`);
+  process.exit(0);
+}
 const xml = await (await fetch(`${SITE}/sitemap.xml`)).text();
 const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]).filter((url) => !filter || filter.test(url));
 console.log(`${urls.length} URLs`);

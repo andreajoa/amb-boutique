@@ -8,6 +8,14 @@ import { markets } from "../../commerce";
 import { SITE_URL } from "../../site";
 import type { MarketCode } from "../../commerce";
 import { localizedPath, pageAlternates } from "../../market-path";
+import {
+  formatProductPriceForMarket,
+  guideMarkdownUrl,
+  productAllSizes,
+  productColoursLabel,
+  productInStockSizes,
+  productSilhouetteAndMaterialSummary,
+} from "../../llms/shared";
 import { findGuide, guides } from "../data";
 import { deliveryRows, formatReviewed, guideProducts } from "../select";
 import { DeliveryTable } from "../delivery-table";
@@ -26,7 +34,10 @@ export async function guideMetadata({ params }: { params: Promise<{ slug: string
   return {
     title: guide.metaTitle,
     description: guide.description,
-    alternates: pageAlternates(`/guides/${guide.slug}`, market),
+    alternates: {
+      ...pageAlternates(`/guides/${guide.slug}`, market),
+      types: { "text/markdown": guideMarkdownUrl(guide.slug) },
+    },
     robots: { index: true, follow: true },
     openGraph: { type: "article", title: `${guide.metaTitle} | AMB BOUTIQUE`, description: guide.description, url: localizedPath(`/guides/${guide.slug}`, market), images: [{ url: image, alt: guide.title }] },
     twitter: { card: "summary_large_image", title: `${guide.metaTitle} | AMB BOUTIQUE`, description: guide.description, images: [image] },
@@ -44,8 +55,25 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
   const rows = deliveryRows();
   const related = guide.related.map(findGuide).filter((item) => item !== undefined);
   const marketNames = guide.markets.map((code) => markets[code].country);
+  const comparedItems = items.slice(0, 12);
 
   const graph = [
+    {
+      "@type": "WebPage",
+      "@id": `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: guide.metaTitle,
+      description: guide.description,
+      inLanguage: markets[market].locale,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      mainEntity: { "@id": `${pageUrl}#article` },
+      breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+      hasPart: [{ "@id": `${pageUrl}#products` }, { "@id": `${pageUrl}#faq` }],
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["h1", ".answer"],
+      },
+    },
     {
       "@type": "Article",
       "@id": `${pageUrl}#article`,
@@ -77,9 +105,10 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
     },
     {
       "@type": "BreadcrumbList",
+      "@id": `${pageUrl}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-        { "@type": "ListItem", position: 2, name: "Style Guides", item: `${SITE_URL}/guides` },
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}${market === "US" ? "" : localizedPath("/", market)}` },
+        { "@type": "ListItem", position: 2, name: "Style Guides", item: `${SITE_URL}${localizedPath("/guides", market)}` },
         { "@type": "ListItem", position: 3, name: guide.title, item: pageUrl },
       ],
     },
@@ -97,11 +126,45 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
       </header>
       <section className="guide-answer" aria-labelledby="guide-answer-title">
         <h2 id="guide-answer-title">The short answer</h2>
-        <p>{guide.answer}</p>
+        <p className="answer">{guide.answer}</p>
       </section>
       <section className="guide-tips" aria-labelledby="guide-tips-title">
         <h2 id="guide-tips-title">How to choose</h2>
         <div>{guide.tips.map((tip) => <div key={tip.heading}><h3>{tip.heading}</h3><p>{tip.body}</p></div>)}</div>
+      </section>
+      <section className="guide-compare" aria-labelledby="guide-compare-title">
+        <h2 id="guide-compare-title">Compare in-stock pieces at a glance</h2>
+        <div className="guide-table-wrap">
+          <table className="guide-table">
+            <caption>Side-by-side comparison of {comparedItems.length} curated in-stock {comparedItems.length === 1 ? "piece" : "pieces"} in {markets[market].currency} ({total} total in this edit).</caption>
+            <thead>
+              <tr>
+                <th scope="col">Piece</th>
+                <th scope="col">Price ({markets[market].currency})</th>
+                <th scope="col">Colours</th>
+                <th scope="col">Sizes in stock</th>
+                <th scope="col">Key Material / Silhouette</th>
+              </tr>
+            </thead>
+            <tbody>
+              {comparedItems.map((product) => {
+                const inStockSizes = productInStockSizes(product);
+                const sizeText = inStockSizes.length ? inStockSizes.join(", ") : (productAllSizes(product).join(", ") || "One Size");
+                return (
+                  <tr key={product.slug}>
+                    <th scope="row">
+                      <Link href={localizedPath(`/products/${product.slug}`, market)}>{product.name}</Link>
+                    </th>
+                    <td data-label={`Price (${markets[market].currency})`}>{formatProductPriceForMarket(product, market)}</td>
+                    <td data-label="Colours">{productColoursLabel(product)}</td>
+                    <td data-label="Sizes in stock">{sizeText}</td>
+                    <td data-label="Key Material / Silhouette">{productSilhouetteAndMaterialSummary(product)}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
       </section>
     </article>
     <section className="collection-shell shell guide-products" aria-labelledby="guide-products-title">
@@ -120,7 +183,7 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
       </section>
       {related.length > 0 && <section className="guide-related" aria-labelledby="guide-related-title">
         <h2 id="guide-related-title">Related guides</h2>
-        <ul>{related.map((item) => <li key={item!.slug}><Link href={`/guides/${item!.slug}`}><span>{item!.eyebrow}</span>{item!.title}</Link></li>)}</ul>
+        <ul>{related.map((item) => <li key={item!.slug}><Link href={localizedPath(`/guides/${item!.slug}`, market)}><span>{item!.eyebrow}</span>{item!.title}</Link></li>)}</ul>
       </section>}
     </div>
     <Footer/>
