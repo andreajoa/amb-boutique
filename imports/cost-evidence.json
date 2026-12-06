@@ -3809,6 +3809,14 @@
    "landedCostUsd": 64.08,
    "source": "catalog-20261123-batch38-bindings.json"
   },
+  "ravissa-pointed-buckle-pump-black": {
+   "landedCostUsd": 63.47,
+   "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "ravissa-pointed-buckle-pump-cognac": {
+   "landedCostUsd": 63.47,
+   "source": "catalog-20261205-batch105-bindings.json"
+  },
   "ravissa-pointed-buckle-pump-scarlet": {
    "landedCostUsd": 65.78,
    "source": "catalog-20261123-batch38-bindings.json"
@@ -4840,6 +4848,26 @@
   "white-crochet-fringe-dress": {
    "landedCostUsd": 44.67,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
+  },
+  "winged-top-handle-tote-black-croc-embossed": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "winged-top-handle-tote-dark-brown": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "winged-top-handle-tote-ivory": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "winged-top-handle-tote-natural-canvas-with-brown-trim": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "winged-top-handle-tote-olive-green": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261205-batch105-bindings.json"
   },
   "winona-gray-pleated-midi-dress": {
    "landedCostUsd": 36.16,

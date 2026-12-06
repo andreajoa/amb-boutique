@@ -8610,6 +8610,50 @@
    "One Size": 11
   }
  },
+ "winged-top-handle-tote-black-croc-embossed": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "winged-top-handle-tote-natural-canvas-with-brown-trim": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "winged-top-handle-tote-dark-brown": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "winged-top-handle-tote-ivory": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "winged-top-handle-tote-olive-green": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "ravissa-pointed-buckle-pump-black": {
+  "stockBySize": {
+   "36": 2,
+   "38": 1,
+   "40": 13
+  }
+ },
+ "ravissa-pointed-buckle-pump-cognac": {
+  "stockBySize": {
+   "38": 8,
+   "39": 1,
+   "40": 1
+  }
+ },
  "paw-print-drawstring-hoodie-gray": {
   "stockBySize": {
    "M": 100,
