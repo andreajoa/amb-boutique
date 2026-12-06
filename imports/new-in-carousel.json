@@ -2,6 +2,16 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "draped-square-neck-evening-dress-white",
+      "name": "Draped Square-Neck Evening Dress — White",
+      "image": "/products/draped-square-neck-evening-dress-white/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A white floor-length gown with a square neckline, a fitted paneled bodice and soft draping at the hips.",
+      "category": "Dresses",
+      "arrivalRank": 1702,
+      "classification": "detected-model"
+    },
+    {
       "slug": "bohemian-floral-knit-cardigan-multicolor",
       "name": "Bohemian Floral Knit Cardigan — Multicolor",
       "image": "/products/bohemian-floral-knit-cardigan-multicolor/front-reviewed.webp",
@@ -55,7 +65,7 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
@@ -125,7 +135,7 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front-reviewed.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
@@ -149,16 +159,6 @@
       "copy": "A square-neck fitted dress and matching long-sleeve open jacket with contrasting white trim.",
       "category": "Sets",
       "arrivalRank": 1599,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "mavelle-drawstring-maxi-skirt-set-gray",
-      "name": "Mavelle Drawstring Maxi Skirt Set — Charcoal Gray",
-      "image": "/products/mavelle-drawstring-maxi-skirt-set-gray/front-reviewed.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A fitted mock-neck crop top with flared sleeves and a matching drawstring maxi skirt.",
-      "category": "Sets",
-      "arrivalRank": 1598,
       "classification": "verified-model"
     }
   ]

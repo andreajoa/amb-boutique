@@ -52652,7 +52652,7 @@ const allGeneratedProducts: Product[] = [
     "L",
     "XL"
   ],
-  "stock": 0,
+  "stock": 4995,
   "description": "A white floor-length gown with a square neckline, a fitted paneled bodice and soft draping at the hips. The four studio views are illustrations based on the supplier’s photograph of the white dress.",
   "images": [
     "/products/draped-square-neck-evening-dress-white/front.webp",

@@ -8772,5 +8772,14 @@
    "Small size bag": 1200,
    "Large dumpling bag": 1200
   }
+ },
+ "draped-square-neck-evening-dress-white": {
+  "stockBySize": {
+   "XS": 999,
+   "S": 999,
+   "M": 999,
+   "L": 999,
+   "XL": 999
+  }
  }
 }
