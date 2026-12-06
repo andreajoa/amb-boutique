@@ -8748,5 +8748,29 @@
    "S": 4,
    "M": 5
   }
+ },
+ "winged-top-handle-tote-black": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "winged-top-handle-tote-chestnut": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1199
+  }
+ },
+ "winged-top-handle-tote-latte": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
+ },
+ "winged-top-handle-tote-burgundy": {
+  "stockBySize": {
+   "Small size bag": 1200,
+   "Large dumpling bag": 1200
+  }
  }
 }

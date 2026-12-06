@@ -1,0 +1,86 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "winged-top-handle-tote-black",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Black",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313458",
+        "Large dumpling bag": "12000059355313457"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:30:06.611Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-chestnut",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Brown",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313462",
+        "Large dumpling bag": "12000059355313461"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1199
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:30:10.064Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-latte",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Latte Canvas",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313486",
+        "Large dumpling bag": "12000059355313485"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:30:13.730Z"
+    },
+    {
+      "slug": "winged-top-handle-tote-burgundy",
+      "sourceProductId": "1005012792299896",
+      "sourceColor": "Dark Brown",
+      "supplierId": "cmww1renl00kr1rtqq9segkcp",
+      "sourceSkuIdsBySize": {
+        "Small size bag": "12000059355313478",
+        "Large dumpling bag": "12000059355313477"
+      },
+      "landedCostUsdBySize": {
+        "Small size bag": 60.58,
+        "Large dumpling bag": 63.78
+      },
+      "stockBySize": {
+        "Small size bag": 1200,
+        "Large dumpling bag": 1200
+      },
+      "retailPriceUsd": 191.9,
+      "verifiedAtUtc": "2026-12-06T02:30:16.808Z"
+    }
+  ]
+}

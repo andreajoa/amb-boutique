@@ -4873,9 +4873,21 @@
    "landedCostUsd": 44.67,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
   },
+  "winged-top-handle-tote-black": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261206-batch107-bindings.json"
+  },
   "winged-top-handle-tote-black-croc-embossed": {
    "landedCostUsd": 63.78,
    "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "winged-top-handle-tote-burgundy": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261206-batch107-bindings.json"
+  },
+  "winged-top-handle-tote-chestnut": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261206-batch107-bindings.json"
   },
   "winged-top-handle-tote-dark-brown": {
    "landedCostUsd": 63.78,
@@ -4884,6 +4896,10 @@
   "winged-top-handle-tote-ivory": {
    "landedCostUsd": 63.78,
    "source": "catalog-20261205-batch105-bindings.json"
+  },
+  "winged-top-handle-tote-latte": {
+   "landedCostUsd": 63.78,
+   "source": "catalog-20261206-batch107-bindings.json"
   },
   "winged-top-handle-tote-natural-canvas-with-brown-trim": {
    "landedCostUsd": 63.78,
