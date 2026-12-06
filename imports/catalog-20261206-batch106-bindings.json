@@ -1,0 +1,240 @@
+{
+  "products": [
+    {
+      "slug": "paw-print-drawstring-hoodie-navy",
+      "sourceProductId": "3256813320242973",
+      "sourceColor": "navyblue",
+      "supplierId": "cmx853azj00r31qkkh3do4x5a",
+      "sourceSkuIdsBySize": {
+        "petite ppp": "12000061378440283",
+        "XXL": "12000061378440280",
+        "XXXL": "12000061378440281",
+        "L": "12000061378440278",
+        "XL": "12000061378440279",
+        "S": "12000061378440276",
+        "M": "12000061378440277"
+      },
+      "landedCostUsdBySize": {
+        "petite ppp": 18.45,
+        "XXL": 31.23,
+        "XXXL": 31.23,
+        "L": 31.23,
+        "XL": 31.23,
+        "S": 31.23,
+        "M": 31.23
+      },
+      "stockBySize": {
+        "petite ppp": 19,
+        "XXL": 20,
+        "XXXL": 20,
+        "L": 20,
+        "XL": 20,
+        "S": 20,
+        "M": 20
+      },
+      "retailPriceUsd": 93.9,
+      "verifiedAtUtc": "2026-12-06T02:30:14.153939+00:00",
+      "itemCostUsdBySize": {
+        "petite ppp": 8.55,
+        "XXL": 21.33,
+        "XXXL": 21.33,
+        "L": 21.33,
+        "XL": 21.33,
+        "S": 21.33,
+        "M": 21.33
+      },
+      "freightUsd": 9.9,
+      "freightBasis": "Merchant-set US freight allowance when supplier rate unavailable"
+    },
+    {
+      "slug": "bohemian-floral-knit-cardigan-multicolor",
+      "sourceProductId": "3256813086300375",
+      "sourceColor": "MULTI",
+      "supplierId": "cmwxuudl7017e1rtq3wrtz1c3",
+      "sourceSkuIdsBySize": {
+        "S": "12000060740178964",
+        "M": "12000060740178960",
+        "L": "12000060740178961",
+        "XL": "12000060740178962",
+        "XXL": "12000060740178963"
+      },
+      "landedCostUsdBySize": {
+        "S": 30.55,
+        "M": 30.55,
+        "L": 30.55,
+        "XL": 30.55,
+        "XXL": 30.55
+      },
+      "stockBySize": {
+        "S": 25,
+        "M": 22,
+        "L": 23,
+        "XL": 24,
+        "XXL": 24
+      },
+      "retailPriceUsd": 91.9,
+      "verifiedAtUtc": "2026-12-06T02:30:15.510816+00:00",
+      "itemCostUsdBySize": {
+        "S": 20.65,
+        "M": 20.65,
+        "L": 20.65,
+        "XL": 20.65,
+        "XXL": 20.65
+      },
+      "freightUsd": 9.9,
+      "freightBasis": "Merchant-set US freight allowance when supplier rate unavailable"
+    },
+    {
+      "slug": "vintage-rose-knit-cardigan-blue-floral",
+      "sourceProductId": "3256813086810348",
+      "sourceColor": "MULTI",
+      "supplierId": "cmwxrat4z00tq1rtqxbxmilus",
+      "sourceSkuIdsBySize": {
+        "L": "12000060688671518",
+        "XXL": "12000060688671519",
+        "S": "12000060688671516",
+        "XL": "12000060688671517",
+        "M": "12000060688671515"
+      },
+      "landedCostUsdBySize": {
+        "L": 30.55,
+        "XXL": 30.55,
+        "S": 30.55,
+        "XL": 30.55,
+        "M": 30.55
+      },
+      "stockBySize": {
+        "L": 9,
+        "XXL": 10,
+        "S": 8,
+        "XL": 10,
+        "M": 8
+      },
+      "retailPriceUsd": 91.9,
+      "verifiedAtUtc": "2026-12-06T02:30:17.704693+00:00",
+      "itemCostUsdBySize": {
+        "L": 20.65,
+        "XXL": 20.65,
+        "S": 20.65,
+        "XL": 20.65,
+        "M": 20.65
+      },
+      "freightUsd": 9.9,
+      "freightBasis": "Merchant-set US freight allowance when supplier rate unavailable"
+    },
+    {
+      "slug": "holiday-cat-knit-cardigan-multicolor",
+      "sourceProductId": "3256813096659717",
+      "sourceColor": "MULTI",
+      "supplierId": "cmwxto5a1016s1rtq0j2fzpe4",
+      "sourceSkuIdsBySize": {
+        "M": "12000060686751315",
+        "S": "12000060686751314",
+        "XL": "12000060686751313",
+        "L": "12000060686751312",
+        "XXL": "12000060686751311"
+      },
+      "landedCostUsdBySize": {
+        "M": 37.19,
+        "S": 37.19,
+        "XL": 37.19,
+        "L": 37.19,
+        "XXL": 37.19
+      },
+      "stockBySize": {
+        "M": 7,
+        "S": 10,
+        "XL": 10,
+        "L": 6,
+        "XXL": 8
+      },
+      "retailPriceUsd": 111.9,
+      "verifiedAtUtc": "2026-12-06T02:30:19.444708+00:00",
+      "itemCostUsdBySize": {
+        "M": 27.29,
+        "S": 27.29,
+        "XL": 27.29,
+        "L": 27.29,
+        "XXL": 27.29
+      },
+      "freightUsd": 9.9,
+      "freightBasis": "Merchant-set US freight allowance when supplier rate unavailable"
+    },
+    {
+      "slug": "textured-button-knit-cardigan-light-gray",
+      "sourceProductId": "3256813097199718",
+      "sourceColor": "Light Grey",
+      "supplierId": "cmwxr8waq00t21rtqidne8nne",
+      "sourceSkuIdsBySize": {
+        "XXL": "12000060687939189",
+        "M": "12000060687939191",
+        "S": "12000060687939190",
+        "XL": "12000060687939193",
+        "L": "12000060687939192"
+      },
+      "landedCostUsdBySize": {
+        "XXL": 34.29,
+        "M": 34.29,
+        "S": 34.29,
+        "XL": 34.29,
+        "L": 34.29
+      },
+      "stockBySize": {
+        "XXL": 5,
+        "M": 5,
+        "S": 4,
+        "XL": 5,
+        "L": 5
+      },
+      "retailPriceUsd": 102.9,
+      "verifiedAtUtc": "2026-12-06T02:30:20.751029+00:00",
+      "itemCostUsdBySize": {
+        "XXL": 24.39,
+        "M": 24.39,
+        "S": 24.39,
+        "XL": 24.39,
+        "L": 24.39
+      },
+      "freightUsd": 9.9,
+      "freightBasis": "Merchant-set US freight allowance when supplier rate unavailable"
+    },
+    {
+      "slug": "holiday-jacquard-crewneck-sweater-multicolor",
+      "sourceProductId": "3256812467413080",
+      "sourceColor": "MULTI",
+      "supplierId": "cmwxtmzi301631rtqd8hu3rsp",
+      "sourceSkuIdsBySize": {
+        "L": "12000058994006888",
+        "XL": "12000058994006889",
+        "XXL": "12000058994006890",
+        "S": "12000058994006886",
+        "M": "12000058994006887"
+      },
+      "landedCostUsdBySize": {
+        "L": 36.39,
+        "XL": 36.39,
+        "XXL": 36.39,
+        "S": 36.39,
+        "M": 36.39
+      },
+      "stockBySize": {
+        "L": 4,
+        "XL": 4,
+        "XXL": 5,
+        "S": 4,
+        "M": 5
+      },
+      "retailPriceUsd": 109.9,
+      "verifiedAtUtc": "2026-12-06T02:30:22.798533+00:00",
+      "itemCostUsdBySize": {
+        "L": 26.49,
+        "XL": 26.49,
+        "XXL": 26.49,
+        "S": 26.49,
+        "M": 26.49
+      },
+      "freightUsd": 9.9,
+      "freightBasis": "Merchant-set US freight allowance when supplier rate unavailable"
+    }
+  ]
+}

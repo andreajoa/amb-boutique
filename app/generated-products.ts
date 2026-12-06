@@ -51790,7 +51790,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "paw-print-drawstring-hoodie-navy",
   "name": "Paw-Print Drawstring Hoodie — Navy",
   "category": "Tops",
-  "price": 0,
+  "price": 93.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51809,7 +51809,7 @@ const allGeneratedProducts: Product[] = [
     "S",
     "M"
   ],
-  "stock": 0,
+  "stock": 139,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-navy/front-reviewed.webp",
@@ -51819,7 +51819,9 @@ const allGeneratedProducts: Product[] = [
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813320242973",
-  "sourceColor": "navyblue"
+  "sourceColor": "navyblue",
+  "unitCostUsd": 31.23,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "paw-print-drawstring-hoodie-white",
@@ -51861,7 +51863,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "bohemian-floral-knit-cardigan-multicolor",
   "name": "Bohemian Floral Knit Cardigan — Multicolor",
   "category": "Knitwear",
-  "price": 0,
+  "price": 91.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51878,7 +51880,7 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "XXL"
   ],
-  "stock": 0,
+  "stock": 118,
   "description": "A long-sleeve knit cardigan with a multicolor floral print. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/bohemian-floral-knit-cardigan-multicolor/front-reviewed.webp",
@@ -51888,13 +51890,15 @@ const allGeneratedProducts: Product[] = [
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813086300375",
-  "sourceColor": "MULTI"
+  "sourceColor": "MULTI",
+  "unitCostUsd": 30.55,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "vintage-rose-knit-cardigan-blue-floral",
   "name": "Vintage Rose Knit Cardigan — Blue Floral",
   "category": "Knitwear",
-  "price": 0,
+  "price": 91.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51911,7 +51915,7 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "M"
   ],
-  "stock": 0,
+  "stock": 45,
   "description": "A light blue button-front knit cardigan with a rose print. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/vintage-rose-knit-cardigan-blue-floral/front-reviewed.webp",
@@ -51921,13 +51925,15 @@ const allGeneratedProducts: Product[] = [
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813086810348",
-  "sourceColor": "MULTI"
+  "sourceColor": "MULTI",
+  "unitCostUsd": 30.55,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "holiday-cat-knit-cardigan-multicolor",
   "name": "Holiday Cat Knit Cardigan — Multicolor",
   "category": "Knitwear",
-  "price": 0,
+  "price": 111.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51944,7 +51950,7 @@ const allGeneratedProducts: Product[] = [
     "L",
     "XXL"
   ],
-  "stock": 0,
+  "stock": 41,
   "description": "A festive button-front cardigan with a cat print. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/holiday-cat-knit-cardigan-multicolor/front-reviewed.webp",
@@ -51954,13 +51960,15 @@ const allGeneratedProducts: Product[] = [
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813096659717",
-  "sourceColor": "MULTI"
+  "sourceColor": "MULTI",
+  "unitCostUsd": 37.19,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "textured-button-knit-cardigan-light-gray",
   "name": "Textured Button Knit Cardigan — Light Gray",
   "category": "Knitwear",
-  "price": 0,
+  "price": 102.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51977,7 +51985,7 @@ const allGeneratedProducts: Product[] = [
     "XL",
     "L"
   ],
-  "stock": 0,
+  "stock": 24,
   "description": "A textured light gray knit cardigan with a button front and long sleeves. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/textured-button-knit-cardigan-light-gray/front-reviewed.webp",
@@ -51987,13 +51995,15 @@ const allGeneratedProducts: Product[] = [
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256813097199718",
-  "sourceColor": "Light Grey"
+  "sourceColor": "Light Grey",
+  "unitCostUsd": 34.29,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "holiday-jacquard-crewneck-sweater-multicolor",
   "name": "Holiday Jacquard Crewneck Sweater — Multicolor",
   "category": "Knitwear",
-  "price": 0,
+  "price": 109.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -52010,7 +52020,7 @@ const allGeneratedProducts: Product[] = [
     "S",
     "M"
   ],
-  "stock": 0,
+  "stock": 22,
   "description": "A crewneck knit pullover with a holiday jacquard pattern. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/holiday-jacquard-crewneck-sweater-multicolor/front-reviewed.webp",
@@ -52020,7 +52030,9 @@ const allGeneratedProducts: Product[] = [
   ],
   "shipsToUsOnly": true,
   "sourceProductId": "3256812467413080",
-  "sourceColor": "MULTI"
+  "sourceColor": "MULTI",
+  "unitCostUsd": 36.39,
+  "minimumCostMultiplier": 3
 },
 {
   "slug": "draped-open-back-evening-dress-black",
@@ -52486,6 +52498,138 @@ const allGeneratedProducts: Product[] = [
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-black",
+  "name": "Winged Top-Handle Tote — Black",
+  "category": "Bags",
+  "colors": [
+    "#121213"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Black",
+  "images": [
+    "/products/winged-top-handle-tote-black/front.webp",
+    "/products/winged-top-handle-tote-black/back.webp",
+    "/products/winged-top-handle-tote-black/left.webp",
+    "/products/winged-top-handle-tote-black/right.webp",
+    "/products/winged-top-handle-tote-black/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-chestnut",
+  "name": "Winged Top-Handle Tote — Chestnut",
+  "category": "Bags",
+  "colors": [
+    "#985634"
+  ],
+  "colorNames": [
+    "Chestnut"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Brown",
+  "images": [
+    "/products/winged-top-handle-tote-chestnut/front.webp",
+    "/products/winged-top-handle-tote-chestnut/back.webp",
+    "/products/winged-top-handle-tote-chestnut/left.webp",
+    "/products/winged-top-handle-tote-chestnut/right.webp",
+    "/products/winged-top-handle-tote-chestnut/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-latte",
+  "name": "Winged Top-Handle Tote — Latte",
+  "category": "Bags",
+  "colors": [
+    "#BC9263"
+  ],
+  "colorNames": [
+    "Latte"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Latte Canvas",
+  "images": [
+    "/products/winged-top-handle-tote-latte/front.webp",
+    "/products/winged-top-handle-tote-latte/back.webp",
+    "/products/winged-top-handle-tote-latte/left.webp",
+    "/products/winged-top-handle-tote-latte/right.webp",
+    "/products/winged-top-handle-tote-latte/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
+},
+{
+  "slug": "winged-top-handle-tote-burgundy",
+  "name": "Winged Top-Handle Tote — Burgundy",
+  "category": "Bags",
+  "colors": [
+    "#831C38"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sourceProductId": "1005012792299896",
+  "sourceColor": "Dark Brown",
+  "images": [
+    "/products/winged-top-handle-tote-burgundy/front.webp",
+    "/products/winged-top-handle-tote-burgundy/back.webp",
+    "/products/winged-top-handle-tote-burgundy/left.webp",
+    "/products/winged-top-handle-tote-burgundy/right.webp",
+    "/products/winged-top-handle-tote-burgundy/inside.webp"
+  ],
+  "description": "A top-handle tote with folded side panels and a gold-tone front clasp. The exterior gallery shows the large size. The front is a supplier photograph. The other exterior gallery views are illustrations based on supplier photos. The interior view illustrates the layout using the supplier’s interior photograph as a reference. Ships to U.S. addresses only.",
+  "sizes": [
+    "Small size bag",
+    "Large dumpling bag"
+  ],
+  "unitCostUsd": 63.78,
+  "price": 191.9,
+  "stock": 0,
+  "minimumCostMultiplier": 3,
+  "shipsToUsOnly": true,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1
 }
 ];
 
@@ -52495,6 +52639,10 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "winged-top-handle-tote-burgundy",
+  "winged-top-handle-tote-latte",
+  "winged-top-handle-tote-chestnut",
+  "winged-top-handle-tote-black",
   "winged-top-handle-tote-black-croc-embossed",
   "winged-top-handle-tote-natural-canvas-with-brown-trim",
   "winged-top-handle-tote-dark-brown",
