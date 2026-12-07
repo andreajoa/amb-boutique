@@ -181,6 +181,11 @@ export async function POST(request: NextRequest) {
     const sessionParams: Stripe.Checkout.SessionCreateParams = {
       mode: "payment",
       ui_mode: "embedded_page",
+      branding_settings: { display_name: "AMB Boutique" },
+      payment_intent_data: {
+        description: "AMB Boutique — Order",
+        statement_descriptor_suffix: "AMB BOUTIQUE",
+      },
       line_items: lineItems,
       shipping_options: shippingOptions,
       // 17/11/2026: "auto" — a Stripe pede o endereço de cobrança só quando o banco exige (era obrigatório e repetia o de entrega).

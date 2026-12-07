@@ -36,6 +36,11 @@ export async function POST(request: NextRequest) {
   const params: Stripe.Checkout.SessionCreateParams = {
     mode: "payment",
     ui_mode: "embedded_page",
+    branding_settings: { display_name: "AMB Boutique" },
+    payment_intent_data: {
+      description: `AMB Boutique — e-Gift Card $${amountUsd}`,
+      statement_descriptor_suffix: "AMB BOUTIQUE",
+    },
     line_items: [{
       quantity: 1,
       price_data: {
