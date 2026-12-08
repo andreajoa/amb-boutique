@@ -2631,6 +2631,20 @@
         "right": "d3ce381e6d11a8b8691eb515426d45e8e446524f254fa0817a0c374fa4ce4c2d"
       },
       "fingerprint": "526837266c7047d46b699ee001827c98d548272ec7797ef745ce5deb0cf456e9"
+    },
+    "gold-eyelet-lace-up-knit-midi-dress-black": {
+      "reviewedAt": "2026-12-08T17:02:37.896739+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005013648123116",
+      "sourceColor": "black",
+      "reference": "https://ae01.alicdn.com/kf/S0d7056206a3d4bce81a151290280a78dt.jpg",
+      "assets": {
+        "front": "4abd701ffb4c1831de44d6be71a308afd0a78269a6e78f9ddd1286e973d3707a",
+        "back": "a640cc52077b29fa9470fd41c659b3058e94f81ecc343e03080fd5cd573043a4",
+        "left": "77c8800d5521000581af135a6b28dedf63547ff8e08cf289d2196e4ad3262df6",
+        "right": "86bcec5f9be88c363196278daa61573ef93e0b363fdbd8453848845268cbb31a"
+      },
+      "fingerprint": "a00c712427acb307b9e688e5f798949a68937164a38a8ca2517fc55851d50890"
     }
   },
   "baseline": {
