@@ -52709,6 +52709,138 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "black",
   "unitCostUsd": 177.55,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "lily-embellished-bateau-column-gown-ivory",
+  "name": "Lily Bateau-Neck Gown — Ivory",
+  "category": "Dresses",
+  "price": 317.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#EFEADD"
+  ],
+  "colorNames": [
+    "Ivory"
+  ],
+  "sizes": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "16W",
+    "18W",
+    "20W",
+    "22W",
+    "24W",
+    "26W"
+  ],
+  "stock": 1384,
+  "description": "A floor-length ivory gown with long sleeves and a bateau neckline. Dark outlined lilies sweep from the right shoulder across the bodice toward the left hip. Sizes shown are US dress sizes. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/lily-embellished-bateau-column-gown-ivory/front.webp",
+    "/products/lily-embellished-bateau-column-gown-ivory/back.webp",
+    "/products/lily-embellished-bateau-column-gown-ivory/left.webp",
+    "/products/lily-embellished-bateau-column-gown-ivory/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256810364304274",
+  "sourceColor": "AS PIC",
+  "unitCostUsd": 105.85,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
+  "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
+  "category": "Dresses",
+  "price": 431.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#B3C9E1"
+  ],
+  "colorNames": [
+    "Powder Blue"
+  ],
+  "sizes": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "16W",
+    "18W",
+    "20W",
+    "22W",
+    "24W",
+    "26W"
+  ],
+  "stock": 1370,
+  "description": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt. A sheer dotted yoke and short flutter sleeves frame the round neckline. Sizes shown are US dress sizes. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
+    "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/back.webp",
+    "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/left.webp",
+    "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256810408956840",
+  "sourceColor": "AS PIC",
+  "unitCostUsd": 143.79,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "crystal-one-sleeve-column-gown-black",
+  "name": "Crystal One-Sleeve Column Gown — Black",
+  "category": "Dresses",
+  "price": 338.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#151515"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "16W",
+    "18W",
+    "20W",
+    "22W",
+    "24W",
+    "26W"
+  ],
+  "stock": 1383,
+  "description": "A black floor-length column gown with an asymmetric neckline. Silver-tone rectangular accents follow the shoulder band and extend down the single left sleeve. Sizes shown are US dress sizes. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/crystal-one-sleeve-column-gown-black/front.webp",
+    "/products/crystal-one-sleeve-column-gown-black/back.webp",
+    "/products/crystal-one-sleeve-column-gown-black/left.webp",
+    "/products/crystal-one-sleeve-column-gown-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "3256810418742607",
+  "sourceColor": "AS PIC",
+  "unitCostUsd": 112.77,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -52718,6 +52850,9 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "crystal-one-sleeve-column-gown-black",
+  "dotted-mesh-flutter-sleeve-dress-powder-blue",
+  "lily-embellished-bateau-column-gown-ivory",
   "gold-eyelet-lace-up-knit-midi-dress-black",
   "draped-square-neck-evening-dress-white",
   "winged-top-handle-tote-burgundy",

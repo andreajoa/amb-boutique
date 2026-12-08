@@ -2645,6 +2645,48 @@
         "right": "86bcec5f9be88c363196278daa61573ef93e0b363fdbd8453848845268cbb31a"
       },
       "fingerprint": "a00c712427acb307b9e688e5f798949a68937164a38a8ca2517fc55851d50890"
+    },
+    "lily-embellished-bateau-column-gown-ivory": {
+      "reviewedAt": "2026-12-08T17:09:30.968053+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "3256810364304274",
+      "sourceColor": "AS PIC",
+      "reference": "https://ae01.alicdn.com/kf/S3b406f55ede249028869d0172e2fecfeA.jpg",
+      "assets": {
+        "front": "d75cd88fcf7a26194e8dbdf636c560a5082dfb6a3774b6b05ad0802742366e1a",
+        "back": "0f5056036044bf5a9480ecd001cc6659c8c65678dd4649d6275563d45da2373f",
+        "left": "f1177ed93eae63fc5444991b35f54c84f1feeefd45f2ab7d653edd57ace8898d",
+        "right": "fc9fceb3a1c1c00cc8dfb3cea3a9209ee0d60029af5d8f5f34dd5765a85702d5"
+      },
+      "fingerprint": "345389c485d2146de930d13cc902bd5e660c5e3df67136d03b9c61e34be5aa6d"
+    },
+    "dotted-mesh-flutter-sleeve-dress-powder-blue": {
+      "reviewedAt": "2026-12-08T17:09:32.353504+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "3256810408956840",
+      "sourceColor": "AS PIC",
+      "reference": "https://ae01.alicdn.com/kf/S98dd8da63ffd4c0d8fc4eb1c4de303dd5.jpg",
+      "assets": {
+        "front": "7a2c9f193a7f7c4237b990e143773e567d66a2f60e6332f348c3532881c16419",
+        "back": "723805ff2fa07467e857d890e5d700225f7c2beb14bc14931f2d5215cf3576a4",
+        "left": "b17a0a5e6a229ea5b22f1cce49370d20b2cd948e6a07d3f179c38377d8f34078",
+        "right": "5982f93473c061bc199362179813abe7123a926591fe590aee2b94d059a1f3b4"
+      },
+      "fingerprint": "2c8339a4b8ac48a1e9a428756481392170c689ada24b479830d54d9fe168fa18"
+    },
+    "crystal-one-sleeve-column-gown-black": {
+      "reviewedAt": "2026-12-08T17:09:33.399004+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "3256810418742607",
+      "sourceColor": "AS PIC",
+      "reference": "https://ae01.alicdn.com/kf/S8f1ead09abdd45eb8bcae19d1714dc505.jpg",
+      "assets": {
+        "front": "7500f0e31372c4a2691d53c3355d6e41d488f4f2b3d9fae9c2899cfc947d83b7",
+        "back": "59784117e32d4ca9fa5032b4d64ad6b2249183a327a78fe0163ccf97dd630fb8",
+        "left": "5aed2109cd5db38c4efd1d2a81c28d97467e2959902e1b3d5b97daa2c2f3f845",
+        "right": "a60446469241b0a5fab8c4466e93331ec1385d94144aeb3d1e7cfbca22ba9200"
+      },
+      "fingerprint": "edf1f90dd9497c0f653f47650756664ff971aa928577e0f8cb8aa372fa5de3e2"
     }
   },
   "baseline": {
