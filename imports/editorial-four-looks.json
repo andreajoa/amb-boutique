@@ -2,10 +2,30 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "croc-grain-pencil-midi-skirt-black",
+      "name": "Croc-Grain Pencil Midi Skirt — Black",
+      "image": "/products/croc-grain-pencil-midi-skirt-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A high-waisted black pencil skirt with a glossy croc-grain finish and a straight midi hem.",
+      "category": "Skirts",
+      "arrivalRank": 1708,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "stand-collar-wide-leg-jumpsuit-navy",
+      "name": "Stand-Collar Wide-Leg Jumpsuit — Navy",
+      "image": "/products/stand-collar-wide-leg-jumpsuit-navy/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A navy one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
+      "category": "Playsuits",
+      "arrivalRank": 1707,
+      "classification": "detected-model"
+    },
+    {
       "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
       "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
       "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
       "category": "Dresses",
       "arrivalRank": 1705,
@@ -19,26 +39,6 @@
       "copy": "A floor-length ivory gown with long sleeves and a bateau neckline.",
       "category": "Dresses",
       "arrivalRank": 1704,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
-      "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
-      "image": "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A black long-sleeve knit midi dress with a round neckline, a gently flared hem and diagonal gold-tone eyelets threaded with black la…",
-      "category": "Dresses",
-      "arrivalRank": 1703,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "draped-square-neck-evening-dress-white",
-      "name": "Draped Square-Neck Evening Dress — White",
-      "image": "/products/draped-square-neck-evening-dress-white/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A white floor-length gown with a square neckline, a fitted paneled bodice and soft draping at the hips.",
-      "category": "Dresses",
-      "arrivalRank": 1702,
       "classification": "detected-model"
     }
   ]

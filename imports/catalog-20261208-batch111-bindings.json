@@ -1,0 +1,58 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "stand-collar-wide-leg-jumpsuit-navy",
+      "sourceColor": "Navy",
+      "sourceProductId": "1005013357082416",
+      "supplierId": "cmxerzr7f02da1qkk6hv0yxbz",
+      "sourceSkuIdsBySize": {
+        "S": "12000060940150480",
+        "M": "12000060940150481",
+        "L": "12000060940150482",
+        "XL": "12000060940150483",
+        "XXL": "12000060940150484"
+      },
+      "stockBySize": {
+        "S": 118,
+        "M": 118,
+        "L": 117,
+        "XL": 118,
+        "XXL": 118
+      },
+      "landedCostUsdBySize": {
+        "S": 49.29,
+        "M": 49.29,
+        "L": 49.29,
+        "XL": 49.29,
+        "XXL": 49.29
+      },
+      "retailPriceUsd": 147.9,
+      "verifiedAtUtc": "2026-12-08T17:07:53.979Z"
+    },
+    {
+      "slug": "croc-grain-pencil-midi-skirt-black",
+      "sourceColor": "black A",
+      "sourceProductId": "1005013369431781",
+      "supplierId": "cmxerqnjq01pq1qkkaqipfbcc",
+      "sourceSkuIdsBySize": {
+        "S": "12000061002016184",
+        "M": "12000061002016185",
+        "L": "12000061002016186"
+      },
+      "stockBySize": {
+        "S": 993,
+        "M": 935,
+        "L": 995
+      },
+      "landedCostUsdBySize": {
+        "S": 38.48,
+        "M": 38.48,
+        "L": 38.48
+      },
+      "retailPriceUsd": 115.9,
+      "verifiedAtUtc": "2026-12-08T17:03:59.240Z"
+    }
+  ]
+}

@@ -8853,5 +8853,21 @@
    "24W": 100,
    "26W": 100
   }
+ },
+ "stand-collar-wide-leg-jumpsuit-navy": {
+  "stockBySize": {
+   "S": 118,
+   "M": 118,
+   "L": 117,
+   "XL": 118,
+   "XXL": 118
+  }
+ },
+ "croc-grain-pencil-midi-skirt-black": {
+  "stockBySize": {
+   "S": 993,
+   "M": 935,
+   "L": 995
+  }
  }
 }

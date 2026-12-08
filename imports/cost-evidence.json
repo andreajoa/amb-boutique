@@ -1129,6 +1129,10 @@
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
   },
+  "croc-grain-pencil-midi-skirt-black": {
+   "landedCostUsd": 38.48,
+   "source": "catalog-20261208-batch111-bindings.json"
+  },
   "crystal-one-sleeve-column-gown-black": {
    "landedCostUsd": 112.77,
    "source": "catalog-20261208-batch110-bindings.json"
@@ -4364,6 +4368,10 @@
   "sorelle-striped-fringe-boucle-jacket-ivory": {
    "landedCostUsd": 160.61,
    "source": "catalog-20261123-batch73-bindings.json"
+  },
+  "stand-collar-wide-leg-jumpsuit-navy": {
+   "landedCostUsd": 49.29,
+   "source": "catalog-20261208-batch111-bindings.json"
   },
   "stella-galaxy-swing-dress": {
    "landedCostUsd": 28.98,

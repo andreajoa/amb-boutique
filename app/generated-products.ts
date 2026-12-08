@@ -52841,6 +52841,74 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "AS PIC",
   "unitCostUsd": 112.77,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "stand-collar-wide-leg-jumpsuit-navy",
+  "name": "Stand-Collar Wide-Leg Jumpsuit — Navy",
+  "category": "Playsuits",
+  "price": 147.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#182136"
+  ],
+  "colorNames": [
+    "Navy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 589,
+  "description": "A navy one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/stand-collar-wide-leg-jumpsuit-navy/front.webp",
+    "/products/stand-collar-wide-leg-jumpsuit-navy/back.webp",
+    "/products/stand-collar-wide-leg-jumpsuit-navy/left.webp",
+    "/products/stand-collar-wide-leg-jumpsuit-navy/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013357082416",
+  "sourceColor": "Navy",
+  "unitCostUsd": 49.29,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "croc-grain-pencil-midi-skirt-black",
+  "name": "Croc-Grain Pencil Midi Skirt — Black",
+  "category": "Skirts",
+  "price": 115.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#181818"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "stock": 2923,
+  "description": "A high-waisted black pencil skirt with a glossy croc-grain finish and a straight midi hem. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/croc-grain-pencil-midi-skirt-black/front.webp",
+    "/products/croc-grain-pencil-midi-skirt-black/back.webp",
+    "/products/croc-grain-pencil-midi-skirt-black/left.webp",
+    "/products/croc-grain-pencil-midi-skirt-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013369431781",
+  "sourceColor": "black A",
+  "unitCostUsd": 38.48,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -52850,6 +52918,8 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "croc-grain-pencil-midi-skirt-black",
+  "stand-collar-wide-leg-jumpsuit-navy",
   "crystal-one-sleeve-column-gown-black",
   "dotted-mesh-flutter-sleeve-dress-powder-blue",
   "lily-embellished-bateau-column-gown-ivory",
