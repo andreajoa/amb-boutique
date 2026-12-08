@@ -38427,7 +38427,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 999,
-  "unitCostUsd": 25.98,
+  "unitCostUsd": 25.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
@@ -52098,7 +52098,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Khaki",
-  "unitCostUsd": 25.98,
+  "unitCostUsd": 25.48,
   "minimumCostMultiplier": 3
 },
 {
@@ -52162,7 +52162,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
   "stock": 1,
   "shipsToUsOnly": true,
-  "unitCostUsd": 30.78,
+  "unitCostUsd": 29.58,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012129193379",
   "sourceColor": "B3-Brown"
@@ -52195,7 +52195,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
   "stock": 1,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.58,
+  "unitCostUsd": 30.38,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012129193379",
   "sourceColor": "B3-Pink"
@@ -52228,7 +52228,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
   "stock": 1,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.68,
+  "unitCostUsd": 30.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012129193379",
   "sourceColor": "B3-White"

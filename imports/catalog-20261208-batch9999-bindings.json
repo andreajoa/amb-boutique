@@ -1,0 +1,91 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "fiorenne-mini-floral-backpack-khaki",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Khaki",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.48
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-08T16:05:18.399Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-brown",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Brown",
+      "supplierId": "cmww0l9ma00et1rtqmqu9x8g7",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057581965895"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 29.58
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 92.9,
+      "verifiedAtUtc": "2026-12-08T16:06:23.650Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-pink",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-Pink",
+      "supplierId": "cmww0l9ma00et1rtqmqu9x8g7",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057581965898"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 30.38
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 94.9,
+      "verifiedAtUtc": "2026-12-08T16:06:35.380Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-white",
+      "sourceProductId": "1005012129193379",
+      "sourceColor": "B3-White",
+      "supplierId": "cmww0l9ma00et1rtqmqu9x8g7",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000057581965897"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 30.48
+      },
+      "stockBySize": {
+        "One Size": 1
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-08T16:06:48.737Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-pink",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Pink",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.48
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-08T16:07:17.545Z"
+    }
+  ]
+}
