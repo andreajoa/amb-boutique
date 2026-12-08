@@ -52665,6 +52665,50 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "White",
   "unitCostUsd": 37.39,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
+  "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
+  "category": "Dresses",
+  "price": 532.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#161616"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "16W",
+    "18W",
+    "20W",
+    "22W",
+    "24W",
+    "26W"
+  ],
+  "stock": 1400,
+  "description": "A black long-sleeve knit midi dress with a round neckline, a gently flared hem and diagonal gold-tone eyelets threaded with black lacing. Sizes shown are US dress sizes. The four studio views are illustrations based on the supplier’s photographs of the black dress.",
+  "images": [
+    "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
+    "/products/gold-eyelet-lace-up-knit-midi-dress-black/back.webp",
+    "/products/gold-eyelet-lace-up-knit-midi-dress-black/left.webp",
+    "/products/gold-eyelet-lace-up-knit-midi-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013648123116",
+  "sourceColor": "black",
+  "unitCostUsd": 177.55,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -52674,6 +52718,7 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "gold-eyelet-lace-up-knit-midi-dress-black",
   "draped-square-neck-evening-dress-white",
   "winged-top-handle-tote-burgundy",
   "winged-top-handle-tote-latte",

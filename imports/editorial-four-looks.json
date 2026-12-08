@@ -2,6 +2,16 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
+      "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
+      "image": "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A black long-sleeve knit midi dress with a round neckline, a gently flared hem and diagonal gold-tone eyelets threaded with black la…",
+      "category": "Dresses",
+      "arrivalRank": 1703,
+      "classification": "detected-model"
+    },
+    {
       "slug": "draped-square-neck-evening-dress-white",
       "name": "Draped Square-Neck Evening Dress — White",
       "image": "/products/draped-square-neck-evening-dress-white/front.webp",
@@ -30,16 +40,6 @@
       "category": "Knitwear",
       "arrivalRank": 1681,
       "classification": "detected-model"
-    },
-    {
-      "slug": "corvaline-fringed-skirt-set-light-gray",
-      "name": "Corvaline Fringed Skirt Set — Light Gray",
-      "image": "/products/corvaline-fringed-skirt-set-light-gray/front-reviewed.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A light gray zip-front collared jacket with gathered cuffs and a matching fitted skirt with a long fringe hem.",
-      "category": "Sets",
-      "arrivalRank": 1666,
-      "classification": "verified-model"
     }
   ]
 }

@@ -2,6 +2,16 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
+      "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
+      "image": "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A black long-sleeve knit midi dress with a round neckline, a gently flared hem and diagonal gold-tone eyelets threaded with black la…",
+      "category": "Dresses",
+      "arrivalRank": 1703,
+      "classification": "detected-model"
+    },
+    {
       "slug": "draped-square-neck-evening-dress-white",
       "name": "Draped Square-Neck Evening Dress — White",
       "image": "/products/draped-square-neck-evening-dress-white/front.webp",
@@ -65,7 +75,7 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
@@ -135,7 +145,7 @@
       "slug": "norvella-pocket-cardigan-burnt-orange",
       "name": "Norvella Pocket Cardigan — Burnt Orange",
       "image": "/products/norvella-pocket-cardigan-burnt-orange/front-reviewed.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
       "category": "Knitwear",
       "arrivalRank": 1601,
@@ -149,16 +159,6 @@
       "copy": "A black A-line mini dress with a fitted waist and lace detailing at the keyhole neckline and short sleeves.",
       "category": "Dresses",
       "arrivalRank": 1600,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "lysette-contrast-trim-dress-set-burgundy",
-      "name": "Lysette Contrast-Trim Dress Set — Burgundy",
-      "image": "/products/lysette-contrast-trim-dress-set-burgundy/front-reviewed.webp",
-      "eyebrow": "MODERN TAILORING",
-      "copy": "A square-neck fitted dress and matching long-sleeve open jacket with contrasting white trim.",
-      "category": "Sets",
-      "arrivalRank": 1599,
       "classification": "verified-model"
     }
   ]
