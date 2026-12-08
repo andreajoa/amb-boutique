@@ -52909,6 +52909,42 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "black A",
   "unitCostUsd": 38.48,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "belted-faux-leather-shirt-coat-burgundy",
+  "name": "Belted Faux-Leather Shirt Coat — Burgundy",
+  "category": "Tops",
+  "price": 160.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#823238"
+  ],
+  "colorNames": [
+    "Burgundy"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "stock": 594,
+  "description": "A burgundy faux-leather coat with a pointed shirt collar, flap chest pockets and a matching tie belt. The hem falls to mid-thigh. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/belted-faux-leather-shirt-coat-burgundy/front.webp",
+    "/products/belted-faux-leather-shirt-coat-burgundy/back.webp",
+    "/products/belted-faux-leather-shirt-coat-burgundy/left.webp",
+    "/products/belted-faux-leather-shirt-coat-burgundy/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005010699727001",
+  "sourceColor": "burgundy",
+  "unitCostUsd": 53.48,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -52918,6 +52954,7 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "belted-faux-leather-shirt-coat-burgundy",
   "croc-grain-pencil-midi-skirt-black",
   "stand-collar-wide-leg-jumpsuit-navy",
   "crystal-one-sleeve-column-gown-black",

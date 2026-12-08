@@ -2,6 +2,16 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "belted-faux-leather-shirt-coat-burgundy",
+      "name": "Belted Faux-Leather Shirt Coat — Burgundy",
+      "image": "/products/belted-faux-leather-shirt-coat-burgundy/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A burgundy faux-leather coat with a pointed shirt collar, flap chest pockets and a matching tie belt.",
+      "category": "Tops",
+      "arrivalRank": 1709,
+      "classification": "detected-model"
+    },
+    {
       "slug": "croc-grain-pencil-midi-skirt-black",
       "name": "Croc-Grain Pencil Midi Skirt — Black",
       "image": "/products/croc-grain-pencil-midi-skirt-black/front.webp",
@@ -15,7 +25,7 @@
       "slug": "stand-collar-wide-leg-jumpsuit-navy",
       "name": "Stand-Collar Wide-Leg Jumpsuit — Navy",
       "image": "/products/stand-collar-wide-leg-jumpsuit-navy/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A navy one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
       "category": "Playsuits",
       "arrivalRank": 1707,
@@ -25,20 +35,10 @@
       "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
       "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
       "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
       "category": "Dresses",
       "arrivalRank": 1705,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "lily-embellished-bateau-column-gown-ivory",
-      "name": "Lily Bateau-Neck Gown — Ivory",
-      "image": "/products/lily-embellished-bateau-column-gown-ivory/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A floor-length ivory gown with long sleeves and a bateau neckline.",
-      "category": "Dresses",
-      "arrivalRank": 1704,
       "classification": "detected-model"
     }
   ]
