@@ -1,0 +1,38 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "belted-faux-leather-shirt-coat-burgundy",
+      "sourceColor": "burgundy",
+      "sourceProductId": "1005010699727001",
+      "supplierId": "cmxersgat01rm1qkkwxtr4119",
+      "sourceSkuIdsBySize": {
+        "S": "12000053232834629",
+        "M": "12000053232834630",
+        "L": "12000053232834631",
+        "XL": "12000053232834632",
+        "XXL": "12000053232834633",
+        "XXXL": "12000053232834634"
+      },
+      "stockBySize": {
+        "S": 99,
+        "M": 99,
+        "L": 99,
+        "XL": 99,
+        "XXL": 99,
+        "XXXL": 99
+      },
+      "landedCostUsdBySize": {
+        "S": 53.48,
+        "M": 53.48,
+        "L": 53.48,
+        "XL": 53.48,
+        "XXL": 53.48,
+        "XXXL": 53.48
+      },
+      "retailPriceUsd": 160.9,
+      "verifiedAtUtc": "2026-12-08T17:04:20.401Z"
+    }
+  ]
+}

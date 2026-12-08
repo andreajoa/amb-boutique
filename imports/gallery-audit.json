@@ -2715,6 +2715,20 @@
         "right": "91f620fb5dbd1b4b4ca91ffd5d65aab315d17b375876e9db488ae85f560dbaf3"
       },
       "fingerprint": "e42946186f6a53ebb58854b9a19f877a1c3da1850a4637b79a1fa54a3a2e9406"
+    },
+    "belted-faux-leather-shirt-coat-burgundy": {
+      "reviewedAt": "2026-12-08T18:11:23.734798+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005010699727001",
+      "sourceColor": "burgundy",
+      "reference": "https://ae01.alicdn.com/kf/S69c064f40a9140dc9055ec20c7c73cdfJ.jpg",
+      "assets": {
+        "front": "bc029ccee79c79d42cd0fcfde98c45d7f0620f7fd69ddfb804341fd2b0940eaf",
+        "back": "62313e346010d52a814a64777e3eb6892c72f8c8821d0a02ecf942fc70d5404b",
+        "left": "bee532ccc51c5640b4e42e830659bb48b86e53038e62e87043694b5de71e5763",
+        "right": "2ac55e5a49b77c9038efb133b7df920d99eab5a8a56265bdba7ea28b8fb8b6ff"
+      },
+      "fingerprint": "38a9555fe8c14c41a192c0365ee36d0010e4c561510bd74eafd627209ea3dc33"
     }
   },
   "baseline": {
