@@ -1129,6 +1129,10 @@
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
   },
+  "crystal-one-sleeve-column-gown-black": {
+   "landedCostUsd": 112.77,
+   "source": "catalog-20261208-batch110-bindings.json"
+  },
   "dalienne-wide-pleat-bermuda-black": {
    "landedCostUsd": 18.8,
    "source": "catalog-20261123-batch75-bindings.json"
@@ -1268,6 +1272,10 @@
   "dorelle-deep-v-rib-knit-midi-dress-wine-red": {
    "landedCostUsd": 40.82,
    "source": "catalog-20261123-batch18-bindings.json"
+  },
+  "dotted-mesh-flutter-sleeve-dress-powder-blue": {
+   "landedCostUsd": 143.79,
+   "source": "catalog-20261208-batch110-bindings.json"
   },
   "draped-open-back-evening-dress-black": {
    "landedCostUsd": 37.39,
@@ -2004,6 +2012,10 @@
   "lianelle-ruffle-trim-knit-cardigan-ginger-yellow": {
    "landedCostUsd": 30.64,
    "source": "catalog-20261123-batch81-bindings.json"
+  },
+  "lily-embellished-bateau-column-gown-ivory": {
+   "landedCostUsd": 105.85,
+   "source": "catalog-20261208-batch110-bindings.json"
   },
   "linea-stripe-maxi-dress": {
    "landedCostUsd": 13.14,

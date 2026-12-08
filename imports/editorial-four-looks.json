@@ -2,6 +2,26 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
+      "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
+      "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
+      "category": "Dresses",
+      "arrivalRank": 1705,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "lily-embellished-bateau-column-gown-ivory",
+      "name": "Lily Bateau-Neck Gown — Ivory",
+      "image": "/products/lily-embellished-bateau-column-gown-ivory/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A floor-length ivory gown with long sleeves and a bateau neckline.",
+      "category": "Dresses",
+      "arrivalRank": 1704,
+      "classification": "detected-model"
+    },
+    {
       "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
       "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
       "image": "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
@@ -19,26 +39,6 @@
       "copy": "A white floor-length gown with a square neckline, a fitted paneled bodice and soft draping at the hips.",
       "category": "Dresses",
       "arrivalRank": 1702,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "bohemian-floral-knit-cardigan-multicolor",
-      "name": "Bohemian Floral Knit Cardigan — Multicolor",
-      "image": "/products/bohemian-floral-knit-cardigan-multicolor/front-reviewed.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "A long-sleeve knit cardigan with a multicolor floral print.",
-      "category": "Knitwear",
-      "arrivalRank": 1682,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "vintage-rose-knit-cardigan-blue-floral",
-      "name": "Vintage Rose Knit Cardigan — Blue Floral",
-      "image": "/products/vintage-rose-knit-cardigan-blue-floral/front-reviewed.webp",
-      "eyebrow": "THE PRINT EDIT",
-      "copy": "A light blue button-front knit cardigan with a rose print.",
-      "category": "Knitwear",
-      "arrivalRank": 1681,
       "classification": "detected-model"
     }
   ]

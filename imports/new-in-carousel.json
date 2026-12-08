@@ -2,6 +2,26 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
+      "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
+      "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
+      "category": "Dresses",
+      "arrivalRank": 1705,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "lily-embellished-bateau-column-gown-ivory",
+      "name": "Lily Bateau-Neck Gown — Ivory",
+      "image": "/products/lily-embellished-bateau-column-gown-ivory/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A floor-length ivory gown with long sleeves and a bateau neckline.",
+      "category": "Dresses",
+      "arrivalRank": 1704,
+      "classification": "detected-model"
+    },
+    {
       "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
       "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
       "image": "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
@@ -75,7 +95,7 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
@@ -139,26 +159,6 @@
       "copy": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits.",
       "category": "Tops",
       "arrivalRank": 1605,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "norvella-pocket-cardigan-burnt-orange",
-      "name": "Norvella Pocket Cardigan — Burnt Orange",
-      "image": "/products/norvella-pocket-cardigan-burnt-orange/front-reviewed.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A long button-front cardigan with a V-neck, two patch pockets and ribbed edges.",
-      "category": "Knitwear",
-      "arrivalRank": 1601,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "evienne-lace-keyhole-mini-dress-black",
-      "name": "Evienne Lace Keyhole Mini Dress — Black",
-      "image": "/products/evienne-lace-keyhole-mini-dress-black/front-reviewed.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A black A-line mini dress with a fitted waist and lace detailing at the keyhole neckline and short sleeves.",
-      "category": "Dresses",
-      "arrivalRank": 1600,
       "classification": "verified-model"
     }
   ]
