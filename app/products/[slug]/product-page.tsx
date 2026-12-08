@@ -148,7 +148,10 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
         "@type": "Product",
         "@id": `${url}#variant`,
         name: `${product.name} — Size ${size}`,
-        sku: `AMB-${product.slug.toUpperCase()}-${size.toUpperCase().replace(/[^A-Z0-9]+/g, "")}`,
+        // Search Console (08/12): variante sem description = aviso "Missing field description";
+        // sku > 50 caracteres = "Invalid string length in field sku" — merchantId corta com hash estável.
+        description: sharedFields.description,
+        sku: merchantId(`AMB-${product.slug.toUpperCase()}-${size.toUpperCase().replace(/[^A-Z0-9]+/g, "")}`),
         size,
         image: productImages[0],
         ...(product.colorNames?.length ? { color: product.colorNames.join(", ") } : {}),
@@ -172,7 +175,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
     "@id": `${pageUrl}#product`,
     url: pageUrl,
     ...sharedFields,
-    sku: `AMB-${product.slug.toUpperCase()}`,
+    sku: merchantId(`AMB-${product.slug.toUpperCase()}`),
     ...(query.size ? { size: query.size } : {}),
     offers: offerFor(selectedPrice, activeStock !== 0, pageUrl),
   } : undefined;
