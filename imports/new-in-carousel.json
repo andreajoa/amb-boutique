@@ -2,10 +2,30 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "croc-grain-pencil-midi-skirt-black",
+      "name": "Croc-Grain Pencil Midi Skirt — Black",
+      "image": "/products/croc-grain-pencil-midi-skirt-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A high-waisted black pencil skirt with a glossy croc-grain finish and a straight midi hem.",
+      "category": "Skirts",
+      "arrivalRank": 1708,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "stand-collar-wide-leg-jumpsuit-navy",
+      "name": "Stand-Collar Wide-Leg Jumpsuit — Navy",
+      "image": "/products/stand-collar-wide-leg-jumpsuit-navy/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A navy one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
+      "category": "Playsuits",
+      "arrivalRank": 1707,
+      "classification": "detected-model"
+    },
+    {
       "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
       "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
       "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
       "category": "Dresses",
       "arrivalRank": 1705,
@@ -95,7 +115,7 @@
       "slug": "neravyn-contrast-rib-jumpsuit-pink",
       "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
       "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
       "category": "Playsuits",
       "arrivalRank": 1643,
@@ -139,26 +159,6 @@
       "copy": "A relaxed cable-knit sweater dress with full sleeves, a high neckline and a ribbed hem.",
       "category": "Dresses",
       "arrivalRank": 1620,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "aurevyn-ruffle-hem-sweater-dress-black",
-      "name": "Aurevyn Ruffle-Hem Sweater Dress — Black",
-      "image": "/products/aurevyn-ruffle-hem-sweater-dress-black/front-reviewed.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A relaxed turtleneck sweater dress with long sleeves and a contrasting deep-toned ruffle at the hem.",
-      "category": "Dresses",
-      "arrivalRank": 1608,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "orevelle-side-slit-longline-hoodie-black",
-      "name": "Orevelle Side-Slit Longline Hoodie — Black",
-      "image": "/products/orevelle-side-slit-longline-hoodie-black/front-reviewed.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A longline drawstring hoodie with a kangaroo pocket, relaxed sleeves and deep side slits.",
-      "category": "Tops",
-      "arrivalRank": 1605,
       "classification": "verified-model"
     }
   ]

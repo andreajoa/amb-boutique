@@ -2687,6 +2687,34 @@
         "right": "a60446469241b0a5fab8c4466e93331ec1385d94144aeb3d1e7cfbca22ba9200"
       },
       "fingerprint": "edf1f90dd9497c0f653f47650756664ff971aa928577e0f8cb8aa372fa5de3e2"
+    },
+    "stand-collar-wide-leg-jumpsuit-navy": {
+      "reviewedAt": "2026-12-08T17:58:08.333939+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005013357082416",
+      "sourceColor": "Navy",
+      "reference": "https://ae01.alicdn.com/kf/Scb3a7df48fba4977a9d6a8127e9161cbD.jpg",
+      "assets": {
+        "front": "c178098b6bc59bbf44e3accf72dd60ec97bf0b5d0be4e1d2c4162f459e4fda9a",
+        "back": "6bca4ab79a638ae986f8f60cb2ea84539ff2206aab8abf76af80b83ff6bd26d3",
+        "left": "d4ca79acc860d7d68cb7fbdcd0acac323f46c02a64e8c0bc69fe5bb3ac333d65",
+        "right": "a9f2f21ef836baa4efca6b8ddaa7aea970c5667bc831b7c7b5b4ad89852b63f9"
+      },
+      "fingerprint": "6adfb38c65936c5a01d8d87e142d544b7a1c003b5847e1dbdf5bca767d2f289d"
+    },
+    "croc-grain-pencil-midi-skirt-black": {
+      "reviewedAt": "2026-12-08T17:58:09.503379+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005013369431781",
+      "sourceColor": "black A",
+      "reference": "https://ae01.alicdn.com/kf/Sa72457152f1341b18879bdeaaa345437Q.jpg",
+      "assets": {
+        "front": "59b7b569c684c1de316a7df179cc1b278e630048e1bc0b0ce769643843d7865e",
+        "back": "b61231adda3c7836564bc72e924e6e8a7202c4755986bda36ac0f5788c6878ea",
+        "left": "f87a5a4b02905cc5320778e8e88ed99d982dbac0230bd4ee4b7547619320e121",
+        "right": "91f620fb5dbd1b4b4ca91ffd5d65aab315d17b375876e9db488ae85f560dbaf3"
+      },
+      "fingerprint": "e42946186f6a53ebb58854b9a19f877a1c3da1850a4637b79a1fa54a3a2e9406"
     }
   },
   "baseline": {
