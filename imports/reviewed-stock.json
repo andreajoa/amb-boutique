@@ -8686,10 +8686,10 @@
  },
  "draped-open-back-evening-dress-black": {
   "stockBySize": {
-   "XS": 999,
    "S": 999,
-   "M": 999,
    "L": 999,
+   "M": 999,
+   "XS": 999,
    "XL": 999
   }
  },

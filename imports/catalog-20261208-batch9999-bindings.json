@@ -86,6 +86,35 @@
       },
       "retailPriceUsd": 78.9,
       "verifiedAtUtc": "2026-12-08T16:07:17.545Z"
+    },
+    {
+      "slug": "draped-open-back-evening-dress-black",
+      "sourceProductId": "3256811754513722",
+      "sourceColor": "Black",
+      "supplierId": "cmxai3z1v004c1qkkcgdxdoin",
+      "sourceSkuIdsBySize": {
+        "S": "12000057076625879",
+        "L": "12000057076625881",
+        "M": "12000057076625880",
+        "XS": "12000059049507472",
+        "XL": "12000059049507473"
+      },
+      "landedCostUsdBySize": {
+        "S": 36.79,
+        "L": 36.79,
+        "M": 36.79,
+        "XS": 36.79,
+        "XL": 36.79
+      },
+      "stockBySize": {
+        "S": 999,
+        "L": 999,
+        "M": 999,
+        "XS": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 112.9,
+      "verifiedAtUtc": "2026-12-08T22:15:11.026Z"
     }
   ]
 }
