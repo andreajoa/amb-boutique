@@ -51710,7 +51710,7 @@ const allGeneratedProducts: Product[] = [
   ],
   "stock": 12,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.88,
+  "unitCostUsd": 31.78,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "Brown-2"
@@ -51754,7 +51754,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "paw-print-drawstring-hoodie-gray",
   "name": "Paw-Print Drawstring Hoodie — Heather Gray",
   "category": "Tops",
-  "price": 34.9,
+  "price": 47.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51783,7 +51783,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-gray-WY",
-  "unitCostUsd": 11.48,
+  "unitCostUsd": 15.94,
   "minimumCostMultiplier": 3
 },
 {
@@ -51827,7 +51827,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "paw-print-drawstring-hoodie-white",
   "name": "Paw-Print Drawstring Hoodie — White",
   "category": "Tops",
-  "price": 34.9,
+  "price": 47.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -51856,7 +51856,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-white-WY",
-  "unitCostUsd": 11.48,
+  "unitCostUsd": 15.94,
   "minimumCostMultiplier": 3
 },
 {
@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 36.79,
+  "unitCostUsd": 36.59,
   "minimumCostMultiplier": 3
 },
 {
@@ -52131,7 +52131,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813187918907",
   "sourceColor": "B3-Black",
-  "unitCostUsd": 30.48,
+  "unitCostUsd": 30.38,
   "minimumCostMultiplier": 3
 },
 {
@@ -52261,7 +52261,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
   "stock": 11,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.88,
+  "unitCostUsd": 31.78,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "brown-2"
