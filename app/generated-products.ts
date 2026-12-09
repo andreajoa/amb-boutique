@@ -52261,7 +52261,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
   "stock": 11,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.78,
+  "unitCostUsd": 31.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "brown-2"
