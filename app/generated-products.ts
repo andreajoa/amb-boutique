@@ -52127,7 +52127,7 @@ const allGeneratedProducts: Product[] = [
     "/products/twinbird-quilted-chain-bag-black/inside.webp"
   ],
   "description": "A small chevron-quilted flap bag with a chain strap and twin-bird clasp. The five gallery views are illustrations based on supplier references. The open view is an approximate illustration. Interior finish and details may vary. Ships to U.S. addresses only.",
-  "stock": 97,
+  "stock": 96,
   "shipsToUsOnly": true,
   "sourceProductId": "3256813187918907",
   "sourceColor": "B3-Black",
