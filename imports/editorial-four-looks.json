@@ -2,43 +2,43 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "off-shoulder-lace-hem-sweater-dress-black",
+      "name": "Off-Shoulder Lace-Hem Sweater Dress — Black",
+      "image": "/products/off-shoulder-lace-hem-sweater-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A relaxed black sweater mini dress with a wide neckline that sits off one shoulder, long gathered sleeves and a slanted hem trimmed…",
+      "category": "Dresses",
+      "arrivalRank": 1712,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "mock-neck-buckle-waist-sheath-dress-black",
+      "name": "Mock-Neck Buckle-Waist Sheath Dress — Black",
+      "image": "/products/mock-neck-buckle-waist-sheath-dress-black/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "A sleeveless black sheath with a high mock neck, a small rectangular buckle detail at the front waist and a knee-length hem.",
+      "category": "Dresses",
+      "arrivalRank": 1711,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "stand-collar-wide-leg-jumpsuit-white",
+      "name": "Stand-Collar Wide-Leg Jumpsuit — White",
+      "image": "/products/stand-collar-wide-leg-jumpsuit-white/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "A white one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
+      "category": "Playsuits",
+      "arrivalRank": 1710,
+      "classification": "detected-model"
+    },
+    {
       "slug": "belted-faux-leather-shirt-coat-burgundy",
       "name": "Belted Faux-Leather Shirt Coat — Burgundy",
       "image": "/products/belted-faux-leather-shirt-coat-burgundy/front.webp",
-      "eyebrow": "NEW ARRIVAL",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A burgundy faux-leather coat with a pointed shirt collar, flap chest pockets and a matching tie belt.",
       "category": "Tops",
       "arrivalRank": 1709,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "croc-grain-pencil-midi-skirt-black",
-      "name": "Croc-Grain Pencil Midi Skirt — Black",
-      "image": "/products/croc-grain-pencil-midi-skirt-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A high-waisted black pencil skirt with a glossy croc-grain finish and a straight midi hem.",
-      "category": "Skirts",
-      "arrivalRank": 1708,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "stand-collar-wide-leg-jumpsuit-navy",
-      "name": "Stand-Collar Wide-Leg Jumpsuit — Navy",
-      "image": "/products/stand-collar-wide-leg-jumpsuit-navy/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A navy one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
-      "category": "Playsuits",
-      "arrivalRank": 1707,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
-      "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
-      "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
-      "eyebrow": "THE AMB EDIT",
-      "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
-      "category": "Dresses",
-      "arrivalRank": 1705,
       "classification": "detected-model"
     }
   ]

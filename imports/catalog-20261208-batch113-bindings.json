@@ -1,0 +1,93 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "stand-collar-wide-leg-jumpsuit-white",
+      "sourceColor": "White",
+      "sourceProductId": "1005013357082416",
+      "supplierId": "cmxerzr7f02da1qkk6hv0yxbz",
+      "sourceSkuIdsBySize": {
+        "S": "12000060940150470",
+        "M": "12000060940150471",
+        "L": "12000060940150472",
+        "XL": "12000060940150473",
+        "XXL": "12000060940150474"
+      },
+      "stockBySize": {
+        "S": 118,
+        "M": 118,
+        "L": 118,
+        "XL": 118,
+        "XXL": 118
+      },
+      "landedCostUsdBySize": {
+        "S": 49.19,
+        "M": 49.19,
+        "L": 49.19,
+        "XL": 49.19,
+        "XXL": 49.19
+      },
+      "retailPriceUsd": 147.9,
+      "verifiedAtUtc": "2026-12-09T04:42:52.683Z"
+    },
+    {
+      "slug": "mock-neck-buckle-waist-sheath-dress-black",
+      "sourceColor": "black",
+      "sourceProductId": "1005012268019346",
+      "supplierId": "cmxeu4m7q02fj1qkknvcubee8",
+      "sourceSkuIdsBySize": {
+        "S": "12000057947385339",
+        "M": "12000057947385340",
+        "L": "12000057947385341",
+        "XL": "12000057947385342",
+        "XXL": "12000057947385343"
+      },
+      "stockBySize": {
+        "S": 99,
+        "M": 99,
+        "L": 96,
+        "XL": 98,
+        "XXL": 99
+      },
+      "landedCostUsdBySize": {
+        "S": 19.74,
+        "M": 19.64,
+        "L": 19.68,
+        "XL": 19.88,
+        "XXL": 20.14
+      },
+      "retailPriceUsd": 60.9,
+      "verifiedAtUtc": "2026-12-09T04:40:13.987Z"
+    },
+    {
+      "slug": "off-shoulder-lace-hem-sweater-dress-black",
+      "sourceColor": "black",
+      "sourceProductId": "1005013377955826",
+      "supplierId": "cmxeusyuz000r1pkkunyvhire",
+      "sourceSkuIdsBySize": {
+        "S": "12000060980115875",
+        "M": "12000060980115876",
+        "L": "12000060980115877",
+        "XL": "12000060980115878",
+        "XXL": "12000060980115879"
+      },
+      "stockBySize": {
+        "S": 997,
+        "M": 992,
+        "L": 991,
+        "XL": 997,
+        "XXL": 993
+      },
+      "landedCostUsdBySize": {
+        "S": 26.31,
+        "M": 26.31,
+        "L": 26.31,
+        "XL": 26.31,
+        "XXL": 26.31
+      },
+      "retailPriceUsd": 79.9,
+      "verifiedAtUtc": "2026-12-09T04:40:14.019Z"
+    }
+  ]
+}
