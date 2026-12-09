@@ -2973,6 +2973,10 @@
    "landedCostUsd": 22.02,
    "source": "cost-evidence-extra-20261028.json: price-audit-refresh 25/10 via all-codex-links (3256807236337080|coffee, 2026-10-25T03:03:42.321Z) · identidade confirmada"
   },
+  "mock-neck-buckle-waist-sheath-dress-black": {
+   "landedCostUsd": 20.14,
+   "source": "catalog-20261208-batch113-bindings.json"
+  },
   "monaco-tailored-romper": {
    "landedCostUsd": 35.13,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -3456,6 +3460,10 @@
   "odrina-round-stud-belt-coffee": {
    "landedCostUsd": 13.24,
    "source": "catalog-20261123-batch74-bindings.json"
+  },
+  "off-shoulder-lace-hem-sweater-dress-black": {
+   "landedCostUsd": 26.31,
+   "source": "catalog-20261208-batch113-bindings.json"
   },
   "olive-gingham-maxi-skirt-blue": {
    "landedCostUsd": 15.18,
@@ -4376,6 +4384,10 @@
   "stand-collar-wide-leg-jumpsuit-navy": {
    "landedCostUsd": 49.29,
    "source": "catalog-20261208-batch111-bindings.json"
+  },
+  "stand-collar-wide-leg-jumpsuit-white": {
+   "landedCostUsd": 49.19,
+   "source": "catalog-20261208-batch113-bindings.json"
   },
   "stella-galaxy-swing-dress": {
    "landedCostUsd": 28.98,

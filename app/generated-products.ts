@@ -52945,6 +52945,111 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "burgundy",
   "unitCostUsd": 53.48,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "stand-collar-wide-leg-jumpsuit-white",
+  "name": "Stand-Collar Wide-Leg Jumpsuit — White",
+  "category": "Playsuits",
+  "price": 147.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#f3ede4"
+  ],
+  "colorNames": [
+    "White"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 590,
+  "description": "A white one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/stand-collar-wide-leg-jumpsuit-white/front.webp",
+    "/products/stand-collar-wide-leg-jumpsuit-white/back.webp",
+    "/products/stand-collar-wide-leg-jumpsuit-white/left.webp",
+    "/products/stand-collar-wide-leg-jumpsuit-white/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013357082416",
+  "sourceColor": "White",
+  "unitCostUsd": 49.19,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "mock-neck-buckle-waist-sheath-dress-black",
+  "name": "Mock-Neck Buckle-Waist Sheath Dress — Black",
+  "category": "Dresses",
+  "price": 60.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#181719"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 491,
+  "description": "A sleeveless black sheath with a high mock neck, a small rectangular buckle detail at the front waist and a knee-length hem. The back has a concealed zip and a short vent. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/mock-neck-buckle-waist-sheath-dress-black/front.webp",
+    "/products/mock-neck-buckle-waist-sheath-dress-black/back.webp",
+    "/products/mock-neck-buckle-waist-sheath-dress-black/left.webp",
+    "/products/mock-neck-buckle-waist-sheath-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005012268019346",
+  "sourceColor": "black",
+  "unitCostUsd": 20.14,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "off-shoulder-lace-hem-sweater-dress-black",
+  "name": "Off-Shoulder Lace-Hem Sweater Dress — Black",
+  "category": "Dresses",
+  "price": 79.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171618"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 4970,
+  "description": "A relaxed black sweater mini dress with a wide neckline that sits off one shoulder, long gathered sleeves and a slanted hem trimmed with sheer black floral lace. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/off-shoulder-lace-hem-sweater-dress-black/front.webp",
+    "/products/off-shoulder-lace-hem-sweater-dress-black/back.webp",
+    "/products/off-shoulder-lace-hem-sweater-dress-black/left.webp",
+    "/products/off-shoulder-lace-hem-sweater-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013377955826",
+  "sourceColor": "black",
+  "unitCostUsd": 26.31,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -52954,6 +53059,9 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "off-shoulder-lace-hem-sweater-dress-black",
+  "mock-neck-buckle-waist-sheath-dress-black",
+  "stand-collar-wide-leg-jumpsuit-white",
   "belted-faux-leather-shirt-coat-burgundy",
   "croc-grain-pencil-midi-skirt-black",
   "stand-collar-wide-leg-jumpsuit-navy",

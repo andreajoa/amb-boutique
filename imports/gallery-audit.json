@@ -2729,6 +2729,48 @@
         "right": "2ac55e5a49b77c9038efb133b7df920d99eab5a8a56265bdba7ea28b8fb8b6ff"
       },
       "fingerprint": "38a9555fe8c14c41a192c0365ee36d0010e4c561510bd74eafd627209ea3dc33"
+    },
+    "stand-collar-wide-leg-jumpsuit-white": {
+      "reviewedAt": "2026-12-09T06:08:24.610804+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005013357082416",
+      "sourceColor": "White",
+      "reference": "https://ae01.alicdn.com/kf/Scb3a7df48fba4977a9d6a8127e9161cbD.jpg",
+      "assets": {
+        "front": "7ae531e4c7ddcb9e17b01f812798eb28be82088f18ac156d983d9c36384e41de",
+        "back": "2a6601864dd210826b2becec76d2289c812740b15d288eb0f8b364cd7d174d8d",
+        "left": "6e10d51304069c5b9080b167d77a7819e33969b2f2c9d662d57e005c8ea2c77f",
+        "right": "03b4ccdc8cadb03d2fad761e70a3905986e9c73542601d08cc0e9374f9994e28"
+      },
+      "fingerprint": "884a0fee89d717c4435a2df89dc626251215ad2d9fd1f6e114bd2ce02640f866"
+    },
+    "mock-neck-buckle-waist-sheath-dress-black": {
+      "reviewedAt": "2026-12-09T06:08:30.595717+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005012268019346",
+      "sourceColor": "black",
+      "reference": "https://ae01.alicdn.com/kf/Sbc7f280039c242d6aa856905dece756cv.png",
+      "assets": {
+        "front": "70f67a7f8dde0d645b783dea3ae7bc592dff497f290e855a917c215422184b9d",
+        "back": "e04c2903838935a68f0a7433a26cd519ee86b613737247650b35e717a5c03379",
+        "left": "586aba679aa4e66a85a753afa492c37d983754f77011fc810562fe6410d14215",
+        "right": "d8815ff329dc090dd1a5ccab0426be512b448ab9b9ae06063c744c5d82eb2ba3"
+      },
+      "fingerprint": "d7e109a505127442fd46919b5dde9c0e84480fd6abbe820d640b23b5fd845d6b"
+    },
+    "off-shoulder-lace-hem-sweater-dress-black": {
+      "reviewedAt": "2026-12-09T06:08:35.398418+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005013377955826",
+      "sourceColor": "black",
+      "reference": "https://ae01.alicdn.com/kf/S07cbd9859e874171a1d9cd9b8bdf6309W.jpg",
+      "assets": {
+        "front": "e720cbb3ac4c6c3db16778ccfd70e22e68dca5902e1a737e4ade13b636cfe48a",
+        "back": "501ec7b1c17b604cb54f42d627a2e74b6ba8e6cb347fee37cbc57012ef2e9ee8",
+        "left": "09226a612cde74149f728fe739c6bafccaad94f7fd904b19677261bc2dab064a",
+        "right": "4665d3a8b7dfc23cfbc22ff2189eab0bf06512a15ab6fbeff369c01edcdadb3b"
+      },
+      "fingerprint": "f137081d480aeb6fde1bfa8eb34032ab9f2f6dd4ef9ed8d4c0a07fed46f0d0f1"
     }
   },
   "baseline": {

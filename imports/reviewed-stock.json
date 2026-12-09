@@ -8879,5 +8879,32 @@
    "XXL": 99,
    "XXXL": 99
   }
+ },
+ "stand-collar-wide-leg-jumpsuit-white": {
+  "stockBySize": {
+   "S": 118,
+   "M": 118,
+   "L": 118,
+   "XL": 118,
+   "XXL": 118
+  }
+ },
+ "mock-neck-buckle-waist-sheath-dress-black": {
+  "stockBySize": {
+   "S": 99,
+   "M": 99,
+   "L": 96,
+   "XL": 98,
+   "XXL": 99
+  }
+ },
+ "off-shoulder-lace-hem-sweater-dress-black": {
+  "stockBySize": {
+   "S": 997,
+   "M": 992,
+   "L": 991,
+   "XL": 997,
+   "XXL": 993
+  }
  }
 }
