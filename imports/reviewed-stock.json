@@ -8906,5 +8906,24 @@
    "XL": 997,
    "XXL": 993
   }
+ },
+ "belted-long-notch-collar-coat-tobacco-khaki": {
+  "stockBySize": {
+   "S": 297,
+   "M": 296,
+   "L": 296,
+   "XL": 297,
+   "2XL": 294
+  }
+ },
+ "v-neck-asymmetric-lace-hem-sweater-dress-army-green": {
+  "stockBySize": {
+   "S": 800,
+   "M": 800,
+   "L": 800,
+   "XL": 800,
+   "XXL": 800,
+   "XXXL": 800
+  }
  }
 }

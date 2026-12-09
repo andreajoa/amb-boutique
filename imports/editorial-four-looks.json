@@ -2,6 +2,26 @@
   "rule": "Automatically selects the 4 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories).",
   "looks": [
     {
+      "slug": "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
+      "name": "V-Neck Asymmetric Lace-Hem Sweater Dress — Army Green",
+      "image": "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "An olive sweater mini dress with a lace-trimmed V-neck, long gathered sleeves and an angled black floral-lace hem.",
+      "category": "Dresses",
+      "arrivalRank": 1714,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "belted-long-notch-collar-coat-tobacco-khaki",
+      "name": "Belted Long Notch-Collar Coat — Tobacco Khaki",
+      "image": "/products/belted-long-notch-collar-coat-tobacco-khaki/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A long tobacco-khaki coat with a brushed finish, a wide notched collar and a matching self-tie belt.",
+      "category": "Tops",
+      "arrivalRank": 1713,
+      "classification": "detected-model"
+    },
+    {
       "slug": "off-shoulder-lace-hem-sweater-dress-black",
       "name": "Off-Shoulder Lace-Hem Sweater Dress — Black",
       "image": "/products/off-shoulder-lace-hem-sweater-dress-black/front.webp",
@@ -19,26 +39,6 @@
       "copy": "A sleeveless black sheath with a high mock neck, a small rectangular buckle detail at the front waist and a knee-length hem.",
       "category": "Dresses",
       "arrivalRank": 1711,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "stand-collar-wide-leg-jumpsuit-white",
-      "name": "Stand-Collar Wide-Leg Jumpsuit — White",
-      "image": "/products/stand-collar-wide-leg-jumpsuit-white/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A white one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
-      "category": "Playsuits",
-      "arrivalRank": 1710,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "belted-faux-leather-shirt-coat-burgundy",
-      "name": "Belted Faux-Leather Shirt Coat — Burgundy",
-      "image": "/products/belted-faux-leather-shirt-coat-burgundy/front.webp",
-      "eyebrow": "THE AMB EDIT",
-      "copy": "A burgundy faux-leather coat with a pointed shirt collar, flap chest pockets and a matching tie belt.",
-      "category": "Tops",
-      "arrivalRank": 1709,
       "classification": "detected-model"
     }
   ]

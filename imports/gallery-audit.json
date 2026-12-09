@@ -2771,6 +2771,34 @@
         "right": "4665d3a8b7dfc23cfbc22ff2189eab0bf06512a15ab6fbeff369c01edcdadb3b"
       },
       "fingerprint": "f137081d480aeb6fde1bfa8eb34032ab9f2f6dd4ef9ed8d4c0a07fed46f0d0f1"
+    },
+    "belted-long-notch-collar-coat-tobacco-khaki": {
+      "reviewedAt": "2026-12-09T14:08:35.333981+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005012839519303",
+      "sourceColor": "Khaki Jacket",
+      "reference": "https://ae01.alicdn.com/kf/S62c07f6e54a24da0ba7561cf883c2d09I.jpg",
+      "assets": {
+        "front": "1c059ba38c1d632552fd55b7c278df025ba34a935e529dbc178bbf07f84fa0c2",
+        "back": "2334c6b64c1dcbc46bbdf658d9790f2972213f0d3a2e2fb68ab77c23f8b100d2",
+        "left": "64524e9ea3206879bfb28243630943dadfcc9fe43369766201412d40f0057db2",
+        "right": "1a303cb3e59d706fcbde54af990c6ed8fa4d9f7b58974a61705ac38cf821d7f8"
+      },
+      "fingerprint": "93fb0b1a66f8f62cf12cb14990385127cafd697a2d87cad885622d65f164aab9"
+    },
+    "v-neck-asymmetric-lace-hem-sweater-dress-army-green": {
+      "reviewedAt": "2026-12-09T14:08:37.629908+00:00",
+      "reviewedBy": "AMB visual gallery review",
+      "sourceProductId": "1005013732436544",
+      "sourceColor": "Army Green",
+      "reference": "https://ae01.alicdn.com/kf/S7b2710c1bc9d43ee8c12d034ed76028dh.jpg",
+      "assets": {
+        "front": "193ef2fc7951896443fa1659dbf4f916b2d5707403bb88489ca5e98e5d78849c",
+        "back": "4579fd568bf9e79a0c95e1429e5159c28c5f69869bea3214ec5a1e9267ae4881",
+        "left": "fe2429abc41a0c9fe96958a1dcb8e3464c466804e0795740f9990cd727192950",
+        "right": "22ccde383e2f00d2df795ae9dd0b240c9131aae304383e31417ad859a8a057c3"
+      },
+      "fingerprint": "b2d3d4261583cc834e995bc07557d95609231caf24f392dd3ece3ba6c6589a29"
     }
   },
   "baseline": {

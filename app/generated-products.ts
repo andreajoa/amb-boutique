@@ -53050,6 +53050,77 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "black",
   "unitCostUsd": 26.31,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "belted-long-notch-collar-coat-tobacco-khaki",
+  "name": "Belted Long Notch-Collar Coat — Tobacco Khaki",
+  "category": "Tops",
+  "price": 377.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#895522"
+  ],
+  "colorNames": [
+    "Tobacco Khaki"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+  ],
+  "stock": 1480,
+  "description": "A long tobacco-khaki coat with a brushed finish, a wide notched collar and a matching self-tie belt. The coat is sold separately. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/belted-long-notch-collar-coat-tobacco-khaki/front.webp",
+    "/products/belted-long-notch-collar-coat-tobacco-khaki/back.webp",
+    "/products/belted-long-notch-collar-coat-tobacco-khaki/left.webp",
+    "/products/belted-long-notch-collar-coat-tobacco-khaki/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005012839519303",
+  "sourceColor": "Khaki Jacket",
+  "unitCostUsd": 125.66,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
+  "name": "V-Neck Asymmetric Lace-Hem Sweater Dress — Army Green",
+  "category": "Dresses",
+  "price": 170.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#42452e"
+  ],
+  "colorNames": [
+    "Army Green"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "stock": 4800,
+  "description": "An olive sweater mini dress with a lace-trimmed V-neck, long gathered sleeves and an angled black floral-lace hem. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/front.webp",
+    "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/back.webp",
+    "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/left.webp",
+    "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013732436544",
+  "sourceColor": "Army Green",
+  "unitCostUsd": 56.65,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -53059,6 +53130,8 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
+  "belted-long-notch-collar-coat-tobacco-khaki",
   "off-shoulder-lace-hem-sweater-dress-black",
   "mock-neck-buckle-waist-sheath-dress-black",
   "stand-collar-wide-leg-jumpsuit-white",

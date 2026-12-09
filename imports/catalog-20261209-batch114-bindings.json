@@ -1,0 +1,67 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "belted-long-notch-collar-coat-tobacco-khaki",
+      "sourceColor": "Khaki Jacket",
+      "sourceProductId": "1005012839519303",
+      "supplierId": "cmxeruh8i01ua1qkk56gvsgp9",
+      "sourceSkuIdsBySize": {
+        "S": "12000059522544316",
+        "M": "12000059522544315",
+        "L": "12000059522544314",
+        "XL": "12000059522544313",
+        "2XL": "12000059522544312"
+      },
+      "stockBySize": {
+        "S": 297,
+        "M": 296,
+        "L": 296,
+        "XL": 297,
+        "2XL": 294
+      },
+      "landedCostUsdBySize": {
+        "S": 122.06,
+        "M": 110.35,
+        "L": 110.95,
+        "XL": 125.66,
+        "2XL": 111.55
+      },
+      "retailPriceUsd": 377.9,
+      "verifiedAtUtc": "2026-12-09T14:00:19.813Z"
+    },
+    {
+      "slug": "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
+      "sourceColor": "Army Green",
+      "sourceProductId": "1005013732436544",
+      "supplierId": "cmxeupde203f91qkkmwm4hiqd",
+      "sourceSkuIdsBySize": {
+        "S": "12000062045164778",
+        "M": "12000062045164779",
+        "L": "12000062045164780",
+        "XL": "12000062045164781",
+        "XXL": "12000062045164782",
+        "XXXL": "12000062045164783"
+      },
+      "stockBySize": {
+        "S": 800,
+        "M": 800,
+        "L": 800,
+        "XL": 800,
+        "XXL": 800,
+        "XXXL": 800
+      },
+      "landedCostUsdBySize": {
+        "S": 56.65,
+        "M": 56.65,
+        "L": 56.65,
+        "XL": 56.65,
+        "XXL": 56.65,
+        "XXXL": 56.65
+      },
+      "retailPriceUsd": 170.9,
+      "verifiedAtUtc": "2026-12-09T14:00:24.777Z"
+    }
+  ]
+}
