@@ -8925,5 +8925,64 @@
    "XXL": 800,
    "XXXL": 800
   }
+ },
+ "double-breasted-blazer-midi-dress-black": {
+  "stockBySize": {
+   "S": 999,
+   "M": 999,
+   "L": 999,
+   "XL": 999
+  }
+ },
+ "contrast-lapel-asymmetric-peplum-blazer-coffee": {
+  "stockBySize": {
+   "S": 10,
+   "M": 10,
+   "L": 10
+  }
+ },
+ "relaxed-turtleneck-sweater-maxi-dress-black": {
+  "stockBySize": {
+   "S": 666,
+   "M": 666,
+   "L": 666,
+   "XL": 666
+  }
+ },
+ "open-collar-shaped-waist-knit-midi-dress-black": {
+  "stockBySize": {
+   "S": 866,
+   "M": 866,
+   "L": 866,
+   "XL": 866,
+   "XXL": 866
+  }
+ },
+ "v-neck-gathered-sleeve-sweater-midi-dress-pink": {
+  "stockBySize": {
+   "S": 998,
+   "M": 998,
+   "L": 997,
+   "XL": 999,
+   "XXL": 999,
+   "XXXL": 999
+  }
+ },
+ "notch-lapel-plaid-blazer-maxi-dress-navy": {
+  "stockBySize": {
+   "S": 888,
+   "M": 888,
+   "L": 888,
+   "XL": 888,
+   "XXL": 888
+  }
+ },
+ "half-zip-stand-collar-sweater-dress-rust-brown": {
+  "stockBySize": {
+   "S": 19,
+   "M": 18,
+   "L": 18,
+   "XL": 20
+  }
  }
 }
