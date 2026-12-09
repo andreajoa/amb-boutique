@@ -517,6 +517,10 @@
    "landedCostUsd": 53.48,
    "source": "catalog-20261208-batch112-bindings.json"
   },
+  "belted-long-notch-collar-coat-tobacco-khaki": {
+   "landedCostUsd": 125.66,
+   "source": "catalog-20261209-batch114-bindings.json"
+  },
   "bianca-tailored-romper": {
    "landedCostUsd": 35.13,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-35-46.396797+00-00/analysis-2026-10-25T03-10-11.000553+00-00)"
@@ -4532,6 +4536,10 @@
   "unity-wide-leg-trousers": {
    "landedCostUsd": 33.47,
    "source": "markup-3x-20261025 (price-audit-refresh-2026-10-25T02-19-31.837869+00-00/analysis-2026-10-25T03-07-36.967143+00-00)"
+  },
+  "v-neck-asymmetric-lace-hem-sweater-dress-army-green": {
+   "landedCostUsd": 56.65,
+   "source": "catalog-20261209-batch114-bindings.json"
   },
   "valencia-brown-pleated-midi-dress": {
    "landedCostUsd": 36.16,

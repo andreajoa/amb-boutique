@@ -2,6 +2,26 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
+      "name": "V-Neck Asymmetric Lace-Hem Sweater Dress — Army Green",
+      "image": "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/front.webp",
+      "eyebrow": "AFTER DARK",
+      "copy": "An olive sweater mini dress with a lace-trimmed V-neck, long gathered sleeves and an angled black floral-lace hem.",
+      "category": "Dresses",
+      "arrivalRank": 1714,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "belted-long-notch-collar-coat-tobacco-khaki",
+      "name": "Belted Long Notch-Collar Coat — Tobacco Khaki",
+      "image": "/products/belted-long-notch-collar-coat-tobacco-khaki/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A long tobacco-khaki coat with a brushed finish, a wide notched collar and a matching self-tie belt.",
+      "category": "Tops",
+      "arrivalRank": 1713,
+      "classification": "detected-model"
+    },
+    {
       "slug": "off-shoulder-lace-hem-sweater-dress-black",
       "name": "Off-Shoulder Lace-Hem Sweater Dress — Black",
       "image": "/products/off-shoulder-lace-hem-sweater-dress-black/front.webp",
@@ -25,7 +45,7 @@
       "slug": "stand-collar-wide-leg-jumpsuit-white",
       "name": "Stand-Collar Wide-Leg Jumpsuit — White",
       "image": "/products/stand-collar-wide-leg-jumpsuit-white/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "NEW ARRIVAL",
       "copy": "A white one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
       "category": "Playsuits",
       "arrivalRank": 1710,
@@ -35,7 +55,7 @@
       "slug": "belted-faux-leather-shirt-coat-burgundy",
       "name": "Belted Faux-Leather Shirt Coat — Burgundy",
       "image": "/products/belted-faux-leather-shirt-coat-burgundy/front.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A burgundy faux-leather coat with a pointed shirt collar, flap chest pockets and a matching tie belt.",
       "category": "Tops",
       "arrivalRank": 1709,
@@ -55,7 +75,7 @@
       "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
       "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
       "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
+      "eyebrow": "THE AMB EDIT",
       "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
       "category": "Dresses",
       "arrivalRank": 1705,
@@ -139,26 +159,6 @@
       "copy": "A quarter-zip top and relaxed wide-leg pants with contrast detailing.",
       "category": "Sets",
       "arrivalRank": 1648,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "neravyn-contrast-rib-jumpsuit-pink",
-      "name": "Neravyn Contrast-Rib Jumpsuit — Pink",
-      "image": "/products/neravyn-contrast-rib-jumpsuit-pink/front-reviewed.webp",
-      "eyebrow": "CONFIDENT COLOR",
-      "copy": "A long-sleeve rib-knit jumpsuit with contrast trim and flared legs.",
-      "category": "Playsuits",
-      "arrivalRank": 1643,
-      "classification": "verified-model"
-    },
-    {
-      "slug": "orlaine-contrast-knit-skirt-set-black",
-      "name": "Orlaine Contrast-Knit Skirt Set — Black",
-      "image": "/products/orlaine-contrast-knit-skirt-set-black/front-reviewed.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A V-neck button cardigan paired with a coordinating ribbed long skirt.",
-      "category": "Sets",
-      "arrivalRank": 1640,
       "classification": "verified-model"
     }
   ]
