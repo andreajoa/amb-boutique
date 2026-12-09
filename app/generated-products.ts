@@ -53121,6 +53121,247 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "Army Green",
   "unitCostUsd": 56.65,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "double-breasted-blazer-midi-dress-black",
+  "name": "Double-Breasted Blazer Midi Dress — Black",
+  "category": "Dresses",
+  "price": 94.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#1c1a1a"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 3996,
+  "description": "A black fitted midi dress with lapels, eight gold-tone waist buttons, buttoned shoulder tabs and a straight skirt with a back vent. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/double-breasted-blazer-midi-dress-black/front.webp",
+    "/products/double-breasted-blazer-midi-dress-black/back.webp",
+    "/products/double-breasted-blazer-midi-dress-black/left.webp",
+    "/products/double-breasted-blazer-midi-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013087842243",
+  "sourceColor": "black",
+  "unitCostUsd": 31.34,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "contrast-lapel-asymmetric-peplum-blazer-coffee",
+  "name": "Contrast-Lapel Asymmetric Peplum Blazer — Coffee",
+  "category": "Tops",
+  "price": 163.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#46322a"
+  ],
+  "colorNames": [
+    "Coffee"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "stock": 30,
+  "description": "A coffee-brown blazer with wide caramel lapels, an asymmetric wrap front, a shaped peplum and a short waist tab in back. The blazer is sold on its own. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/contrast-lapel-asymmetric-peplum-blazer-coffee/front.webp",
+    "/products/contrast-lapel-asymmetric-peplum-blazer-coffee/back.webp",
+    "/products/contrast-lapel-asymmetric-peplum-blazer-coffee/left.webp",
+    "/products/contrast-lapel-asymmetric-peplum-blazer-coffee/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013728338574",
+  "sourceColor": "COFFEE",
+  "unitCostUsd": 54.38,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "relaxed-turtleneck-sweater-maxi-dress-black",
+  "name": "Relaxed Turtleneck Sweater Maxi Dress — Black",
+  "category": "Dresses",
+  "price": 125.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#181819"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 2664,
+  "description": "A long, relaxed black sweater dress with a high neckline, gently gathered sleeves and a straight hem. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/relaxed-turtleneck-sweater-maxi-dress-black/front.webp",
+    "/products/relaxed-turtleneck-sweater-maxi-dress-black/back.webp",
+    "/products/relaxed-turtleneck-sweater-maxi-dress-black/left.webp",
+    "/products/relaxed-turtleneck-sweater-maxi-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013412784889",
+  "sourceColor": "black",
+  "unitCostUsd": 41.96,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "open-collar-shaped-waist-knit-midi-dress-black",
+  "name": "Open-Collar Shaped-Waist Knit Midi Dress — Black",
+  "category": "Dresses",
+  "price": 145.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#171719"
+  ],
+  "colorNames": [
+    "Black"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 4330,
+  "description": "A black knit dress with an open collar, long sleeves, a defined waist and a long tapered skirt. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/open-collar-shaped-waist-knit-midi-dress-black/front.webp",
+    "/products/open-collar-shaped-waist-knit-midi-dress-black/back.webp",
+    "/products/open-collar-shaped-waist-knit-midi-dress-black/left.webp",
+    "/products/open-collar-shaped-waist-knit-midi-dress-black/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013602421947",
+  "sourceColor": "black",
+  "unitCostUsd": 48.49,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "v-neck-gathered-sleeve-sweater-midi-dress-pink",
+  "name": "V-Neck Gathered-Sleeve Sweater Midi Dress — Pink",
+  "category": "Dresses",
+  "price": 119.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#eeb4c3"
+  ],
+  "colorNames": [
+    "Pink"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "stock": 5990,
+  "description": "A soft pink sweater dress with a V-neck, long gathered sleeves and a fitted midi-length skirt. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/v-neck-gathered-sleeve-sweater-midi-dress-pink/front.webp",
+    "/products/v-neck-gathered-sleeve-sweater-midi-dress-pink/back.webp",
+    "/products/v-neck-gathered-sleeve-sweater-midi-dress-pink/left.webp",
+    "/products/v-neck-gathered-sleeve-sweater-midi-dress-pink/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013174690583",
+  "sourceColor": "Pink",
+  "unitCostUsd": 39.94,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "notch-lapel-plaid-blazer-maxi-dress-navy",
+  "name": "Notch-Lapel Plaid Blazer Maxi Dress — Navy Plaid",
+  "category": "Dresses",
+  "price": 113.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#29344b"
+  ],
+  "colorNames": [
+    "Navy Plaid"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 4440,
+  "description": "A navy plaid blazer dress with notched lapels, long sleeves, a defined waist and a flared ankle-length skirt. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/notch-lapel-plaid-blazer-maxi-dress-navy/front.webp",
+    "/products/notch-lapel-plaid-blazer-maxi-dress-navy/back.webp",
+    "/products/notch-lapel-plaid-blazer-maxi-dress-navy/left.webp",
+    "/products/notch-lapel-plaid-blazer-maxi-dress-navy/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013419536732",
+  "sourceColor": "Navy Blue",
+  "unitCostUsd": 37.73,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "half-zip-stand-collar-sweater-dress-rust-brown",
+  "name": "Half-Zip Stand-Collar Sweater Dress — Rust Brown",
+  "category": "Dresses",
+  "price": 98.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#a3533d"
+  ],
+  "colorNames": [
+    "Rust Brown"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 75,
+  "description": "A relaxed rust-brown sweater dress with a stand collar, a short front zipper and gathered lantern sleeves. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/half-zip-stand-collar-sweater-dress-rust-brown/front.webp",
+    "/products/half-zip-stand-collar-sweater-dress-rust-brown/back.webp",
+    "/products/half-zip-stand-collar-sweater-dress-rust-brown/left.webp",
+    "/products/half-zip-stand-collar-sweater-dress-rust-brown/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013600193484",
+  "sourceColor": "Dark Brown",
+  "unitCostUsd": 32.88,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -53130,6 +53371,13 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "half-zip-stand-collar-sweater-dress-rust-brown",
+  "notch-lapel-plaid-blazer-maxi-dress-navy",
+  "v-neck-gathered-sleeve-sweater-midi-dress-pink",
+  "open-collar-shaped-waist-knit-midi-dress-black",
+  "relaxed-turtleneck-sweater-maxi-dress-black",
+  "contrast-lapel-asymmetric-peplum-blazer-coffee",
+  "double-breasted-blazer-midi-dress-black",
   "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
   "belted-long-notch-collar-coat-tobacco-khaki",
   "off-shoulder-lace-hem-sweater-dress-black",

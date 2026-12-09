@@ -1,0 +1,197 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "double-breasted-blazer-midi-dress-black",
+      "sourceColor": "black",
+      "sourceProductId": "1005013087842243",
+      "supplierId": "cmxeucu3t02rg1qkkrd58cyfr",
+      "sourceSkuIdsBySize": {
+        "S": "12000060192205406",
+        "M": "12000060192205407",
+        "L": "12000060192205408",
+        "XL": "12000060192205409"
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 999,
+        "L": 999,
+        "XL": 999
+      },
+      "landedCostUsdBySize": {
+        "S": 31.34,
+        "M": 31.34,
+        "L": 31.34,
+        "XL": 31.34
+      },
+      "retailPriceUsd": 94.9,
+      "verifiedAtUtc": "2026-12-09T14:00:23.767Z"
+    },
+    {
+      "slug": "contrast-lapel-asymmetric-peplum-blazer-coffee",
+      "sourceColor": "COFFEE",
+      "sourceProductId": "1005013728338574",
+      "supplierId": "cmxetzzxa01tt1qkk0147g7jn",
+      "sourceSkuIdsBySize": {
+        "S": "12000061966173739",
+        "M": "12000061966173740",
+        "L": "12000061966173741"
+      },
+      "stockBySize": {
+        "S": 10,
+        "M": 10,
+        "L": 10
+      },
+      "landedCostUsdBySize": {
+        "S": 54.38,
+        "M": 54.38,
+        "L": 54.38
+      },
+      "retailPriceUsd": 163.9,
+      "verifiedAtUtc": "2026-12-09T14:00:22.389Z"
+    },
+    {
+      "slug": "relaxed-turtleneck-sweater-maxi-dress-black",
+      "sourceColor": "black",
+      "sourceProductId": "1005013412784889",
+      "supplierId": "cmxeutzvb002z1pkkve9l9cn4",
+      "sourceSkuIdsBySize": {
+        "S": "12000061029771454",
+        "M": "12000061029771455",
+        "L": "12000061029771456",
+        "XL": "12000061029771457"
+      },
+      "stockBySize": {
+        "S": 666,
+        "M": 666,
+        "L": 666,
+        "XL": 666
+      },
+      "landedCostUsdBySize": {
+        "S": 41.96,
+        "M": 41.96,
+        "L": 41.96,
+        "XL": 41.96
+      },
+      "retailPriceUsd": 125.9,
+      "verifiedAtUtc": "2026-12-09T14:04:30.286Z"
+    },
+    {
+      "slug": "open-collar-shaped-waist-knit-midi-dress-black",
+      "sourceColor": "black",
+      "sourceProductId": "1005013602421947",
+      "supplierId": "cmxeuhpo902y91qkkz2roz2ev",
+      "sourceSkuIdsBySize": {
+        "S": "12000061592891265",
+        "M": "12000061592891266",
+        "L": "12000061592891267",
+        "XL": "12000061592891268",
+        "XXL": "12000061592891269"
+      },
+      "stockBySize": {
+        "S": 866,
+        "M": 866,
+        "L": 866,
+        "XL": 866,
+        "XXL": 866
+      },
+      "landedCostUsdBySize": {
+        "S": 48.49,
+        "M": 48.49,
+        "L": 48.49,
+        "XL": 48.49,
+        "XXL": 48.49
+      },
+      "retailPriceUsd": 145.9,
+      "verifiedAtUtc": "2026-12-09T14:04:33.784Z"
+    },
+    {
+      "slug": "v-neck-gathered-sleeve-sweater-midi-dress-pink",
+      "sourceColor": "Pink",
+      "sourceProductId": "1005013174690583",
+      "supplierId": "cmxeugtj002vy1qkk967y8v0u",
+      "sourceSkuIdsBySize": {
+        "S": "12000060406009500",
+        "M": "12000060406009501",
+        "L": "12000060406009502",
+        "XL": "12000060406009503",
+        "XXL": "12000060406009504",
+        "XXXL": "12000060406009505"
+      },
+      "stockBySize": {
+        "S": 998,
+        "M": 998,
+        "L": 997,
+        "XL": 999,
+        "XXL": 999,
+        "XXXL": 999
+      },
+      "landedCostUsdBySize": {
+        "S": 39.94,
+        "M": 39.94,
+        "L": 39.94,
+        "XL": 39.94,
+        "XXL": 39.94,
+        "XXXL": 39.94
+      },
+      "retailPriceUsd": 119.9,
+      "verifiedAtUtc": "2026-12-09T14:04:34.659Z"
+    },
+    {
+      "slug": "notch-lapel-plaid-blazer-maxi-dress-navy",
+      "sourceColor": "Navy Blue",
+      "sourceProductId": "1005013419536732",
+      "supplierId": "cmxeubw1002pi1qkkatu2wbi7",
+      "sourceSkuIdsBySize": {
+        "S": "12000061102300015",
+        "M": "12000061102300016",
+        "L": "12000061102300017",
+        "XL": "12000061102300018",
+        "XXL": "12000061102300019"
+      },
+      "stockBySize": {
+        "S": 888,
+        "M": 888,
+        "L": 888,
+        "XL": 888,
+        "XXL": 888
+      },
+      "landedCostUsdBySize": {
+        "S": 37.73,
+        "M": 37.73,
+        "L": 37.73,
+        "XL": 37.73,
+        "XXL": 37.73
+      },
+      "retailPriceUsd": 113.9,
+      "verifiedAtUtc": "2026-12-09T14:04:35.353Z"
+    },
+    {
+      "slug": "half-zip-stand-collar-sweater-dress-rust-brown",
+      "sourceColor": "Dark Brown",
+      "sourceProductId": "1005013600193484",
+      "supplierId": "cmxetkxmp00vo1qkkykzhfdu5",
+      "sourceSkuIdsBySize": {
+        "S": "12000061585345817",
+        "M": "12000061585345818",
+        "L": "12000061585345819",
+        "XL": "12000061585345820"
+      },
+      "stockBySize": {
+        "S": 19,
+        "M": 18,
+        "L": 18,
+        "XL": 20
+      },
+      "landedCostUsdBySize": {
+        "S": 31.18,
+        "M": 32.08,
+        "L": 31.38,
+        "XL": 32.88
+      },
+      "retailPriceUsd": 98.9,
+      "verifiedAtUtc": "2026-12-09T14:04:37.188Z"
+    }
+  ]
+}

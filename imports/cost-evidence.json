@@ -1029,6 +1029,10 @@
    "landedCostUsd": 32.29,
    "source": "cost-evidence-extra-20261028.json: price-audit-refresh 25/10 via all-codex-links (3256808122208834|blue, 2026-10-25T03:01:56.897Z) · identidade confirmada"
   },
+  "contrast-lapel-asymmetric-peplum-blazer-coffee": {
+   "landedCostUsd": 54.38,
+   "source": "catalog-20261209-batch115-bindings.json"
+  },
   "contraste-swing-midi-dress": {
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
@@ -1288,6 +1292,10 @@
   "dotted-mesh-flutter-sleeve-dress-powder-blue": {
    "landedCostUsd": 143.79,
    "source": "catalog-20261208-batch110-bindings.json"
+  },
+  "double-breasted-blazer-midi-dress-black": {
+   "landedCostUsd": 31.34,
+   "source": "catalog-20261209-batch115-bindings.json"
   },
   "draped-open-back-evening-dress-black": {
    "landedCostUsd": 37.39,
@@ -1732,6 +1740,10 @@
   "graphite-block-maxi-dress": {
    "landedCostUsd": 13.14,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
+  },
+  "half-zip-stand-collar-sweater-dress-rust-brown": {
+   "landedCostUsd": 32.88,
+   "source": "catalog-20261209-batch115-bindings.json"
   },
   "harlowe-tartan-blazer-dress-red": {
    "landedCostUsd": 31.41,
@@ -3333,6 +3345,10 @@
    "landedCostUsd": 25.99,
    "source": "catalog-20261204-batch89-bindings.json"
   },
+  "notch-lapel-plaid-blazer-maxi-dress-navy": {
+   "landedCostUsd": 37.73,
+   "source": "catalog-20261209-batch115-bindings.json"
+  },
   "nova-galaxy-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
@@ -3496,6 +3512,10 @@
   "onyx-tribal-swing-dress": {
    "landedCostUsd": 28.98,
    "source": "catalog-20261025-batch03-supplier-bindings.json"
+  },
+  "open-collar-shaped-waist-knit-midi-dress-black": {
+   "landedCostUsd": 48.49,
+   "source": "catalog-20261209-batch115-bindings.json"
   },
   "orevelle-side-slit-longline-hoodie-black": {
    "landedCostUsd": 20.61,
@@ -3880,6 +3900,10 @@
   "ravissa-pointed-buckle-pump-soft-beige": {
    "landedCostUsd": 65.68,
    "source": "catalog-20261123-batch38-bindings.json"
+  },
+  "relaxed-turtleneck-sweater-maxi-dress-black": {
+   "landedCostUsd": 41.96,
+   "source": "catalog-20261209-batch115-bindings.json"
   },
   "renata-black-pleated-midi-dress": {
    "landedCostUsd": 36.16,
@@ -4540,6 +4564,10 @@
   "v-neck-asymmetric-lace-hem-sweater-dress-army-green": {
    "landedCostUsd": 56.65,
    "source": "catalog-20261209-batch114-bindings.json"
+  },
+  "v-neck-gathered-sleeve-sweater-midi-dress-pink": {
+   "landedCostUsd": 39.94,
+   "source": "catalog-20261209-batch115-bindings.json"
   },
   "valencia-brown-pleated-midi-dress": {
    "landedCostUsd": 36.16,
