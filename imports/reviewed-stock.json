@@ -8984,5 +8984,58 @@
    "L": 18,
    "XL": 20
   }
+ },
+ "double-breasted-blazer-midi-dress-red": {
+  "stockBySize": {
+   "S": 999,
+   "M": 999,
+   "L": 999,
+   "XL": 999
+  }
+ },
+ "double-breasted-blazer-midi-dress-navy": {
+  "stockBySize": {
+   "S": 999,
+   "M": 999,
+   "L": 999,
+   "XL": 999
+  }
+ },
+ "belted-faux-leather-button-front-coat-caramel": {
+  "stockBySize": {
+   "S": 4849,
+   "M": 4887,
+   "L": 4935,
+   "XL": 4942
+  }
+ },
+ "funnel-neck-floral-lace-hem-knit-mini-dress-gray": {
+  "stockBySize": {
+   "S": 200,
+   "M": 200,
+   "L": 200,
+   "XL": 200,
+   "XXL": 200
+  }
+ },
+ "contrast-placket-corduroy-maxi-dress-apricot": {
+  "stockBySize": {
+   "S": 200,
+   "M": 200,
+   "L": 200,
+   "XL": 199,
+   "XXL": 200,
+   "XXXL": 200
+  }
+ },
+ "mock-neck-relaxed-sweater-mini-dress-gray": {
+  "stockBySize": {
+   "S": 1000,
+   "M": 1000,
+   "L": 1000,
+   "XL": 1000,
+   "XXL": 1000,
+   "XXXL": 1000
+  }
  }
 }

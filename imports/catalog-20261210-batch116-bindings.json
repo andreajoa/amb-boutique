@@ -1,0 +1,177 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "double-breasted-blazer-midi-dress-red",
+      "sourceColor": "Red",
+      "sourceProductId": "1005013087842243",
+      "supplierId": "cmxeucu3t02rg1qkkrd58cyfr",
+      "sourceSkuIdsBySize": {
+        "S": "12000060192205410",
+        "M": "12000060192205411",
+        "L": "12000060192205412",
+        "XL": "12000060192205413"
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 999,
+        "L": 999,
+        "XL": 999
+      },
+      "landedCostUsdBySize": {
+        "S": 31.36,
+        "M": 31.36,
+        "L": 31.36,
+        "XL": 31.36
+      },
+      "retailPriceUsd": 94.9,
+      "verifiedAtUtc": "2026-12-10T07:57:22.538Z"
+    },
+    {
+      "slug": "double-breasted-blazer-midi-dress-navy",
+      "sourceColor": "Navy Blue",
+      "sourceProductId": "1005013087842243",
+      "supplierId": "cmxeucu3t02rg1qkkrd58cyfr",
+      "sourceSkuIdsBySize": {
+        "S": "12000060192205414",
+        "M": "12000060192205415",
+        "L": "12000060192205416",
+        "XL": "12000060192205417"
+      },
+      "stockBySize": {
+        "S": 999,
+        "M": 999,
+        "L": 999,
+        "XL": 999
+      },
+      "landedCostUsdBySize": {
+        "S": 31.36,
+        "M": 31.36,
+        "L": 31.36,
+        "XL": 31.36
+      },
+      "retailPriceUsd": 94.9,
+      "verifiedAtUtc": "2026-12-10T07:57:20.013Z"
+    },
+    {
+      "slug": "belted-faux-leather-button-front-coat-caramel",
+      "sourceColor": "Caramel",
+      "sourceProductId": "1005011600587139",
+      "supplierId": "cmxertdf901td1qkkjp9sgz2x",
+      "sourceSkuIdsBySize": {
+        "S": "12000056025519601",
+        "M": "12000056025519602",
+        "L": "12000056025519603",
+        "XL": "12000056025519604"
+      },
+      "stockBySize": {
+        "S": 4849,
+        "M": 4887,
+        "L": 4935,
+        "XL": 4942
+      },
+      "landedCostUsdBySize": {
+        "S": 38.82,
+        "M": 38.82,
+        "L": 38.82,
+        "XL": 38.82
+      },
+      "retailPriceUsd": 116.9,
+      "verifiedAtUtc": "2026-12-10T07:57:19.395Z"
+    },
+    {
+      "slug": "funnel-neck-floral-lace-hem-knit-mini-dress-gray",
+      "sourceColor": "gray",
+      "sourceProductId": "1005013430598832",
+      "supplierId": "cmxeujxxx031q1qkks76mb8gu",
+      "sourceSkuIdsBySize": {
+        "S": "12000061131008584",
+        "M": "12000061131008591",
+        "L": "12000061131008598",
+        "XL": "12000061131008605",
+        "XXL": "12000061131008612"
+      },
+      "stockBySize": {
+        "S": 200,
+        "M": 200,
+        "L": 200,
+        "XL": 200,
+        "XXL": 200
+      },
+      "landedCostUsdBySize": {
+        "S": 36.86,
+        "M": 36.86,
+        "L": 36.86,
+        "XL": 36.86,
+        "XXL": 36.86
+      },
+      "retailPriceUsd": 110.9,
+      "verifiedAtUtc": "2026-12-10T07:57:21.644Z"
+    },
+    {
+      "slug": "contrast-placket-corduroy-maxi-dress-apricot",
+      "sourceColor": "Apricot",
+      "sourceProductId": "1005013629024999",
+      "supplierId": "cmxetlxdg00wm1qkkx7bivky0",
+      "sourceSkuIdsBySize": {
+        "S": "12000061638023271",
+        "M": "12000061638023272",
+        "L": "12000061638023273",
+        "XL": "12000061638023274",
+        "XXL": "12000061638023275",
+        "XXXL": "12000061638023276"
+      },
+      "stockBySize": {
+        "S": 200,
+        "M": 200,
+        "L": 200,
+        "XL": 199,
+        "XXL": 200,
+        "XXXL": 200
+      },
+      "landedCostUsdBySize": {
+        "S": 33.59,
+        "M": 33.59,
+        "L": 33.59,
+        "XL": 33.59,
+        "XXL": 33.59,
+        "XXXL": 33.59
+      },
+      "retailPriceUsd": 100.9,
+      "verifiedAtUtc": "2026-12-10T07:57:23.705Z"
+    },
+    {
+      "slug": "mock-neck-relaxed-sweater-mini-dress-gray",
+      "sourceColor": "GRAY",
+      "sourceProductId": "1005013692403165",
+      "supplierId": "cmxeuilbg02zt1qkk0xiukcjf",
+      "sourceSkuIdsBySize": {
+        "S": "12000061896745334",
+        "M": "12000061896745335",
+        "L": "12000061896745336",
+        "XL": "12000061896745337",
+        "XXL": "12000061896745338",
+        "XXXL": "12000061896745339"
+      },
+      "stockBySize": {
+        "S": 1000,
+        "M": 1000,
+        "L": 1000,
+        "XL": 1000,
+        "XXL": 1000,
+        "XXXL": 1000
+      },
+      "landedCostUsdBySize": {
+        "S": 34.96,
+        "M": 34.96,
+        "L": 34.96,
+        "XL": 34.96,
+        "XXL": 34.96,
+        "XXXL": 34.96
+      },
+      "retailPriceUsd": 104.9,
+      "verifiedAtUtc": "2026-12-10T07:57:26.693Z"
+    }
+  ]
+}

@@ -53362,6 +53362,215 @@ const allGeneratedProducts: Product[] = [
   "sourceColor": "Dark Brown",
   "unitCostUsd": 32.88,
   "minimumCostMultiplier": 3
+},
+{
+  "slug": "double-breasted-blazer-midi-dress-red",
+  "name": "Double-Breasted Blazer Midi Dress — Red",
+  "category": "Dresses",
+  "price": 94.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#bd1829"
+  ],
+  "colorNames": [
+    "Red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 3996,
+  "description": "A red fitted midi dress with a blazer lapel, gold-tone waist buttons and a straight skirt with a back vent. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/double-breasted-blazer-midi-dress-red/front.webp",
+    "/products/double-breasted-blazer-midi-dress-red/back.webp",
+    "/products/double-breasted-blazer-midi-dress-red/left.webp",
+    "/products/double-breasted-blazer-midi-dress-red/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013087842243",
+  "sourceColor": "Red",
+  "unitCostUsd": 31.36,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "double-breasted-blazer-midi-dress-navy",
+  "name": "Double-Breasted Blazer Midi Dress — Navy Blue",
+  "category": "Dresses",
+  "price": 94.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#222d53"
+  ],
+  "colorNames": [
+    "Navy Blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 3996,
+  "description": "A navy fitted midi dress with a blazer lapel, gold-tone waist buttons and a straight skirt with a back vent. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/double-breasted-blazer-midi-dress-navy/front.webp",
+    "/products/double-breasted-blazer-midi-dress-navy/back.webp",
+    "/products/double-breasted-blazer-midi-dress-navy/left.webp",
+    "/products/double-breasted-blazer-midi-dress-navy/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013087842243",
+  "sourceColor": "Navy Blue",
+  "unitCostUsd": 31.36,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "belted-faux-leather-button-front-coat-caramel",
+  "name": "Belted Faux-Leather Button-Front Coat — Caramel",
+  "category": "Tops",
+  "price": 116.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#864f32"
+  ],
+  "colorNames": [
+    "Caramel"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 19613,
+  "description": "A caramel faux-leather coat with a folded collar, long sleeves, a button front and a matching tie belt. The hem falls to mid-thigh. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/belted-faux-leather-button-front-coat-caramel/front.webp",
+    "/products/belted-faux-leather-button-front-coat-caramel/back.webp",
+    "/products/belted-faux-leather-button-front-coat-caramel/left.webp",
+    "/products/belted-faux-leather-button-front-coat-caramel/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005011600587139",
+  "sourceColor": "Caramel",
+  "unitCostUsd": 38.82,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "funnel-neck-floral-lace-hem-knit-mini-dress-gray",
+  "name": "Funnel-Neck Floral Lace-Hem Knit Mini Dress — Gray",
+  "category": "Dresses",
+  "price": 110.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#797677"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 1000,
+  "description": "A relaxed gray sweater mini dress with a high funnel neck, long sleeves and delicate floral lace at the cuffs and hem. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/funnel-neck-floral-lace-hem-knit-mini-dress-gray/front.webp",
+    "/products/funnel-neck-floral-lace-hem-knit-mini-dress-gray/back.webp",
+    "/products/funnel-neck-floral-lace-hem-knit-mini-dress-gray/left.webp",
+    "/products/funnel-neck-floral-lace-hem-knit-mini-dress-gray/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013430598832",
+  "sourceColor": "gray",
+  "unitCostUsd": 36.86,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "contrast-placket-corduroy-maxi-dress-apricot",
+  "name": "Contrast-Placket Corduroy Maxi Dress — Apricot",
+  "category": "Dresses",
+  "price": 100.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#e5dac6"
+  ],
+  "colorNames": [
+    "Apricot"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "stock": 1199,
+  "description": "A light apricot corduroy maxi dress with a dark contrast front placket, long sleeves and a loose A-line skirt. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/contrast-placket-corduroy-maxi-dress-apricot/front.webp",
+    "/products/contrast-placket-corduroy-maxi-dress-apricot/back.webp",
+    "/products/contrast-placket-corduroy-maxi-dress-apricot/left.webp",
+    "/products/contrast-placket-corduroy-maxi-dress-apricot/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013629024999",
+  "sourceColor": "Apricot",
+  "unitCostUsd": 33.59,
+  "minimumCostMultiplier": 3
+},
+{
+  "slug": "mock-neck-relaxed-sweater-mini-dress-gray",
+  "name": "Mock-Neck Relaxed Sweater Mini Dress — Gray",
+  "category": "Dresses",
+  "price": 104.9,
+  "badge": "Just In",
+  "sheet": "one",
+  "quadrant": 1,
+  "colors": [
+    "#68666a"
+  ],
+  "colorNames": [
+    "Gray"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+  ],
+  "stock": 6000,
+  "description": "A relaxed gray sweater mini dress with a simple mock neck, dropped shoulders and gathered cuffs. The four studio views are illustrations based on supplier photographs of this colorway.",
+  "images": [
+    "/products/mock-neck-relaxed-sweater-mini-dress-gray/front.webp",
+    "/products/mock-neck-relaxed-sweater-mini-dress-gray/back.webp",
+    "/products/mock-neck-relaxed-sweater-mini-dress-gray/left.webp",
+    "/products/mock-neck-relaxed-sweater-mini-dress-gray/right.webp"
+  ],
+  "shipsToUsOnly": true,
+  "sourceProductId": "1005013692403165",
+  "sourceColor": "GRAY",
+  "unitCostUsd": 34.96,
+  "minimumCostMultiplier": 3
 }
 ];
 
@@ -53371,6 +53580,12 @@ const allGeneratedProducts: Product[] = [
 const ESTABLISHED_CATALOGUE_COUNT = 81;
 // Prepend newly published batches. New In and the homepage use this order.
 export const approvedNewProductSlugs = new Set<string>([
+  "mock-neck-relaxed-sweater-mini-dress-gray",
+  "contrast-placket-corduroy-maxi-dress-apricot",
+  "funnel-neck-floral-lace-hem-knit-mini-dress-gray",
+  "belted-faux-leather-button-front-coat-caramel",
+  "double-breasted-blazer-midi-dress-navy",
+  "double-breasted-blazer-midi-dress-red",
   "half-zip-stand-collar-sweater-dress-rust-brown",
   "notch-lapel-plaid-blazer-maxi-dress-navy",
   "v-neck-gathered-sleeve-sweater-midi-dress-pink",

@@ -513,6 +513,10 @@
    "landedCostUsd": 15.94,
    "source": "catalog-20261123-batch26-bindings.json"
   },
+  "belted-faux-leather-button-front-coat-caramel": {
+   "landedCostUsd": 38.82,
+   "source": "catalog-20261210-batch116-bindings.json"
+  },
   "belted-faux-leather-shirt-coat-burgundy": {
    "landedCostUsd": 53.48,
    "source": "catalog-20261208-batch112-bindings.json"
@@ -1033,6 +1037,10 @@
    "landedCostUsd": 54.38,
    "source": "catalog-20261209-batch115-bindings.json"
   },
+  "contrast-placket-corduroy-maxi-dress-apricot": {
+   "landedCostUsd": 33.59,
+   "source": "catalog-20261210-batch116-bindings.json"
+  },
   "contraste-swing-midi-dress": {
    "landedCostUsd": 13.69,
    "source": "catalog-20261025-batch04-supplier-bindings.json"
@@ -1296,6 +1304,14 @@
   "double-breasted-blazer-midi-dress-black": {
    "landedCostUsd": 31.34,
    "source": "catalog-20261209-batch115-bindings.json"
+  },
+  "double-breasted-blazer-midi-dress-navy": {
+   "landedCostUsd": 31.36,
+   "source": "catalog-20261210-batch116-bindings.json"
+  },
+  "double-breasted-blazer-midi-dress-red": {
+   "landedCostUsd": 31.36,
+   "source": "catalog-20261210-batch116-bindings.json"
   },
   "draped-open-back-evening-dress-black": {
    "landedCostUsd": 37.39,
@@ -1720,6 +1736,10 @@
   "fronda-tropical-maxi-kaftan": {
    "landedCostUsd": 27.06,
    "source": "catalog-20261025-batch03b-supplier-bindings.json"
+  },
+  "funnel-neck-floral-lace-hem-knit-mini-dress-gray": {
+   "landedCostUsd": 36.86,
+   "source": "catalog-20261210-batch116-bindings.json"
   },
   "girassol-vneck-print-midi-dress": {
    "landedCostUsd": 25.1,
@@ -2992,6 +3012,10 @@
   "mock-neck-buckle-waist-sheath-dress-black": {
    "landedCostUsd": 20.14,
    "source": "catalog-20261208-batch113-bindings.json"
+  },
+  "mock-neck-relaxed-sweater-mini-dress-gray": {
+   "landedCostUsd": 34.96,
+   "source": "catalog-20261210-batch116-bindings.json"
   },
   "monaco-tailored-romper": {
    "landedCostUsd": 35.13,
