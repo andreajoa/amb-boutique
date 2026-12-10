@@ -19,8 +19,8 @@ jobs:
         run: |
           npx next start -p 3100 > start.log 2>&1 &
           for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3100/ && break; sleep 2; done
-          npm i --no-save playwright@1.49.1 >/dev/null 2>&1
-          npx playwright install --with-deps chromium >/dev/null 2>&1
+          npm i --no-save --legacy-peer-deps playwright@1.49.1 2>&1 | tail -5
+          npx playwright install --with-deps chromium 2>&1 | tail -3
           node ci-tmp/depth-qa.mjs
       - if: always()
         uses: actions/upload-artifact@v4
