@@ -52055,7 +52055,7 @@ const allGeneratedProducts: Product[] = [
     "L",
     "XL"
   ],
-  "stock": 4995,
+  "stock": 0,
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/draped-open-back-evening-dress-black/front-reviewed.webp",
