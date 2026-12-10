@@ -15,11 +15,11 @@
         "XL": "12000059049507473"
       },
       "landedCostUsdBySize": {
-        "S": 36.79,
-        "L": 36.79,
-        "M": 36.79,
-        "XS": 36.79,
-        "XL": 36.79
+        "S": 38.29,
+        "L": 38.29,
+        "M": 38.29,
+        "XS": 38.29,
+        "XL": 38.29
       },
       "stockBySize": {
         "S": 999,
@@ -28,8 +28,8 @@
         "XS": 999,
         "XL": 999
       },
-      "retailPriceUsd": 112.9,
-      "verifiedAtUtc": "2026-12-10T04:34:42.266Z"
+      "retailPriceUsd": 114.9,
+      "verifiedAtUtc": "2026-12-10T22:39:32.926Z"
     },
     {
       "slug": "twinbird-quilted-chain-bag-black",

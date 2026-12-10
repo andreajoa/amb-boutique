@@ -52038,7 +52038,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "draped-open-back-evening-dress-black",
   "name": "Draped Open-Back Evening Dress — Black",
   "category": "Dresses",
-  "price": 112.9,
+  "price": 114.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -52055,7 +52055,7 @@ const allGeneratedProducts: Product[] = [
     "L",
     "XL"
   ],
-  "stock": 0,
+  "stock": 4995,
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/draped-open-back-evening-dress-black/front-reviewed.webp",
@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 36.79,
+  "unitCostUsd": 38.29,
   "minimumCostMultiplier": 3
 },
 {
