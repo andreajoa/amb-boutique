@@ -1,0 +1,29 @@
+name: tmp depth scene QA
+on:
+  push:
+    branches: [feat/layered-depth-hero-1012]
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsc --noEmit -p .
+      - run: npx eslint app/depth-scene.tsx app/holiday-window/holiday-home.tsx
+      - run: npm run build
+        env: { NODE_OPTIONS: "--max-old-space-size=6144" }
+      - name: Browser QA
+        run: |
+          npx next start -p 3100 > start.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3100/ && break; sleep 2; done
+          npm i --no-save playwright@1.49.1 >/dev/null 2>&1
+          npx playwright install --with-deps chromium >/dev/null 2>&1
+          node ci-tmp/depth-qa.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: depth-qa, path: qa/ }
+      - if: always()
+        run: tail -30 start.log || true

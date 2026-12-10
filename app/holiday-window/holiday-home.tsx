@@ -9,6 +9,7 @@ import { holidayEditProducts, holidayEdits } from "../holiday/edits";
 import { HolidayHero, type HeroModel } from "./holiday-hero";
 import { CompleteTheLook, CopyCode, GiftGuide, HolidayCountdown, Money, PromoRail } from "./holiday-interactive";
 import { holidayFontClass } from "./fonts";
+import { DepthScene, type DepthColorway } from "../depth-scene";
 import "./holiday-home.css";
 
 const inStock = (p?: Product): p is Product => Boolean(p && typeof p.stock === "number" && p.stock > 0 && p.images?.length);
@@ -28,6 +29,9 @@ const S = {
   amalfi: "amalfi-dumpling-bag-large-burgundy",
   satin: "emerald-satin-maxi-dress",
 };
+
+// Tamanho dos recortes em public/editorial/depth (mesmo quadro nas 3 cores).
+const VELVET_CUT = { width: 492, height: 1599 };
 
 function card(product: Product): ProductCardProduct {
   const { slug, name, price, sizePrices, compareAt, badge, sheet, quadrant, colors, rating, images, gallerySprite, galleryAtlasIndex, galleryAtlasCount, heelAtlasIndex } = product;
@@ -86,7 +90,16 @@ export function HolidayHome() {
     return { ...entry, product: { ...entry.product } };
   });
 
-  const velvetList = [p.burgundy, p.emerald, p.ameixa].filter(inStock);
+  // Cena em camadas: a mesma modelo nas 3 cores reais (fotos da loja recortadas, alinhadas ao pixel).
+  const velvetScene: DepthColorway[] = ([
+    [p.burgundy, "burgundy", "Burgundy", "#6e1424", "#8a1c30"],
+    [p.emerald, "emerald", "Emerald", "#0f4a33", "#1d6b48"],
+    [p.ameixa, "plum", "Plum", "#4f1f3d", "#6d2b52"],
+  ] as const).flatMap(([product, key, label, swatch, glow]) => inStock(product) ? [{
+    key, label, swatch, glow,
+    image: `/editorial/depth/velvet-${key}.webp`, imageWidth: VELVET_CUT.width, imageHeight: VELVET_CUT.height,
+    alt: `Model wearing the ${product.name}`, href: `/products/${product.slug}`, name: product.name, price: product.price,
+  }] : []);
 
   return <main className={`hw-page ${holidayFontClass}`}>
     <Header />
@@ -172,15 +185,14 @@ export function HolidayHome() {
 
     {lookItems.length >= 2 && <CompleteTheLook image="/holiday/win-emerald.webp" items={lookItems} />}
 
-    {velvetList.length > 0 && <section className="hw-story" aria-label="Velvet after dark">
-      <div className="hw-story-img"><Image src="/holiday/win-burgundy.webp" alt="Model in burgundy velvet" fill sizes="(max-width: 720px) 100vw, 55vw" /></div>
-      <div className="hw-story-copy">
-        <p className="hw-eyebrow hw-gold">The holiday story</p>
-        <h2>Velvet, <i>after dark</i></h2>
-        <p>Deep color, soft drape and a cowl neckline that moves with you. Cut to catch candlelight at dinner and stay comfortable until the last toast.</p>
-        <ul>{velvetList.map((product) => <li key={product.slug}><Link href={`/products/${product.slug}`}><span>{product.name}</span><span><Money usd={product.price} /></span></Link></li>)}</ul>
-      </div>
-    </section>}
+    {velvetScene.length >= 2 && <DepthScene
+      word="Velvet"
+      eyebrow="The holiday story"
+      title="Velvet,"
+      titleAccent="after dark"
+      copy="Deep color, soft drape and a cowl neckline that moves with you. Cut to catch candlelight at dinner and stay comfortable until the last toast."
+      colorways={velvetScene}
+    />}
 
     <section className="hw-giftband">
       <div className="hw-wrap">
