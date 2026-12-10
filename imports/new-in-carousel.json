@@ -2,6 +2,46 @@
   "rule": "Automatically selects up to 16 newest distinct human-model apparel arrivals (excluding mannequins, bags, shoes and accessories) for the homepage New In auto-carousel.",
   "looks": [
     {
+      "slug": "mock-neck-relaxed-sweater-mini-dress-gray",
+      "name": "Mock-Neck Relaxed Sweater Mini Dress — Gray",
+      "image": "/products/mock-neck-relaxed-sweater-mini-dress-gray/front.webp",
+      "eyebrow": "NEW ARRIVAL",
+      "copy": "A relaxed gray sweater mini dress with a simple mock neck, dropped shoulders and gathered cuffs.",
+      "category": "Dresses",
+      "arrivalRank": 1727,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "contrast-placket-corduroy-maxi-dress-apricot",
+      "name": "Contrast-Placket Corduroy Maxi Dress — Apricot",
+      "image": "/products/contrast-placket-corduroy-maxi-dress-apricot/front.webp",
+      "eyebrow": "THE SOFT STATEMENT",
+      "copy": "A light apricot corduroy maxi dress with a dark contrast front placket, long sleeves and a loose A-line skirt.",
+      "category": "Dresses",
+      "arrivalRank": 1726,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "belted-faux-leather-button-front-coat-caramel",
+      "name": "Belted Faux-Leather Button-Front Coat — Caramel",
+      "image": "/products/belted-faux-leather-button-front-coat-caramel/front.webp",
+      "eyebrow": "CONFIDENT COLOR",
+      "copy": "A caramel faux-leather coat with a folded collar, long sleeves, a button front and a matching tie belt.",
+      "category": "Tops",
+      "arrivalRank": 1724,
+      "classification": "detected-model"
+    },
+    {
+      "slug": "double-breasted-blazer-midi-dress-navy",
+      "name": "Double-Breasted Blazer Midi Dress — Navy Blue",
+      "image": "/products/double-breasted-blazer-midi-dress-navy/front.webp",
+      "eyebrow": "MODERN TAILORING",
+      "copy": "A navy fitted midi dress with a blazer lapel, gold-tone waist buttons and a straight skirt with a back vent.",
+      "category": "Dresses",
+      "arrivalRank": 1723,
+      "classification": "detected-model"
+    },
+    {
       "slug": "notch-lapel-plaid-blazer-maxi-dress-navy",
       "name": "Notch-Lapel Plaid Blazer Maxi Dress — Navy Plaid",
       "image": "/products/notch-lapel-plaid-blazer-maxi-dress-navy/front.webp",
@@ -52,16 +92,6 @@
       "classification": "detected-model"
     },
     {
-      "slug": "double-breasted-blazer-midi-dress-black",
-      "name": "Double-Breasted Blazer Midi Dress — Black",
-      "image": "/products/double-breasted-blazer-midi-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A black fitted midi dress with lapels, eight gold-tone waist buttons, buttoned shoulder tabs and a straight skirt with a back vent.",
-      "category": "Dresses",
-      "arrivalRank": 1715,
-      "classification": "detected-model"
-    },
-    {
       "slug": "v-neck-asymmetric-lace-hem-sweater-dress-army-green",
       "name": "V-Neck Asymmetric Lace-Hem Sweater Dress — Army Green",
       "image": "/products/v-neck-asymmetric-lace-hem-sweater-dress-army-green/front.webp",
@@ -75,7 +105,7 @@
       "slug": "belted-long-notch-collar-coat-tobacco-khaki",
       "name": "Belted Long Notch-Collar Coat — Tobacco Khaki",
       "image": "/products/belted-long-notch-collar-coat-tobacco-khaki/front.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A long tobacco-khaki coat with a brushed finish, a wide notched collar and a matching self-tie belt.",
       "category": "Tops",
       "arrivalRank": 1713,
@@ -105,7 +135,7 @@
       "slug": "stand-collar-wide-leg-jumpsuit-white",
       "name": "Stand-Collar Wide-Leg Jumpsuit — White",
       "image": "/products/stand-collar-wide-leg-jumpsuit-white/front.webp",
-      "eyebrow": "CONFIDENT COLOR",
+      "eyebrow": "THE SOFT STATEMENT",
       "copy": "A white one-piece with a stand collar, a front zip and two rows of gold-tone buttons above wide legs.",
       "category": "Playsuits",
       "arrivalRank": 1710,
@@ -115,7 +145,7 @@
       "slug": "belted-faux-leather-shirt-coat-burgundy",
       "name": "Belted Faux-Leather Shirt Coat — Burgundy",
       "image": "/products/belted-faux-leather-shirt-coat-burgundy/front.webp",
-      "eyebrow": "THE AMB EDIT",
+      "eyebrow": "CONFIDENT COLOR",
       "copy": "A burgundy faux-leather coat with a pointed shirt collar, flap chest pockets and a matching tie belt.",
       "category": "Tops",
       "arrivalRank": 1709,
@@ -129,36 +159,6 @@
       "copy": "A high-waisted black pencil skirt with a glossy croc-grain finish and a straight midi hem.",
       "category": "Skirts",
       "arrivalRank": 1708,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "dotted-mesh-flutter-sleeve-dress-powder-blue",
-      "name": "Dotted Mesh Flutter-Sleeve Dress — Powder Blue",
-      "image": "/products/dotted-mesh-flutter-sleeve-dress-powder-blue/front.webp",
-      "eyebrow": "THE SOFT STATEMENT",
-      "copy": "A powder-blue tea-length dress with a fitted waist and a softly flared skirt.",
-      "category": "Dresses",
-      "arrivalRank": 1705,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "lily-embellished-bateau-column-gown-ivory",
-      "name": "Lily Bateau-Neck Gown — Ivory",
-      "image": "/products/lily-embellished-bateau-column-gown-ivory/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A floor-length ivory gown with long sleeves and a bateau neckline.",
-      "category": "Dresses",
-      "arrivalRank": 1704,
-      "classification": "detected-model"
-    },
-    {
-      "slug": "gold-eyelet-lace-up-knit-midi-dress-black",
-      "name": "Gold Eyelet Lace-Up Knit Midi Dress — Black",
-      "image": "/products/gold-eyelet-lace-up-knit-midi-dress-black/front.webp",
-      "eyebrow": "AFTER DARK",
-      "copy": "A black long-sleeve knit midi dress with a round neckline, a gently flared hem and diagonal gold-tone eyelets threaded with black la…",
-      "category": "Dresses",
-      "arrivalRank": 1703,
       "classification": "detected-model"
     }
   ]
