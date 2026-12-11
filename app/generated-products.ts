@@ -51710,7 +51710,7 @@ const allGeneratedProducts: Product[] = [
   ],
   "stock": 12,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.88,
+  "unitCostUsd": 31.78,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "Brown-2"
@@ -52055,7 +52055,7 @@ const allGeneratedProducts: Product[] = [
     "L",
     "XL"
   ],
-  "stock": 4995,
+  "stock": 0,
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/draped-open-back-evening-dress-black/front-reviewed.webp",
@@ -52131,7 +52131,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813187918907",
   "sourceColor": "B3-Black",
-  "unitCostUsd": 30.48,
+  "unitCostUsd": 30.38,
   "minimumCostMultiplier": 3
 },
 {
@@ -52261,7 +52261,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
   "stock": 11,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.58,
+  "unitCostUsd": 31.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "brown-2"
