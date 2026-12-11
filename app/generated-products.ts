@@ -52055,7 +52055,7 @@ const allGeneratedProducts: Product[] = [
     "L",
     "XL"
   ],
-  "stock": 0,
+  "stock": 4995,
   "description": "A long black evening dress with slender straps and an open back. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/draped-open-back-evening-dress-black/front-reviewed.webp",
@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 38.29,
+  "unitCostUsd": 38.19,
   "minimumCostMultiplier": 3
 },
 {
