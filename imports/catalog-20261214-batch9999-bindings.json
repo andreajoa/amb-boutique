@@ -111,6 +111,23 @@
       },
       "retailPriceUsd": 78.9,
       "verifiedAtUtc": "2026-12-14T09:24:20.901Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-khaki",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Khaki",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.88
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-14T15:26:43.811Z"
     }
   ]
 }
