@@ -33,6 +33,84 @@
       },
       "retailPriceUsd": 47.9,
       "verifiedAtUtc": "2026-12-14T03:20:16.766Z"
+    },
+    {
+      "slug": "paw-print-drawstring-hoodie-white",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-white-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "S": "12000061609130699",
+        "XL": "12000061609130702",
+        "XXL": "12000061609130703",
+        "M": "12000061609130700",
+        "L": "12000061609130701",
+        "XXXL": "12000061609130704"
+      },
+      "landedCostUsdBySize": {
+        "S": 15.91,
+        "XL": 15.91,
+        "XXL": 15.91,
+        "M": 15.91,
+        "L": 15.91,
+        "XXXL": 15.91
+      },
+      "stockBySize": {
+        "S": 100,
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-14T09:23:22.488Z"
+    },
+    {
+      "slug": "draped-open-back-evening-dress-black",
+      "sourceProductId": "3256811754513722",
+      "sourceColor": "Black",
+      "supplierId": "cmxai3z1v004c1qkkcgdxdoin",
+      "sourceSkuIdsBySize": {
+        "S": "12000057076625879",
+        "L": "12000057076625881",
+        "M": "12000057076625880",
+        "XS": "12000059049507472",
+        "XL": "12000059049507473"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.79,
+        "L": 38.79,
+        "M": 38.79,
+        "XS": 38.79,
+        "XL": 38.79
+      },
+      "stockBySize": {
+        "S": 999,
+        "L": 999,
+        "M": 999,
+        "XS": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 116.9,
+      "verifiedAtUtc": "2026-12-14T09:23:58.806Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-pink",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Pink",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.88
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-14T09:24:20.901Z"
     }
   ]
 }
