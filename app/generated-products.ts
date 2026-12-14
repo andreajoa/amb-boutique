@@ -38427,7 +38427,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 999,
-  "unitCostUsd": 25.48,
+  "unitCostUsd": 25.88,
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
@@ -51809,7 +51809,7 @@ const allGeneratedProducts: Product[] = [
     "S",
     "M"
   ],
-  "stock": 139,
+  "stock": 0,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-navy/front-reviewed.webp",
@@ -51856,7 +51856,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-white-WY",
-  "unitCostUsd": 15.94,
+  "unitCostUsd": 15.91,
   "minimumCostMultiplier": 3
 },
 {
@@ -52038,7 +52038,7 @@ const allGeneratedProducts: Product[] = [
   "slug": "draped-open-back-evening-dress-black",
   "name": "Draped Open-Back Evening Dress — Black",
   "category": "Dresses",
-  "price": 114.9,
+  "price": 116.9,
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 38.19,
+  "unitCostUsd": 38.79,
   "minimumCostMultiplier": 3
 },
 {
