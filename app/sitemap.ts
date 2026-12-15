@@ -4,6 +4,7 @@ import { stories } from "./journal/data";
 import { guides } from "./guides/data";
 import { guideProducts } from "./guides/select";
 import { holidayEditProducts, holidayEdits } from "./holiday/edits";
+import { valentineEditProducts, valentineEdits } from "./valentine/edits";
 import { shipToPages } from "./ship-to/data";
 import { SITE_URL as base, absoluteUrl } from "./site";
 import { countryMarkets, localizedPath } from "./market-path";
@@ -52,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const live = products.filter((product) => typeof product.stock === "number" && product.stock > 0);
   const catalogueModified = latest(live.map(productModified));
   const policyPages = ["/about", "/contact", "/faq", "/shipping", "/returns", "/privacy", "/terms", "/cookies", "/accessibility", "/size-guide"];
-  const shopPages = ["", "/collections", "/sale", "/holiday", "/fit-finder", "/gift-cards", "/journal", "/guides"];
+  const shopPages = ["", "/collections", "/collections/new-in", "/sale", "/holiday", "/valentine", "/fit-finder", "/gift-cards", "/journal", "/guides"];
 
   const entries: MetadataRoute.Sitemap = [
     ...shopPages.map((path) => ({
@@ -77,6 +78,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: .6,
     })),
+    ...valentineEdits.filter((edit) => valentineEditProducts(products, edit).length > 0).map((edit) => {
+      const editItems = valentineEditProducts(products, edit);
+      const editImages = editItems.flatMap((product) => indexableImages(product.images).slice(0, 1)).slice(0, 8);
+      return {
+        url: `${base}/valentine/${edit.slug}`,
+        lastModified: latest(editItems.map(productModified)),
+        changeFrequency: "weekly" as const,
+        priority: .8,
+        ...(editImages.length ? { images: editImages } : {}),
+      };
+    }),
     ...categoryPages.map((category) => {
       const inCategory = live.filter((product) => product.category === category.name && (!category.subcategory || product.subcategory === category.subcategory));
       const categoryImages = inCategory.flatMap((product) => indexableImages(product.images).slice(0, 1)).slice(0, 8);

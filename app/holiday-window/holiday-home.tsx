@@ -10,6 +10,7 @@ import { HolidayHero, type HeroModel } from "./holiday-hero";
 import { CompleteTheLook, CopyCode, GiftGuide, HolidayCountdown, Money, PromoRail } from "./holiday-interactive";
 import { holidayFontClass } from "./fonts";
 import { DepthScene, type DepthColorway } from "../depth-scene";
+import { HomeSeoGeoBlock } from "../home-seo-geo";
 import "./holiday-home.css";
 
 const inStock = (p?: Product): p is Product => Boolean(p && typeof p.stock === "number" && p.stock > 0 && p.images?.length);
@@ -228,6 +229,7 @@ export function HolidayHome() {
         <div className="hw-news-form"><NewsletterForm /></div>
       </div>
     </section>
+    <HomeSeoGeoBlock mode="current" />
     <Footer />
   </main>;
 }

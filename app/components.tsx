@@ -13,6 +13,8 @@ import { useSavedItems } from "./saved-items";
 import { NewsletterForm } from "./newsletter-form";
 import { PaymentMarks } from "./payment-marks";
 import { HolidayDesktopNav, HolidayMobileTiles, useHolidayWindow } from "./holiday-window/holiday-menu";
+import { useValentineHomeHref, useValentineWindow } from "./valentine-window/valentine-context";
+import { ValentineDesktopNav, ValentineMobileTiles } from "./valentine-window/valentine-menu";
 
 const SHOE_ATLAS_PRODUCT_COUNT = 27;
 
@@ -126,10 +128,14 @@ export function Header() {
   const { openCart, cartCount, market, setMarket, formatMoney } = useStore();
   const blackFriday = isBlackFriday();
   const holidayLabel = blackFriday ? "Black Friday" : "Holiday Edit";
-  // Layout de fim de ano até 01/01/2027; em 02/01 o menu atual (abaixo) volta sozinho.
-  const holidayWindow = useHolidayWindow();
-  // Mantém a classe do layout de fim de ano no <html> certa mesmo em abas abertas na virada de 02/01/2027.
-  useEffect(() => { document.documentElement.classList.toggle("hw-season", holidayWindow); }, [holidayWindow]);
+  // Layout de fim de ano até 01/01/2027; Valentine's Day (quando habilitado) de 02/01 até 14/02; depois volta o menu normal.
+  const valentineWindow = useValentineWindow();
+  const valentineHomeHref = useValentineHomeHref();
+  const holidayWindow = useHolidayWindow() && !valentineWindow;
+  useEffect(() => {
+    document.documentElement.classList.toggle("hw-season", holidayWindow);
+    document.documentElement.classList.toggle("vw-season", valentineWindow);
+  }, [holidayWindow, valentineWindow]);
   return (
     <>
       <div className="announcement">
@@ -148,13 +154,13 @@ export function Header() {
       </div>
       <header className="site-header">
         <div className="header-main shell">
-          <details className={`mobile-menu${holidayWindow ? " hw-holiday" : ""}`}>
+          <details className={`mobile-menu${valentineWindow ? " vw-valentine" : holidayWindow ? " hw-holiday" : ""}`}>
             <summary aria-label="Open menu">☰</summary>
             <div>
-              {holidayWindow && <HolidayMobileTiles />}
-              <Link href="/">Home</Link>
-              <Link className="sale-nav" href="/holiday" suppressHydrationWarning>{holidayLabel}</Link>
-              {holidayWindow && <Link href="/gift-cards">E-Gift Cards</Link>}
+              {valentineWindow ? <ValentineMobileTiles /> : holidayWindow ? <HolidayMobileTiles /> : null}
+              <Link href={valentineWindow ? valentineHomeHref : "/"}>Home</Link>
+              <Link className="sale-nav" href={valentineWindow ? "/valentine" : "/holiday"} suppressHydrationWarning>{valentineWindow ? "Valentine Edit" : holidayLabel}</Link>
+              {(holidayWindow || valentineWindow) && <Link href="/gift-cards">E-Gift Cards</Link>}
               <Link href="/collections/new-in">New In</Link>
               <Link href="/fit-finder">Fit Studio</Link>
               <Link href="/collections/dresses">Dresses</Link>
@@ -171,7 +177,7 @@ export function Header() {
               <Link href="/contact">Contact</Link>
             </div>
           </details>
-          <Link className="wordmark" href="/" aria-label="AMB Boutique home">AMB <span>BOUTIQUE</span></Link>
+          <Link className="wordmark" href={valentineWindow ? valentineHomeHref : "/"} aria-label="AMB Boutique home">AMB <span>BOUTIQUE</span></Link>
           <div className="header-actions">
             <Link href="/search" aria-label="Search"><Icon name="search" /></Link>
             <Link href="/account" aria-label="My AMB Closet"><Icon name="user" /></Link>
@@ -179,7 +185,7 @@ export function Header() {
             <button aria-label="Shopping bag" className="bag-button" onClick={openCart}><Icon name="bag" /><span>{cartCount}</span></button>
           </div>
         </div>
-        {holidayWindow ? <HolidayDesktopNav /> : <nav className="desktop-nav" aria-label="Main navigation">
+        {valentineWindow ? <ValentineDesktopNav /> : holidayWindow ? <HolidayDesktopNav /> : <nav className="desktop-nav" aria-label="Main navigation">
           <Link href="/">Home</Link>
           <Link className="sale-nav" href="/holiday" suppressHydrationWarning>{holidayLabel}</Link>
           <Link href="/collections/new-in">New In</Link>

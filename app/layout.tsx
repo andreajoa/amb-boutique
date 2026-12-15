@@ -5,6 +5,7 @@ import "./heels.css";
 import { StoreProvider } from "./store-provider";
 import { holidayWindowActive } from "./holiday/window";
 import { holidayFontClass } from "./holiday-window/fonts";
+import { valentineWindowActive } from "./valentine/window";
 import { CookieConsent } from "./cookie-consent";
 import { StructuredData } from "./structured-data";
 import { ScrollReveal } from "./scroll-reveal";
@@ -17,8 +18,8 @@ import { PremiumInteractions } from "./premium-interactions";
 
 import { SITE_URL as siteUrl } from "./site";
 const googleAnalyticsId = "G-DWG9XEX8VS";
-const defaultTitle = "AMB BOUTIQUE | Women’s Dresses, Rompers & Fashion";
-const defaultDescription = "Shop women’s dresses, rompers, skirts, tops, knitwear, bags and heels. Tracked delivery to the US, Canada, UK, Australia & New Zealand.";
+const defaultTitle = "AMB BOUTIQUE | Occasion & Date-Night Dresses, Winter Knits & Bags";
+const defaultDescription = "Shop women’s date-night & wedding-guest dresses, blazer midis, sweater knits, bags & heels. Free US shipping $99+; tracked to CA, UK, AU & NZ.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -26,23 +27,30 @@ export const metadata: Metadata = {
   title: { default: defaultTitle, template: "%s | AMB BOUTIQUE" },
   description: defaultDescription,
   keywords: [
-    "women's clothing",
     "women's online boutique",
-    "women's dresses",
+    "Valentine's Day dresses",
+    "winter date night dresses",
+    "red double breasted blazer midi dress",
+    "burgundy ribbed turtleneck midi dress",
+    "blush pink sweater midi dress",
+    "Galentine's Day outfits",
+    "Valentine's Day gifts for her under $100",
+    "winter wedding guest dresses",
+    "velvet midi dresses",
+    "quilted chain crossbody bag",
+    "pointed toe scarlet heels",
+    "women's matching sets",
     "rompers for women",
-    "women's playsuits",
-    "women's skirts",
-    "women's tops",
-    "women's knitwear",
-    "women's bags",
-    "women's heels",
     "AMB Boutique",
   ],
   authors: [{ name: "AMB BOUTIQUE", url: siteUrl }],
   creator: "AMB BOUTIQUE",
   publisher: "AMB BOUTIQUE",
   category: "Women’s fashion",
-  alternates: { canonical: "/" },
+  alternates: {
+    canonical: "/",
+    types: { "text/markdown": `${siteUrl}/llms.txt` },
+  },
   verification: {
     google: "nHRFB2Xi3i90p-W22D8HHVorNaelyu2-uavpm5INxpY",
     other: {
@@ -91,7 +99,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={holidayWindowActive() ? `hw-season ${holidayFontClass}` : holidayFontClass}>
+    <html lang="en" className={holidayWindowActive() ? `hw-season ${holidayFontClass}` : valentineWindowActive() ? `vw-season ${holidayFontClass}` : holidayFontClass}>
       <body>
         <Script id="google-analytics-bootstrap" strategy="afterInteractive">
           {`

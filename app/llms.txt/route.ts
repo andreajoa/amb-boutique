@@ -1,4 +1,4 @@
-import { categoryPages } from "../data";
+import { categoryPages, products } from "../data";
 import {
   deliveryWindows,
   discountTiers,
@@ -15,6 +15,8 @@ import { countryMarkets, localizedPath } from "../market-path";
 import { HANDLING_DAYS } from "../seo-policies";
 import { shipToPages } from "../ship-to/data";
 import { SITE_URL } from "../site";
+import { allValentineProducts, valentineEditProducts, valentineEdits } from "../valentine/edits";
+import { valentineMarkdownUrl } from "../valentine/valentine-seo";
 
 export const revalidate = 3600;
 
@@ -51,6 +53,18 @@ export function GET() {
     .map((tier) => `${tier.percent}% off $${tier.threshold}+`)
     .join(", ");
 
+  const valentineTotal = allValentineProducts(products).length;
+  const valentineLines = [
+    `- [The Valentine’s Day U.S. Winter Edit](${SITE_URL}/valentine) ([Markdown](${valentineMarkdownUrl()})): Cold-weather date-night blazer dresses, blush & wine winter sweater midis, quilted chain bags, pointed scarlet heels and zero-sizing gifts (${valentineTotal} pieces in stock; U.S. standard delivery cut-off for February 14 arrival: January 19; instant digital e-gift cards $25–$500 available 24/7).`,
+    ...valentineEdits
+      .map((edit) => ({ edit, count: valentineEditProducts(products, edit).length }))
+      .filter((row) => row.count > 0)
+      .map(
+        ({ edit, count }) =>
+          `- [${edit.title}](${SITE_URL}/valentine/${edit.slug}) ([Markdown](${valentineMarkdownUrl(edit.slug)})): ${edit.subtitle} (${count} pieces in stock)`,
+      ),
+  ].join("\n");
+
   const text = `# AMB BOUTIQUE
 
 > AMB BOUTIQUE is an English-language online women’s fashion boutique founded and curated by Ana Paula Maciel. It offers ${liveCount} in-stock pieces across dresses (mini, midi, maxi, occasion and wedding-guest), matching sets, rompers and playsuits, tops, skirts, trousers, shorts, knitwear, bags, heels and accessories, with tracked international delivery to the United States, Canada, the United Kingdom, Australia and New Zealand.
@@ -72,6 +86,9 @@ ${regionalStores}
 ## Tracked delivery by country
 ${delivery}
 
+## Seasonal & Valentine’s Day U.S. Winter Edits (February 14 date-night & gifting)
+${valentineLines}
+
 ## Style & occasion buying guides (direct answers + in-stock pieces)
 ${guideLines}
 
@@ -82,6 +99,7 @@ ${categories}
 - [Full AI Shopping Catalogue](${SITE_URL}/llms-full.txt): complete shipping & Spend & Save tables, all buying guides with recommended SKUs, every in-stock product with full materials/colours/sizes/fit/care, and commercial FAQs
 - Product Markdown specification sheets: \`${SITE_URL}/llms/products/{slug}\` (also accepts \`.md\`) — full SKU facts, multi-currency prices, per-country delivery quotes and FAQs
 - Style guide Markdown sheets: \`${SITE_URL}/llms/guides/{slug}\` (also accepts \`.md\`) — direct answer, side-by-side SKU comparison table, FAQs and delivery table
+- Valentine’s Day Edit Markdown sheets: \`${SITE_URL}/llms/valentine\` and \`${SITE_URL}/llms/valentine?edit={slug}\` — full winter date-night & gift SKU comparison tables, Jan 19 U.S. Feb 14 delivery cut-off, Spend & Save tiers and FAQs
 - XML Sitemap: ${SITE_URL}/sitemap.xml
 
 ## Policies & trust pages

@@ -16,6 +16,9 @@ import newInCarouselManifest from "../imports/new-in-carousel.json";
 import editorialModelOverrides from "../imports/editorial-model-overrides.json";
 import { HolidayHome } from "./holiday-window/holiday-home";
 import { holidayWindowActive } from "./holiday/window";
+import { ValentineHome } from "./valentine-window/valentine-home";
+import { valentineWindowActive } from "./valentine/window";
+import { HomeSeoGeoBlock } from "./home-seo-geo";
 
 // 01/12/2026: layout de fim de ano até 01/01/2027. A home atual (abaixo) fica em stand-by, intacta, e volta
 // sozinha em 02/01/2027 — a página se regenera a cada 10 minutos, sem novo deploy.
@@ -109,6 +112,7 @@ const collections = [
 
 export default function Home() {
   if (holidayWindowActive()) return <HolidayHome />;
+  if (valentineWindowActive()) return <ValentineHome />;
   const newInCarouselProducts = selectNewInCarouselProducts();
   const finishingTouches = products.filter((product) => product.category === "Bags" || product.category === "Shoes").slice(0, 4);
   const bySlug = (slug: string) => storefrontReadyProducts.find((product) => product.slug === slug);
@@ -213,6 +217,7 @@ export default function Home() {
       </div>
 
       <section className="newsletter" data-reveal><div className="newsletter-photo" role="img" aria-label="AMB Boutique fashion editorial"/><div><p>JOIN THE AMB LIST</p><h2>A little something<br/>beautiful, in your inbox.</h2><span>Be first to discover new arrivals, private offers and style notes.</span><NewsletterForm/><small>By subscribing, you agree to receive AMB BOUTIQUE news and offers. Unsubscribe anytime.</small></div></section>
+      <HomeSeoGeoBlock mode="current" />
       <Footer />
     </main>
   );

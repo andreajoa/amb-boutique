@@ -6,12 +6,16 @@ import { CartRewards } from "../cart-rewards";
 import { CartArrival, getCartLineThumbnail, GiftCardEntry, GiftCardTotals, useStore } from "../store-provider";
 import { useHolidayWindow } from "../holiday-window/holiday-menu";
 import HolidayCart from "../holiday-window/holiday-cart";
+import { useValentineWindow } from "../valentine-window/valentine-context";
+import ValentineCart from "../valentine-window/valentine-cart";
 
 export default function CartPage() {
   const { cart, cartTotal, estimatedTotal, effectiveDiscountUsd, discount, lineOffers, hasIneligibleOfferItems, market, promoCode, formatMoney, updateQuantity, removeItem, checkout, checkoutError, getProductPreparationNotice } = useStore();
-  const holidayWindow = useHolidayWindow();
-  // Até 01/01/2027: carrinho de fim de ano (prévia aprovada). Em 02/01 volta este carrinho.
-  if (holidayWindow) return <HolidayCart/>;
+  const valentineWindow = useValentineWindow();
+  const holidayWindow = useHolidayWindow() && !valentineWindow;
+  // Até 01/01/2027: sacola de fim de ano. De 02/01 a 14/02/2027: sacola de Valentine's Day. Em 15/02 volta esta sacola.
+  if (valentineWindow) return <ValentineCart />;
+  if (holidayWindow) return <HolidayCart />;
 
   return <main>
     <Header/>

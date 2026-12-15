@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 import { discountTiers, US_FREE_SHIPPING_THRESHOLD_USD } from "../commerce";
 import { useHolidayWindow } from "./holiday-menu";
 import { holidayFontClass } from "./fonts";
+import { useValentineWindow } from "../valentine-window/valentine-context";
+import { ValentineCollectionBand, ValentineCollectionExplore, ValentineCollectionHero } from "../valentine-window/valentine-menu";
 
 const EDIT_LINKS: Array<[string, string]> = [
   ["The Holiday Edit", "/holiday"],
@@ -24,8 +26,10 @@ const EDIT_LINKS: Array<[string, string]> = [
  * Spend & Save e gift card); em 02/01 volta sozinho ao cabeçalho atual, que segue intacto aqui embaixo.
  */
 export function CollectionHero({ eyebrow, title, subtitle }: { eyebrow: string; title: string; subtitle: string }) {
-  const holidayWindow = useHolidayWindow();
+  const valentineWindow = useValentineWindow();
+  const holidayWindow = useHolidayWindow() && !valentineWindow;
   const pathname = usePathname();
+  if (valentineWindow) return <ValentineCollectionHero eyebrow={eyebrow} title={title} subtitle={subtitle} />;
   if (!holidayWindow) return <section className="collection-hero"><div><p>{eyebrow}</p><h1>{title}</h1><span>{subtitle}</span></div></section>;
   const top = discountTiers.at(-1)!;
   return <section className={`hw-coll-hero ${holidayFontClass}`} aria-label={title}>
@@ -48,12 +52,21 @@ export function CollectionHero({ eyebrow, title, subtitle }: { eyebrow: string; 
   </section>;
 }
 
-/** Faixa de promos reais de fim de ano no fim das coleções (some em 02/01/2027). */
+/** Faixa de promos reais no fim das coleções (Holiday até 01/01/2027; Valentine de 02/01 a 14/02/2027). */
 export function HolidayCollectionBand() {
-  const holidayWindow = useHolidayWindow();
+  const valentineWindow = useValentineWindow();
+  const holidayWindow = useHolidayWindow() && !valentineWindow;
+  if (valentineWindow) return <ValentineCollectionBand />;
   if (!holidayWindow) return null;
   return <div className="hw-coll-band shell">
     <Link href="/gift-cards"><small>Last-minute gifting</small><strong>The AMB e-gift card</strong><span>From $25, delivered by email in minutes with your note.</span><em>Send a gift card</em></Link>
     <Link href="/holiday"><small>Spend &amp; Save</small><strong>Up to 25% off</strong><span>5% from $100 up to 25% from $500, applied automatically at checkout.</span><em>Shop the holiday edit</em></Link>
   </div>;
+}
+
+/** Vitrine dos 3 moods de Valentine's Day no rodapé das coleções de categoria (ativa apenas na janela Valentine). */
+export function SeasonalCollectionExplore() {
+  const valentineWindow = useValentineWindow();
+  if (!valentineWindow) return null;
+  return <ValentineCollectionExplore />;
 }

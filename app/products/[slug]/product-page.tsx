@@ -9,7 +9,6 @@ import { resolveCustomerDeliveryWindow } from "../../product-delivery-shared";
 import { resolveShoeProductSlug } from "../../shoe-products";
 import { merchantReturnPolicy, offerShippingDetails, servedIsoCountries } from "../../seo-policies";
 import { getMerchantAdditionalImages, getMerchantImage } from "../../merchant";
-import ProductDetail from "./product-detail";
 import type { MarketCode } from "../../commerce";
 import { convertFromUsd, formatMarketPrice, getShippingQuotes, markets, US_FREE_SHIPPING_THRESHOLD_USD } from "../../commerce";
 import {
@@ -22,8 +21,7 @@ import {
   productSilhouetteAndMaterialSummary,
 } from "../../llms/shared";
 import { localizedPath, pageAlternates } from "../../market-path";
-import HolidayProductDetail from "../../holiday-window/holiday-product";
-import { holidayWindowActive } from "../../holiday/window";
+import { SeasonalProductDetail } from "../../valentine-window/seasonal-product-detail";
 import { CatalogSeed } from "../../store-provider";
 import { getProductPageSeed } from "../../store-catalog";
 import Link from "next/link";
@@ -278,19 +276,13 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}/>
     <CatalogSeed products={getProductPageSeed(product.slug)}>
-    {holidayWindowActive() ? <HolidayProductDetail
-      product={product}
-      initialSize={query.size}
-      initialHeelHeightCm={initialHeelHeightCm}
-      initialDeliveryWindows={initialDeliveryWindows}
-      answers={answers}
-    /> : <ProductDetail
-      product={product}
-      initialSize={query.size}
-      initialHeelHeightCm={initialHeelHeightCm}
-      initialDeliveryWindows={initialDeliveryWindows}
-      answers={answers}
-    />}
+      <SeasonalProductDetail
+        product={{ ...product }}
+        initialSize={query.size}
+        initialHeelHeightCm={initialHeelHeightCm}
+        initialDeliveryWindows={initialDeliveryWindows}
+        answers={answers}
+      />
     </CatalogSeed>
   </>;
 }

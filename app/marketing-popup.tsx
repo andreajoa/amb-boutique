@@ -7,13 +7,15 @@ import { FIRST_ORDER_CODE, markets } from "./commerce";
 import { useStore } from "./store-provider";
 import { isSocialInApp } from "./social-in-app";
 import { useHolidayWindow } from "./holiday-window/holiday-menu";
+import { useValentineWindow } from "./valentine-window/valentine-context";
 
 const dismissedKey = "amb-welcome-offer-v1";
 const consentKey = "amb-cookie-consent-v1";
 
 export function MarketingPopup() {
   const { market, visitorId, setPromoCode } = useStore();
-  const holidayWindow = useHolidayWindow();
+  const valentineWindow = useValentineWindow();
+  const holidayWindow = useHolidayWindow() && !valentineWindow;
   const pathname = usePathname();
   const [visible, setVisible] = useState(false);
   const [pending, setPending] = useState(false);
@@ -117,10 +119,28 @@ export function MarketingPopup() {
     <button className="welcome-backdrop" onClick={close} aria-label="Close welcome offer"/>
     <section className="welcome-popup" ref={popupRef}>
       <button className="welcome-close" type="button" onClick={close} aria-label="Close welcome offer" ref={closeRef}>×</button>
-      {holidayWindow ? <HolidayWelcomeVideo onShop={close}/> : <div className="welcome-image" role="img" aria-label="AMB BOUTIQUE coastal fashion editorial"/>}
+      {holidayWindow ? (
+        <HolidayWelcomeVideo onShop={close}/>
+      ) : valentineWindow ? (
+        <ValentineWelcomeVisual onShop={close}/>
+      ) : (
+        <div className="welcome-image" role="img" aria-label="AMB BOUTIQUE coastal fashion editorial"/>
+      )}
       <div className="welcome-copy">
-        <p>{holidayWindow ? "THE HOLIDAY EDIT · WELCOME TO AMB" : "WELCOME TO AMB"}</p>
-        <h2 id="welcome-title">{holidayWindow ? "Your holiday look deserves something special." : "Your first look deserves something special."}</h2>
+        <p>
+          {holidayWindow
+            ? "THE HOLIDAY EDIT · WELCOME TO AMB"
+            : valentineWindow
+              ? "THE VALENTINE'S DAY EDIT · WELCOME TO AMB"
+              : "WELCOME TO AMB"}
+        </p>
+        <h2 id="welcome-title">
+          {holidayWindow
+            ? "Your holiday look deserves something special."
+            : valentineWindow
+              ? "Your February 14 look deserves to be remembered."
+              : "Your first look deserves something special."}
+        </h2>
         <span>Enjoy 10% off your first full-price order, plus early access to new AMB edits.</span>
         {unlocked ? <div className="unlocked-code"><small>YOUR PRIVATE CODE</small><strong>{FIRST_ORDER_CODE}</strong><button type="button" onClick={() => { setPromoCode(FIRST_ORDER_CODE); close(); }}>Apply & Shop</button></div> : <form onSubmit={submit}>
           <label>Email address<input name="email" type="email" autoComplete="email" required placeholder="you@example.com"/></label>
@@ -162,4 +182,39 @@ function HolidayWelcomeVideo({ onShop }: { onShop: () => void }) {
       <Link href="/products/auralie-open-back-sequin-mini-dress-smoked-bronze" onClick={onShop}>Shop the dress</Link>
     </div>
   </div>;
+}
+
+/** De 02/01 a 14/02/2027: vitrine editorial de boas-vindas com o blazer dress carmesim de New In. */
+function ValentineWelcomeVisual({ onShop }: { onShop: () => void }) {
+  return (
+    <div
+      className="welcome-media vw-welcome-media"
+      style={{
+        background: "radial-gradient(95% 110% at 50% 25%, #8c1528, #260810 78%)",
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/valentine/look-crimson.webp"
+        alt="Double-Breasted Blazer Midi Dress — Red"
+        style={{
+          position: "absolute",
+          inset: "18px 20px 88px",
+          width: "calc(100% - 40px)",
+          height: "calc(100% - 106px)",
+          objectFit: "contain",
+          objectPosition: "50% 100%",
+        }}
+      />
+      <div className="welcome-media-tag">
+        <small>FEBRUARY 14 · NEW IN</small>
+        <strong>Double-Breasted Blazer Midi — Red</strong>
+        <Link href="/products/double-breasted-blazer-midi-dress-red" onClick={onShop}>
+          Shop the dress
+        </Link>
+      </div>
+    </div>
+  );
 }

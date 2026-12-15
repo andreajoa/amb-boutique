@@ -1,12 +1,14 @@
 "use client";
 
-import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Footer, Header, ProductCard, type ProductCardProduct } from "../components";
 import type { Product } from "../data";
 import { useStore } from "../store-provider";
 import { NewsletterForm } from "../newsletter-form";
 import { CollectionHero, HolidayCollectionBand } from "../holiday-window/holiday-collection-hero";
+import { useValentineWindow } from "../valentine-window/valentine-context";
+import { ValentineCollectionExplore } from "../valentine-window/valentine-menu";
 
 export type CollectionProduct = ProductCardProduct & {
   category: Product["category"];
@@ -35,7 +37,7 @@ const categories = [
 
 type CollectionSort = "featured" | "newest" | "low" | "high" | "name";
 
-export function CollectionsClient({ products, initialNewOnly = false, initialSort = "featured", title = "Shop All", eyebrow = "THE AMB EDIT", subtitle = "Easy silhouettes, polished layers and finishing touches curated for modern life.", notice, signup = false }: {
+export function CollectionsClient({ products, initialNewOnly = false, initialSort = "featured", title = "Shop All", eyebrow = "THE AMB EDIT", subtitle = "Easy silhouettes, polished layers and finishing touches curated for modern life.", notice, signup = false, hideCategoryTabs = false, seoFooter }: {
   products: CollectionProduct[];
   initialNewOnly?: boolean;
   initialSort?: CollectionSort;
@@ -44,6 +46,8 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
   subtitle?: string;
   notice?: string;
   signup?: boolean;
+  hideCategoryTabs?: boolean;
+  seoFooter?: ReactNode;
 }) {
   const highestPrice = useMemo(() => Math.max(0, Math.ceil(Math.max(...products.map((product) => product.price), 0) / 10) * 10), [products]);
   const [category, setCategory] = useState<string>("All");
@@ -58,6 +62,7 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
   const gridRef = useRef<HTMLDivElement>(null);
   const previousPositions = useRef(new Map<string, DOMRect>());
   const { formatMoney, market, isProductUsWarehouse } = useStore();
+  const valentineWindow = useValentineWindow();
 
   const usProductCount = useMemo(
     () => products.filter((product) => isProductUsWarehouse(product.slug)).length,
@@ -128,9 +133,11 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
       <CollectionHero eyebrow={eyebrow} title={title} subtitle={subtitle} />
       {notice && <p className="collection-notice shell" role="note">{notice}</p>}
       {signup && <section className="collection-signup shell" aria-label="Black Friday early access"><p>Early access on November 19: join the list and we email your code.</p><NewsletterForm /></section>}
-      <nav className="collection-tabs" aria-label="Product categories">
-        {categories.map((item) => <button type="button" key={item.value} className={category === item.value ? "active" : ""} aria-pressed={category === item.value} onClick={() => selectCategory(item.value)} data-track={`collection-category:${item.value}`}>{item.label}</button>)}
-      </nav>
+      {!hideCategoryTabs && (
+        <nav className="collection-tabs" aria-label="Product categories">
+          {categories.map((item) => <button type="button" key={item.value} className={category === item.value ? "active" : ""} aria-pressed={category === item.value} onClick={() => selectCategory(item.value)} data-track={`collection-category:${item.value}`}>{item.label}</button>)}
+        </nav>
+      )}
 
       <section className="collection-shell shell">
         <div className="collection-toolbar">
@@ -152,7 +159,7 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
           </div>
         </div>
 
-        {filtersOpen && <div className="filter-panel" id="collection-filters"><div><strong>Category</strong>{categories.map((item) => <label key={item.value}><input type="radio" name="category" checked={category === item.value} onChange={() => selectCategory(item.value)}/>{item.label}</label>)}</div><div><strong>Availability</strong><label><input type="checkbox" checked={inStockOnly} onChange={(event) => { setInStockOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> In stock</label>{market === "US" && <label><input type="checkbox" checked={usOnly} onChange={(event) => { setUsOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> Ships from U.S.{usProductCount > 0 ? ` (${usProductCount})` : ""}</label>}<label><input type="checkbox" disabled={initialNewOnly} checked={newOnly} onChange={(event) => { setNewOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> New arrivals</label><label><input type="checkbox" checked={saleOnly} onChange={(event) => { setSaleOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> On sale</label></div><div><strong>Price</strong><span>Up to {formatMoney(maxPrice)}</span><input aria-label="Maximum price" type="range" min="0" max={highestPrice} step="5" value={maxPrice} onChange={(event) => { setMaxPrice(Number(event.target.value)); setVisibleCount(PAGE_SIZE); }}/><span className="filter-price-limit">Maximum {formatMoney(highestPrice)}</span></div><button type="button" onClick={clearFilters}>Clear filters</button></div>}
+        {filtersOpen && <div className="filter-panel" id="collection-filters">{!hideCategoryTabs && <div><strong>Category</strong>{categories.map((item) => <label key={item.value}><input type="radio" name="category" checked={category === item.value} onChange={() => selectCategory(item.value)}/>{item.label}</label>)}</div>}<div><strong>Availability</strong><label><input type="checkbox" checked={inStockOnly} onChange={(event) => { setInStockOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> In stock</label>{market === "US" && <label><input type="checkbox" checked={usOnly} onChange={(event) => { setUsOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> Ships from U.S.{usProductCount > 0 ? ` (${usProductCount})` : ""}</label>}<label><input type="checkbox" disabled={initialNewOnly} checked={newOnly} onChange={(event) => { setNewOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> New arrivals</label><label><input type="checkbox" checked={saleOnly} onChange={(event) => { setSaleOnly(event.target.checked); setVisibleCount(PAGE_SIZE); }}/> On sale</label></div><div><strong>Price</strong><span>Up to {formatMoney(maxPrice)}</span><input aria-label="Maximum price" type="range" min="0" max={highestPrice} step="5" value={maxPrice} onChange={(event) => { setMaxPrice(Number(event.target.value)); setVisibleCount(PAGE_SIZE); }}/><span className="filter-price-limit">Maximum {formatMoney(highestPrice)}</span></div><button type="button" onClick={clearFilters}>Clear filters</button></div>}
 
         {visibleProducts.length ? <div className="product-grid filterable-grid" ref={gridRef}>{visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}</div> : <div className="collection-empty" role="status"><h2>No pieces match these filters.</h2><p>Clear the filters to return to the complete AMB edit.</p><button type="button" className="button dark" onClick={clearFilters}>Clear filters</button></div>}
         <p className="results-count">Showing {visibleProducts.length} of {filtered.length} matching pieces.</p>
@@ -160,7 +167,12 @@ export function CollectionsClient({ products, initialNewOnly = false, initialSor
       <HolidayCollectionBand />
       </section>
 
-      <section className="collection-explore shell" data-reveal><p>SHOP BY MOOD</p><h2>Explore the Collections</h2><div><Link href="/collections/tops-blouses" className="category-one q2"><span>Tops & Blouses<small>Everyday, elevated</small></span></Link><Link href="/collections/dresses" className="category-one q1"><span>Dresses<small>Made for the moment</small></span></Link><Link href="/collections/heels" className="category-one q3"><span>Heels<small>The finishing touch</small></span></Link></div></section>
+      {valentineWindow ? (
+        <ValentineCollectionExplore />
+      ) : (
+        <section className="collection-explore shell" data-reveal><p>SHOP BY MOOD</p><h2>Explore the Collections</h2><div><Link href="/collections/tops-blouses" className="category-one q2"><span>Tops & Blouses<small>Everyday, elevated</small></span></Link><Link href="/collections/dresses" className="category-one q1"><span>Dresses<small>Made for the moment</small></span></Link><Link href="/collections/heels" className="category-one q3"><span>Heels<small>The finishing touch</small></span></Link></div></section>
+      )}
+      {seoFooter}
       <Footer />
     </main>
   );
