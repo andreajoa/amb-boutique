@@ -1,0 +1,133 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "paw-print-drawstring-hoodie-gray",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-gray-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "M": "12000061609130706",
+        "L": "12000061609130707",
+        "S": "12000061609130705",
+        "XXXL": "12000061609130710",
+        "XL": "12000061609130708",
+        "XXL": "12000061609130709"
+      },
+      "landedCostUsdBySize": {
+        "M": 15.88,
+        "L": 15.88,
+        "S": 15.88,
+        "XXXL": 15.88,
+        "XL": 15.88,
+        "XXL": 15.88
+      },
+      "stockBySize": {
+        "M": 100,
+        "L": 100,
+        "S": 100,
+        "XXXL": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-15T15:35:07.828Z"
+    },
+    {
+      "slug": "paw-print-drawstring-hoodie-white",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-white-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "S": "12000061609130699",
+        "XL": "12000061609130702",
+        "XXL": "12000061609130703",
+        "M": "12000061609130700",
+        "L": "12000061609130701",
+        "XXXL": "12000061609130704"
+      },
+      "landedCostUsdBySize": {
+        "S": 15.88,
+        "XL": 15.88,
+        "XXL": 15.88,
+        "M": 15.88,
+        "L": 15.88,
+        "XXXL": 15.88
+      },
+      "stockBySize": {
+        "S": 100,
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-15T15:35:33.356Z"
+    },
+    {
+      "slug": "draped-open-back-evening-dress-black",
+      "sourceProductId": "3256811754513722",
+      "sourceColor": "Black",
+      "supplierId": "cmxai3z1v004c1qkkcgdxdoin",
+      "sourceSkuIdsBySize": {
+        "S": "12000057076625879",
+        "L": "12000057076625881",
+        "M": "12000057076625880",
+        "XS": "12000059049507472",
+        "XL": "12000059049507473"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.78,
+        "L": 38.78,
+        "M": 38.78,
+        "XS": 38.78,
+        "XL": 38.78
+      },
+      "stockBySize": {
+        "S": 999,
+        "L": 999,
+        "M": 999,
+        "XS": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 116.9,
+      "verifiedAtUtc": "2026-12-15T15:36:09.793Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-caramel",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215180"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.38
+      },
+      "stockBySize": {
+        "One Size": 11
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-15T15:36:21.312Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-brown-2",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215179"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.68
+      },
+      "stockBySize": {
+        "One Size": 12
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-15T15:36:25.489Z"
+    }
+  ]
+}
