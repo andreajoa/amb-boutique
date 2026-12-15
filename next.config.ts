@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
   async headers() {
     // Sem isto a Cloudflare pergunta à VM a cada foto (~1 s cada). Agora serve da borda.
     return [{
-      source: "/:dir(products|editorial|holiday|images)/:path*",
+      source: "/:dir(products|editorial|holiday|valentine|images)/:path*",
       headers: [{ key: "Cache-Control", value: "public, max-age=86400, s-maxage=86400, stale-while-revalidate=31536000" }],
     }];
   },

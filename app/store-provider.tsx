@@ -14,6 +14,7 @@ import { rankRecommendations } from "./recommendations";
 import { approvedOfferPercent } from "./offer-ceiling";
 import { localizedPath, marketFromPath } from "./market-path";
 import { currentProductSlug } from "./product-slug-aliases";
+import { useValentineWindow } from "./valentine-window/valentine-context";
 
 type OfferType = "cart-bump" | "post-purchase";
 export type CartLineOffer = { approvedPercent: number; discountedLineUsd: number; excluded: boolean };
@@ -562,6 +563,7 @@ function CartSaveBag() {
 
 function CartDrawer({ catalog }: { catalog: Product[] }) {
   const { cart, cartCount, cartTotal, estimatedTotal, cartOpen, market, promoCode, preferredCategories, formatMoney, discount, effectiveDiscountUsd, lineOffers, hasIneligibleOfferItems, setPromoCode, setOrderNote, addItem, closeCart, removeItem, updateQuantity, checkout, checkoutError } = useStore();
+  const valentineWindow = useValentineWindow();
   const layerRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const catalogBySlug = useMemo(() => new Map(catalog.map((product) => [product.slug, product])), [catalog]);
@@ -618,13 +620,13 @@ function CartDrawer({ catalog }: { catalog: Product[] }) {
         <GiftCardEntry idPrefix="drawer" />
         <label className="order-note">Add a note to your order<textarea rows={2} onChange={(event) => setOrderNote(event.target.value)}/></label>
         <CartArrival />
-        <div className="cart-totals"><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><GiftCardTotals estimatedTotalUsd={estimatedTotal} /><p><span>Shipping</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href="/holiday" onClick={closeCart}>Shop eligible {discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}</div>
+        <div className="cart-totals"><p><span>Subtotal</span><strong>{formatMoney(cartTotal)}</strong></p>{effectiveDiscountUsd > 0 && <p className="discount-line"><span>Best eligible offer</span><strong>−{formatMoney(effectiveDiscountUsd)}</strong></p>}<p><span>Estimated total</span><strong>{formatMoney(estimatedTotal)}</strong></p><GiftCardTotals estimatedTotalUsd={estimatedTotal} /><p><span>Shipping</span><span>Calculated at checkout</span></p>{hasIneligibleOfferItems && <p className="offer-excluded-note"><span>Some items in your bag are excluded from automatic offers. <Link href={valentineWindow ? "/valentine" : "/holiday"} onClick={closeCart}>Shop eligible {valentineWindow ? "Valentine" : discount.blackFriday ? "Black Friday" : "Holiday"} pieces</Link>.</span></p>}</div>
         <CartSaveBag />
         <Link className="view-bag" href="/cart" onClick={closeCart}>View Bag</Link>
         <button className="checkout-button" type="button" onClick={checkout}>Secure Checkout</button>
         {checkoutError && <p className="form-message error" role="alert">{checkoutError}</p>}
         <small>Taxes, duties and delivery are calculated at checkout.</small>
-      </> : <div className="empty-cart"><h2>Your bag is empty</h2><p>Discover something beautiful from the latest AMB edit.</p><Link className="button dark" href="/collections" onClick={closeCart}>Start Shopping</Link></div>}
+      </> : <div className="empty-cart"><h2>Your bag is empty</h2><p>Discover something beautiful from the latest AMB edit.</p><Link className="button dark" href={valentineWindow ? "/valentine" : "/collections"} onClick={closeCart}>Start Shopping</Link></div>}
     </aside>
   </div>;
 }

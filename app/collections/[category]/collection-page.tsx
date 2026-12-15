@@ -1,9 +1,9 @@
 // Coleção compartilhada pela loja dos EUA e pelas lojas por país (/uk/collections/...).
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Footer, Header, ProductCard } from "../../components";
 import { categoryPages, products } from "../../data";
-import { CollectionHero, HolidayCollectionBand } from "../../holiday-window/holiday-collection-hero";
+import { CollectionsClient } from "../collections-client";
+import { toCollectionProducts } from "../collection-products";
 
 // Layout de fim de ano até 01/01/2027: regenera de hora em hora para a troca de layout acontecer sozinha.
 
@@ -11,7 +11,7 @@ import { SITE_URL as siteUrl } from "../../site";
 import type { MarketCode } from "../../commerce";
 import { localizedPath, pageAlternates } from "../../market-path";
 import Link from "next/link";
-import { formatMarketPrice, markets } from "../../commerce";
+import { discountTiers, formatMarketPrice, markets, US_FREE_SHIPPING_THRESHOLD_USD } from "../../commerce";
 import { guides } from "../../guides/data";
 import { deliveryRows } from "../../guides/select";
 import { productPrice } from "../../product-pricing";
@@ -120,6 +120,7 @@ export async function renderCollectionPage({ params }: { params: Promise<{ categ
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumb`,
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}${market === "US" ? "" : localizedPath("/", market)}` },
       { "@type": "ListItem", position: 2, name: "Collections", item: `${siteUrl}${localizedPath("/collections", market)}` },
@@ -127,27 +128,126 @@ export async function renderCollectionPage({ params }: { params: Promise<{ categ
     ],
   };
 
-  return <main>
-    <Header/>
+  const topTier = discountTiers.at(-1)!;
+  const minPriceText = prices.length ? formatMarketPrice(Math.min(...prices), market) : "";
+  const maxPriceText = prices.length ? formatMarketPrice(Math.max(...prices), market) : "";
+  const citableAnswer = `${entry.title} at AMB BOUTIQUE curates ${selected.length} ${selected.length === 1 ? "piece" : "pieces"}${prices.length ? ` priced from ${minPriceText} to ${maxPriceText} ${markets[market].currency}` : ""}. ${entry.description} Eligible pieces qualify for automatic Spend & Save discounts (5% to ${topTier.percent}% off at checkout), tracked delivery to ${country} (${delivery.days}${market === "US" ? `, complimentary from $${US_FREE_SHIPPING_THRESHOLD_USD} USD` : ""}) and 30-day return requests.`;
+
+  const webPageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: `${entry.title} | AMB BOUTIQUE`,
+    description: citableAnswer,
+    inLanguage: markets[market].locale,
+    isPartOf: { "@id": `${siteUrl}/#website` },
+    about: { "@id": `${siteUrl}/#store` },
+    mainEntity: { "@id": `${pageUrl}#collection` },
+    breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+    hasPart: [{ "@id": `${pageUrl}#faq` }],
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", ".answer", ".key-facts"],
+    },
+  };
+
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}/>
-    <CollectionHero eyebrow="THE AMB EDIT" title={entry.title} subtitle={entry.description} />
-    <section className="collection-shell shell">
-      <div className="collection-toolbar"><p><strong>{selected.length}</strong> {selected.length === 1 ? "piece" : "pieces"}</p></div>
-      <div className="product-grid">{selected.map((product) => <ProductCard product={product} key={product.slug}/>)}</div><HolidayCollectionBand />
-    </section>
+    <CollectionsClient
+      products={toCollectionProducts(selected)}
+      title={entry.title}
+      subtitle={entry.description}
+      hideCategoryTabs
+      seoFooter={
+        <CategorySeoSection
+          title={entry.title}
+          lowerTitle={lowerTitle}
+          count={selected.length}
+          hasPrices={prices.length > 0}
+          currency={markets[market].currency}
+          minPriceText={minPriceText}
+          maxPriceText={maxPriceText}
+          topPercent={topTier.percent}
+          topThreshold={topTier.threshold}
+          country={country}
+          deliveryDays={delivery.days}
+          deliveryFrom={delivery.from}
+          deliveryHref={delivery.href}
+          citableAnswer={citableAnswer}
+          faqs={faqs}
+          guidesList={collectionGuides.map((g) => ({
+            slug: g.slug,
+            eyebrow: g.eyebrow,
+            title: g.title,
+            href: localizedPath(`/guides/${g.slug}`, market),
+          }))}
+        />
+      }
+    />
+  </>;
+}
+
+function CategorySeoSection({
+  title,
+  lowerTitle,
+  count,
+  hasPrices,
+  currency,
+  minPriceText,
+  maxPriceText,
+  topPercent,
+  topThreshold,
+  country,
+  deliveryDays,
+  deliveryFrom,
+  deliveryHref,
+  citableAnswer,
+  faqs,
+  guidesList,
+}: {
+  title: string;
+  lowerTitle: string;
+  count: number;
+  hasPrices: boolean;
+  currency: string;
+  minPriceText: string;
+  maxPriceText: string;
+  topPercent: number;
+  topThreshold: number;
+  country: string;
+  deliveryDays: string;
+  deliveryFrom: string;
+  deliveryHref: string;
+  citableAnswer: string;
+  faqs: Array<{ q: string; a: string }>;
+  guidesList: Array<{ slug: string; eyebrow: string; title: string; href: string }>;
+}) {
+  return (
     <section className="product-answers shell" aria-labelledby="collection-answers-title">
-      <div className="product-answers-faq">
-        <h2 id="collection-answers-title">{entry.title}: questions</h2>
-        {faqs.map((faq) => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
-        <p className="product-answers-links"><Link href="/size-guide">Size guide</Link> · <Link href={delivery.href}>Delivery to {country}</Link> · <Link href="/returns">Returns</Link></p>
+      <div className="product-answers-spec">
+        <p className="eyebrow">AT A GLANCE · {title.toUpperCase()}</p>
+        <p className="answer product-answer-summary">{citableAnswer}</p>
+        <dl className="key-facts product-key-facts">
+          <div><dt>Pieces in Edit</dt><dd>{count} curated {lowerTitle}</dd></div>
+          {hasPrices && <div><dt>Price Range ({currency})</dt><dd>{minPriceText} – {maxPriceText} {currency}</dd></div>}
+          <div><dt>Spend &amp; Save</dt><dd>Automatic 5% off $100+ up to {topPercent}% off ${topThreshold}+ USD equivalent</dd></div>
+          <div><dt>Delivery ({country})</dt><dd>{deliveryDays} · {deliveryFrom}</dd></div>
+          <div><dt>Sizing &amp; Returns</dt><dd><Link href="/fit-finder">20-Second Fit Studio</Link> · <Link href="/returns">30-day returns</Link></dd></div>
+        </dl>
       </div>
-      {collectionGuides.length > 0 && <nav className="product-answers-guides" aria-label={`Style guides for ${lowerTitle}`}>
+      <div className="product-answers-faq">
+        <h2 id="collection-answers-title">{title}: questions</h2>
+        {faqs.map((faq) => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
+        <p className="product-answers-links"><Link href="/size-guide">Size guide</Link> · <Link href={deliveryHref}>Delivery to {country}</Link> · <Link href="/returns">Returns</Link></p>
+      </div>
+      {guidesList.length > 0 && <nav className="product-answers-guides" aria-label={`Style guides for ${lowerTitle}`}>
         <h2>Style guides</h2>
-        <ul>{collectionGuides.map((guide) => <li key={guide.slug}><Link href={localizedPath(`/guides/${guide.slug}`, market)}><span>{guide.eyebrow}</span><strong>{guide.title}</strong></Link></li>)}</ul>
+        <ul>{guidesList.map((guide) => <li key={guide.slug}><Link href={guide.href}><span>{guide.eyebrow}</span><strong>{guide.title}</strong></Link></li>)}</ul>
       </nav>}
     </section>
-    <Footer/>
-  </main>;
+  );
 }

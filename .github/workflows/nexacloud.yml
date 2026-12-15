@@ -5,6 +5,14 @@ on:
   pull_request:
   repository_dispatch:
     types: [nexacloud-redeploy]
+  # Viradas sazonais automáticas à meia-noite de Nova York (05:02 UTC):
+  # - 02/01: saída do layout de Fim de Ano -> entrada automática do layout Valentine's Day (EUA)
+  # - 20/01: corte de envio padrão dos EUA (19/01 23:59 NY) -> aviso automático de E-Gift Card imediato
+  # - 15/02: saída do Valentine's Day (14/02 23:59 NY) -> retorno automático ao layout padrão da AMB Boutique
+  schedule:
+    - cron: "2 5 2 1 *"
+    - cron: "2 5 20 1 *"
+    - cron: "2 5 15 2 *"
 permissions:
   id-token: write
   contents: read

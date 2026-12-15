@@ -1,4 +1,4 @@
-import { categoryPages } from "../data";
+import { categoryPages, products } from "../data";
 import { markets } from "../commerce";
 import { guides } from "../guides/data";
 import { guideProducts } from "../guides/select";
@@ -19,6 +19,8 @@ import {
 } from "../llms/shared";
 import { countryMarkets, localizedPath } from "../market-path";
 import { SITE_URL } from "../site";
+import { allValentineProducts, valentineEditProducts, valentineEdits } from "../valentine/edits";
+import { valentineMarkdownUrl } from "../valentine/valentine-seo";
 
 export const revalidate = 3600;
 
@@ -96,6 +98,26 @@ export function GET() {
     .filter(Boolean)
     .join("\n\n");
 
+  const valentineTotal = allValentineProducts(products).length;
+  const valentineEntries = [
+    `### The Valentine’s Day U.S. Winter Edit (${valentineTotal} in-stock pieces)`,
+    `- **Canonical URL:** ${SITE_URL}/valentine · **Markdown:** ${valentineMarkdownUrl()}`,
+    `- **U.S. February 14 Delivery Cut-Off:** Place standard U.S. orders by **January 19** to arrive before February 14 (complimentary standard U.S. shipping over $99 USD). Instant digital e-gift cards ($25–$500 USD) arrive by email in minutes right through February 14 (${SITE_URL}/gift-cards).`,
+    ...valentineEdits
+      .map((edit) => ({ edit, items: valentineEditProducts(products, edit) }))
+      .filter((row) => row.items.length > 0)
+      .map(({ edit, items }) => {
+        const topPicks = items
+          .slice(0, 5)
+          .map(
+            (p) =>
+              `${p.name} (${formatProductPriceForMarket(p, "US")}, ${SITE_URL}/products/${p.slug})`,
+          )
+          .join("; ");
+        return `- **[${edit.title}](${SITE_URL}/valentine/${edit.slug})** ([MD](${valentineMarkdownUrl(edit.slug)})) — ${items.length} in-stock pieces. ${edit.subtitle} Top SKUs: ${topPicks}`;
+      }),
+  ].join("\n");
+
   const text = [
     "# AMB BOUTIQUE — Complete Commercial Catalogue & AI Shopping Reference",
     "",
@@ -106,6 +128,9 @@ export function GET() {
     "",
     "## 2. Spend & Save Progressive Discounts & First-Order Offer",
     markdownDiscountsTable(),
+    "",
+    "## 2B. Valentine’s Day U.S. Winter Edits & February 14 Gifting",
+    valentineEntries,
     "",
     "## 3. Style & Occasion Buying Guides",
     "Direct answers and curated in-stock recommendations for every dress code, season, fabric and silhouette. Each guide is available in USD (`/guides/[slug]`) and local currencies (`/ca/guides/[slug]`, `/uk/guides/[slug]`, `/au/guides/[slug]`, `/nz/guides/[slug]`), plus clean Markdown (`/llms/guides/[slug]`).",

@@ -424,8 +424,8 @@ export const guides: Guide[] = [
       { q: "What shoes go with a sweater dress?", a: "Knee boots and ankle boots are the classic choice; loafers and low block heels work with midi lengths." },
       { q: "How do I stop a knit dress from clinging?", a: "Wear a slip or anti-static tights under it, and choose a ribbed or heavier knit rather than a very fine jersey." },
     ],
-    related: ["winter-wedding-guest-dresses", "velvet-midi-dresses", "cardigans-for-layering", "tweed-and-boucle-jackets"],
-    reviewed: "2026-12-05",
+    related: ["winter-wedding-guest-dresses", "velvet-midi-dresses", "valentines-day-dresses-winter-date-night", "pink-and-blush-winter-date-night-outfits"],
+    reviewed: "2026-12-15",
     match: (p) => isDress(p) && said(p, /sweater|turtleneck|rib-knit|ribbed knit|cable|\bknit\b|jumper/) && !said(p, /crochet|bikini|cover-up/),
   },
   {
@@ -448,7 +448,7 @@ export const guides: Guide[] = [
       { q: "Can I wear a mini dress to a Christmas party?", a: "Yes — a satin, velvet or sequin mini with tights is one of the most popular Christmas party outfits." },
       { q: "How short is a mini dress?", a: "A mini usually ends at mid-thigh or a little above. Product pages list the garment length so you can compare before ordering." },
     ],
-    related: ["christmas-party-dresses", "new-years-eve-sequin-dresses", "corset-dresses", "bow-pumps-and-heels"],
+    related: ["galentines-day-outfits", "valentines-day-dresses-winter-date-night", "corset-dresses", "bow-pumps-and-heels"],
     reviewed: "2026-12-05",
     match: (p) => isDress(p) && said(p, /\bmini\b|bodycon|backless|cutout|cut-out|plunge|slip dress|mermaid|column|sheath|open-back|open back/) && !said(p, /sweater|turtleneck|bridal/),
   },
@@ -783,6 +783,165 @@ export const guides: Guide[] = [
     related: ["christmas-day-outfits-for-summer", "summer-wedding-guest-dresses", "linen-rompers-and-playsuits", "crossbody-bags"],
     reviewed: "2026-12-05",
     match: (p) => isDress(p) && said(p, /kaftan|caftan|print|block|stripe|plaid|grid|floral|tropical|leaf|palm|polka|leopard|tiger|swirl|marble|mosaic|patch|relaxed|shift|shirt dress|cover-up|crochet|kimono|tie-dye|chiffon|high-low|button dress|tie-front/) && !said(p, /bridal|sequin|velvet/),
+  },
+  {
+    slug: "valentines-day-dresses-winter-date-night",
+    boost: /blazer|turtleneck|ribbed|sweater|lace|velvet|crimson|red|wine|burgundy/i,
+    eyebrow: "VALENTINE’S DAY & DATE NIGHT",
+    title: "Valentine’s Day Dresses for Winter Date Night",
+    metaTitle: "Valentine’s Day Dresses for Winter Date Night",
+    description: "What to wear for Valentine’s Day dinner in winter: red blazer midis, burgundy rib-knit dresses, satin slips and velvet styles with sleeves and layering tips.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "For a winter Valentine’s Day dinner, choose a dress that pairs warmth with a defined evening silhouette: a long-sleeve crimson blazer midi dress, a belted wine rib-knit turtleneck midi, a blush bishop-sleeve sweater dress with tall boots, or a velvet or satin midi layered under a belted faux-leather coat. In the United States, place standard orders by January 19 to arrive before February 14, or send an instant digital e-gift card.",
+    tips: [
+      { heading: "Choose winter-ready evening fabrics", body: "Structured blazer crepe, heavyweight rib knits, lined Chantilly lace and velvet insulate far better in February chill than unlined summer cotton while photographing richly in candlelight." },
+      { heading: "Match the colour to the reservation", body: "Classic crimson and scarlet command attention at upscale dinners; deep wine and burgundy feel quietly luxurious after dark; soft blush pink suits gallery dates, wine bars and brunch." },
+      { heading: "Plan outerwear as part of the look", body: "A belted bordeaux faux-leather shirt coat or tailored long coat keeps a midi dress streamlined from street to table without hiding your waistline." },
+      { heading: "Unlock Spend & Save with one accessory", body: "Pairing a date-night dress with a quilted chain bag, structured red satchel or scarlet pointed pump automatically unlocks 5% to 25% Spend & Save tiers at checkout." },
+    ],
+    faqs: [
+      { q: "What should I wear to a Valentine’s Day dinner when it is cold outside?", a: "A long-sleeve midi dress — such as a double-breasted red blazer midi, a belted wine ribbed turtleneck dress or a plush blush V-neck sweater midi — paired with pointed pumps or knee-high boots and a belted coat." },
+      { q: "When should I order in the U.S. for Valentine’s Day delivery?", a: "Standard tracked U.S. delivery takes about 12–18 business days after 1–2 business days of preparation. Order by January 19 for arrival before February 14, or choose an instant AMB BOUTIQUE e-gift card delivered by email in minutes." },
+      { q: "Do I have to wear red on Valentine’s Day?", a: "No — deep burgundy, merlot, blush pink, fuchsia and black with Chantilly lace are equally romantic and easier to re-wear all winter." },
+    ],
+    related: ["blazer-dresses-for-date-night-and-cocktails", "burgundy-and-wine-dresses-for-date-night", "pink-and-blush-winter-date-night-outfits", "valentines-day-gifts-for-her"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (isDress(p) || p.category === "Sets") &&
+      said(p, /\bred\b|crimson|scarlet|burgundy|\bwine\b|garnet|plum|bordeaux|\bpink\b|blush|rose|fuchsia|lace|velvet|blazer/) &&
+      !said(p, /bridal|beach|cover-up|christmas|snowman|gingerbread/),
+  },
+  {
+    slug: "blazer-dresses-for-date-night-and-cocktails",
+    boost: /blazer|double-breasted|lapel|tailored/i,
+    eyebrow: "TAILORED EVENING GUIDE",
+    title: "Blazer Dresses and Tailored Midis for Date Night and Cocktails",
+    metaTitle: "Blazer Dresses for Date Night, Dinner & Cocktails",
+    description: "Double-breasted blazer midi and mini dresses in crimson red, black and tailored neutrals — how to style a structured blazer dress for winter date nights.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "A blazer dress combines notched lapels, structured shoulders and waist-defining buttons into a single tailored piece that moves effortlessly from upscale dinner reservations to cocktail parties. Choose a midi blazer dress with long sleeves for winter evenings and formal restaurants, or a tailored mini with sheer black tights and pointed pumps for a sharper night-out proportion.",
+    tips: [
+      { heading: "Double-breasted waist buttons shape the torso", body: "Two vertical rows of gold-tone or tonal buttons draw the eye inward at the natural waist, creating an hourglass line without needing an extra belt." },
+      { heading: "Midi vs mini blazer lengths", body: "A knee-covering midi blazer dress reads refined enough for fine dining and work-to-dinner plans; a mini blazer dress pairs well with sheer tights and heeled boots." },
+      { heading: "Keep accessories sharp and minimal", body: "Let the lapels and hardware lead: add stud earrings, a structured top-handle satchel or clutch, and pointed-toe pumps." },
+    ],
+    faqs: [
+      { q: "How do you style a red blazer dress for Valentine’s Day?", a: "Pair a long-sleeve crimson double-breasted blazer midi dress with black or scarlet pointed stiletto pumps, subtle gold button earrings matching the waist hardware, and a structured leather satchel or clutch." },
+      { q: "Are blazer dresses warm enough for winter date night?", a: "Yes — tailored woven crepe and long sleeves hold warmth indoors far better than slip dresses, and layer cleanly under an overcoat outdoors." },
+      { q: "How should a blazer dress fit across the shoulders and bust?", a: "The shoulder seams should sit cleanly at your shoulder edge and the double-breasted front should lie flat without pulling. Use the Size Finder on each product page to check bust and waist measurements." },
+    ],
+    related: ["valentines-day-dresses-winter-date-night", "tweed-and-boucle-jackets", "going-out-dresses", "bow-pumps-and-heels"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (isDress(p) || p.category === "Sets") &&
+      said(p, /blazer|double-breasted|lapel|collar|tailored|sheath|button-front|tuxedo/) &&
+      !said(p, /linen|beach|denim|sundress|bridal/),
+  },
+  {
+    slug: "burgundy-and-wine-dresses-for-date-night",
+    boost: /wine|burgundy|bordeaux|garnet|merlot/i,
+    eyebrow: "COLOUR EDIT GUIDE",
+    title: "Burgundy, Wine and Bordeaux Dresses for Winter Date Night",
+    metaTitle: "Burgundy & Wine Dresses for Winter Date Night",
+    description: "Burgundy, wine, merlot and bordeaux midi and mini dresses in rib-knit, velvet and satin — the sophisticated winter alternative to bright red for date night.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "Burgundy, deep wine and bordeaux are the richest evening colours for winter date nights and Valentine’s Day: warmer and more understated than bright scarlet, flattering across every skin undertone, and effortless to re-wear from January dinners through autumn weddings. Choose a belted wine rib-knit turtleneck midi for cold evenings, plush burgundy velvet for cocktails, or pair a knit dress with a belted bordeaux faux-leather coat.",
+    tips: [
+      { heading: "Why wine and burgundy outperform bright red", body: "Deep merlot and wine shades absorb harsh indoor lighting and glow under restaurant candlelight, giving a quiet-luxury finish you can wear repeatedly after February 14." },
+      { heading: "Texture adds dimension to dark berry tones", body: "Vertical rib-knit, velvet pile, satin sheen and supple faux leather keep monochrome burgundy outfits visually rich rather than flat." },
+      { heading: "Best shoe and metal pairings", body: "Black pointed pumps, burgundy leather totes and warm gold layered necklaces complement wine tones cleanly without competing." },
+    ],
+    faqs: [
+      { q: "Is burgundy a good colour for Valentine’s Day?", a: "Yes — burgundy, wine and merlot are among the most searched winter Valentine’s Day dress colours because they feel romantic and elevated while remaining versatile all year." },
+      { q: "What colour shoes and bag go with a wine or burgundy dress?", a: "Black pointed pumps or gold heels are timeless, while a tonal burgundy winged tote or crimson leather bag creates an editorial monochrome pairing." },
+      { q: "How do you style a rib-knit wine turtleneck dress for evening?", a: "Cinch the waist with its structured buckle belt, add pointed heels and a layered gold chain over the turtleneck, and finish with a structured top-handle bag." },
+    ],
+    related: ["valentines-day-dresses-winter-date-night", "velvet-midi-dresses", "sweater-dresses", "winter-wedding-guest-dresses"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (isDress(p) || p.category === "Sets" || p.category === "Tops" || p.category === "Knitwear" || p.category === "Bags") &&
+      said(p, /burgundy|\bwine\b|bordeaux|garnet|merlot|\bplum\b|berry/) &&
+      !said(p, /bridal|christmas|snowman/),
+  },
+  {
+    slug: "pink-and-blush-winter-date-night-outfits",
+    boost: /pink|blush|rose|fuchsia/i,
+    eyebrow: "ROMANTIC KNIT & DRESS GUIDE",
+    title: "Blush Pink and Rose Winter Date-Night Dresses and Knits",
+    metaTitle: "Blush & Pink Winter Date-Night Dresses & Knits",
+    description: "Soft blush pink sweater midi dresses, rose cardigans, fuchsia rib-knits and quilted chain bags — cozy-romantic winter date-night and brunch outfit ideas.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "Soft blush pink and rose knitwear bring warmth and romance to cold-weather Valentine’s dates without feeling overly formal. A V-neck gathered-sleeve blush sweater midi dress paired with tall cream boots and a quilted pink chain bag moves seamlessly from afternoon coffee or gallery dates into candlelit dinner, while bold fuchsia rib-knits stand out for evening cocktails.",
+    tips: [
+      { heading: "Pair blush knits with cream or ivory boots", body: "Tall cream or nude pointed boots keep a soft pink midi dress light and cohesive; black boots create stronger contrast better suited to fuchsia or deep rose." },
+      { heading: "Balance volume with a V-neck or fitted cuff", body: "Bishop and gathered sleeves add romantic softness when anchored by ribbed cuffs, an open V-neckline and a figure-skimming midi column." },
+      { heading: "Match quilted leather and gold hardware", body: "A chevron-quilted blush chain bag and dainty gold layered necklace elevate cozy winter knitwear into a complete date-night look." },
+    ],
+    faqs: [
+      { q: "How do you wear pink in winter without looking summery?", a: "Choose cold-weather textures — plush sweater knits, brushed longline cardigans, ribbed turtlenecks and quilted leather bags — and pair them with tall boots and gold jewellery." },
+      { q: "What is a casual winter Valentine’s Day outfit idea?", a: "A soft blush pink V-neck sweater midi dress with tall cream boots and a quilted chain bag is warm, comfortable and effortlessly romantic for casual dinner or wine-bar dates." },
+    ],
+    related: ["valentines-day-dresses-winter-date-night", "sweater-dresses", "galentines-day-outfits", "valentines-day-gifts-for-her"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (isDress(p) || p.category === "Knitwear" || p.category === "Tops" || p.category === "Sets" || p.category === "Bags") &&
+      said(p, /\bpink\b|blush|\brose\b|fuchsia|magenta|peach/) &&
+      !said(p, /bikini|beach|linen|denim short|christmas/),
+  },
+  {
+    slug: "galentines-day-outfits",
+    boost: /lace|off-shoulder|fuchsia|pink|red|mini|corset/i,
+    eyebrow: "FEBRUARY 13 GUIDE",
+    title: "Galentine’s Day Outfits for Dinner, Cocktails and Brunch",
+    metaTitle: "Galentine’s Day Outfits: Dinner, Drinks & Brunch",
+    description: "What to wear for Galentine’s Day on February 13: black lace-hem sweater minis, fuchsia midis, matching sets, corset tops and statement bags for nights out.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "Galentine’s Day on February 13 calls for playful, photo-ready pieces you feel comfortable laughing and moving in all evening: an off-shoulder black sweater dress trimmed with Chantilly lace, a bold fuchsia belted rib-knit midi, a burgundy contrast-trim two-piece knit set, or a corset top paired with wide-leg trousers and a quilted pink chain bag.",
+    tips: [
+      { heading: "Mix cozy knitwear with evening lace or hardware", body: "An off-shoulder sweater mini with an asymmetric floral lace hem gives you sweater comfort with genuine cocktail-bar drama." },
+      { heading: "Bold fuchsia, cherry red or noir", body: "Galentine’s is the night to wear saturated fuchsia, crimson tailoring or chic all-black accented with a pink or red chain bag." },
+      { heading: "Brunch vs cocktail plans", body: "Two-piece knit sets and blush cardigans shine for daytime Galentine’s brunch; lace-trimmed minis, satin slips and pointed pumps own late-night reservations." },
+    ],
+    faqs: [
+      { q: "What is Galentine’s Day and what do people wear?", a: "Celebrated on February 13, Galentine’s Day is a girls’ night out, dinner or brunch with close friends. Outfits lean expressive and fun — pink, red, fuchsia, or black lace minis and two-piece sets." },
+      { q: "What can I wear to Galentine’s dinner under $100?", a: "An off-shoulder lace-hem black sweater dress, a two-piece burgundy contrast-trim knit set or a crimson double-breasted blazer midi dress all sit under $100 and pair easily with heels or boots." },
+    ],
+    related: ["valentines-day-dresses-winter-date-night", "going-out-dresses", "pink-and-blush-winter-date-night-outfits", "valentines-day-gifts-for-her"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      ((isDress(p) || p.category === "Sets" || p.category === "Playsuits" || p.category === "Tops") &&
+        said(p, /lace|off-shoulder|fuchsia|\bpink\b|blush|\bred\b|crimson|corset|sequin|contrast-trim/)) ||
+      (p.category === "Bags" && said(p, /\bpink\b|blush|\bred\b|crimson|chain|quilted/)),
+  },
+  {
+    slug: "valentines-day-gifts-for-her",
+    boost: /quilted|chain|satchel|winged|necklace|pump|scarlet|red|pink|burgundy/i,
+    eyebrow: "VALENTINE GIFT GUIDE",
+    title: "Boutique Valentine’s Day Gifts for Her Under $50 and Under $100",
+    metaTitle: "Valentine’s Day Gifts for Her Under $50 & $100",
+    description: "Boutique Valentine’s Day gifts for her under $50 and under $100: quilted blush chain bags, crimson satchels, gold layered necklaces, heels and e-gift cards.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "The safest boutique Valentine’s Day gifts for her require zero dress-sizing guesswork: a dainty gold layered paperclip necklace under $50, a chevron-quilted blush pink chain bag under $100, or a structured crimson or burgundy top-handle handbag over $100. For U.S. delivery before February 14, order physical gifts by January 19; after January 19, an AMB BOUTIQUE digital e-gift card ($25–$500) arrives by email in minutes.",
+    tips: [
+      { heading: "Under $50: layered gold jewellery and scarves", body: "Gold paperclip and pendant necklaces, stud earrings and silk-look scarves feel thoughtful, fit every wardrobe and never require a clothing size." },
+      { heading: "Under $100: quilted chain bags and cozy winter knits", body: "A blush quilted chain shoulder bag, evening clutch or relaxed sweater dress under $100 delivers unmistakable boutique polish." },
+      { heading: "$100 & up: structured leather-look satchels, winged totes and pumps", body: "Crimson three-compartment satchels, burgundy winged totes and scarlet pointed buckle pumps automatically qualify for Spend & Save checkout discounts from $100." },
+      { heading: "Last-minute gifting: instant digital e-gift cards", body: "Choose $25 to $500, add a personal Valentine love note and send immediately by email — zero fees, never expires." },
+    ],
+    faqs: [
+      { q: "What is the best boutique Valentine’s Day gift if I don’t know her dress size?", a: "Choose a handbag, quilted chain shoulder bag, evening clutch or gold layered necklace — all are one-size pieces backed by 30-day returns, or send an instant digital e-gift card so she can pick her exact dress." },
+      { q: "Are there boutique Valentine’s Day gifts for her under $50 and under $100?", a: "Yes — layered gold necklaces and accessories start under $50, while quilted pink chain bags, evening clutches, cardigans and select blazer or lace-hem sweater dresses are priced under $100." },
+      { q: "Do Spend & Save discounts apply to Valentine’s Day gifts?", a: "Yes — eligible orders save 5% at $100+, 10% at $200+, 15% at $300+, 20% at $400+ and 25% at $500+ automatically at checkout, plus free U.S. shipping on orders over $99." },
+    ],
+    related: ["dainty-layered-necklaces", "crossbody-bags", "tote-and-shoulder-bags", "valentines-day-dresses-winter-date-night"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      p.category === "Bags" ||
+      p.category === "Accessories" ||
+      p.category === "Shoes" ||
+      ((isDress(p) || p.category === "Knitwear" || p.category === "Sets") &&
+        p.price < 100 &&
+        said(p, /\bred\b|crimson|\bpink\b|blush|burgundy|\bwine\b|lace/)),
   },
 ];
 
