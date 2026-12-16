@@ -21,6 +21,7 @@ import {
   productSilhouetteAndMaterialSummary,
 } from "../../llms/shared";
 import { localizedPath, pageAlternates } from "../../market-path";
+import { shipToSlug } from "../../ship-to/data";
 import { SeasonalProductDetail } from "../../valentine-window/seasonal-product-detail";
 import { CatalogSeed } from "../../store-provider";
 import { getProductPageSeed } from "../../store-catalog";
@@ -258,7 +259,7 @@ export async function renderProductPage({ params, searchParams }: ProductPagePro
         <div className="product-answers-faq">
           <h2 id="product-answers-title">Questions about the {product.name}</h2>
           {faqs.map((faq) => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
-          <p className="product-answers-links"><Link href="/size-guide">Size guide</Link> · <Link href="/shipping">Shipping</Link> · <Link href="/returns">Returns</Link></p>
+          <p className="product-answers-links"><Link href="/size-guide">Size guide</Link> · <Link href={`/ship-to/${shipToSlug[market]}`}>Shipping to {marketCountry}</Link> · <Link href="/returns">Returns</Link></p>
         </div>
         <nav className="product-answers-guides" aria-label="Style guides for this piece">
           <h2>Style it</h2>

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Footer, Header, type ProductCardProduct } from "../components";
 import { products, type Product } from "../data";
-import { discountTiers, FIRST_ORDER_CODE, FIRST_ORDER_DISCOUNT_PERCENT, US_FREE_SHIPPING_THRESHOLD_USD } from "../commerce";
+import { discountTiers, FIRST_ORDER_CODE, FIRST_ORDER_DISCOUNT_PERCENT, US_FREE_SHIPPING_THRESHOLD_USD, type MarketCode } from "../commerce";
 import { NewsletterForm } from "../newsletter-form";
 import { NEW_YEAR_ORDER_CUTOFF_END } from "../holiday/window";
 import { holidayEditProducts, holidayEdits } from "../holiday/edits";
@@ -45,7 +45,7 @@ function Bulbs({ flip = false }: { flip?: boolean }) {
 }
 
 /** Home de fim de ano (até 01/01/2027). A home atual continua intacta em app/page.tsx e volta em 02/01. */
-export function HolidayHome() {
+export function HolidayHome({ market = "US" }: { market?: MarketCode } = {}) {
   const p = Object.fromEntries(Object.entries(S).map(([key, slug]) => [key, bySlug(slug)])) as Record<keyof typeof S, Product | undefined>;
   const top = discountTiers.at(-1)!;
 
@@ -229,7 +229,7 @@ export function HolidayHome() {
         <div className="hw-news-form"><NewsletterForm /></div>
       </div>
     </section>
-    <HomeSeoGeoBlock mode="current" />
+    <HomeSeoGeoBlock mode="current" market={market} />
     <Footer />
   </main>;
 }

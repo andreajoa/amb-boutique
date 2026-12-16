@@ -31,16 +31,35 @@ export async function guideMetadata({ params }: { params: Promise<{ slug: string
   if (!guide) return {};
   const { items } = guideProducts(guide, 1);
   const image = items[0]?.images?.[0] || "/images/hero-01.webp";
+  const currency = markets[market].currency;
+  const country = markets[market].country;
+  const localizedDesc =
+    market === "US"
+      ? guide.description
+      : `${guide.description} Compare in-stock pieces in ${currency} with tracked delivery to ${market === "UK" ? "the UK" : country}.`;
+  const baseAlternates = pageAlternates(`/guides/${guide.slug}`, market);
   return {
-    title: guide.metaTitle,
-    description: guide.description,
+    title: market === "US" ? guide.metaTitle : `${guide.metaTitle} (${currency})`,
+    description: localizedDesc,
     alternates: {
-      ...pageAlternates(`/guides/${guide.slug}`, market),
+      ...baseAlternates,
       types: { "text/markdown": guideMarkdownUrl(guide.slug) },
     },
     robots: { index: true, follow: true },
-    openGraph: { type: "article", title: `${guide.metaTitle} | AMB BOUTIQUE`, description: guide.description, url: localizedPath(`/guides/${guide.slug}`, market), images: [{ url: image, alt: guide.title }] },
-    twitter: { card: "summary_large_image", title: `${guide.metaTitle} | AMB BOUTIQUE`, description: guide.description, images: [image] },
+    openGraph: {
+      type: "article",
+      title: `${guide.metaTitle}${market === "US" ? "" : ` (${currency})`} | AMB BOUTIQUE`,
+      description: localizedDesc,
+      url: baseAlternates.canonical,
+      locale: markets[market].locale.replace("-", "_"),
+      images: [{ url: image, alt: guide.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${guide.metaTitle}${market === "US" ? "" : ` (${currency})`} | AMB BOUTIQUE`,
+      description: localizedDesc,
+      images: [image],
+    },
   };
 }
 
@@ -71,7 +90,7 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
       hasPart: [{ "@id": `${pageUrl}#products` }, { "@id": `${pageUrl}#faq` }],
       speakable: {
         "@type": "SpeakableSpecification",
-        cssSelector: ["h1", ".answer"],
+        cssSelector: ["h1", ".answer", ".key-facts"],
       },
     },
     {
@@ -118,7 +137,7 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
     <Header/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }) }}/>
     <article className="guide-page shell">
-      <nav className="guide-crumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/guides">Style Guides</Link><span aria-hidden="true">/</span><span>{guide.title}</span></nav>
+      <nav className="guide-crumbs" aria-label="Breadcrumb"><Link href={localizedPath("/", market)}>Home</Link><span aria-hidden="true">/</span><Link href={localizedPath("/guides", market)}>Style Guides</Link><span aria-hidden="true">/</span><span>{guide.title}</span></nav>
       <header className="guide-head">
         <p className="eyebrow">{guide.eyebrow}</p>
         <h1>{guide.title}</h1>
@@ -127,6 +146,12 @@ export async function renderGuidePage({ params }: { params: Promise<{ slug: stri
       <section className="guide-answer" aria-labelledby="guide-answer-title">
         <h2 id="guide-answer-title">The short answer</h2>
         <p className="answer">{guide.answer}</p>
+        <ul className="guide-facts key-facts">
+          <li><strong>In-Stock Edit</strong>{total} verified {total === 1 ? "piece" : "pieces"} compared in {markets[market].currency}</li>
+          <li><strong>Storefront</strong>{markets[market].country} ({markets[market].currency}) · 30-day returns</li>
+          <li><strong>Spend &amp; Save</strong>Automatic 5% to 25% off eligible orders at checkout</li>
+          <li><strong>Fit &amp; Markdown</strong>20-second Fit Studio · <a href={guideMarkdownUrl(guide.slug)}>Markdown sheet</a></li>
+        </ul>
       </section>
       <section className="guide-tips" aria-labelledby="guide-tips-title">
         <h2 id="guide-tips-title">How to choose</h2>

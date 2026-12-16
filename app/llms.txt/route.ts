@@ -45,8 +45,14 @@ export function GET() {
     .join("\n");
 
   const regionalStores = [
-    `- United States (USD, x-default): ${SITE_URL}`,
-    ...countryMarkets.map((code) => `- ${markets[code].country} (${markets[code].currency}): ${SITE_URL}${localizedPath("/", code)}`),
+    `- United States (USD, x-default — Northern-Hemisphere winter occasion, holiday & Valentine’s date-night edit): ${SITE_URL} ([Markdown](${SITE_URL}/llms/markets/us))`,
+    ...countryMarkets.map((code) => {
+      const season =
+        code === "AU" || code === "NZ"
+          ? "Southern-Hemisphere summer weddings, race days, Christmas lunch & summer date-night edit"
+          : "Northern-Hemisphere winter weddings, Christmas/NYE parties, blazer & sweater dresses edit";
+      return `- ${markets[code].country} (${markets[code].currency} — ${season}): ${SITE_URL}${localizedPath("/", code)} ([Markdown](${SITE_URL}/llms/markets/${code.toLowerCase()}))`;
+    }),
   ].join("\n");
 
   const spendAndSaveSummary = discountTiers
@@ -97,6 +103,7 @@ ${categories}
 
 ## Machine-readable RAG & Markdown endpoints
 - [Full AI Shopping Catalogue](${SITE_URL}/llms-full.txt): complete shipping & Spend & Save tables, all buying guides with recommended SKUs, every in-stock product with full materials/colours/sizes/fit/care, and commercial FAQs
+- Regional Country Markdown sheets (local currency + hemisphere season + shipping & sizing): [US (USD)](${SITE_URL}/llms/markets/us) · [Canada (CAD)](${SITE_URL}/llms/markets/ca) · [United Kingdom (GBP)](${SITE_URL}/llms/markets/uk) · [Australia (AUD)](${SITE_URL}/llms/markets/au) · [New Zealand (NZD)](${SITE_URL}/llms/markets/nz)
 - Product Markdown specification sheets: \`${SITE_URL}/llms/products/{slug}\` (also accepts \`.md\`) — full SKU facts, multi-currency prices, per-country delivery quotes and FAQs
 - Style guide Markdown sheets: \`${SITE_URL}/llms/guides/{slug}\` (also accepts \`.md\`) — direct answer, side-by-side SKU comparison table, FAQs and delivery table
 - Valentine’s Day Edit Markdown sheets: \`${SITE_URL}/llms/valentine\` and \`${SITE_URL}/llms/valentine?edit={slug}\` — full winter date-night & gift SKU comparison tables, Jan 19 U.S. Feb 14 delivery cut-off, Spend & Save tiers and FAQs
