@@ -26,23 +26,35 @@ export async function collectionMetadata({ params }: { params: Promise<{ categor
   if (!item) return {};
 
   const firstImage = products.find((product) => product.category === item.name && (!item.subcategory || product.subcategory === item.subcategory))?.images?.[0] || "/images/hero-01.webp";
+  const currency = markets[market].currency;
+  const country = markets[market].country;
+  const localizedTitle = market === "US" ? item.metaTitle : `${item.title.replace(/^Women’s /, "")} (${currency})`;
+  const localizedDesc =
+    market === "US"
+      ? item.description
+      : `${item.description} Browse in ${currency} with tracked delivery to ${market === "UK" ? "the UK" : country} and 30-day returns.`;
+  const baseAlternates = pageAlternates(`/collections/${item.slug}`, market);
 
   return {
-    title: item.metaTitle,
-    description: item.description,
-    alternates: pageAlternates(`/collections/${item.slug}`, market),
+    title: localizedTitle,
+    description: localizedDesc,
+    alternates: {
+      ...baseAlternates,
+      types: { "text/markdown": `${siteUrl}/llms/markets/${market.toLowerCase()}` },
+    },
     robots: { index: true, follow: true },
     openGraph: {
       type: "website",
-      title: `${item.metaTitle} | AMB BOUTIQUE`,
-      description: item.description,
-      url: localizedPath(`/collections/${item.slug}`, market),
+      title: `${localizedTitle} | AMB BOUTIQUE`,
+      description: localizedDesc,
+      url: baseAlternates.canonical,
+      locale: markets[market].locale.replace("-", "_"),
       images: [{ url: firstImage, alt: `${item.title} at AMB BOUTIQUE` }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${item.metaTitle} | AMB BOUTIQUE`,
-      description: item.description,
+      title: `${localizedTitle} | AMB BOUTIQUE`,
+      description: localizedDesc,
       images: [firstImage],
     },
   };
@@ -53,7 +65,12 @@ export async function renderCollectionPage({ params }: { params: Promise<{ categ
   const entry = categoryPages.find((item) => item.slug === category);
   if (!entry) notFound();
 
-  const selected = products.filter((product) => product.category === entry.name && (!entry.subcategory || product.subcategory === entry.subcategory));
+  const selected = products.filter(
+    (product) =>
+      product.category === entry.name &&
+      (!entry.subcategory || product.subcategory === entry.subcategory) &&
+      (market === "US" || !product.shipsToUsOnly),
+  );
   const pageUrl = `${siteUrl}${localizedPath(`/collections/${entry.slug}`, market)}`;
 
   const collectionJsonLd = {

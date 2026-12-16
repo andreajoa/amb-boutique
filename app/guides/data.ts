@@ -943,6 +943,132 @@ export const guides: Guide[] = [
         p.price < 100 &&
         said(p, /\bred\b|crimson|\bpink\b|blush|burgundy|\bwine\b|lace/)),
   },
+  {
+    slug: "summer-date-night-and-valentines-dresses",
+    boost: /satin|slip|halter|open-back|backless|red|crimson|blush|pink/i,
+    eyebrow: "SOUTHERN-HEMISPHERE DATE NIGHT",
+    title: "Summer Valentine’s Day and Warm-Weather Date-Night Dresses",
+    metaTitle: "Summer Valentine’s & Date-Night Dresses (AU & NZ)",
+    description: "Summer Valentine’s Day and warm-weather date-night dresses for Australia, New Zealand and coastal evenings: satin slip midis, halter maxis, red minis and open-back styles.",
+    markets: ["AU", "NZ", "US"],
+    answer: "For a summer Valentine’s Day or warm-weather date night in Australia, New Zealand or coastal climates, swap heavy knits for breathable evening fabrics: a bias-cut satin slip midi in crimson, garnet or emerald, an open-back halter maxi dress, a romantic blush floral chiffon midi or a structured corset mini paired with strappy heels and a quilted chain bag.",
+    tips: [
+      { heading: "Satin slips and halter necklines beat February heat", body: "Bias-cut satin and cut-in halter necklines catch harbour and rooftop evening light while staying breathable through humid February dinners in Sydney, Melbourne, Brisbane or Auckland." },
+      { heading: "Romantic colour without heavy layers", body: "Scarlet, cherry red, rose pink, champagne-free berry tones and classic black deliver unmistakable Valentine’s polish without needing sleeves." },
+      { heading: "Day-to-sunset date plans", body: "A tailored linen playsuit or matching two-piece set works effortlessly for coastal afternoon drinks, while a cowl-neck slip midi owns candlelit waterfront reservations." },
+      { heading: "Sizing for Australia and New Zealand", body: "AU and NZ women’s sizes run four numbers above US sizes (US 6 ≈ AU/NZ 10, US 10 ≈ AU/NZ 14). Check each piece’s 20-second Fit Studio before ordering in AUD or NZD." },
+    ],
+    faqs: [
+      { q: "What should I wear for Valentine’s Day dinner in Australia or New Zealand?", a: "Because February 14 falls in peak Southern-Hemisphere summer, choose a fluid satin slip midi, an open-back halter maxi or a lightweight red or blush mini dress paired with slingback or strappy heels and gold layered jewellery." },
+      { q: "Can I pay in AUD or NZD with tracked delivery?", a: "Yes — browse ambboutique.online/au for AUD or ambboutique.online/nz for NZD. Orders ship with end-to-end tracking across every Australian state and both New Zealand islands, backed by 30-day return requests." },
+      { q: "What if I need an instant Valentine’s gift for her?", a: "Quilted chain bags and gold layered necklaces require zero dress-sizing guesswork, and AMB BOUTIQUE digital e-gift cards ($25–$500 USD) arrive by email in minutes." },
+    ],
+    related: ["satin-slip-dresses", "halter-maxi-dresses", "summer-wedding-guest-dresses", "valentines-day-gifts-for-her"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (isDress(p) || p.category === "Sets") &&
+      said(p, /satin|slip|halter|open-back|open back|backless|floral|chiffon|cutout|cut-out|\bred\b|crimson|scarlet|\bpink\b|blush|rose/) &&
+      !said(p, /velvet|sweater|turtleneck|wool|coat|sweatshirt|bridal/),
+  },
+  {
+    slug: "garden-party-winery-and-race-day-dresses",
+    boost: /pleat|floral|halter|ruffle|midi/i,
+    eyebrow: "OUTDOOR OCCASION GUIDE",
+    title: "Garden Party, Winery Wedding and Race-Day Dresses",
+    metaTitle: "Garden Party, Winery Wedding & Race-Day Dresses",
+    description: "What to wear to a garden party, vineyard wedding or the races in Australia, New Zealand, the UK and US: pleated midis, floral maxis, tailored playsuits and block heels.",
+    markets: ["AU", "NZ", "UK", "US"],
+    answer: "Garden parties, vineyard weddings and race days call for polished daytime tailoring or fluid movement: a pleated or floral chiffon midi dress, a structured halter maxi, or a tailored playsuit paired with lawn-friendly block or low slingback heels and a compact top-handle or crossbody bag.",
+    tips: [
+      { heading: "Midi lengths outperform minis at racecourses and vineyards", body: "Most racecourse members’ enclosures and vineyard receptions favour knee-to-midi hemlines and structured bodices that hold their line in outdoor breezes." },
+      { heading: "Choose grass-safe heel heights", body: "Low slingbacks (4–6 cm) and wider heels keep you steady across lawns, gravel paths and cellar-door terraces all afternoon." },
+      { heading: "Prints, pastels and botanicals", body: "Watercolour florals, sage green, sky blue, coral and pleated jewel tones photograph cleanly in natural sunlight without competing with bridal white." },
+    ],
+    faqs: [
+      { q: "What dress code applies to Australian, NZ and UK race days?", a: "Race-day dress codes favour polished daytime occasionwear: a midi dress, structured pleats or a tailored jumpsuit/playsuit with covered shoulders or balanced necklines, a small structured bag and comfortable heels." },
+      { q: "What should a guest wear to a winery or vineyard wedding?", a: "A breathable floral, pleated or satin midi or maxi dress (never white or ivory), low slingback or block heels suitable for grass, and a light wrap for cool evening vineyard air." },
+    ],
+    related: ["summer-wedding-guest-dresses", "pleated-midi-dresses", "linen-rompers-and-playsuits", "slingback-heels-for-weddings"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      ((isDress(p) && said(p, /pleat|floral|midi|maxi|halter|ruffle|tiered|chiffon|satin|draped/)) || p.category === "Playsuits") &&
+      !said(p, /velvet|sweater|turtleneck|sequin|bridal/),
+  },
+  {
+    slug: "uk-occasion-hen-party-and-registry-dresses",
+    boost: /blazer|double-breasted|lace|satin|corset/i,
+    eyebrow: "UK & OCCASIONWEAR GUIDE",
+    title: "Occasion Dresses for Hen Parties, Registry Weddings and Cocktails",
+    metaTitle: "Hen Party, Registry Wedding & Cocktail Dresses",
+    description: "Occasion dresses for UK hen nights, registry office wedding guests and cocktail parties: tailored blazer midis, lace minis, satin slips and two-piece co-ord sets.",
+    markets: ["UK", "CA", "US"],
+    answer: "For a registry office wedding guest, hen night or city cocktail reception, tailored silhouettes lead: a double-breasted blazer midi dress, a bias-cut satin or velvet midi, an off-shoulder Chantilly-lace mini for evening drinks, or a sharp two-piece co-ord set styled with pointed pumps and a quilted chain shoulder bag.",
+    tips: [
+      { heading: "Registry office and city wedding guests", body: "City and town-hall ceremonies lean chic and modern — a tailored blazer midi, pleated midi or draped satin dress in burgundy, emerald, navy or blush feels effortless without looking overworked." },
+      { heading: "Hen party and girls’ night out", body: "Fuchsia rib-knits, lace-hem minis, corset bodices and sequin slips transition seamlessly from dinner tables to late-night cocktail bars." },
+      { heading: "UK sizing and GBP checkout", body: "UK women’s sizes sit four numbers above US sizes (US 4 ≈ UK 8, US 8 ≈ UK 12). Browse ambboutique.online/uk to pay in GBP with tracked delivery across England, Scotland, Wales and Northern Ireland." },
+    ],
+    faqs: [
+      { q: "What should a guest wear to a UK registry office wedding?", a: "A polished midi dress, blazer dress or tailored two-piece set in any non-bridal shade — jewel tones in winter, florals or pastels in spring/summer — paired with slingback heels and a structured clutch." },
+      { q: "What is a good hen party outfit for winter or autumn?", a: "A long-sleeve blazer dress, an off-shoulder black sweater mini with Chantilly lace trim, or a corset top with wide-leg trousers keeps you warm between venues while looking dressed up." },
+    ],
+    related: ["blazer-dresses-for-date-night-and-cocktails", "christmas-party-dresses", "velvet-midi-dresses", "galentines-day-outfits"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (isDress(p) || p.category === "Sets" || p.category === "Playsuits") &&
+      said(p, /blazer|double-breasted|lace|satin|corset|cocktail|midi|feather|off-shoulder|pleat/) &&
+      !said(p, /sweatshirt|beach|denim|linen|bridal/),
+  },
+  {
+    slug: "formal-prom-and-school-ball-gowns",
+    boost: /gown|sequin|corset|satin|mermaid/i,
+    eyebrow: "FORMAL & PROM GUIDE",
+    title: "Formal Evening Gowns, Prom and School Ball Dresses",
+    metaTitle: "Formal Evening Gowns, Prom & School Ball Dresses",
+    description: "Floor-length satin, sequin, corset and lace evening gowns for US and Canadian proms, UK sixth-form balls, Australian Year 12 formals and New Zealand school balls.",
+    markets: ["US", "CA", "UK", "AU", "NZ"],
+    answer: "For prom, Year 12 formal, a New Zealand school ball or a black-tie gala, choose a floor-length gown with clean internal structure: a corset-bodice satin gown, a figure-skimming mermaid silhouette, a luminous sequin column or a lined lace gown (available in standard and extended sizes up to US 26W / UK & AU/NZ 30).",
+    tips: [
+      { heading: "Match the bodice to your bust and waist measurements", body: "Structured corset, sweetheart and one-shoulder gowns rely on torso fit — use the garment-specific Size Finder on the product page before ordering." },
+      { heading: "Allow time for tracked delivery and hemming", body: "Order at least four weeks ahead of your formal, prom or school ball so you have comfortable buffer after tracked delivery for a shoe-height hem check." },
+      { heading: "Unlock Spend & Save when bundling shoes and bag", body: "Adding slingback heels and an evening clutch to a formal gown automatically unlocks 5% to 25% Spend & Save tiers at checkout." },
+    ],
+    faqs: [
+      { q: "Which silhouettes are most popular for prom, Year 12 formals and NZ school balls?", a: "Corset-bodice satin gowns, cowl-neck bias maxis with side slits, open-back sequin gowns and sleek mermaid silhouettes in emerald, burgundy, midnight navy, red and black lead across all five countries." },
+      { q: "Are extended sizes available in formal gowns?", a: "Yes — many formal gowns run to XXL/3XL and selected evening gowns extend from US 14W to 26W (approx. UK/AU/NZ 18 to 30)." },
+    ],
+    related: ["black-tie-wedding-guest-gowns", "corset-dresses", "new-years-eve-sequin-dresses", "plus-size-formal-dresses"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      isDress(p) &&
+      said(p, /\bgown\b|floor-length|\bmaxi\b/) &&
+      said(p, /satin|sequin|corset|lace|mermaid|formal|evening|beaded|velvet|slit/) &&
+      !said(p, /bridal|casual|beach|kaftan/),
+  },
+  {
+    slug: "winter-coats-and-evening-outerwear",
+    boost: /coat|faux-leather|trench|tweed|bouclé|boucle|blazer/i,
+    eyebrow: "OUTERWEAR GUIDE",
+    title: "Belted Coats and Evening Jackets to Wear Over Dresses",
+    metaTitle: "Winter Coats & Evening Jackets Over Dresses",
+    description: "What coat or jacket to wear over a cocktail, wedding-guest or winter date-night dress: belted faux-leather coats, wool-look trenches and cropped tweed jackets.",
+    markets: ["US", "CA", "UK"],
+    answer: "The best outer layer over a cocktail or winter date-night dress either matches your waistline or covers the hem cleanly: choose a belted bordeaux faux-leather shirt coat or longline layer over midi and knit dresses so your waist stays defined, or a cropped tweed or bouclé jacket over high-waist skirts, slip midis and wide-leg trousers.",
+    tips: [
+      { heading: "Belted coats keep midi dresses streamlined", body: "A tie-waist faux-leather coat or trench cinches over rib-knit and satin midis without adding boxy bulk on the way to dinner." },
+      { heading: "Cropped tweed jackets flatter sleeveless slips", body: "Ending right at the natural waist, a bouclé or houndstooth jacket frames a bias-cut slip dress cleanly indoors and outdoors." },
+      { heading: "Check shoulder room for knitwear underneath", body: "If layering over a chunky sweater dress, compare the bust measurement on the product page so sleeves glide comfortably." },
+    ],
+    faqs: [
+      { q: "What coat looks best over a dress for a winter wedding or Valentine’s dinner?", a: "A belted long coat or supple belted faux-leather coat in burgundy, black or camel looks far more intentional over eveningwear than a casual puffer or sporty parka." },
+      { q: "Can a cropped jacket work with a midi dress?", a: "Yes — a cropped tweed or bouclé jacket ending at your natural waist preserves a long lower-body proportion over slip and pleated midis." },
+    ],
+    related: ["tweed-and-boucle-jackets", "winter-wedding-guest-dresses", "valentines-day-dresses-winter-date-night", "sweater-dresses"],
+    reviewed: "2026-12-15",
+    match: (p) =>
+      (p.category === "Tops" || p.category === "Knitwear") &&
+      said(p, /\bcoat\b|trench|jacket|blazer|boucl|tweed|faux-leather|faux leather|longline cardigan/),
+  },
 ];
 
 export const findGuide = (slug: string) => guides.find((guide) => guide.slug === slug);

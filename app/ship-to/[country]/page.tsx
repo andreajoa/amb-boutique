@@ -7,12 +7,13 @@ import { categoryPages } from "../../data";
 import { findGuide } from "../../guides/data";
 import { DeliveryTable } from "../../guides/delivery-table";
 import { deliveryRows, formatReviewed } from "../../guides/select";
+import { localizedPath } from "../../market-path";
 import { HANDLING_DAYS, isoCountry, merchantReturnPolicy } from "../../seo-policies";
 import { SITE_URL } from "../../site";
 import { findShipToPage, shipToPages } from "../data";
 
 export const revalidate = 3600;
-const REVIEWED = "2026-12-03";
+const REVIEWED = "2026-12-15";
 const weightBands = [{ oz: 8, label: "A top, skirt or light dress (up to 8 oz)" }, { oz: 16, label: "Most dresses and rompers (up to 1 lb)" }, { oz: 32, label: "A gown, set or two pieces (up to 2 lb)" }, { oz: 48, label: "Three to four pieces (up to 3 lb)" }];
 
 export function generateStaticParams() {
@@ -26,7 +27,10 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
   return {
     title: page.metaTitle,
     description: page.description,
-    alternates: { canonical: `/ship-to/${page.slug}` },
+    alternates: {
+      canonical: `/ship-to/${page.slug}`,
+      types: { "text/markdown": `${SITE_URL}/llms/markets/${page.code.toLowerCase()}` },
+    },
     robots: { index: true, follow: true },
     openGraph: { type: "website", title: `${page.metaTitle} | AMB BOUTIQUE`, description: page.description, url: `/ship-to/${page.slug}`, locale: markets[page.code].locale.replace("-", "_") },
   };
@@ -61,6 +65,10 @@ export default async function ShipToPage({ params }: { params: Promise<{ country
       isPartOf: { "@id": `${SITE_URL}/#website` },
       about: { "@id": `${SITE_URL}/#store` },
       spatialCoverage: { "@type": "Country", name: page.country },
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["h1", ".answer", ".key-facts"],
+      },
     },
     {
       "@type": "OnlineStore",
@@ -94,7 +102,7 @@ export default async function ShipToPage({ params }: { params: Promise<{ country
     <Header/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }) }}/>
     <article className="guide-page shell">
-      <nav className="guide-crumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/shipping">Shipping</Link><span aria-hidden="true">/</span><span>{page.country}</span></nav>
+      <nav className="guide-crumbs" aria-label="Breadcrumb"><Link href={localizedPath("/", page.code)}>Home</Link><span aria-hidden="true">/</span><Link href="/shipping">Shipping</Link><span aria-hidden="true">/</span><span>{page.country}</span></nav>
       <header className="guide-head">
         <p className="eyebrow">{market.flag} DELIVERY TO {page.country.toUpperCase()}</p>
         <h1>{page.title}</h1>
@@ -102,9 +110,9 @@ export default async function ShipToPage({ params }: { params: Promise<{ country
       </header>
       <section className="guide-answer" aria-labelledby="ship-answer-title">
         <h2 id="ship-answer-title">At a glance</h2>
-        <p>{page.intro}</p>
-        <ul className="guide-facts">
-          <li><strong>Currency</strong>{market.currency}, selected in the currency menu and charged at checkout</li>
+        <p className="answer">{page.intro}</p>
+        <ul className="guide-facts key-facts">
+          <li><strong>Storefront &amp; Currency</strong><Link href={localizedPath("/", page.code)}>{page.country} Store ({market.currency})</Link>, charged in {market.currency} at checkout</li>
           <li><strong>Timing</strong>{HANDLING_DAYS.min}–{HANDLING_DAYS.max} business days to prepare, then about {window.min}–{window.max} business days in transit</li>
           <li><strong>Delivery</strong>{page.code === "US" ? `Complimentary from ${formatMarketPrice(US_FREE_SHIPPING_THRESHOLD_USD, "US")}` : `From about ${formatMarketPrice(rates[0].usd, page.code)}, by packed weight`}</li>
           <li><strong>Returns</strong>30 days from delivery (<Link href="/returns">policy</Link>)</li>
@@ -121,8 +129,8 @@ export default async function ShipToPage({ params }: { params: Promise<{ country
       <section className="guide-tips" aria-labelledby="ship-season-title">
         <h2 id="ship-season-title">What {page.demonym} shoppers are wearing now</h2>
         <p>{page.seasonNote}</p>
-        <ul className="guide-links">{guides.map((guide) => <li key={guide!.slug}><Link href={`/guides/${guide!.slug}`}>{guide!.title}</Link></li>)}</ul>
-        <p className="guide-collections">Or browse: {categoryPages.slice(0, 6).map((item, index) => <span key={item.slug}>{index ? " · " : ""}<Link href={`/collections/${item.slug}`}>{item.title.replace("Women’s ", "")}</Link></span>)}</p>
+        <ul className="guide-links">{guides.map((guide) => <li key={guide!.slug}><Link href={localizedPath(`/guides/${guide!.slug}`, page.code)}>{guide!.title}</Link></li>)}</ul>
+        <p className="guide-collections">Or browse in {market.currency}: {categoryPages.slice(0, 6).map((item, index) => <span key={item.slug}>{index ? " · " : ""}<Link href={localizedPath(`/collections/${item.slug}`, page.code)}>{item.title.replace("Women’s ", "")}</Link></span>)}</p>
       </section>
       <section className="guide-tips" aria-labelledby="ship-size-title">
         <h2 id="ship-size-title">Sizing for {page.country}</h2>

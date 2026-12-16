@@ -12,7 +12,7 @@ import { countryMarkets, localizedPath } from "./market-path";
 // lastmod só com data verdadeira: o Google ignora lastmod que muda sem a página mudar.
 const policiesModified = new Date("2026-10-01T00:00:00.000Z");
 const catalogueFallback = new Date("2026-08-24T00:00:00.000Z");
-const shipToReviewed = new Date("2026-12-03T00:00:00.000Z");
+const shipToReviewed = new Date("2026-12-15T00:00:00.000Z");
 
 function indexableImages(images?: string[]) {
   return (images || [])

@@ -124,6 +124,8 @@ export function GET() {
     `> Curated English-language women’s fashion boutique (${SITE_URL}) founded by Ana Paula Maciel. **${live.length} in-stock pieces** ready for tracked delivery across the **United States, Canada, United Kingdom, Australia and New Zealand**. Checkout accepts **USD, CAD, GBP, AUD and NZD** via Stripe, with automatic Spend & Save discounts and 30-day return requests. Concise index: ${SITE_URL}/llms.txt`,
     "",
     "## 1. International Delivery, Accepted Currencies & 30-Day Returns",
+    `Regional Markdown specifications with local currency pricing & hemisphere seasonal edits: [United States (USD)](${SITE_URL}/llms/markets/us) · [Canada (CAD)](${SITE_URL}/llms/markets/ca) · [United Kingdom (GBP)](${SITE_URL}/llms/markets/uk) · [Australia (AUD)](${SITE_URL}/llms/markets/au) · [New Zealand (NZD)](${SITE_URL}/llms/markets/nz).`,
+    "",
     markdownShippingTable(),
     "",
     "## 2. Spend & Save Progressive Discounts & First-Order Offer",

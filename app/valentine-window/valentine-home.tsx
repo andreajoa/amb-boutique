@@ -8,6 +8,7 @@ import {
   FIRST_ORDER_CODE,
   FIRST_ORDER_DISCOUNT_PERCENT,
   US_FREE_SHIPPING_THRESHOLD_USD,
+  type MarketCode,
 } from "../commerce";
 import { NewsletterForm } from "../newsletter-form";
 import { holidayFontClass } from "../holiday-window/fonts";
@@ -102,7 +103,7 @@ function toCard(product: Product): ProductCardProduct {
  * vestido recortado viajando com a rolagem, paralaxe em camadas com sombra projetada a 1/4, cartões com recorte
  * saltando por cima, mesa de styling ligada à sacola real e palavra VALENTINE com cetim/pétalas revelada no fecho).
  */
-export function ValentineHome() {
+export function ValentineHome({ market = "US" }: { market?: MarketCode } = {}) {
   const p = Object.fromEntries(
     Object.entries(SLUGS).map(([k, slug]) => [k, findReady(slug)]),
   ) as Record<keyof typeof SLUGS, Product | undefined>;
@@ -642,7 +643,7 @@ export function ValentineHome() {
       </section>
 
       {/* Long-Tail SEO, GEO & RAG Citable Summary + Style Guide Mesh */}
-      <HomeSeoGeoBlock mode="valentine" />
+      <HomeSeoGeoBlock mode="valentine" market={market} />
 
       {/* Scroll-Revealed Satin & Rose-Petal VALENTINE Wordmark Finale */}
       <ValentineDrapedWordmarkFinale />

@@ -1,5 +1,9 @@
 import { guidesIndexMetadata } from "../../country-metadata";
+import { renderGuidesIndexPage } from "../../guides/guides-index-page";
 
-export { default } from "../../guides/page";
 export const revalidate = 3600;
 export const metadata = guidesIndexMetadata("AU");
+
+export default function AustraliaGuidesIndex() {
+  return renderGuidesIndexPage("AU");
+}
