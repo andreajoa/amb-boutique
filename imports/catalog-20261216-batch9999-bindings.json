@@ -1,0 +1,118 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "paw-print-drawstring-hoodie-white",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-white-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "S": "12000061609130699",
+        "XL": "12000061609130702",
+        "XXL": "12000061609130703",
+        "M": "12000061609130700",
+        "L": "12000061609130701",
+        "XXXL": "12000061609130704"
+      },
+      "landedCostUsdBySize": {
+        "S": 15.84,
+        "XL": 15.84,
+        "XXL": 15.84,
+        "M": 15.84,
+        "L": 15.84,
+        "XXXL": 15.84
+      },
+      "stockBySize": {
+        "S": 100,
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-16T03:41:02.968Z"
+    },
+    {
+      "slug": "draped-open-back-evening-dress-black",
+      "sourceProductId": "3256811754513722",
+      "sourceColor": "Black",
+      "supplierId": "cmxai3z1v004c1qkkcgdxdoin",
+      "sourceSkuIdsBySize": {
+        "S": "12000057076625879",
+        "L": "12000057076625881",
+        "M": "12000057076625880",
+        "XS": "12000059049507472",
+        "XL": "12000059049507473"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.67,
+        "L": 38.67,
+        "M": 38.67,
+        "XS": 38.67,
+        "XL": 38.67
+      },
+      "stockBySize": {
+        "S": 999,
+        "L": 999,
+        "M": 999,
+        "XS": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 116.9,
+      "verifiedAtUtc": "2026-12-16T03:41:48.224Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-khaki",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Khaki",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.78
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-16T03:41:51.940Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-black",
+      "sourceProductId": "3256813187918907",
+      "sourceColor": "B3-Black",
+      "supplierId": "cmxahzzok00261qkkcs7d6aa4",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061022162693"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 30.28
+      },
+      "stockBySize": {
+        "One Size": 96
+      },
+      "retailPriceUsd": 91.9,
+      "verifiedAtUtc": "2026-12-16T03:41:55.289Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-pink",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Pink",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.78
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-16T03:42:08.244Z"
+    }
+  ]
+}

@@ -38427,7 +38427,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 999,
-  "unitCostUsd": 25.88,
+  "unitCostUsd": 25.78,
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
@@ -51772,7 +51772,7 @@ const allGeneratedProducts: Product[] = [
     "XXL",
     "XXXL"
   ],
-  "stock": 600,
+  "stock": 0,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-gray/front-reviewed.webp",
@@ -51856,7 +51856,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-white-WY",
-  "unitCostUsd": 15.88,
+  "unitCostUsd": 15.84,
   "minimumCostMultiplier": 3
 },
 {
@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 38.78,
+  "unitCostUsd": 38.67,
   "minimumCostMultiplier": 3
 },
 {
@@ -52098,7 +52098,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Khaki",
-  "unitCostUsd": 25.88,
+  "unitCostUsd": 25.78,
   "minimumCostMultiplier": 3
 },
 {
@@ -52131,7 +52131,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813187918907",
   "sourceColor": "B3-Black",
-  "unitCostUsd": 30.38,
+  "unitCostUsd": 30.28,
   "minimumCostMultiplier": 3
 },
 {
