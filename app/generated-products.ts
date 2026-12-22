@@ -51783,7 +51783,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-gray-WY",
-  "unitCostUsd": 15.84,
+  "unitCostUsd": 15.28,
   "minimumCostMultiplier": 3
 },
 {
@@ -51856,7 +51856,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-white-WY",
-  "unitCostUsd": 15.84,
+  "unitCostUsd": 15.28,
   "minimumCostMultiplier": 3
 },
 {
