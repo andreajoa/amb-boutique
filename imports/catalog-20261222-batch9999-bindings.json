@@ -16,12 +16,12 @@
         "XXL": "12000061609130709"
       },
       "landedCostUsdBySize": {
-        "M": 15.84,
-        "L": 15.84,
-        "S": 15.84,
-        "XXXL": 15.84,
-        "XL": 15.84,
-        "XXL": 15.84
+        "M": 15.28,
+        "L": 15.28,
+        "S": 15.28,
+        "XXXL": 15.28,
+        "XL": 15.28,
+        "XXL": 15.28
       },
       "stockBySize": {
         "M": 100,
@@ -32,7 +32,39 @@
         "XXL": 100
       },
       "retailPriceUsd": 47.9,
-      "verifiedAtUtc": "2026-12-22T14:46:06.793Z"
+      "verifiedAtUtc": "2026-12-22T20:48:01.002Z"
+    },
+    {
+      "slug": "paw-print-drawstring-hoodie-white",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-white-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "S": "12000061609130699",
+        "XL": "12000061609130702",
+        "XXL": "12000061609130703",
+        "M": "12000061609130700",
+        "L": "12000061609130701",
+        "XXXL": "12000061609130704"
+      },
+      "landedCostUsdBySize": {
+        "S": 15.28,
+        "XL": 15.28,
+        "XXL": 15.28,
+        "M": 15.28,
+        "L": 15.28,
+        "XXXL": 15.28
+      },
+      "stockBySize": {
+        "S": 100,
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-22T20:48:23.478Z"
     }
   ]
 }
