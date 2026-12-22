@@ -1,0 +1,38 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "paw-print-drawstring-hoodie-gray",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-gray-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "M": "12000061609130706",
+        "L": "12000061609130707",
+        "S": "12000061609130705",
+        "XXXL": "12000061609130710",
+        "XL": "12000061609130708",
+        "XXL": "12000061609130709"
+      },
+      "landedCostUsdBySize": {
+        "M": 15.84,
+        "L": 15.84,
+        "S": 15.84,
+        "XXXL": 15.84,
+        "XL": 15.84,
+        "XXL": 15.84
+      },
+      "stockBySize": {
+        "M": 100,
+        "L": 100,
+        "S": 100,
+        "XXXL": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-22T14:46:06.793Z"
+    }
+  ]
+}
