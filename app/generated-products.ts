@@ -51772,7 +51772,7 @@ const allGeneratedProducts: Product[] = [
     "XXL",
     "XXXL"
   ],
-  "stock": 0,
+  "stock": 600,
   "description": "A drawstring hoodie with a colorful heart-and-paw graphic. The gallery contains illustrations based on the supplier reference.",
   "images": [
     "/products/paw-print-drawstring-hoodie-gray/front-reviewed.webp",
@@ -51783,7 +51783,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-gray-WY",
-  "unitCostUsd": 15.88,
+  "unitCostUsd": 15.84,
   "minimumCostMultiplier": 3
 },
 {
