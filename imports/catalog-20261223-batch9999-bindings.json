@@ -1,0 +1,74 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "fiorenne-mini-floral-backpack-khaki",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Khaki",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.38
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-23T20:54:15.873Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-caramel",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215180"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.38
+      },
+      "stockBySize": {
+        "One Size": 2
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-23T20:54:24.918Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-brown-2",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215179"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.68
+      },
+      "stockBySize": {
+        "One Size": 2
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-23T20:54:28.139Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-pink",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Pink",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.38
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-23T20:54:31.345Z"
+    }
+  ]
+}
