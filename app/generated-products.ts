@@ -38427,7 +38427,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 999,
-  "unitCostUsd": 25.78,
+  "unitCostUsd": 25.38,
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
@@ -51708,7 +51708,7 @@ const allGeneratedProducts: Product[] = [
     "/products/veyra-top-handle-tote-brown-2/right-chocolate.webp",
     "/products/veyra-top-handle-tote-brown-2/inside-chocolate.webp"
   ],
-  "stock": 12,
+  "stock": 2,
   "shipsToUsOnly": true,
   "unitCostUsd": 31.68,
   "minimumCostMultiplier": 3,
@@ -52098,7 +52098,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Khaki",
-  "unitCostUsd": 25.78,
+  "unitCostUsd": 25.38,
   "minimumCostMultiplier": 3
 },
 {
@@ -52259,7 +52259,7 @@ const allGeneratedProducts: Product[] = [
     "/products/veyra-top-handle-tote-caramel/inside.webp"
   ],
   "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
-  "stock": 11,
+  "stock": 2,
   "shipsToUsOnly": true,
   "unitCostUsd": 31.38,
   "minimumCostMultiplier": 3,
