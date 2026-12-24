@@ -65,6 +65,69 @@
       },
       "retailPriceUsd": 47.9,
       "verifiedAtUtc": "2026-12-24T08:57:31.866Z"
+    },
+    {
+      "slug": "draped-open-back-evening-dress-black",
+      "sourceProductId": "3256811754513722",
+      "sourceColor": "Black",
+      "supplierId": "cmxai3z1v004c1qkkcgdxdoin",
+      "sourceSkuIdsBySize": {
+        "S": "12000057076625879",
+        "L": "12000057076625881",
+        "M": "12000057076625880",
+        "XS": "12000059049507472",
+        "XL": "12000059049507473"
+      },
+      "landedCostUsdBySize": {
+        "S": 38.78,
+        "L": 38.78,
+        "M": 38.78,
+        "XS": 38.78,
+        "XL": 38.78
+      },
+      "stockBySize": {
+        "S": 999,
+        "L": 999,
+        "M": 999,
+        "XS": 999,
+        "XL": 999
+      },
+      "retailPriceUsd": 116.9,
+      "verifiedAtUtc": "2026-12-24T15:03:46.862Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-caramel",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215180"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.48
+      },
+      "stockBySize": {
+        "One Size": 2
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-24T15:08:09.320Z"
+    },
+    {
+      "slug": "veyra-top-handle-tote-brown-2",
+      "sourceProductId": "1005012574020961",
+      "sourceColor": "Brown-2",
+      "supplierId": "cmx0l3458024s1rqnhijqlz4i",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000059478215179"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 31.78
+      },
+      "stockBySize": {
+        "One Size": 2
+      },
+      "retailPriceUsd": 95.9,
+      "verifiedAtUtc": "2026-12-24T15:11:22.286Z"
     }
   ]
 }

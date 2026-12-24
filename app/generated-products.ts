@@ -51710,7 +51710,7 @@ const allGeneratedProducts: Product[] = [
   ],
   "stock": 2,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.68,
+  "unitCostUsd": 31.78,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "Brown-2"
@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 38.67,
+  "unitCostUsd": 38.78,
   "minimumCostMultiplier": 3
 },
 {
@@ -52261,7 +52261,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
   "stock": 2,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.38,
+  "unitCostUsd": 31.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "brown-2"
