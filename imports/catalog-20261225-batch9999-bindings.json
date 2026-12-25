@@ -1,0 +1,87 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "paw-print-drawstring-hoodie-gray",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-gray-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "M": "12000061609130706",
+        "L": "12000061609130707",
+        "S": "12000061609130705",
+        "XXXL": "12000061609130710",
+        "XL": "12000061609130708",
+        "XXL": "12000061609130709"
+      },
+      "landedCostUsdBySize": {
+        "M": 15.35,
+        "L": 15.35,
+        "S": 15.35,
+        "XXXL": 15.35,
+        "XL": 15.35,
+        "XXL": 15.35
+      },
+      "stockBySize": {
+        "M": 100,
+        "L": 100,
+        "S": 100,
+        "XXXL": 100,
+        "XL": 100,
+        "XXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-25T19:02:49.339Z"
+    },
+    {
+      "slug": "paw-print-drawstring-hoodie-white",
+      "sourceProductId": "3256813416825791",
+      "sourceColor": "LJ2515-white-WY",
+      "supplierId": "cmxahx0fm00141qkkgwjwzkuw",
+      "sourceSkuIdsBySize": {
+        "S": "12000061609130699",
+        "XL": "12000061609130702",
+        "XXL": "12000061609130703",
+        "M": "12000061609130700",
+        "L": "12000061609130701",
+        "XXXL": "12000061609130704"
+      },
+      "landedCostUsdBySize": {
+        "S": 15.35,
+        "XL": 15.35,
+        "XXL": 15.35,
+        "M": 15.35,
+        "L": 15.35,
+        "XXXL": 15.35
+      },
+      "stockBySize": {
+        "S": 100,
+        "XL": 100,
+        "XXL": 100,
+        "M": 100,
+        "L": 100,
+        "XXXL": 100
+      },
+      "retailPriceUsd": 47.9,
+      "verifiedAtUtc": "2026-12-25T19:03:16.402Z"
+    },
+    {
+      "slug": "fiorenne-mini-floral-backpack-pink",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Pink",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932990"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.48
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-25T19:04:08.730Z"
+    }
+  ]
+}
