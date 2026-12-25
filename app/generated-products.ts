@@ -38427,7 +38427,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 999,
-  "unitCostUsd": 25.38,
+  "unitCostUsd": 25.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
@@ -51783,7 +51783,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-gray-WY",
-  "unitCostUsd": 15.32,
+  "unitCostUsd": 15.35,
   "minimumCostMultiplier": 3
 },
 {
@@ -51856,7 +51856,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-white-WY",
-  "unitCostUsd": 15.32,
+  "unitCostUsd": 15.35,
   "minimumCostMultiplier": 3
 },
 {
