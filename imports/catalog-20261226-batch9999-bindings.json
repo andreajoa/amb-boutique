@@ -1,0 +1,40 @@
+{
+  "country": "US",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "fiorenne-mini-floral-backpack-khaki",
+      "sourceProductId": "3256813144790558",
+      "sourceColor": "Khaki",
+      "supplierId": "cmxahzzpw002v1qkkx58pdjsu",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000060905932991"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 25.48
+      },
+      "stockBySize": {
+        "One Size": 999
+      },
+      "retailPriceUsd": 78.9,
+      "verifiedAtUtc": "2026-12-26T01:06:02.293Z"
+    },
+    {
+      "slug": "twinbird-quilted-chain-bag-black",
+      "sourceProductId": "3256813187918907",
+      "sourceColor": "B3-Black",
+      "supplierId": "cmxahzzok00261qkkcs7d6aa4",
+      "sourceSkuIdsBySize": {
+        "One Size": "12000061022162693"
+      },
+      "landedCostUsdBySize": {
+        "One Size": 30.38
+      },
+      "stockBySize": {
+        "One Size": 96
+      },
+      "retailPriceUsd": 91.9,
+      "verifiedAtUtc": "2026-12-26T01:06:06.758Z"
+    }
+  ]
+}
