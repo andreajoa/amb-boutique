@@ -168,30 +168,45 @@ export function ValentineCopyCode({ code }: { code: string }) {
   );
 }
 
-export function ValentineGiftGuide({ products }: { products: ProductCardProduct[] }) {
+export type ValentineGiftCardItem = ProductCardProduct & {
+  category?: string;
+};
+
+export function ValentineGiftGuide({ products }: { products: ValentineGiftCardItem[] }) {
   const filters = [
-    ["all", "All Gifts"],
+    ["all", "All Prices"],
     ["50", "Under $50"],
     ["100", "Under $100"],
     ["100plus", "$100 & Up"],
   ] as const;
-  const [filter, setFilter] = useState<(typeof filters)[number][0]>("all");
+  const catFilters = [
+    ["all", "All Types"],
+    ["Dresses", "Dresses"],
+    ["Bags", "Bags"],
+    ["Shoes", "Heels"],
+    ["Accessories", "Jewelry"],
+  ] as const;
 
-  const shown = useMemo(
+  const [filter, setFilter] = useState<(typeof filters)[number][0]>("all");
+  const [catFilter, setCatFilter] = useState<(typeof catFilters)[number][0]>("all");
+  const [limit, setLimit] = useState(12);
+
+  const matching = useMemo(
     () =>
-      products
-        .filter((product) => {
-          const price = product.price;
-          return (
-            filter === "all" ||
-            (filter === "50" && price < 50) ||
-            (filter === "100" && price < 100) ||
-            (filter === "100plus" && price >= 100)
-          );
-        })
-        .slice(0, 8),
-    [products, filter],
+      products.filter((product) => {
+        const price = product.price;
+        const priceOk =
+          filter === "all" ||
+          (filter === "50" && price < 50) ||
+          (filter === "100" && price < 100) ||
+          (filter === "100plus" && price >= 100);
+        const catOk = catFilter === "all" || product.category === catFilter;
+        return priceOk && catOk;
+      }),
+    [products, filter, catFilter],
   );
+
+  const shown = useMemo(() => matching.slice(0, limit), [matching, limit]);
 
   const moreHref =
     filter === "50"
@@ -205,20 +220,40 @@ export function ValentineGiftGuide({ products }: { products: ProductCardProduct[
       <div className="vw-wrap">
         <div className="vw-head">
           <div>
-            <p className="vw-eyebrow vw-berry">The February 14 Gift Guide</p>
-            <h2>Gifts by price</h2>
+            <p className="vw-eyebrow vw-berry">The February 14 Gift Guide · {matching.length} ready to ship</p>
+            <h2>Gifts by price &amp; style</h2>
           </div>
-          <div className="vw-filters" role="group" aria-label="Filter Valentine gifts by price">
-            {filters.map(([value, label]) => (
-              <button
-                type="button"
-                key={value}
-                aria-pressed={filter === value}
-                onClick={() => setFilter(value)}
-              >
-                {label}
-              </button>
-            ))}
+          <div className="vw-gift-controls">
+            <div className="vw-filters" role="group" aria-label="Filter Valentine gifts by price">
+              {filters.map(([value, label]) => (
+                <button
+                  type="button"
+                  key={value}
+                  aria-pressed={filter === value}
+                  onClick={() => {
+                    setFilter(value);
+                    setLimit(12);
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <div className="vw-cat-pills" role="group" aria-label="Filter Valentine gifts by type">
+              {catFilters.map(([value, label]) => (
+                <button
+                  type="button"
+                  key={value}
+                  aria-pressed={catFilter === value}
+                  onClick={() => {
+                    setCatFilter(value);
+                    setLimit(12);
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
         <div className="vw-grid">
@@ -227,6 +262,15 @@ export function ValentineGiftGuide({ products }: { products: ProductCardProduct[
           ))}
         </div>
         <div className="vw-more">
+          {matching.length > shown.length && (
+            <button
+              type="button"
+              className="vw-btn vw-btn-outline-dark"
+              onClick={() => setLimit((n) => n + 12)}
+            >
+              Show More Gifts ({matching.length - shown.length} left)
+            </button>
+          )}
           <Link className="vw-u-link" href={moreHref}>
             View full Valentine gift edit
           </Link>

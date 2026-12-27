@@ -64,10 +64,12 @@ export function ValentineInteractiveExperience({
   moods,
   moments,
   accessories,
+  hideLegacyStyler = false,
 }: {
   moods: ValentineMood[];
   moments: PopOutMoment[];
   accessories: StylingAccessory[];
+  hideLegacyStyler?: boolean;
 }) {
   const { addItem, addItems, openCart, formatMoney, trackEvent } = useStore();
   const { saved, toggle } = useSavedItems();
@@ -856,7 +858,8 @@ export function ValentineInteractiveExperience({
         </div>
       </section>
 
-      {/* ============ SCENE 4 — INTERACTIVE SIGNATURE MOVE: STYLE HER DATE-NIGHT LOOK ============ */}
+      {/* ============ SCENE 4 — LEGACY STYLING TABLE (hidden when upgraded Wardrobe Builder is active) ============ */}
+      {!hideLegacyStyler && (
       <section className="vw-styler-sec" id="style-look" aria-label="Style her Valentine look">
         <div className="vw-styler-watermark" aria-hidden="true">
           PAIRINGS
@@ -1031,6 +1034,7 @@ export function ValentineInteractiveExperience({
           </div>
         </div>
       </section>
+      )}
 
       {/* Live non-blocking toast */}
       <div

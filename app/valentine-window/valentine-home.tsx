@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Image from "next/image";
 import Link from "next/link";
-import { Footer, Header, type ProductCardProduct } from "../components";
+import { Footer, Header } from "../components";
 import { products, type Product } from "../data";
 import {
   discountTiers,
@@ -23,13 +23,22 @@ import {
 import {
   ValentineCopyCode,
   ValentineCountdown,
-  ValentineDrapedWordmarkFinale,
   ValentineGiftGuide,
   ValentineMoney,
   ValentinePromoRail,
+  type ValentineGiftCardItem,
 } from "./valentine-commerce-sections";
+import { buildValentineEditorialData } from "./valentine-curations";
+import { ValentineAtelierShowcase } from "./valentine-atelier-showcase";
+import {
+  ValentineEditorialIndex,
+  ValentineKineticWall,
+  ValentineUpCloseStrip,
+  ValentineVelvetCurtainFinale,
+} from "./valentine-discovery-sections";
 import { HomeSeoGeoBlock } from "../home-seo-geo";
 import "./valentine-home.css";
+import "./valentine-higz.css";
 
 const SLUGS = {
   crimsonDress: "double-breasted-blazer-midi-dress-red",
@@ -55,10 +64,11 @@ function publicProduct(product: Product): Product {
   return { ...product };
 }
 
-function toCard(product: Product): ProductCardProduct {
+function toCard(product: Product): ValentineGiftCardItem {
   const {
     slug,
     name,
+    category,
     price,
     sizePrices,
     compareAt,
@@ -78,6 +88,7 @@ function toCard(product: Product): ProductCardProduct {
   return {
     slug,
     name,
+    category,
     price,
     sizePrices,
     compareAt,
@@ -345,11 +356,17 @@ export function ValentineHome({ market = "US" }: { market?: MarketCode } = {}) {
     { label: "E-Gift Cards", href: "/gift-cards", giftCard: true },
   ];
 
-  // Pool of real Valentine gift items across all price brackets (<$50, <$100, $100+)
+  // Curated interactive sections powered by verified in-stock AMB Boutique catalog
+  const editorial = buildValentineEditorialData(market);
+
+  // Expanded pool of real Valentine gift items across all price & category brackets
   const giftPool = new Map<string, Product>();
+  for (const prod of editorial.giftGuideItems) {
+    giftPool.set(prod.slug, prod);
+  }
   for (const key of Object.keys(SLUGS) as Array<keyof typeof SLUGS>) {
     const prod = p[key];
-    if (prod) giftPool.set(prod.slug, prod);
+    if (prod && !giftPool.has(prod.slug)) giftPool.set(prod.slug, prod);
   }
   for (const editSlug of ["gifts-under-50", "gifts-under-100", "date-night-dresses", "gifts-for-her"]) {
     const edit = valentineEdits.find((item) => item.slug === editSlug);
@@ -364,11 +381,12 @@ export function ValentineHome({ market = "US" }: { market?: MarketCode } = {}) {
     <main className={`vw-page ${holidayFontClass}`}>
       <Header />
 
-      {/* Scenes 1–4: Dimensional Hero + Traveling Dress Atelier + Pop-Out Cards + Interactive Styling Table */}
+      {/* Scenes 1–3: Dimensional Hero + Traveling Dress Atelier + Pop-Out Cards */}
       <ValentineInteractiveExperience
         moods={moods}
         moments={moments}
         accessories={stylingAccessories}
+        hideLegacyStyler
       />
 
       {/* Trust Strip */}
@@ -419,6 +437,27 @@ export function ValentineHome({ market = "US" }: { market?: MarketCode } = {}) {
 
       {/* U.S. February 14 Delivery Cut-Off Countdown */}
       <ValentineCountdown endsAt={VALENTINE_US_ORDER_CUTOFF_END} />
+
+      {/* Sections A, B & C: Editorial Cast (4 Rotating Looks) + Dual-Mode 5-Shelf Wardrobe Cabinet + 360° Studio Inspector */}
+      <ValentineAtelierShowcase
+        castLooks={editorial.castLooks}
+        wardrobe={editorial.wardrobe}
+        spinIcons={editorial.spinIcons}
+        market={market}
+      />
+
+      {/* Section D: Kinetic Multi-Column Catalog Wall (60+ real in-stock pieces with Quick-Add) */}
+      <ValentineKineticWall
+        items={editorial.wallItems}
+        totalEligibleCount={editorial.totalEligibleCount}
+        market={market}
+      />
+
+      {/* Section E: The Valentine Index (8 numbered rows with silk wipe & 5-photo fan preview) */}
+      <ValentineEditorialIndex rows={editorial.indexRows} />
+
+      {/* Section F: Up Close — Craft, Fabric & Handbag Interiors (draggable detail strip) */}
+      <ValentineUpCloseStrip items={editorial.closeUpItems} />
 
       {/* Circular Edit Navigation Rings */}
       <section className="vw-section">
@@ -627,26 +666,11 @@ export function ValentineHome({ market = "US" }: { market?: MarketCode } = {}) {
         </div>
       </section>
 
-      {/* Newsletter */}
-      <section className="vw-news">
-        <div className="vw-wrap">
-          <p className="vw-eyebrow vw-berry">Join the AMB list</p>
-          <h2>Private offers &amp; spring arrivals first</h2>
-          <p>
-            Subscribe for early access to new edits and take {FIRST_ORDER_DISCOUNT_PERCENT}% off your
-            first full-price order.
-          </p>
-          <div className="vw-news-form">
-            <NewsletterForm />
-          </div>
-        </div>
-      </section>
-
       {/* Long-Tail SEO, GEO & RAG Citable Summary + Style Guide Mesh */}
       <HomeSeoGeoBlock mode="valentine" market={market} />
 
-      {/* Scroll-Revealed Satin & Rose-Petal VALENTINE Wordmark Finale */}
-      <ValentineDrapedWordmarkFinale />
+      {/* Section G: Scroll-Driven Crimson Velvet Curtain & Wax-Seal Finale (revealing VALENTINE Wordmark & Private List Newsletter) */}
+      <ValentineVelvetCurtainFinale market={market} newsletterSlot={<NewsletterForm />} />
 
       <Footer />
     </main>
