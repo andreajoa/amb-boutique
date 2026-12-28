@@ -52,7 +52,9 @@ export function buildTrackingView(snapshot: AmbTrackingSnapshot) {
     const tb = trackingEventTime(b.eventDate);
     return (Number.isFinite(tb) ? tb : 0) - (Number.isFinite(ta) ? ta : 0);
   });
-  // The window promised at checkout wins, so tracking never shows a date different from the order.
+  // The live delivery estimate for this order wins and moves whenever the source date moves.
+  // The window shown at checkout is only the fallback until a live estimate exists.
+  const liveDelivery = trackingEventIso(snapshot.estimated_delivery_at);
   const promisedArrival = snapshot.promised_min_date && snapshot.promised_max_date
     ? formatDeliveryRange(snapshot.promised_min_date, snapshot.promised_max_date)
     : "";
@@ -68,8 +70,8 @@ export function buildTrackingView(snapshot: AmbTrackingSnapshot) {
     headline,
     latestEvent,
     latestDetail,
-    estimatedArrivalLabel: phase !== "DELIVERED" && promisedArrival ? promisedArrival : null,
-    estimatedDelivery: phase !== "DELIVERED" && !promisedArrival ? trackingEventIso(snapshot.estimated_delivery_at) : null,
+    estimatedArrivalLabel: phase !== "DELIVERED" && !liveDelivery && promisedArrival ? promisedArrival : null,
+    estimatedDelivery: phase !== "DELIVERED" ? liveDelivery : null,
     orderReference: snapshot.session_id.slice(-10).toUpperCase(),
     trackingCode: snapshot.tracking_code,
     deliveryService: "AMB Boutique Delivery",
