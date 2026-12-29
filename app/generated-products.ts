@@ -52066,7 +52066,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256811754513722",
   "sourceColor": "Black",
-  "unitCostUsd": 38.79,
+  "unitCostUsd": 38.89,
   "minimumCostMultiplier": 3
 },
 {
@@ -52131,7 +52131,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813187918907",
   "sourceColor": "B3-Black",
-  "unitCostUsd": 30.38,
+  "unitCostUsd": 30.48,
   "minimumCostMultiplier": 3
 },
 {
