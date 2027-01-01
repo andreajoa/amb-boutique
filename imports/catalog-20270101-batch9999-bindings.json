@@ -16,12 +16,12 @@
         "XXL": "12000061609130709"
       },
       "landedCostUsdBySize": {
-        "M": 15.94,
-        "L": 15.94,
-        "S": 15.94,
-        "XXXL": 15.94,
-        "XL": 15.94,
-        "XXL": 15.94
+        "M": 15.38,
+        "L": 15.38,
+        "S": 15.38,
+        "XXXL": 15.38,
+        "XL": 15.38,
+        "XXL": 15.38
       },
       "stockBySize": {
         "M": 100,
@@ -32,7 +32,7 @@
         "XXL": 100
       },
       "retailPriceUsd": 47.9,
-      "verifiedAtUtc": "2026-12-31T23:59:18.195Z"
+      "verifiedAtUtc": "2027-01-01T19:05:52.602Z"
     },
     {
       "slug": "paw-print-drawstring-hoodie-white",
@@ -48,12 +48,12 @@
         "XXXL": "12000061609130704"
       },
       "landedCostUsdBySize": {
-        "S": 15.94,
-        "XL": 15.94,
-        "XXL": 15.94,
-        "M": 15.94,
-        "L": 15.94,
-        "XXXL": 15.94
+        "S": 15.38,
+        "XL": 15.38,
+        "XXL": 15.38,
+        "M": 15.38,
+        "L": 15.38,
+        "XXXL": 15.38
       },
       "stockBySize": {
         "S": 100,
@@ -64,7 +64,7 @@
         "XXXL": 100
       },
       "retailPriceUsd": 47.9,
-      "verifiedAtUtc": "2026-12-31T23:59:40.438Z"
+      "verifiedAtUtc": "2027-01-01T19:06:16.068Z"
     },
     {
       "slug": "fiorenne-mini-floral-backpack-khaki",
