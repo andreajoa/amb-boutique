@@ -38427,7 +38427,7 @@ const allGeneratedProducts: Product[] = [
     "/products/fiorenne-mini-floral-backpack-pink/inside-studio.webp"
   ],
   "stock": 999,
-  "unitCostUsd": 25.48,
+  "unitCostUsd": 25.98,
   "minimumCostMultiplier": 3,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Pink"
@@ -51688,7 +51688,7 @@ const allGeneratedProducts: Product[] = [
   "badge": "Just In",
   "sheet": "one",
   "quadrant": 1,
-  "price": 95.9,
+  "price": 97.9,
   "colors": [
     "#5A3828"
   ],
@@ -51710,7 +51710,7 @@ const allGeneratedProducts: Product[] = [
   ],
   "stock": 2,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.88,
+  "unitCostUsd": 32.48,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "Brown-2"
@@ -51783,7 +51783,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-gray-WY",
-  "unitCostUsd": 15.38,
+  "unitCostUsd": 15.94,
   "minimumCostMultiplier": 3
 },
 {
@@ -51856,7 +51856,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813416825791",
   "sourceColor": "LJ2515-white-WY",
-  "unitCostUsd": 15.38,
+  "unitCostUsd": 15.94,
   "minimumCostMultiplier": 3
 },
 {
@@ -52098,7 +52098,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813144790558",
   "sourceColor": "Khaki",
-  "unitCostUsd": 25.48,
+  "unitCostUsd": 25.98,
   "minimumCostMultiplier": 3
 },
 {
@@ -52109,7 +52109,7 @@ const allGeneratedProducts: Product[] = [
   "sheet": "one",
   "quadrant": 1,
   "badge": "Just In",
-  "price": 91.9,
+  "price": 96.9,
   "colors": [
     "#202020"
   ],
@@ -52131,7 +52131,7 @@ const allGeneratedProducts: Product[] = [
   "shipsToUsOnly": true,
   "sourceProductId": "3256813187918907",
   "sourceColor": "B3-Black",
-  "unitCostUsd": 30.48,
+  "unitCostUsd": 32.28,
   "minimumCostMultiplier": 3
 },
 {
@@ -52241,7 +52241,7 @@ const allGeneratedProducts: Product[] = [
   "sheet": "one",
   "quadrant": 1,
   "badge": "Just In",
-  "price": 95.9,
+  "price": 96.9,
   "colors": [
     "#966223"
   ],
@@ -52261,7 +52261,7 @@ const allGeneratedProducts: Product[] = [
   "description": "A structured caramel tote with a tied scarf and a gold-tone clasp. The five gallery views are illustrations based on supplier references. Ships to U.S. addresses only.",
   "stock": 2,
   "shipsToUsOnly": true,
-  "unitCostUsd": 31.58,
+  "unitCostUsd": 32.18,
   "minimumCostMultiplier": 3,
   "sourceProductId": "1005012574020961",
   "sourceColor": "brown-2"
