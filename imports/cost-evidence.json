@@ -4558,8 +4558,8 @@
    "source": "catalog-20261025-batch03-supplier-bindings.json"
   },
   "twinbird-quilted-chain-bag-black": {
-   "landedCostUsd": 30.48,
-   "source": "catalog-20261205-batch9999-bindings.json"
+   "landedCostUsd": 32.28,
+   "source": "catalog-20270101-batch9999-bindings.json"
   },
   "twinbird-quilted-chain-bag-brown": {
    "landedCostUsd": 30.78,
@@ -4818,12 +4818,12 @@
    "source": "catalog-20261204-batch99-bindings.json"
   },
   "veyra-top-handle-tote-brown-2": {
-   "landedCostUsd": 31.88,
-   "source": "catalog-20261204-batch99-bindings.json"
+   "landedCostUsd": 32.48,
+   "source": "catalog-20270101-batch9999-bindings.json"
   },
   "veyra-top-handle-tote-caramel": {
-   "landedCostUsd": 31.88,
-   "source": "catalog-20261205-batch101-bindings.json"
+   "landedCostUsd": 32.18,
+   "source": "catalog-20270101-batch9999-bindings.json"
   },
   "veyra-top-handle-tote-crimson-2": {
    "landedCostUsd": 31.88,
